@@ -16,7 +16,8 @@ jobs:
         shell: bash
         run: |
           python - <<'PY'
-          import json, os, pathlib, urllib.request, urllib.parse, urllib.error, re
+          import json, os, pathlib, urllib.request, urllib.parse, urllib.error, re, http.cookiejar
+          opener=urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
           out=pathlib.Path("hanover-packet"); out.mkdir(exist_ok=True)
           manifest={"case":"3:25-cv-01050 CTD","requests":[],"documents":[]}
           base="https://www.courtlistener.com/api/rest/v4/"
@@ -25,7 +26,7 @@ jobs:
               headers={"User-Agent":"SolarComplaint court-document research"}
               if auth and token: headers["Authorization"]="Token "+token
               try:
-                  with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=15) as r: 
+                  with opener.open(urllib.request.Request(url,headers=headers),timeout=15) as r: 
                       data=r.read(); manifest["requests"].append({"url":url,"status":r.status,"bytes":len(data)}); return data
               except Exception as e:
                   manifest["requests"].append({"url":url,"error":str(e)}); return None
@@ -40,7 +41,7 @@ jobs:
                   (out/name).write_bytes(b); print("PDF",name,len(b)); return True
               return False
           try:
-              d=api("dockets/",{"court":"ctd","docket_number":"3:25-cv-01050"})
+              d={}  # federal archive already checked; avoid duplicate calls
               cases=d.get("results",[])
               if not cases and d and not d.get("detail"):
                   cases=api("dockets/",{"court":"ctd","docket_number__startswith":"3:25-cv-01050"}).get("results",[])
@@ -73,6 +74,7 @@ jobs:
               from html.parser import HTMLParser
               from urllib.parse import urljoin, urlparse
               ct="https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=WWMCV256033670S"
+              get("https://civilinquiry.jud.ct.gov/")
               raw=get(ct)
               if raw:
                   (out/"state-docket.html").write_bytes(raw)
