@@ -57,7 +57,46 @@ jobs:
                     except Exception:pass
                     await p.wait_for_timeout(500)
                   raise RuntimeError("Public page did not stabilize: "+p.url)
-                await stable(B+"DocumentLink.GuestPermitListCenter.cls","GuestPermitListCenter")
+                # Inspect the real response and public guest entry before requiring client components.
+                for suffix in ("DocumentLink.GuestPermitListCenter.cls","DocumentLink.PublicLogin.cls"):
+                  try:
+                    response=await c.request.get(B+suffix,timeout=20000)
+                    body=await response.text()
+                    (O/(suffix+".html")).write_text(body)
+                    print("HTTP_PROBE",suffix,response.status,response.url,len(body),re.sub(r"<[^>]+>"," ",body)[:1000],flush=True)
+                    print("HTML_INPUTS",suffix,re.findall(r"<(?:input|button)[^>]+>",body,re.I)[:60],flush=True)
+                  except Exception as e:print("HTTP_PROBE_ERROR",suffix,repr(e))
+                await p.goto(B+"DocumentLink.PublicLogin.cls",wait_until="domcontentloaded",timeout=45000)
+                await p.wait_for_timeout(3000)
+                for attempt in range(5):
+                  try:
+                    state=await p.evaluate("""() => ({url:location.href,text:document.body?.innerText.slice(0,2000),zen:!!window.zenPage,frames:window.frames.length,controls:[...document.querySelectorAll('input,button,a,img')].map(e=>({id:e.id,tag:e.tagName,value:e.value,title:e.title,alt:e.alt,onclick:e.getAttribute('onclick')}))})""")
+                    print("LOGIN_STATE",json.dumps(state),flush=True)
+                    (O/"login-state.json").write_text(json.dumps(state,indent=2))
+                    if "GuestPermitListCenter" in p.url:break
+                    btn=p.locator('input[value*="View active permits" i],button:has-text("View active permits"),input[title*="View active permits" i]')
+                    if await btn.count() and await btn.first.is_visible():
+                      await btn.first.click(timeout=6000,no_wait_after=True)
+                      await p.wait_for_timeout(2500);break
+                    if await p.locator("#control_95").count() and await p.locator("#control_95").is_visible():
+                      await p.locator("#control_95").click(timeout=6000,no_wait_after=True)
+                      await p.wait_for_timeout(2500);break
+                  except Exception as e:print("LOGIN_RETRY",repr(e))
+                  await p.wait_for_timeout(1000)
+                for q in c.pages:
+                  if "GuestPermitListCenter" in q.url:p=q
+                if "GuestPermitListCenter" not in p.url:
+                  await p.goto(B+"DocumentLink.GuestPermitListCenter.cls",wait_until="domcontentloaded",timeout=45000)
+                await p.wait_for_timeout(2500)
+                print("FINAL_PAGE",p.url,await p.title(),(await p.locator("body").inner_text())[:3000],flush=True)
+                try:(O/"guest-raw.html").write_text(await p.content())
+                except Exception:pass
+                print("FRAMES",[(q.url) for q in p.frames],flush=True)
+                for frame in p.frames:
+                  try:
+                    if await frame.evaluate("!!window.zenPage"):p=frame;break
+                  except Exception:pass
+                if not await p.evaluate("!!window.zenPage"):raise RuntimeError("Portal response has no initialized Zen page; see HTTP probes")
                 print("PUBLIC LIST",p.url,flush=True)
                 print("CONTROLS",await p.evaluate("""() => [...document.querySelectorAll('input,button,img,a')].filter(e=>e.getClientRects().length).map(e=>({id:e.id,type:e.type,title:e.title,alt:e.alt,value:e.value,onclick:e.getAttribute('onclick'),outer:e.outerHTML.slice(0,350)}))"""),flush=True)
                 try:(O/"index.html").write_text(await p.content())
@@ -75,15 +114,15 @@ jobs:
                 for field in fields:
                   if not field.get("id"):continue
                   label=" ".join(str(field.get(k,"")) for k in ("title","name","outer"))
-                  if re.search(r"location|street|address",label,re.I) or (field.get("cell")==3):
+                  if re.search(r"location|street|address|parcel",label,re.I) or (field.get("cell") in [0,3]):
                     try:
                       loc=p.locator("[id="+json.dumps(field["id"])+"]")
-                      await loc.fill("LOYOLA");await loc.press("Enter");await p.wait_for_timeout(1800)
+                      await loc.fill("6393 65 131" if field.get("cell")==0 or "parcel" in label.lower() else "LOYOLA");await loc.press("Enter");await p.wait_for_timeout(1800)
                       collect(await p.evaluate(ROWS));print("STREET_FILTER",field["id"],len(rows),flush=True)
                       if rows:break
                     except Exception as e:print("FILTER_ERROR",repr(e))
                 # Public form-data search as fallback; exact house number is validated on each returned row.
-                for query in ([] if rows else ["LOYOLA","25-10B"]):
+                for query in ([] if rows else ["6393 65 131","LOYOLA","25-10B"]):
                   try:
                     await p.locator("#control_41").fill(query)
                     await p.locator("#control_43").click()
