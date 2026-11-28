@@ -12,7 +12,9 @@ jobs:
     env:
       COURTLISTENER_API_TOKEN: ${{ secrets.COURTLISTENER_API_TOKEN }}
     steps:
-      - run: python -m pip install pypdf
+      - run: |
+          python -m pip install pypdf
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr
       - name: Retrieve exact Connecticut docket and public PDFs
         shell: bash
         run: |
@@ -88,7 +90,7 @@ jobs:
                               if v: self.links.append((v,a.get("title",""),a.get("onclick","")))
                   parser=Links(); parser.feed(raw.decode("utf-8","replace"))
                   print("STATE LINKS",json.dumps(parser.links))
-                  print("STATE TEXT",re.sub(r"<[^>]+>"," ",raw.decode("utf-8","replace"))[:22000])
+                  print("STATE TEXT",re.sub(r"<[^>]+>"," ",raw.decode("utf-8","replace"))[-40000:])
                   for i,(link,title,onclick) in enumerate(parser.links):
                       candidate=urljoin(ct,link)
                       if urlparse(candidate).hostname=="civilinquiry.jud.ct.gov" and re.search(r"/DocumentInquiry/DocumentInquiry\.aspx\?DocumentNo=\d+",candidate,re.I):
@@ -99,6 +101,11 @@ jobs:
                                   txt="\n".join(p.extract_text() or "" for p in PdfReader(out/name).pages)
                               except Exception as e:
                                   txt="Extraction error: "+str(e)
+                              if len(txt.strip()) < 100 and name == "state-30252129.pdf":
+                                  prefix=str(out/"complaint-page")
+                                  subprocess.run(["pdftoppm","-r","200","-f","1","-l","8","-png",str(out/name),prefix],check=True)
+                                  txt="\n".join(subprocess.run(["tesseract",str(p), "stdout"],capture_output=True,text=True).stdout for p in sorted(out.glob("complaint-page-*.png")))
+                                  for p in out.glob("complaint-page-*.png"): p.unlink()
                               (out/(name+".txt")).write_text(txt)
                               print("DOCUMENT_TEXT",name,txt[:16000])
                           else:
