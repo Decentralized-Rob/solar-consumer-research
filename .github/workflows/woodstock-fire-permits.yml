@@ -1,0 +1,110 @@
+name: Woodstock exact property permit records
+on:
+  push:
+    branches: [research/woodstock-fire-permits-20261128]
+    paths: [.github/workflows/woodstock-fire-permits.yml]
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - run: pip -q install playwright pypdf && python -m playwright install chromium
+      - name: Retrieve public permits and original documents
+        run: |
+          python -u - <<'PY'
+          import asyncio, json, re, io, hashlib, traceback
+          from pathlib import Path
+          from playwright.async_api import async_playwright
+          from pypdf import PdfReader
+          B="https://www.permitlinkonline.com/csp/woodstock/"
+          O=Path("woodstock-permits");O.mkdir(exist_ok=True)
+          rows={}; records=[]; tasks=[]; seen=set()
+          ROWS="""() => {let z=window.zenPage;if(!z)return [];let out=[];for(let i=1;i<200;i++){try{let t=z.getComponent(i);if(!t||typeof t.getRowData!=='function')continue;let n=Number(t.getProperty('rowCount'))||0;for(let j=0;j<Math.min(n,2000);j++){try{let r=t.getRowData(j);if(r&&r.PermitID&&r.DocumentId)out.push(r)}catch(e){}}}catch(e){}}return out}"""
+          ATT="""() => {let z=window.zenPage;if(!z)return [];let out=[];for(let i=1;i<200;i++){try{let t=z.getComponent(i);if(!t||typeof t.getRowData!=='function')continue;let n=Number(t.getProperty('rowCount'))||0;for(let j=0;j<Math.min(n,200);j++){try{let r=t.getRowData(j);if(r&&r.ImageId)out.push(r)}catch(e){}}}catch(e){}}return out}"""
+          async def save(body,source,label):
+              if not body.startswith(b"%PDF-"):return False
+              sha=hashlib.sha256(body).hexdigest()
+              if sha in seen:return True
+              try:
+                  pdf=PdfReader(io.BytesIO(body)); n=len(pdf.pages)
+                  if not n:return False
+                  seen.add(sha)
+                  fn=re.sub(r"[^A-Za-z0-9_.-]","_",label)[:150]+"_"+sha[:8]+".pdf"
+                  (O/fn).write_bytes(body)
+                  txt="\n".join(p.extract_text() or "" for p in pdf.pages)
+                  (O/(fn+".txt")).write_text(txt)
+                  info={"file":fn,"pages":n,"bytes":len(body),"source":source,"sha256":sha}
+                  records.append(info); print("VERIFIED PDF",json.dumps(info),flush=True)
+                  print("TEXT",fn,txt[:12000],flush=True)
+                  return True
+              except Exception as e:print("PDF error",repr(e));return False
+          async def main():
+            async with async_playwright() as pw:
+              b=await pw.chromium.launch()
+              c=await b.new_context(accept_downloads=True)
+              p=await c.new_page();p.set_default_timeout(5000)
+              try:
+                await p.goto(B+"DocumentLink.PublicLogin.cls",wait_until="domcontentloaded",timeout=15000)
+                if await p.locator("#control_95").count() and await p.locator("#control_95").is_visible():
+                  await p.locator("#control_95").click()
+                  await p.wait_for_timeout(1000)
+                if "GuestPermitListCenter" not in p.url:
+                  await p.goto(B+"DocumentLink.GuestPermitListCenter.cls",wait_until="domcontentloaded")
+                await p.wait_for_function("!!window.zenPage")
+                print("CONTROLS",await p.evaluate("""() => [...document.querySelectorAll('input,button,img,a')].filter(e=>e.getClientRects().length).map(e=>({id:e.id,type:e.type,title:e.title,alt:e.alt,value:e.value,onclick:e.getAttribute('onclick'),outer:e.outerHTML.slice(0,350)}))"""),flush=True)
+                (O/"index.html").write_text(await p.content())
+                if re.search(r"captcha|verify you are human",await p.locator("body").inner_text(),re.I):raise RuntimeError("Human verification required")
+                def collect(items):
+                  for r in items:
+                    if str(r.get("HouseNumber","")).strip()=="55" and "LOYOLA" in str(r.get("Location","")).upper():
+                      rows[str(r["DocumentId"])]=r
+                collect(await p.evaluate(ROWS))
+                # Public form-data search and street-column filters. Exact house number is validated on each returned row.
+                for query in ["LOYOLA","25-10B"]:
+                  try:
+                    await p.locator("#control_41").fill(query)
+                    await p.locator("#control_43").click()
+                    await p.wait_for_timeout(900)
+                    found=await p.evaluate(ROWS);collect(found)
+                    print("SEARCH",query,"total",len(found),"matches",len(rows),flush=True)
+                  except Exception as e:print("SEARCH_ERROR",query,repr(e))
+                print("MATCHED ROWS",json.dumps(list(rows.values())),flush=True)
+                (O/"permit-index.json").write_text(json.dumps(list(rows.values()),indent=2))
+                # Capture only documents from the exact matched public permit rows.
+                for r in rows.values():
+                  pid=str(r.get("PermitID")); ident=str(r["DocumentId"])
+                  u=B+"DocumentLink.GuestAttachmentCenter.cls?DocumentId="+ident+"&QueryId="+ident+"&Maid="+str(r.get("Maid",""))
+                  try:
+                    await p.goto(u,wait_until="domcontentloaded",timeout=10000)
+                    await p.wait_for_timeout(600)
+                    docs=await p.evaluate(ATT)
+                    (O/(ident+"-attachments.json")).write_text(json.dumps(docs,indent=2))
+                    (O/(ident+"-attachments.html")).write_text(await p.content())
+                    print("ATTACHMENTS",pid,json.dumps(docs),flush=True)
+                    for d in docs:
+                      name=str(d.get("FileName") or d.get("FileDescription") or d["ImageId"])
+                      url=B+"TaxLink.ImageServer.cls?ImageID="+str(d["ImageId"])+"&Decrypt=0"
+                      try:
+                        resp=await c.request.get(url,timeout=10000); body=await resp.body()
+                        if not await save(body,url,pid+"_"+name):
+                          if body.startswith((b"\xff\xd8\xff",b"\x89PNG",b"II*\x00",b"MM\x00*")):
+                            fn=re.sub(r"[^A-Za-z0-9_.-]","_",pid+"_"+name)
+                            (O/fn).write_bytes(body);print("IMAGE",fn,len(body))
+                          else:print("NO PDF",pid,name,resp.status,resp.headers.get("content-type"),len(body))
+                      except Exception as e:print("DOCUMENT ERROR",repr(e))
+                  except Exception as e:print("ATTACHMENT ERROR",pid,repr(e))
+              finally:
+                (O/"manifest.json").write_text(json.dumps({"permits":list(rows.values()),"pdfs":records},indent=2))
+                print("FINAL",len(rows),"permits",len(records),"original PDFs",flush=True)
+                await b.close()
+          try:asyncio.run(asyncio.wait_for(main(),220))
+          except Exception: (O/"error.txt").write_text(traceback.format_exc());raise
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: woodstock-property-permits
+          path: woodstock-permits/
+          retention-days: 14
