@@ -1,0 +1,82 @@
+name: Hanover Sunrun original court PDFs
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/hanover-sunrun-pdfs.yml'
+permissions:
+  contents: read
+jobs:
+  retrieve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      COURTLISTENER_API_TOKEN: ${{ secrets.COURTLISTENER_API_TOKEN }}
+    steps:
+      - name: Retrieve exact Connecticut docket and public PDFs
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, os, pathlib, urllib.request, urllib.parse, urllib.error, re
+          out=pathlib.Path("hanover-packet"); out.mkdir(exist_ok=True)
+          manifest={"case":"3:25-cv-01050 CTD","requests":[],"documents":[]}
+          base="https://www.courtlistener.com/api/rest/v4/"
+          token=os.environ.get("COURTLISTENER_API_TOKEN","")
+          def get(url,auth=False):
+              headers={"User-Agent":"SolarComplaint court-document research"}
+              if auth and token: headers["Authorization"]="Token "+token
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=15) as r: 
+                      data=r.read(); manifest["requests"].append({"url":url,"status":r.status,"bytes":len(data)}); return data
+              except Exception as e:
+                  manifest["requests"].append({"url":url,"error":str(e)}); return None
+          def api(path,params=None):
+              url=base+path
+              if params: url+="?"+urllib.parse.urlencode(params)
+              b=get(url,True)
+              return json.loads(b) if b else {}
+          def pdf(url,name):
+              b=get(url)
+              if b and b.startswith(b"%PDF-"):
+                  (out/name).write_bytes(b); print("PDF",name,len(b)); return True
+              return False
+          try:
+              d=api("dockets/",{"court":"ctd","docket_number":"3:25-cv-01050"})
+              cases=d.get("results",[])
+              if not cases and d and not d.get("detail"):
+                  cases=api("dockets/",{"court":"ctd","docket_number__startswith":"3:25-cv-01050"}).get("results",[])
+              matches=[x for x in cases if "hanover" in (x.get("case_name","")+" "+x.get("case_name_full","")).lower()]
+              (out/"docket-search.json").write_text(json.dumps(cases,indent=2))
+              for c in matches:
+                  print("MATCH",c.get("id"),c.get("case_name"),c.get("pacer_case_id"))
+                  entries=[]; page=api("docket-entries/",{"docket":c["id"],"page_size":100})
+                  for _ in range(4):
+                      entries.extend(page.get("results",[]))
+                      nxt=page.get("next")
+                      if not nxt or not nxt.startswith(base): break
+                      b=get(nxt,True)
+                      if not b: break
+                      page=json.loads(b)
+                  (out/"docket-entries.json").write_text(json.dumps(entries,indent=2))
+                  for e in entries:
+                      print("ENTRY",e.get("entry_number"),e.get("date_filed"),str(e.get("description",""))[:500])
+                      for doc in e.get("recap_documents",[]):
+                          n=doc.get("document_number") or e.get("entry_number")
+                          a=doc.get("attachment_number") or 0
+                          info={"number":n,"attachment":a,"description":doc.get("description"),"available":doc.get("is_available"),"path":doc.get("filepath_local"),"url":doc.get("absolute_url")}
+                          manifest["documents"].append(info)
+                          p=doc.get("filepath_local")
+                          if doc.get("is_available") and p:
+                              url=p if p.startswith("https://storage.courtlistener.com/") else "https://storage.courtlistener.com/"+p.lstrip("/")
+                              pdf(url,f"doc-{n}-{a}.pdf")
+              # Exact official court-opinion package, if publicly released.
+              pdf("https://www.govinfo.gov/content/pkg/USCOURTS-ctd-3_25-cv-01050/pdf/USCOURTS-ctd-3_25-cv-01050-0.pdf","govinfo-opinion.pdf")
+          finally:
+              (out/"manifest.json").write_text(json.dumps(manifest,indent=2))
+              print(json.dumps(manifest,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hanover-sunrun-original-pdfs
+          path: hanover-packet/
+          retention-days: 5
