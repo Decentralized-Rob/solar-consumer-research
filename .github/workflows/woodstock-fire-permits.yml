@@ -47,33 +47,21 @@ jobs:
               p=await c.new_page();p.set_default_timeout(15000)
               p.set_default_navigation_timeout(45000)
               try:
-                # Capture page HTML before interacting; public guest endpoint is confirmed.
-                async def nav(url):
-                  try:
-                    resp=await p.goto(url,wait_until="commit",timeout=45000)
-                    print("NAV",p.url,resp.status if resp else None,flush=True)
-                    await p.locator("body").wait_for(timeout=25000)
-                    await p.wait_for_function("!!window.zenPage",timeout=25000)
-                  except Exception as e:
-                    print("NAV_ERROR",p.url,repr(e),flush=True)
-                    if not await p.locator("body").count():raise
-                await nav(B+"DocumentLink.PublicLogin.cls")
-                (O/"login.html").write_text(await p.content())
-                ctl=await p.evaluate("""() => [...document.querySelectorAll('input,button,a,img')].filter(e=>e.getClientRects().length).map(e=>({id:e.id,type:e.type,tag:e.tagName,title:e.title,alt:e.alt,value:e.value,text:e.innerText,onclick:e.getAttribute('onclick')}))""")
-                print("LOGIN_CONTROLS",json.dumps(ctl),flush=True)
-                for e in ctl:
-                  if e.get("id") and re.search(r"view active permits|view information|guest use",str(e),re.I) and (e.get("tag") in ["BUTTON","IMG","A"] or e.get("type") in ["button","submit","image"]):
+                async def stable(url, marker):
+                  await p.goto(url,wait_until="domcontentloaded",timeout=45000)
+                  for attempt in range(15):
                     try:
-                      await p.locator("[id="+json.dumps(e["id"])+"]").click(timeout=10000,no_wait_after=True)
-                      await p.wait_for_timeout(2500)
-                      break
-                    except Exception as ex:print("GUEST_CLICK",repr(ex))
-                for q in c.pages:
-                  if "GuestPermitListCenter" in q.url:p=q
-                if "GuestPermitListCenter" not in p.url:await nav(B+"DocumentLink.GuestPermitListCenter.cls")
-                await p.wait_for_function("!!window.zenPage",timeout=25000)
+                      if marker in p.url and await p.evaluate("!!window.zenPage && document.readyState !== 'loading'"):
+                        await p.wait_for_timeout(500)
+                        if marker in p.url:return
+                    except Exception:pass
+                    await p.wait_for_timeout(500)
+                  raise RuntimeError("Public page did not stabilize: "+p.url)
+                await stable(B+"DocumentLink.GuestPermitListCenter.cls","GuestPermitListCenter")
+                print("PUBLIC LIST",p.url,flush=True)
                 print("CONTROLS",await p.evaluate("""() => [...document.querySelectorAll('input,button,img,a')].filter(e=>e.getClientRects().length).map(e=>({id:e.id,type:e.type,title:e.title,alt:e.alt,value:e.value,onclick:e.getAttribute('onclick'),outer:e.outerHTML.slice(0,350)}))"""),flush=True)
-                (O/"index.html").write_text(await p.content())
+                try:(O/"index.html").write_text(await p.content())
+                except Exception as e:print("SNAPSHOT_WARNING",repr(e))
                 if re.search(r"captcha|verify you are human",await p.locator("body").inner_text(),re.I):raise RuntimeError("Human verification required")
                 def collect(items):
                   for r in items:
@@ -87,7 +75,7 @@ jobs:
                 for field in fields:
                   if not field.get("id"):continue
                   label=" ".join(str(field.get(k,"")) for k in ("title","name","outer"))
-                  if re.search(r"location|street|address",label,re.I) or (field.get("cell")==3 and re.search(r"Parcel Id|Owner",str(field.get("header","")),re.I)):
+                  if re.search(r"location|street|address",label,re.I) or (field.get("cell")==3):
                     try:
                       loc=p.locator("[id="+json.dumps(field["id"])+"]")
                       await loc.fill("LOYOLA");await loc.press("Enter");await p.wait_for_timeout(1800)
@@ -106,7 +94,7 @@ jobs:
                 print("MATCHED ROWS",json.dumps(list(rows.values())),flush=True)
                 (O/"permit-index.json").write_text(json.dumps(list(rows.values()),indent=2))
                 # Capture only documents from the exact matched public permit rows.
-                for r in rows.values():
+                for r in sorted(rows.values(),key=lambda r:str(r.get("PermitID"))!="25-10B"):
                   pid=str(r.get("PermitID")); ident=str(r["DocumentId"])
                   u=B+"DocumentLink.GuestAttachmentCenter.cls?DocumentId="+ident+"&QueryId="+ident+"&Maid="+str(r.get("Maid",""))
                   try:
@@ -115,7 +103,8 @@ jobs:
                     await p.wait_for_timeout(600)
                     docs=await p.evaluate(ATT)
                     (O/(ident+"-attachments.json")).write_text(json.dumps(docs,indent=2))
-                    (O/(ident+"-attachments.html")).write_text(await p.content())
+                    try:(O/(ident+"-attachments.html")).write_text(await p.content())
+                    except Exception as e:print("SNAPSHOT_WARNING",repr(e))
                     print("ATTACHMENTS",pid,json.dumps(docs),flush=True)
                     for d in docs:
                       name=str(d.get("FileName") or d.get("FileDescription") or d["ImageId"])
@@ -133,7 +122,9 @@ jobs:
                 (O/"manifest.json").write_text(json.dumps({"permits":list(rows.values()),"pdfs":records},indent=2))
                 print("FINAL",len(rows),"permits",len(records),"original PDFs",flush=True)
                 await b.close()
-          try:asyncio.run(asyncio.wait_for(main(),270))
+          try:
+            asyncio.run(asyncio.wait_for(main(),270))
+            if not records:raise RuntimeError("No original property PDF verified")
           except Exception: (O/"error.txt").write_text(traceback.format_exc());raise
           PY
       - uses: actions/upload-artifact@v4
