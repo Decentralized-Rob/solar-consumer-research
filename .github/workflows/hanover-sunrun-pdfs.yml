@@ -12,6 +12,7 @@ jobs:
     env:
       COURTLISTENER_API_TOKEN: ${{ secrets.COURTLISTENER_API_TOKEN }}
     steps:
+      - run: python -m pip install pypdf
       - name: Retrieve exact Connecticut docket and public PDFs
         shell: bash
         run: |
@@ -93,7 +94,11 @@ jobs:
                       if urlparse(candidate).hostname=="civilinquiry.jud.ct.gov" and re.search(r"/DocumentInquiry/DocumentInquiry\.aspx\?DocumentNo=\d+",candidate,re.I):
                           name="state-"+candidate.split("DocumentNo=")[-1]+".pdf"
                           if pdf(candidate,name):
-                              txt=subprocess.run(["pdftotext","-layout",str(out/name),"-"],capture_output=True,text=True).stdout
+                              try:
+                                  from pypdf import PdfReader
+                                  txt="\n".join(p.extract_text() or "" for p in PdfReader(out/name).pages)
+                              except Exception as e:
+                                  txt="Extraction error: "+str(e)
                               (out/(name+".txt")).write_text(txt)
                               print("DOCUMENT_TEXT",name,txt[:16000])
                           else:
