@@ -44,15 +44,34 @@ jobs:
             async with async_playwright() as pw:
               b=await pw.chromium.launch()
               c=await b.new_context(accept_downloads=True)
-              p=await c.new_page();p.set_default_timeout(5000)
+              p=await c.new_page();p.set_default_timeout(15000)
+              p.set_default_navigation_timeout(45000)
               try:
-                await p.goto(B+"DocumentLink.PublicLogin.cls",wait_until="domcontentloaded",timeout=15000)
-                if await p.locator("#control_95").count() and await p.locator("#control_95").is_visible():
-                  await p.locator("#control_95").click()
-                  await p.wait_for_timeout(1000)
-                if "GuestPermitListCenter" not in p.url:
-                  await p.goto(B+"DocumentLink.GuestPermitListCenter.cls",wait_until="domcontentloaded")
-                await p.wait_for_function("!!window.zenPage")
+                # Capture page HTML before interacting; public guest endpoint is confirmed.
+                async def nav(url):
+                  try:
+                    resp=await p.goto(url,wait_until="commit",timeout=45000)
+                    print("NAV",p.url,resp.status if resp else None,flush=True)
+                    await p.locator("body").wait_for(timeout=25000)
+                    await p.wait_for_function("!!window.zenPage",timeout=25000)
+                  except Exception as e:
+                    print("NAV_ERROR",p.url,repr(e),flush=True)
+                    if not await p.locator("body").count():raise
+                await nav(B+"DocumentLink.PublicLogin.cls")
+                (O/"login.html").write_text(await p.content())
+                ctl=await p.evaluate("""() => [...document.querySelectorAll('input,button,a,img')].filter(e=>e.getClientRects().length).map(e=>({id:e.id,type:e.type,tag:e.tagName,title:e.title,alt:e.alt,value:e.value,text:e.innerText,onclick:e.getAttribute('onclick')}))""")
+                print("LOGIN_CONTROLS",json.dumps(ctl),flush=True)
+                for e in ctl:
+                  if e.get("id") and re.search(r"view active permits|view information|guest use",str(e),re.I) and (e.get("tag") in ["BUTTON","IMG","A"] or e.get("type") in ["button","submit","image"]):
+                    try:
+                      await p.locator("[id="+json.dumps(e["id"])+"]").click(timeout=10000,no_wait_after=True)
+                      await p.wait_for_timeout(2500)
+                      break
+                    except Exception as ex:print("GUEST_CLICK",repr(ex))
+                for q in c.pages:
+                  if "GuestPermitListCenter" in q.url:p=q
+                if "GuestPermitListCenter" not in p.url:await nav(B+"DocumentLink.GuestPermitListCenter.cls")
+                await p.wait_for_function("!!window.zenPage",timeout=25000)
                 print("CONTROLS",await p.evaluate("""() => [...document.querySelectorAll('input,button,img,a')].filter(e=>e.getClientRects().length).map(e=>({id:e.id,type:e.type,title:e.title,alt:e.alt,value:e.value,onclick:e.getAttribute('onclick'),outer:e.outerHTML.slice(0,350)}))"""),flush=True)
                 (O/"index.html").write_text(await p.content())
                 if re.search(r"captcha|verify you are human",await p.locator("body").inner_text(),re.I):raise RuntimeError("Human verification required")
@@ -61,8 +80,22 @@ jobs:
                     if str(r.get("HouseNumber","")).strip()=="55" and "LOYOLA" in str(r.get("Location","")).upper():
                       rows[str(r["DocumentId"])]=r
                 collect(await p.evaluate(ROWS))
-                # Public form-data search and street-column filters. Exact house number is validated on each returned row.
-                for query in ["LOYOLA","25-10B"]:
+                # Inspect table headers and text boxes, then use the actual Location/Permit column filter.
+                fields=await p.evaluate("""() => [...document.querySelectorAll('input[type=text]')].filter(e=>e.getClientRects().length).map(e=>({id:e.id,title:e.title,name:e.name,outer:e.outerHTML,cell:e.closest('td,th')?.cellIndex,table:e.closest('table')?.id,row:e.closest('tr')?.innerText,header:e.closest('table')?.innerText.slice(0,280)}))""")
+                print("FILTER_FIELDS",json.dumps(fields),flush=True)
+                (O/"filter-fields.json").write_text(json.dumps(fields,indent=2))
+                for field in fields:
+                  if not field.get("id"):continue
+                  label=" ".join(str(field.get(k,"")) for k in ("title","name","outer"))
+                  if re.search(r"location|street|address",label,re.I) or (field.get("cell")==3 and re.search(r"Parcel Id|Owner",str(field.get("header","")),re.I)):
+                    try:
+                      loc=p.locator("[id="+json.dumps(field["id"])+"]")
+                      await loc.fill("LOYOLA");await loc.press("Enter");await p.wait_for_timeout(1800)
+                      collect(await p.evaluate(ROWS));print("STREET_FILTER",field["id"],len(rows),flush=True)
+                      if rows:break
+                    except Exception as e:print("FILTER_ERROR",repr(e))
+                # Public form-data search as fallback; exact house number is validated on each returned row.
+                for query in ([] if rows else ["LOYOLA","25-10B"]):
                   try:
                     await p.locator("#control_41").fill(query)
                     await p.locator("#control_43").click()
@@ -77,7 +110,8 @@ jobs:
                   pid=str(r.get("PermitID")); ident=str(r["DocumentId"])
                   u=B+"DocumentLink.GuestAttachmentCenter.cls?DocumentId="+ident+"&QueryId="+ident+"&Maid="+str(r.get("Maid",""))
                   try:
-                    await p.goto(u,wait_until="domcontentloaded",timeout=10000)
+                    await p.goto(u,wait_until="commit",timeout=30000)
+                    await p.wait_for_function("!!window.zenPage",timeout=15000)
                     await p.wait_for_timeout(600)
                     docs=await p.evaluate(ATT)
                     (O/(ident+"-attachments.json")).write_text(json.dumps(docs,indent=2))
@@ -99,7 +133,7 @@ jobs:
                 (O/"manifest.json").write_text(json.dumps({"permits":list(rows.values()),"pdfs":records},indent=2))
                 print("FINAL",len(rows),"permits",len(records),"original PDFs",flush=True)
                 await b.close()
-          try:asyncio.run(asyncio.wait_for(main(),220))
+          try:asyncio.run(asyncio.wait_for(main(),270))
           except Exception: (O/"error.txt").write_text(traceback.format_exc());raise
           PY
       - uses: actions/upload-artifact@v4
