@@ -57,6 +57,7 @@ jobs:
                       if not b: break
                       page=json.loads(b)
                   (out/"docket-entries.json").write_text(json.dumps(entries,indent=2))
+                  print("RECENT_ENTRIES",json.dumps(entries[:8]))
                   for e in entries:
                       print("ENTRY",e.get("entry_number"),e.get("date_filed"),str(e.get("description",""))[:500])
                       for doc in e.get("recap_documents",[]):
@@ -68,6 +69,27 @@ jobs:
                           if doc.get("is_available") and p:
                               url=p if p.startswith("https://storage.courtlistener.com/") else "https://storage.courtlistener.com/"+p.lstrip("/")
                               pdf(url,f"doc-{n}-{a}.pdf")
+              # Recover the original state complaint from the court that received it.
+              from html.parser import HTMLParser
+              from urllib.parse import urljoin, urlparse
+              ct="https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=WWMCV256033670S"
+              raw=get(ct)
+              if raw:
+                  (out/"state-docket.html").write_bytes(raw)
+                  class Links(HTMLParser):
+                      def __init__(self): super().__init__(); self.links=[]
+                      def handle_starttag(self,tag,attrs):
+                          a=dict(attrs)
+                          if tag in ("a","iframe","embed"):
+                              v=a.get("href") or a.get("src") or ""
+                              if v: self.links.append((v,a.get("title",""),a.get("onclick","")))
+                  parser=Links(); parser.feed(raw.decode("utf-8","replace"))
+                  print("STATE LINKS",json.dumps(parser.links))
+                  print("STATE TEXT",re.sub(r"<[^>]+>"," ",raw.decode("utf-8","replace"))[:22000])
+                  for i,(link,title,onclick) in enumerate(parser.links):
+                      candidate=urljoin(ct,link)
+                      if urlparse(candidate).hostname=="civilinquiry.jud.ct.gov" and re.search(r"viewdoc|documentview|documentdisplay|\.pdf|displaydoc",candidate,re.I):
+                          pdf(candidate,f"state-original-{i}.pdf")
               # Exact official court-opinion package, if publicly released.
               pdf("https://www.govinfo.gov/content/pkg/USCOURTS-ctd-3_25-cv-01050/pdf/USCOURTS-ctd-3_25-cv-01050-0.pdf","govinfo-opinion.pdf")
           finally:
