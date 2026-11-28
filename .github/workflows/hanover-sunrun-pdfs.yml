@@ -16,7 +16,7 @@ jobs:
         shell: bash
         run: |
           python - <<'PY'
-          import json, os, pathlib, urllib.request, urllib.parse, urllib.error, re, http.cookiejar
+          import json, os, pathlib, urllib.request, urllib.parse, urllib.error, re, http.cookiejar, subprocess
           opener=urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
           out=pathlib.Path("hanover-packet"); out.mkdir(exist_ok=True)
           manifest={"case":"3:25-cv-01050 CTD","requests":[],"documents":[]}
@@ -90,8 +90,19 @@ jobs:
                   print("STATE TEXT",re.sub(r"<[^>]+>"," ",raw.decode("utf-8","replace"))[:22000])
                   for i,(link,title,onclick) in enumerate(parser.links):
                       candidate=urljoin(ct,link)
-                      if urlparse(candidate).hostname=="civilinquiry.jud.ct.gov" and re.search(r"viewdoc|documentview|documentdisplay|\.pdf|displaydoc",candidate,re.I):
-                          pdf(candidate,f"state-original-{i}.pdf")
+                      if urlparse(candidate).hostname=="civilinquiry.jud.ct.gov" and re.search(r"/DocumentInquiry/DocumentInquiry\.aspx\?DocumentNo=\d+",candidate,re.I):
+                          name="state-"+candidate.split("DocumentNo=")[-1]+".pdf"
+                          if pdf(candidate,name):
+                              txt=subprocess.run(["pdftotext","-layout",str(out/name),"-"],capture_output=True,text=True).stdout
+                              (out/(name+".txt")).write_text(txt)
+                              print("DOCUMENT_TEXT",name,txt[:16000])
+                          else:
+                              b=get(candidate)
+                              if b:
+                                  (out/(name+".html")).write_bytes(b)
+                                  q=Links();q.feed(b.decode("utf-8","replace"))
+                                  print("DOCUMENT_LINKS",name,json.dumps(q.links))
+                                  print("DOCUMENT_HTML",name,b.decode("utf-8","replace")[:12000])
               # Exact official court-opinion package, if publicly released.
               pdf("https://www.govinfo.gov/content/pkg/USCOURTS-ctd-3_25-cv-01050/pdf/USCOURTS-ctd-3_25-cv-01050-0.pdf","govinfo-opinion.pdf")
           finally:
