@@ -37,6 +37,15 @@ test("Sunrun design-change investigation shows SEC exceptions without treating t
   assert.ok(html.includes('https://kpmg.com/us/en/capabilities-services/audit-services/structured-finance/securitization.html'));
   assert.match(html, /Sunrun as the company that paid KPMG for the work/);
   assert.match(html, /Chapter142A\/Section17/);
+  assert.match(html, /19 roofing squares/);
+  assert.match(html, /17 roofing squares/);
+  assert.match(html, /\$12,600/);
+  assert.match(html, /\$6,800/);
+  assert.match(html, /Sunrun rep is solely responsible for payment/);
+  assert.match(html, /does not independently identify the device operator/);
+  assert.ok(html.includes("id=5235"));
+  assert.ok(html.includes("https://permiteyes.us/bellingham/publicview.php"));
+  assert.ok(html.includes('href="/guides/massachusetts-sunrun-complaint"'));
   assert.ok(html.includes('href="/companies/sunrun"'));
   assert.doesNotMatch(html, /<meta[^>]+noindex/i);
 });
