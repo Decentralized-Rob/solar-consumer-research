@@ -39,7 +39,8 @@ Public-source corrections and focused website improvements are welcome. Read [CO
 ## Technical overview
 
 - React 19 with Next-compatible routing through Vinext
-- Supabase Postgres for public research data and private intake
+- Supabase Postgres for database-backed public research and historical intake
+- Private Google Sheets intake through a signed Apps Script receiver (enabled separately at cutover)
 - Server-side Cloudflare Turnstile verification for public submission routes
 - PostgreSQL full-text search infrastructure with weighted indexes
 - Cloudflare-native edge rate limiting for `GET /api/search` at 45 requests per 60 seconds per client IP
@@ -80,6 +81,8 @@ npm test
 ## Database
 
 Migrations live in `supabase/migrations/` and should be applied in timestamp order. The schema includes public research content, private intake, administrative controls, audit records, source-domain enforcement, and indexed full-text search. The migration history also contains tables from an earlier authenticated question workflow; those routes are not part of the current public intake UI.
+
+Current private submissions can use Google Sheets independently of Supabase. Follow [Google Sheets intake setup](docs/google-sheets-intake.md). The storage provider remains Supabase until the receiver is deployed and the server sets `INTAKE_STORAGE=google_sheets`.
 
 ## Status
 
