@@ -12,41 +12,6 @@ jobs:
     steps:
       - run: pip install playwright pypdf
       - run: python -m playwright install --with-deps chromium
-      - name: Resolve official legacy portal routing
-        run: |
-          python - <<'PROBE'
-          import json,re
-          from pathlib import Path
-          from urllib.request import urlopen,Request
-          from urllib.parse import urljoin
-          from html.parser import HTMLParser
-          OUT=Path("sudbury-evidence");OUT.mkdir(exist_ok=True)
-          class P(HTMLParser):
-           def __init__(self):super().__init__();self.links=[];self.scripts=[]
-           def handle_starttag(self,tag,attrs):
-            a=dict(attrs)
-            if tag=="a" and a.get("href"):self.links.append(a["href"])
-            if tag=="script" and a.get("src"):self.scripts.append(a["src"])
-          urls=["https://sudbury.ma.us/building/2020/08/26/search-building-department-permits-by-address/","https://sudburyma.viewpointcloud.com/"]
-          for i,u in enumerate(urls):
-           try:
-            with urlopen(Request(u,headers={"User-Agent":"Mozilla/5.0"}),timeout=40) as r:
-             data=r.read();final=r.url;status=r.status
-            text=data.decode("utf-8","replace");(OUT/("routing-"+str(i)+".html")).write_text(text)
-            p=P();p.feed(text)
-            print("ROUTING",json.dumps({"source":u,"final":final,"status":status,"links":[x for x in p.links if re.search("viewpoint|opengov|sharefile",x,re.I)],"scripts":p.scripts,"text":re.sub("<[^>]+>"," ",text)[:1600]}),flush=True)
-            for j,s in enumerate(p.scripts):
-             su=urljoin(final,s)
-             if not re.search(r"viewpointcloud|opengov",su):continue
-             try:
-              with urlopen(su,timeout=30) as r:js=r.read().decode("utf-8","replace")
-              (OUT/("routing-"+str(i)+"-script-"+str(j)+".js")).write_text(js)
-              endpoints=sorted(set(re.findall(r'https?://[A-Za-z0-9._:/-]+',js)))
-              print("SCRIPT_ENDPOINTS",json.dumps({"script":su,"urls":[x for x in endpoints if re.search("viewpoint|opengov|api",x,re.I)]})[:12000],flush=True)
-             except Exception as e:print("SCRIPT_ERROR",str(e)[:180],flush=True)
-           except Exception as e:print("ROUTING_ERROR",u,str(e)[:250],flush=True)
-          
-          PROBE
       - name: Inspect four public records and capture document responses
         run: |
           python - <<'PY'
@@ -82,8 +47,18 @@ jobs:
              page=await context.new_page()
              page.on("response",lambda r,l=label:tasks.append(asyncio.create_task(capture(r,l))))
              try:
-              await page.goto("https://sudburyma.viewpointcloud.com/records/"+rid,wait_until="domcontentloaded",timeout=60000)
-              await page.wait_for_timeout(12000)
+              await page.goto("https://sudburyma.portal.opengov.com/",wait_until="domcontentloaded",timeout=60000)
+              await page.get_by_role("link",name="Search",exact=True).wait_for(timeout=25000)
+              await page.get_by_role("link",name="Search",exact=True).click()
+              address=label.split("-")[0]+" RAMBLING RD, Sudbury, MA"
+              await page.get_by_role("searchbox",name="Search for an address").fill(label.split("-")[0]+" Rambling")
+              await page.get_by_role("link",name=address,exact=True).wait_for(timeout=30000)
+              await page.get_by_role("link",name=address,exact=True).click()
+              permits={"73156":"B-25-861","73116":"B-25-840","73873":"B-25-978","72963":"B-25-825"}
+              await page.get_by_role("row").filter(has_text=permits[rid]).wait_for(timeout=25000)
+              await page.get_by_role("row").filter(has_text=permits[rid]).click()
+              await page.get_by_role("heading",name=permits[rid],exact=True).wait_for(timeout=25000)
+              await page.wait_for_timeout(3000)
               text=await page.locator("body").inner_text()
               (OUT/(label+".txt")).write_text(text)
               (OUT/(label+".html")).write_text(await page.content())
