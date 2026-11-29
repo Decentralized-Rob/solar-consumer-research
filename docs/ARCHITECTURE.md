@@ -104,9 +104,7 @@ The search endpoint exists and is rate-limited at the Cloudflare edge, but the p
 
 ## Earlier authenticated intake code
 
-The repository still contains `/api/profile`, `/api/questions`, related authentication helpers, and database tables from an earlier passwordless-account design. The current public interface does not call those endpoints.
-
-They are retained for now rather than being removed as part of a documentation change. A separate cleanup should decide whether to retire them or deliberately reintroduce an authenticated workflow.
+The earlier passwordless-account routes and unused authentication helper have been removed. Historical database tables are retained pending a reviewed database rollout; see [legacy intake retirement](legacy-intake-retirement.md). Browser access must be revoked separately, including column-level grants.
 
 ## AI-native engineering workflow
 
@@ -120,7 +118,7 @@ Pull requests run the repository `Verify` workflow, which installs dependencies,
 
 ## Known cleanup items
 
-- decide whether to remove the unused authenticated profile/question routes
+- complete and verify the database-side legacy intake retirement
 - move editorial dates and page metadata closer to the content records they describe
 - continue separating large research datasets from page-rendering components
 - keep private submission writes behind server-side validation and access controls

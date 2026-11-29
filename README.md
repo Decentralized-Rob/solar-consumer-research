@@ -79,7 +79,7 @@ npm test
 
 ## Database
 
-Migrations live in `supabase/migrations/` and should be applied in timestamp order. The schema includes public research content, private intake, administrative controls, audit records, source-domain enforcement, and indexed full-text search. The migration history also contains tables from an earlier authenticated question workflow; those routes are not part of the current public intake UI.
+Migrations live in `supabase/migrations/` and should be applied in timestamp order. The schema includes public research content, private intake, administrative controls, audit records, source-domain enforcement, and indexed full-text search. Historical authenticated-intake tables are retained; the obsolete application routes have been removed. See [legacy intake retirement](docs/legacy-intake-retirement.md) for the separate database rollout.
 
 ## Status
 
