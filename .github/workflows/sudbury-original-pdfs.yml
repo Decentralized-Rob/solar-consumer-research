@@ -1,0 +1,102 @@
+name: Sudbury original permit PDF recovery
+on:
+  push:
+    branches: [research/sudbury-original-pdfs-20261129]
+    paths: ['.github/workflows/sudbury-original-pdfs.yml']
+permissions:
+  contents: read
+jobs:
+  retrieve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - run: pip install playwright pypdf
+      - run: python -m playwright install --with-deps chromium
+      - name: Inspect four public records and capture document responses
+        run: |
+          python - <<'PY'
+          import asyncio, json, re, hashlib
+          from pathlib import Path
+          from urllib.parse import urlparse
+          from playwright.async_api import async_playwright
+          OUT=Path("sudbury-evidence"); OUT.mkdir(exist_ok=True)
+          RECORDS=[("54-roof","73156"),("54-solar","73116"),("59-roof","73873"),("59-solar","72963")]
+          async def main():
+           async with async_playwright() as p:
+            browser=await p.chromium.launch()
+            context=await browser.new_context(accept_downloads=True)
+            manifest=[]; tasks=[]; documents=[]; json_objects=[]
+            async def capture(response,label):
+             u=response.url; ct=response.headers.get("content-type","")
+             if not any(s in urlparse(u).hostname.lower() for s in ["opengov","viewpointcloud"]): return
+             if response.request.resource_type not in ["xhr","fetch","document"] and "pdf" not in ct: return
+             item={"record":label,"url":u,"status":response.status,"content_type":ct}
+             manifest.append(item)
+             try:
+              data=await response.body()
+              if len(data)>20000000: return
+              if data.startswith(b"%PDF-"):
+               name=label+"-"+hashlib.sha256(data).hexdigest()[:12]+".pdf"
+               (OUT/name).write_bytes(data);item["saved"]=name;documents.append(item)
+              elif "json" in ct:
+               obj=json.loads(data); json_objects.append((label,u,obj))
+               name=label+"-"+str(len(manifest))+".json"
+               (OUT/name).write_bytes(data);item["saved"]=name
+             except Exception as e:item["error"]=str(e)[:200]
+            for label,rid in RECORDS:
+             page=await context.new_page()
+             page.on("response",lambda r,l=label:tasks.append(asyncio.create_task(capture(r,l))))
+             try:
+              await page.goto("https://sudburyma.portal.opengov.com/records/"+rid,wait_until="domcontentloaded",timeout=60000)
+              await page.wait_for_timeout(12000)
+              text=await page.locator("body").inner_text()
+              (OUT/(label+".txt")).write_text(text)
+              (OUT/(label+".html")).write_text(await page.content())
+              print("RECORD",label,"URL",page.url,"TEXT",text[:2200].replace("\n"," | "),flush=True)
+              if any(x in text.lower() for x in ["verify you are human","access denied","just a moment"]):
+               print("ACCESS_CHALLENGE",label,flush=True);continue
+              filetab=page.get_by_role("tab",name=re.compile(r"^Files"))
+              if await filetab.count():
+               await filetab.first.click();await page.wait_for_timeout(1500)
+               (OUT/(label+"-files.txt")).write_text(await page.locator("body").inner_text())
+              links=await page.locator("a[href],iframe[src],embed[src],object[data]").evaluate_all("""es=>es.map(e=>({tag:e.tagName,text:e.innerText?.trim(),url:e.href||e.src||e.data}))""")
+              (OUT/(label+"-links.json")).write_text(json.dumps(links,indent=2))
+              # Download only concrete file URLs exposed by the public page.
+              for link in links:
+               u=link.get("url","")
+               if u.startswith("https://") and re.search(r"\.pdf(?:[?#]|$)",u,re.I):
+                res=await context.request.get(u,timeout=30000)
+                data=await res.body()
+                if data.startswith(b"%PDF-"):
+                 name=label+"-"+hashlib.sha256(data).hexdigest()[:12]+".pdf"
+                 (OUT/name).write_bytes(data);documents.append({"record":label,"url":u,"saved":name})
+             except Exception as e:print("ERROR",label,str(e)[:250],flush=True)
+             finally:await page.close()
+            if tasks:await asyncio.gather(*tasks,return_exceptions=True)
+            # Record document-related fields from public JSON, without requesting hidden/private endpoints.
+            findings=[]
+            def walk(obj,path,label,url):
+             if isinstance(obj,dict):
+              for k,v in obj.items():
+               if re.search(r"file|document|attach|download|signature|contract|public",k,re.I):
+                findings.append({"record":label,"source":url,"field":path+"."+k,"value":v})
+               walk(v,path+"."+k,label,url)
+             elif isinstance(obj,list):
+              for i,v in enumerate(obj):walk(v,path+"["+str(i)+"]",label,url)
+            for label,u,obj in json_objects:walk(obj,"$",label,u)
+            (OUT/"document-fields.json").write_text(json.dumps(findings,indent=2))
+            (OUT/"network-manifest.json").write_text(json.dumps(manifest,indent=2))
+            (OUT/"pdf-manifest.json").write_text(json.dumps(documents,indent=2))
+            print("API_RESPONSES",json.dumps([{"record":x["record"],"url":x["url"],"status":x["status"],"saved":x.get("saved")} for x in manifest]),flush=True)
+            print("DOCUMENT_FIELDS",json.dumps(findings)[:24000],flush=True)
+            print("PDFS",json.dumps(documents),flush=True)
+            await browser.close()
+          asyncio.run(main())
+          
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sudbury-original-permit-evidence
+          path: sudbury-evidence/
+          retention-days: 30
