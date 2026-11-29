@@ -62,3 +62,16 @@ test("Sunrun and Massachusetts hub sitemaps reflect the linked investigation dat
     assert.ok(lastModified && lastModified[1] >= expectedDate, `Fresh lastmod for ${path}`);
   }
 });
+
+test("expanded permit findings and contextual Sunrun hub links are rendered", async () => {
+  const html = await render("/research/sunrun-solar-design-changes-change-orders");
+  for (const term of ["26-00693", "100915", "102501", "93018", "93247", "$12,600", "$6,800", "$6,600", "19 squares", "17 squares", "not a representative sample"]) {
+    assert.ok(html.includes(term), term);
+  }
+  assert.ok(html.includes('href="/companies/sunrun"'));
+  for (const route of ["/guides/massachusetts-30-day-demand-letter", "/research/sunrun-q3-2026-earnings", "/research/sunrun-25-year-solar-contracts", "/research/sunrun-mishler-roofing-lawsuit", "/research/sunrun-complaints-what-to-check"]) {
+    const page = await render(route);
+    assert.ok(page.includes('href="/companies/sunrun"'), route);
+    if (!route.startsWith("/guides/")) assert.ok(page.includes('href="/research/sunrun-solar-design-changes-change-orders"'), route);
+  }
+});
