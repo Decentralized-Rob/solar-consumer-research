@@ -7,7 +7,7 @@ export const story = {
   href: "/research/sunrun-solar-design-changes-change-orders",
   title: "Sunrun SEC Filings Detail Solar Change Orders and Data Discrepancies",
   deck: "Sunrun described a formal process for revising solar designs in 2015. A 2026 KPMG report documented discrepancies in system sizes and contract-payment data.",
-  summary: "Sunrun’s SEC filings describe plan reviews and asset-data discrepancies. Massachusetts permit research identifies conflicting panel counts within submitted solar plans.",
+  summary: "Sunrun’s SEC filings describe plan reviews and asset-data discrepancies. Massachusetts permit research identifies conflicting panel counts, roofing scope and payment terms across project documents.",
   seoTitle: "Sunrun Solar Panel Changes: SEC Records & Change Orders",
   seoDescription: "Sunrun changed your solar design or panel count? Compare Massachusetts permit records, SEC filings and written change-order and homeowner approval requirements.",
   keywords: ["Sunrun change order", "Sunrun solar design changes", "Sunrun panel count reduced", "Sunrun fewer solar panels", "Sunrun homeowner approval", "Massachusetts solar change order", "solar panel contract changes"],
@@ -17,7 +17,7 @@ export const story = {
   lede: "Sunrun told investors it checked final solar designs against signed contracts and processed change orders when needed. Eleven years later, an SEC-filed KPMG report documented discrepancies in the system sizes and payment terms of sampled solar assets. The records show why a homeowner’s approved design and final contract details matter.",
   publishedAt: "October 16, 2026",
   datePublished: "2026-10-16",
-  dateModified: "2026-11-24",
+  dateModified: "2026-11-29",
   stateCodes: ["MA"],
   companies: ["Sunrun"],
   topics: ["Sunrun change orders", "solar design changes", "solar panel count", "homeowner approval", "written contract amendments", "home improvement contractor laws"],
@@ -38,6 +38,8 @@ const ma142a2 = "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapte
 const ma142a17 = "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter142A/Section17";
 const lancasterSolar = "https://lancaster.patriotpermitpro.com/index.php?act=process&id=5119";
 const lancasterElectrical = "https://lancaster.patriotpermitpro.com/index.php?act=process&id=5120";
+const lancasterRoof = "https://lancaster.patriotpermitpro.com/index.php?act=process&id=5235";
+const bellinghamPermits = "https://permiteyes.us/bellingham/publicview.php";
 const ftc = "https://consumer.ftc.gov/articles/solar-power-your-home";
 
 export const articleConfig = {
@@ -61,13 +63,15 @@ export const articleConfig = {
     { name: "Massachusetts General Laws chapter 142A, section 17", url: ma142a17, publisher: "Massachusetts Legislature" },
     { name: "Lancaster, Massachusetts solar permit application 26-00577, original attachments indexed November 18, 2026", url: lancasterSolar },
     { name: "Lancaster electrical permit application 26-00578", url: lancasterElectrical },
+    { name: "Lancaster roof application 26-00693 and attached roofing agreement", url: lancasterRoof },
+    { name: "Bellingham public permit records: solar applications 93018 and 100915; roofing applications 93247 and 102501", url: bellinghamPermits },
     { name: "FTC: Solar Power for Your Home", url: ftc, publisher: "Federal Trade Commission" },
   ],
 };
 
 export function SunrunSolarDesignChangesBody() {
   return <>
-    <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/research">Research</Link><Link href="/companies/sunrun">Sunrun</Link><span aria-current="page">Design changes</span></nav>
+    <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/research">Research</Link><Link href="/companies/sunrun">Sunrun lawsuits and settlements</Link><span aria-current="page">Design changes</span></nav>
 
     <section className="info-section">
       <h2>Sunrun described a formal change-order process</h2>
@@ -91,6 +95,22 @@ export function SunrunSolarDesignChangesBody() {
     </section>
 
     <section className="info-section">
+      <h2>When the solar design requires roof work: three Massachusetts permit files</h2>
+      <p>The Lancaster project also has a separate roofing agreement. Comparing that agreement with the Sunrun customer approval package (CAP) raises a second question: who approved the scope of the roof work and its cost? Two Bellingham projects provide additional examples of why those documents need to be read together.</p>
+      <h3>Lancaster: $12,600 roofing agreement after solar approval</h3>
+      <p>The August 25, 2026 CAP requires an entire-home reroof, states that plywood is not needed and assigns responsibility for permits, payment, coordination and inspections to the customer or their contractor (page 4). A later roofing agreement dated October 22, filed with <a href={lancasterRoof} target="_blank" rel="noreferrer">roof application 26-00693</a>, assigns the $12,600 completion payment to a named Sunrun representative acting as authorized agent, with no homeowner payment at completion (pages 2–3). It also makes the homeowner responsible for the full roof cost within seven calendar days if the solar project is canceled. The roofing agreement calls for a deck inspection after tear-off and provides for additional approved decking work at $75 per unit (page 1).</p>
+      <p>The homeowner signature line is blank, while a DocuSign signature displaying the homeowner&apos;s name appears on the authorized agent line (page 4). The recovered packet does not include the completion certificate. The documents leave open who authorized the later roofing terms and whether any revised roofing scope was approved.</p>
+      <h3>Bellingham: 19 roofing squares in the CAP, 17 in the contract</h3>
+      <p>A CAP generated July 29, 2026 specifies an entire-home roof replacement of 19 squares across four roof planes (page 4). The later roofing contract dated October 26 specifies 17 squares (page 1) and a $6,800 price (page 2). Its payment clause reads, &ldquo;Sunrun rep is solely responsible for payment.&rdquo; The CAP assigns payment and coordination responsibility to the homeowner or their contractor. The roof agreement&apos;s Adobe audit report (page 4) records delivery to the Sunrun sales consultant&apos;s email account and the homeowner&apos;s name being entered during signing. It does not independently identify who operated the device or establish whether that person had permission.</p>
+      <p>Source: <a href={bellinghamPermits} target="_blank" rel="noreferrer">Bellingham PermitEyes public records</a>, solar application 100915 (permit S-26-0074) and roofing application 102501, attachments recovered November 26, 2026. The documents do not explain the two-square difference or establish the roof area actually replaced.</p>
+      <h3>Bellingham: $6,600 solar subsidy and customer-managed roofing</h3>
+      <p>In a separate 2025 project, a Sunrun CAP dated June 25 identifies customer-managed roof work (page 3). A July 14 roofing agreement lists a $0 homeowner price and a $6,600 Sunrun subsidy (page 2), with repayment due within seven calendar days if the subsidizing solar project is canceled (page 3). The agreement&apos;s apparent homeowner signature is an embedded cursive font text object, with a misspelling of the printed name; the recovered five-page agreement contains no electronic signing certificate (page 5). The font alone does not establish who entered or adopted the signature.</p>
+      <p>Source: <a href={bellinghamPermits} target="_blank" rel="noreferrer">Bellingham PermitEyes public records</a>, solar application 93018 (S-25-0071) and roof application 93247 (R-25-0410), attachments recovered November 21, 2026.</p>
+      <p>These three project files were selected because the records connect roof work to Sunrun solar projects. They are not a representative sample. The paperwork establishes discrepancies in scope, payment terms and signing records, not proof of unauthorized changes, actual payment or the identity of the person signing. A later arrangement could explain some differences. The question is whether a dated record explains the change and shows the applicable parties&apos; approval.</p>
+      <p>For other disputes involving roof work and solar agreements, see the <Link href="/research/sunrun-mishler-roofing-lawsuit">Mishler roofing lawsuit</Link> and the <Link href="/companies/sunrun">Sunrun lawsuits, settlements and enforcement record</Link>.</p>
+    </section>
+
+    <section className="info-section">
       <h2>Why the final design matters to homeowners</h2>
       <p>Panel count is only one part of a solar design. Panel wattage, roof placement and the production model determine the system&apos;s capacity and expected annual generation. The final agreement also sets the payment terms and any production guarantee. In a <a href={secGuarantees2026} target="_blank" rel="noreferrer">separate 2026 engineering review filed with the SEC</a>, sampled newer Sunrun agreements carried guarantee percentages of 90%, 85% or 0%, depending on the contract.</p>
       <p>That makes the approved layout, system capacity, projected production, guarantee and price important records to compare whenever a design changes. Sunrun&apos;s 2015 filing described an internal process for revising those documents. KPMG&apos;s 2026 report shows that some system and payment information supplied for financing still differed across records after revisions.</p>
@@ -105,7 +125,7 @@ export function SunrunSolarDesignChangesBody() {
     <section className="info-section">
       <h2>Following the paper trail</h2>
       <p>Homeowners can compare the original sales proposal and executed contract with the final layout, building permits, utility interconnection records and installed equipment list. Sunrun&apos;s <a href={sunrunFaq} target="_blank" rel="noreferrer">customer FAQ</a> directs customers to agreement and design documents in the app or online account. The comparison should cover panel models and quantities, total capacity in kilowatts, projected annual generation, production guarantees and payment terms.</p>
-      <p>When those details changed, the next record to locate is the dated modification or other written approval of the revised specifications. That document connects the proposed system to the design ultimately submitted and installed. It is the practical question raised by Sunrun&apos;s own process and the differences documented in the SEC-filed asset review.</p>
+      <p>When those details changed, the next record to locate is the dated modification or other written approval of the revised specifications. For solar-related roof work, also request the separate roofing contract, the approved scope and price, any written modifications, the signing audit trail, invoice and payment records. Compare the dates and responsibilities with the CAP. A CAP is not necessarily the complete solar agreement, and the municipal file may not contain every amendment. That dated approval connects the proposed system to the design ultimately submitted and installed. It is the practical question raised by Sunrun&apos;s own process and the differences documented in the SEC-filed asset review.</p>
     </section>
 
     <section className="info-section">
@@ -116,7 +136,7 @@ export function SunrunSolarDesignChangesBody() {
 
     <section className="info-section">
       <h2>Related SolarComplaint.com research</h2>
-      <p>Read <Link href="/companies/sunrun">SolarComplaint.com&apos;s Sunrun research</Link>, the investigation of <Link href="/research/sunrun-25-year-solar-contracts">Sunrun&apos;s long-term solar contracts</Link> and <Link href="/states/massachusetts">Massachusetts solar consumer resources</Link>. If your system was changed, use the <Link href="/guides/massachusetts-solar-complaint">Massachusetts complaint filing guide</Link> to organize the documents and contact the Attorney General.</p>
+      <p>Read <Link href="/companies/sunrun">SolarComplaint.com&apos;s Sunrun research</Link>, the investigation of <Link href="/research/sunrun-25-year-solar-contracts">Sunrun&apos;s long-term solar contracts</Link> and <Link href="/states/massachusetts">Massachusetts solar consumer resources</Link>. If your system was changed, use the <Link href="/guides/massachusetts-sunrun-complaint">Massachusetts Sunrun complaint guide</Link> to organize the documents and contact the Attorney General.</p>
     </section>
   </>;
 }
