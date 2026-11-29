@@ -41,7 +41,8 @@ Public-source corrections and focused website improvements are welcome. Read [CO
 - React 19 with Next-compatible routing through Vinext
 - Supabase Postgres for public research data and private intake
 - Server-side Cloudflare Turnstile verification for public submission routes
-- PostgreSQL full-text search infrastructure with weighted indexes
+- Public editorial search over local published research metadata, independent of Supabase
+- Separate PostgreSQL full-text search infrastructure with weighted indexes
 - Cloudflare-native edge rate limiting for `GET /api/search` at 45 requests per 60 seconds per client IP
 - Cloudflare Worker-compatible production output
 - SQL migrations for schema, access controls, source enforcement, intake, and search
@@ -83,4 +84,4 @@ Migrations live in `supabase/migrations/` and should be applied in timestamp ord
 
 ## Status
 
-The public site is live at [solarcomplaint.com](https://solarcomplaint.com). State pages, federal resources, public guides, research pages, company and case research, and the private research-help flow are active. The public `GET /api/search` endpoint exists and is rate-limited at the Cloudflare edge, but site search remains intentionally unavailable in the public interface while the content and update process are refined.
+The public site is live at [solarcomplaint.com](https://solarcomplaint.com). State pages, federal resources, public guides, research pages, company and case research, and the private research-help flow are active. Public editorial search is available at `/search`. The separate public `GET /api/search` endpoint is rate-limited at the Cloudflare edge and searches database-backed content rather than the editorial registry.

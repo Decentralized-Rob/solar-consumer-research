@@ -1,5 +1,7 @@
 import { stateSlug, states } from "./content";
 import { editorialStories } from "./editorial-directory";
+import { publishedDestinations } from "./published-destinations";
+import { researchStories } from "./research-stories";
 
 export type SiteSearchResult = {
   href: string;
@@ -7,6 +9,7 @@ export type SiteSearchResult = {
   summary: string;
   section: string;
   date?: string;
+  keywords?: string[];
 };
 
 const directoryPages: SiteSearchResult[] = [
@@ -24,6 +27,9 @@ const directoryPages: SiteSearchResult[] = [
   { href: "/guides/massachusetts-solar-complaint", title: "How to file a solar complaint in Massachusetts", section: "Consumer help", summary: "Massachusetts Attorney General complaint process for Sunrun and other solar companies." },
   { href: "/guides/massachusetts-sunrun-complaint", title: "Massachusetts Sunrun complaint center", section: "Consumer help", summary: "Sunrun complaint filing routes in Massachusetts and the contract, production and permit records to gather." },
   { href: "/guides/massachusetts-30-day-demand-letter", title: "Massachusetts Chapter 93A 30-day demand letter", section: "Consumer help", summary: "Massachusetts consumer protection demand letters and solar disputes." },
+  { href: "/guides/selling-house-leased-solar-panels", title: "Selling a House With Leased Solar Panels: Buyout or Transfer?", section: "Consumer help", summary: "Selling a home with a solar lease or PPA, buyer transfer, buyout, title filings, open permits and closing paperwork.", keywords: ["Sunrun", "UCC-1", "mortgage", "home sale"] },
+  { href: "/goodleap/states/minnesota", title: "GoodLeap Minnesota Solar Loan Lawsuit", section: "State research", summary: "Minnesota Attorney General allegations involving solar loans and financing." },
+  { href: "/goodleap/states/virginia", title: "GoodLeap Virginia Solar Financing Lawsuit", section: "State research", summary: "Virginia solar financing litigation and consumer research." },
   { href: "/guides/solar-complaint-record-checklist", title: "Solar complaint records checklist", section: "Consumer help", summary: "Documents and evidence to collect for a solar complaint." },
   { href: "/resources", title: "Solar consumer resources by state", section: "State resources", summary: "Browse solar consumer protection resources and complaint channels by state." },
   { href: "/federal-resources", title: "Federal solar consumer complaint resources", section: "Consumer help", summary: "Federal complaint channels, financing disputes and consumer fraud reporting." },
@@ -35,6 +41,7 @@ const directoryPages: SiteSearchResult[] = [
     href: `/states/${stateSlug(state.name)}`,
     title: `${state.name} solar complaints and consumer resources`,
     section: "State resources",
+    keywords: [state.code],
     summary: `Find ${state.name} Attorney General, solar consumer complaints, utility, contractor and public records resources.`,
   })),
 ];
@@ -46,19 +53,40 @@ const searchPages: SiteSearchResult[] = [
     summary: story.summary,
     section: story.section,
     date: story.date,
+    keywords: [...story.companies, ...story.topics, ...story.stateCodes, ...states.filter(state => story.stateCodes.includes(state.code)).map(state => state.name), ...researchStories.filter(article => article.href === story.href).flatMap(article => [article.summary, article.seoTitle ?? "", article.seoDescription ?? ""])],
   })),
   ...directoryPages,
+  ...publishedDestinations.filter(page => page.published).map(page => ({
+    href: page.href, title: page.title, section: "Published research", summary: page.trackerLabel ?? page.title,
+  })),
 ];
 
+function normalize(value: string): string {
+  return value.toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "")
+    .replace(/[’']/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+
 export function searchSiteContent(query: string): SiteSearchResult[] {
-  const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
-  if (!terms.length) return [];
-  const unique = new Set<string>();
-  return searchPages.filter(page => {
-    if (unique.has(page.href)) return false;
-    const text = [page.title, page.summary, page.section].join(" ").toLowerCase();
-    if (!terms.every(term => text.includes(term))) return false;
-    unique.add(page.href);
-    return true;
-  });
+  const phrase = normalize(query.slice(0, 120));
+  const terms = [...new Set(phrase.split(/\s+/).filter(Boolean))];
+  if (!terms.length || phrase.length < 2) return [];
+  const matches = new Map<string, { page: SiteSearchResult; score: number }>();
+  for (const page of searchPages) {
+    const title = normalize(page.title);
+    const summary = normalize(page.summary);
+    const keywords = normalize((page.keywords ?? []).join(" "));
+    const section = normalize(page.section);
+    const includes = (field: string, term: string) => term.length <= 2
+      ? field.split(" ").includes(term) : field.includes(term);
+    if (!terms.every(term => [title, summary, keywords, section].some(field => includes(field, term)))) continue;
+    const score = (title === phrase ? 100 : title.includes(phrase) ? 40 : 0)
+      + terms.reduce((total, term) => total + (includes(title, term) ? 12 : 0)
+        + (includes(keywords, term) ? 6 : 0) + (includes(summary, term) ? 3 : 0)
+        + (includes(section, term) ? 1 : 0), 0);
+    const existing = matches.get(page.href);
+    if (!existing || score > existing.score) matches.set(page.href, { page, score });
+  }
+  return [...matches.values()].sort((a, b) => b.score - a.score
+    || (b.page.date ?? "").localeCompare(a.page.date ?? "")
+    || a.page.title.localeCompare(b.page.title)).map(match => match.page);
 }
