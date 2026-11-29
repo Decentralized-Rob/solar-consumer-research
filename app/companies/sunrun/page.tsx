@@ -208,7 +208,7 @@ export default function SunrunCompanyPage() {
         <section className="info-section" aria-labelledby="sunrun-contract">
           <h2 id="sunrun-contract">Sunrun leases and power purchase agreements</h2>
           <p><Link href="/research/sunrun-25-year-solar-contracts">Read what Sunrun’s long-term agreements say about payments, transfers, and buyouts</Link>.</p>
-          <p><Link href="/research/sunrun-solar-design-changes-change-orders">Sunrun changed your panel count or system design? See the Massachusetts permit findings and change-order requirements.</Link></p>
+          <p><Link href="/research/sunrun-solar-design-changes-change-orders">Sunrun change orders: Massachusetts panel-count discrepancies, roofing contracts and changes to PPA approval language.</Link></p>
         </section>
 
         <section className="info-section" aria-labelledby="sunrun-complaint-help">
