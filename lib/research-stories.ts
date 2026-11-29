@@ -264,7 +264,7 @@ export const researchStories: ResearchStory[] = [
   lede: "Sunrun told investors it checked final solar designs against signed contracts and processed change orders when needed. Eleven years later, an SEC-filed KPMG report documented discrepancies in the system sizes and payment terms of sampled solar assets. The records show why a homeowner’s approved design and final contract details matter.",
   publishedAt: "October 16, 2026",
   datePublished: "2026-10-16",
-  dateModified: "2026-11-24",
+  dateModified: "2026-11-29",
   stateCodes: ["MA"],
   companies: ["Sunrun"],
   topics: ["Sunrun change orders", "solar design changes", "solar panel count", "homeowner approval", "written contract amendments", "home improvement contractor laws"],
