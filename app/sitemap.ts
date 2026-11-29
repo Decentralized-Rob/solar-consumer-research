@@ -73,6 +73,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/guides/massachusetts-solar-complaint`, lastModified: new Date("2026-11-24"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/guides/massachusetts-sunrun-complaint`, lastModified: new Date("2026-11-24"), changeFrequency: "weekly", priority: 0.9 },
     { url: `${baseUrl}/guides/massachusetts-30-day-demand-letter`, lastModified: new Date("2026-09-04"), changeFrequency: "monthly", priority: 0.9 },
+    { url: `${baseUrl}/guides/selling-house-leased-solar-panels`, lastModified: new Date("2026-11-29"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/guides/solar-complaint-record-checklist`, lastModified: new Date("2026-09-04"), changeFrequency: "monthly", priority: 0.85 },
     { url: `${baseUrl}/updates`, lastModified: new Date("2026-09-18"), changeFrequency: "weekly", priority: 0.7 },
     { url: `${baseUrl}/about`, lastModified: new Date("2026-08-21"), changeFrequency: "yearly", priority: 0.4 },
