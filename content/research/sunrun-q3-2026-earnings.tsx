@@ -73,7 +73,7 @@ export const articleConfig = {
 
 export function SunrunQ3EarningsBody() {
   return <>
-    <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/research">Research</Link><Link href="/companies/sunrun">Sunrun</Link><span aria-current="page">Q3 2026 earnings</span></nav>
+    <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/research">Research</Link><Link href="/companies/sunrun">Sunrun lawsuits and settlements</Link><span aria-current="page">Q3 2026 earnings</span></nav>
     <p className="page-updated">By <Link href="/authors/jules-young">Jules Young</Link></p>
 
     <section className="info-section">
@@ -100,6 +100,7 @@ export function SunrunQ3EarningsBody() {
 
     <section id="settlement" className="info-section">
       <h2>Consumer complaints become a Wall Street question</h2>
+      <p>The <Link href="/companies/sunrun">Sunrun lawsuits, settlements and regulatory enforcement tracker</Link> brings together the underlying consumer case records. For the financing side of design and payment discrepancies, see the <Link href="/research/sunrun-solar-design-changes-change-orders">SEC-filed asset review and Massachusetts change-order investigation</Link>.</p>
       <p>The <a href={ctSettlement} target="_blank" rel="noreferrer">Connecticut Attorney General&rsquo;s settlement</a>, announced October 23, requires Sunrun to review covered allegations of fraudulent sales and respond within 60 days. The company agreed to pay $300,000 to the state, while eligible consumers may receive credits, cash relief, contract cancellation or system removal. Restitution carries no stated cap. The agreement also addresses contract delivery and dispute resolution. Its financial consequences will depend on how many cases qualify and what remedies follow, figures investors have reason to ask about when reviewing Sunrun&rsquo;s customer metrics and future cash-flow assumptions.</p>
 
       <p>The issue is beginning to appear in investment coverage. On October 30, <a href={simplyWallSt} target="_blank" rel="noreferrer">Simply Wall St examined whether the Connecticut settlement changes the Sunrun investment case</a>, including possible cancellations and the cost of stronger sales compliance. The question reaches beyond the immediate $300,000 state payment. Sunrun&rsquo;s projected customer payments depend on agreements being enforceable and customers continuing to pay. If agreements are canceled or amended, investors need to know how those changes are counted, valued and reported.</p>
