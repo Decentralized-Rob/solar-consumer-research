@@ -1,0 +1,15 @@
+name: Supabase production connectivity audit
+on:
+  push:
+    branches: [diagnostics/supabase-live-20261129]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read-only public API and database diagnostics
+        run: python3 scripts/audit-supabase-connectivity.py
