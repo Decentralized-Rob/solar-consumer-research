@@ -10,9 +10,9 @@ async function render(path) {
 }
 
 const pages = [
-  ["/companies/sunrun", "Sunrun Lawsuits, Class Actions and Settlements", "og-lawsuits.png", "BreadcrumbList"],
-  ["/research/sunrun-complaints-what-to-check", "Sunrun Complaints: Common Problems and How to File", "og-complaints.png", "Article"],
-  ["/guides/massachusetts-sunrun-complaint", "Massachusetts Sunrun Complaints: How to File &amp; What to Check", "og-ma-complaints.png", "Article"],
+  ["/companies/sunrun", "Sunrun Lawsuits, Class Actions and Settlements", "og.png", "BreadcrumbList"],
+  ["/research/sunrun-complaints-what-to-check", "Sunrun Complaints: Common Problems and How to File", "og.png", "Article"],
+  ["/guides/massachusetts-sunrun-complaint", "Massachusetts Sunrun Complaints: How to File &amp; What to Check", "og.png", "Article"],
   ["/lawsuits-settlements", "Solar Lawsuits, Settlements and State Enforcement", null, "BreadcrumbList"],
 ];
 
@@ -26,8 +26,8 @@ test("distinct search targets have matching titles, headings, social metadata an
     assert.ok(html.includes('"@type":"' + schema + '"'), path + " schema");
     assert.ok(html.includes('"@type":"Organization"') && html.includes('#publisher'), path + " publisher");
     if (image) {
-      assert.ok(html.includes("/sunrun/" + image), path + " preview");
-      const png = await readFile(new URL("../public/sunrun/" + image, import.meta.url));
+      assert.ok(html.includes("/" + image), path + " preview");
+      const png = await readFile(new URL("../public/" + image, import.meta.url));
       assert.equal(png.readUInt32BE(16), 1200);
       assert.equal(png.readUInt32BE(20), 630);
     }

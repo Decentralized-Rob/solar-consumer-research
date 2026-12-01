@@ -27,13 +27,13 @@ export const metadata: Metadata = {
     description,
     url: sunrunHub.href,
     type: "website",
-    images: [{ url: "https://solarcomplaint.com/sunrun/og-lawsuits.png", width: 1200, height: 630, alt: "Solar Consumer Research: Sunrun lawsuits" }],
+    images: [{ url: "https://solarcomplaint.com/og.png", width: 1200, height: 630, alt: "Solar Consumer Research" }],
   },
   twitter: {
     card: "summary_large_image",
     title: sunrunHub.title,
     description,
-    images: ["https://solarcomplaint.com/sunrun/og-lawsuits.png"],
+    images: ["https://solarcomplaint.com/og.png"],
   },
 };
 
