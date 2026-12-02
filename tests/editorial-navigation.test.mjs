@@ -201,3 +201,20 @@ test("mobile menu uses the same navigation and a keyboard-accessible native disc
   assert.match(header, /event.key === "Escape"/, "Escape should dismiss the menu");
   assert.match(header, /closeOnOutsidePointer/, "outside pointer interaction should dismiss the menu");
 });
+
+test("technology explains AI, source review, publishing and direct contact", async () => {
+  const html = await render("/technology");
+  for (const phrase of [
+    "How SolarComplaint is built",
+    "built and maintained with AI assistance",
+    "The findings stand on the records we cite",
+    "A person reviews the original source",
+    "GitHub pull requests",
+    "Cloudflare Workers",
+    "Vinext",
+    'href="mailto:contact@solarcomplaint.com"',
+  ]) {
+    assert.ok(html.includes(phrase), phrase);
+  }
+  assert.doesNotMatch(html, /<form\b|Turnstile|FormSubmit/i);
+});

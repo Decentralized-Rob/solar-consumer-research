@@ -2,16 +2,32 @@ import type { Metadata } from "next";
 import { InfoPage } from "../../components/info-page";
 
 export const metadata: Metadata = {
-  title: "Technology and Source Submissions | Solar Consumer Research",
-  description: "How Solar Consumer Research is built, what its services do, and how to suggest a public source for review.",
+  title: "How SolarComplaint Is Built | Solar Consumer Research",
+  description: "How this independent solar research site uses AI, reviews original records, and tests changes before publishing.",
   alternates: { canonical: "/technology" },
   openGraph: { url: "/technology" },
 };
 
 export default function TechnologyPage() {
-  return <InfoPage eyebrow="Technology and participation" title="Built to keep the research public and the intake private." lede="The site uses a small, practical stack. It is designed to make public-source research easier to use while keeping submitted questions and source suggestions out of public view.">
-    <section className="info-section"><h2>Technology stack</h2><ul><li><strong>Next.js and React</strong> render the site’s pages.</li><li><strong>Cloudflare</strong> hosts and delivers the site. Cloudflare Turnstile checks public forms before the site accepts a submission.</li><li><strong>Supabase</strong> stores historical question and source-submission records. They are not published automatically.</li></ul></section>
-    <section className="info-section"><h2>How the research is maintained</h2><p>Automation can help organize public material and flag changes. A person reviews the original source before a listing is published or materially updated. The source itself remains the authority.</p></section>
-    <section className="info-section"><h2>Suggest a source</h2><p>Email a public link that would make the directory more useful. Suggestions are not placements. They are reviewed for relevance, source quality, and whether the information can be accurately described.</p><p><a href="mailto:contact@solarcomplaint.com">Email a source suggestion</a></p></section>
-  </InfoPage>;
+  return (
+    <InfoPage
+      eyebrow="Technology and participation"
+      title="How SolarComplaint is built"
+      lede="SolarComplaint is an independent research site built and maintained with AI assistance. It is designed to help readers find solar consumer research and follow it back to the original records."
+    >
+      <section className="info-section">
+        <h2>Where AI helps</h2>
+        <p>AI helps write and test the site’s code, organize records, and flag leads for review. The findings stand on the records we cite. A person reviews the original source before a listing is published or materially updated.</p>
+      </section>
+      <section className="info-section">
+        <h2>How changes go live</h2>
+        <p>Changes go through GitHub pull requests, where they can be reviewed and tested before publishing. Cloudflare Workers serves the site. The pages are built with React using Vinext’s Next.js compatibility layer.</p>
+      </section>
+      <section className="info-section">
+        <h2>Suggest a source</h2>
+        <p>Email a public link that would make the site more useful. Suggestions are reviewed for relevance, source quality, and what the source supports. Emails are not published automatically.</p>
+        <p><a href="mailto:contact@solarcomplaint.com">Email a source suggestion</a></p>
+      </section>
+    </InfoPage>
+  );
 }
