@@ -17,7 +17,9 @@ async function render(path) {
 test("Sunrun $38.9B investor story links to the NJ case and original SEC sources", async () => {
   const path = "/research/sunrun-38-billion-contract-validity";
   const html = await render(path);
-  assert.match(html, /Sunrun Reports \$38\.9 Billion in Future Revenue/i);
+  assert.match(html, /<h1[^>]*>Sunrun Reports \$38\.9 Billion in Contracted Revenue\. Homeowners Dispute Signatures\.<\/h1>/i);
+  assert.match(html, /the court ordered limited discovery into whether the parties formed an agreement/i);
+  assert.doesNotMatch(html, /Courts Are Questioning Customer Signatures/i);
   assert.match(html, /All energy systems, including construction-in-progress, have been leased to or are subject to signed Customer Agreements with customers/);
   assert.match(html, /Macquarie Infrastructure Corp\. v\. Moab Partners/);
   assert.match(html, /In this District alone, Sunrun has been sued on numerous occasions based upon strikingly similar allegations of forged customer signatures/);
