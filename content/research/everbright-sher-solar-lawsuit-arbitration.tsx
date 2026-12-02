@@ -25,7 +25,7 @@ export const story = {
 
 const order = "https://law.justia.com/cases/federal/district-courts/california/caedce/1:2026cv04646/492533/20/";
 const reconsideration = "https://law.justia.com/cases/federal/district-courts/california/caedce/1:2026cv04646/492533/34/";
-const docketActivity = "https://casemagic.ai/case/caed/1-26-cv-04646";
+const docketActivity = "https://ecf.caed.uscourts.gov/cgi-bin/DktRpt.pl?492533=";
 const pacer = "https://ecf.caed.uscourts.gov/cgi-bin/DktRpt.pl?492533=";
 
 export const articleConfig = {
@@ -51,9 +51,9 @@ export const articleConfig = {
       datePublished: "2026-11-06",
     },
     {
-      name: "Partial public docket-activity feed for Sher v. EverBright, reviewed December 2, 2026",
+      name: "Sher v. EverBright, docket entries 35, 36 and 39: appeal and stay motion",
       url: docketActivity,
-      publisher: "CaseMagic",
+      publisher: "U.S. District Court, Eastern District of California",
     },
     {
       name: "Official federal court records access for docket 1:26-cv-04646-KES-FJS",
@@ -98,7 +98,8 @@ export function EverbrightSherLawsuitBody() {
 
     <section className="info-section" id="docket-status">
       <h2>Later docket activity</h2>
-      <p>The <a href={docketActivity} target="_blank" rel="noreferrer">CaseMagic partial court-activity feed</a>, checked December 2, lists a November 13 notice of appeal and November 24 stay-related entries. The appeal&apos;s outcome and the terms of the stay have not been verified. The earlier arbitration order also notes that the slander-of-title claim had been dismissed with prejudice by agreement.</p>
+      <p>EverBright filed a notice of appeal on November 12, 2026, challenging the arbitration and reconsideration orders. The appeal was processed to the Ninth Circuit on November 13 (<a href={docketActivity} target="_blank" rel="noreferrer">docket entries 35 and 36</a>). On November 24, Judge Sherriff denied the company&apos;s stay motion without prejudice and vacated the January 19, 2027 hearing. The minute order instructed the parties to review the court&apos;s Standing Order and meet and confer before filing motions (entry 39).</p>
+      <p>The earlier arbitration order also notes that the slander-of-title claim had been dismissed with prejudice by agreement.</p>
     </section>
 
     <section className="info-section">

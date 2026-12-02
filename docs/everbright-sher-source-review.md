@@ -34,3 +34,9 @@ The article was never published on its original October 16 draft date. First-pub
 The canonical URL is `/research/everbright-sher-solar-lawsuit-arbitration`. It uses the standard article/social metadata and Article/BreadcrumbList schema, with direct citations to both orders and separately labeled docket activity. The normal publishing generator supplies research, story, lawsuit, California, search and sitemap discovery. Contextual links are added from the solar complaint records checklist and the New Jersey signing-dispute report; the new article links back to those resources and the lawsuits hub.
 
 Rendered tests check metadata, dates, important source distinctions, index/sitemap/search discovery, inbound links and internal anchor destinations. External source URLs should resolve; the official docket may show sign-in rather than the docket itself. Passing HTTP checks does not establish a complete current docket.
+
+## December 2 editorial follow-up: supplied docket excerpts
+
+The user supplied PacerMonitor transcriptions of entries 35, 36 and 39. Entry 35 records a November 12, 2026 appeal from orders 20 and 34; entry 36 records November 13 processing to the Ninth Circuit and expressly confirms the November 12 filing date. Entry 39 records November 24 denial of the stay motion without prejudice, vacation of the January 19, 2027 hearing and a directive to review the Standing Order and meet and confer before filing motions.
+
+These supplied excerpts replace the partial-feed paragraph. The exact PacerMonitor URL was not supplied or independently located, so public citations identify ECF entries 35, 36 and 39 and link the existing official case docket. Do not invent a PacerMonitor URL. The opening of entry 39 is truncated; the article reports its disposition and meet-and-confer directive without asserting the omitted rationale. No appellate outcome is claimed. The earlier incomplete-feed verification notes above describe the prior research stage.

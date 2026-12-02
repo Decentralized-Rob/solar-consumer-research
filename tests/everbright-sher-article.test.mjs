@@ -27,8 +27,10 @@ test("EverBright case gets a crawlable, source-backed search landing page", asyn
   assert.match(html, /November 6, 2026/);
   assert.match(html, /denied reconsideration/i);
   assert.match(html, /November 24/);
-  assert.match(html, /November 13 notice of appeal/);
-  assert.match(html, /outcome and the terms of the stay have not been verified/);
+  assert.match(html, /notice of appeal on November 12, 2026/);
+  assert.match(html, /processed to the Ninth Circuit on November 13/);
+  assert.match(html, /stay motion without prejudice/);
+  assert.match(html, /meet and confer before filing motions/);
   assert.doesNotMatch(html, /That decision kept the case in court|As of this October 16/);
   assert.match(html, /"datePublished":"2026-12-02"/);
   assert.match(html, /property="og:type" content="article"/);
@@ -66,6 +68,6 @@ test("EverBright report has working internal destinations and both signed-order 
     await render(link);
   }
   assert.ok(html.includes("492533/34/"));
-  assert.ok(html.includes("https://casemagic.ai/case/caed/1-26-cv-04646"));
+  assert.ok(html.includes("docket entries 35 and 36"));
   assert.ok(html.includes("https://ecf.caed.uscourts.gov/cgi-bin/DktRpt.pl?492533="));
 });
