@@ -5,7 +5,11 @@ export const courtRecordsTitle = "Sunrun Legal Record: Search Cases and Complain
 export const courtRecordsDescription = "Search Sunrun court cases, dockets and regulatory complaints by state, keyword, record type or docket number.";
 export const courtRecordsUpdated = "2026-12-02";
 
-type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary" | "Tentative ruling"; eventDate: string | null; summary: string; sources: [string,string][]; related: string | null };
+const diazFootnote = "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4";
+const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-lawsuits";
+
+type SourceExcerpt = { text: string; label: string; url: string };
+type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary" | "Tentative ruling"; eventDate: string | null; summary: string; sources: [string,string][]; related: string | null; sourceExcerpt?: SourceExcerpt };
 const reviewed: Case[] = [
   {
     "id": "connecticut-v-sunrun",
@@ -19,8 +23,9 @@ const reviewed: Case[] = [
     "topic": "Consumer enforcement",
     "evidence": "Official agency record",
     "eventDate": "2026-10-23",
-    "summary": "Connecticut announced settlements with Sunrun and several other defendants without admissions of liability. The attorney general said Bright Planet Solar was not part of those settlements and remained pending at the time.",
+    "summary": "Connecticut’s attorney general alleged that salespeople forged signatures and impersonated consumers. Connecticut later announced settlements with Sunrun and several other defendants without admissions of liability. The attorney general said the case against Bright Planet Solar remained pending at the time.",
     "sources": [
+      ["2024 Connecticut attorney general's lawsuit announcement", "https://portal.ct.gov/ag/press-releases/2024-press-releases/attorney-general-tong-sues-sunrun"],
       [
         "Connecticut attorney general announcement",
         "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-settlements-with-sunrun-solar-and-others-to-require-consumer-relief"
@@ -85,7 +90,12 @@ const reviewed: Case[] = [
     "topic": "Signatures and arbitration",
     "evidence": "Court order",
     "eventDate": "2025-07-18",
-    "summary": "The customer disputed an electronic signature. The judge denied Sunrun’s first motion to compel arbitration without prejudice and ordered limited discovery. The court did not decide the underlying claims. The state number identifies the same dispute before removal.",
+    "summary": "Diaz alleged that her signature on the solar agreement was forged. Chief Judge Renée Marie Bumb cited Valerio, Pereira, Tighe and Baldassano in her opinion. Bumb denied Sunrun’s first motion to compel arbitration without prejudice and ordered limited discovery into assent.",
+    "sourceExcerpt": {
+      "text": "In this District alone, Sunrun has been sued on numerous occasions based upon strikingly similar allegations of forged customer signatures.",
+      "label": "Judge Bumb’s opinion, page 4, footnote 2 (PDF)",
+      "url": diazFootnote
+    },
     "sources": [
       [
         "Federal opinion, GovInfo",
@@ -96,7 +106,33 @@ const reviewed: Case[] = [
         "https://dockets.justia.com/docket/new-jersey/njdce/1%3A2024cv11462/560500"
       ]
     ],
-    "related": "/research/sunrun-new-jersey-complaints-lawsuits"
+    "related": newJerseySignatureReporting
+  },
+  {
+    id: "valerio-v-sunrun",
+    name: "Valerio v. Sunrun",
+    state: "New Jersey",
+    court: "U.S. District Court, District of New Jersey",
+    dockets: ["2:25-cv-03099"],
+    topic: "Signatures and arbitration",
+    evidence: "Docket reference",
+    eventDate: "2026-01-08",
+    summary: "Judge Bumb cited Valerio in Diaz as a case involving similar allegations of forged customer signatures. The docket records limited discovery on arbitrability and a January 2026 stipulated dismissal with prejudice.",
+    sources: [["Federal docket (mirror)", "https://www.pacermonitor.com/public/case/57755177/VALERIO_et_al_v_SUNRUN_INC_et_al"], ["Citation in the Diaz opinion (PDF)", diazFootnote]],
+    related: newJerseySignatureReporting,
+  },
+  {
+    id: "pereira-v-sunrun",
+    name: "Pereira v. Sunrun",
+    state: "New Jersey",
+    court: "U.S. District Court, District of New Jersey",
+    dockets: ["1:24-cv-06651"],
+    topic: "Signature disputes",
+    evidence: "Docket reference",
+    eventDate: "2025-12-02",
+    summary: "Judge Bumb cited Pereira in Diaz as a case involving similar allegations of forged customer signatures. The Pereira docket shows discovery activity and a December 2025 dismissal with prejudice. The docket lists 1:24-cv-06651, while the Diaz opinion prints 06551.",
+    sources: [["Federal docket (mirror)", "https://www.pacermonitor.com/public/case/53772193/PEREIRA_v_SUNRUN,_INC_et_al"], ["Citation in the Diaz opinion (PDF)", diazFootnote]],
+    related: newJerseySignatureReporting,
   },
   {
     "id": "arizona-v-sunrun",
@@ -323,7 +359,7 @@ const fold = (value: string) => value.toLowerCase().normalize("NFKD").replace(/\
 export function filterCourtRecords({q="",state="",topic="",evidence=""}: {q?:string;state?:string;topic?:string;evidence?:string}) {
   const terms = q.trim().slice(0,120).split(/\s+/).map(fold).filter(Boolean);
   return courtRecords.filter(r => {
-    const haystack = fold(["Sunrun",r.name,r.state,r.court,r.topic,r.evidence,r.summary,...r.dockets].join(" "));
+    const haystack = fold(["Sunrun",r.name,r.state,r.court,r.topic,r.evidence,r.summary,r.sourceExcerpt?.text,...r.dockets].join(" "));
     return (!state || state === r.state) && (!topic || topic === r.topic) && (!evidence || evidence === r.evidence) && terms.every(t => haystack.includes(t));
   });
 }
