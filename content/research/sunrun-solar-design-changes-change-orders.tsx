@@ -64,7 +64,7 @@ export const articleConfig = {
     { name: "Lancaster, Massachusetts solar permit application 26-00577, original attachments indexed November 18, 2026", url: lancasterSolar },
     { name: "Lancaster electrical permit application 26-00578", url: lancasterElectrical },
     { name: "Lancaster roofing application 26-00693, original contract and permit history", url: lancasterRoof },
-    { name: "Bellingham public permit records: solar application 100915, roofing application 102501, and 2025–2026 PPA attachments", url: bellinghamPermits },
+    { name: "Bellingham public permit records: solar applications 93018 and 100915, roofing applications 93247 and 102501, and 2025–2026 PPA attachments", url: bellinghamPermits },
     { name: "FTC: Solar Power for Your Home", url: ftc, publisher: "Federal Trade Commission" },
   ],
 };
@@ -96,10 +96,19 @@ export function SunrunSolarDesignChangesBody() {
 
 
     <section className="info-section">
-      <h2>When solar design changes involve a new roof</h2>
-      <p>The Lancaster solar approval package also requires an entire-home reroof. Its August 25 work assignment says no plywood is needed and assigns permits, payment, coordination and inspections for customer-arranged work to the homeowner or their contractor. The later roofing contract, uploaded October 23 under <a href={lancasterRoof} target="_blank" rel="noreferrer">application 26-00693</a>, assigns completion payment to a named Sunrun agent and provides for deck inspection after tear-off, with additional decking at $75 per unit if approved. The roof permit was issued October 27 and a final inspection was recorded October 30. Those dates are municipal record events, not verified construction dates. The roofing documents do not show whether decking was replaced or who ultimately paid.</p>
-      <p>A separate 2026 Bellingham project provides another comparison. The four-page Sunrun customer approval package, generated July 29 and bearing an August 2 signature date, specifies 28 panels, 11.48 kW and a 19-square reroof. The later $6,800 roofing contract specifies 17 squares and states, &ldquo;Sunrun rep is solely responsible for payment.&rdquo; The original solar package assigns responsibility for coordinated work to the customer or their contractor. Both documents were obtained from <a href={bellinghamPermits} target="_blank" rel="noreferrer">Bellingham&apos;s public permit portal</a> (solar application 100915, roofing application 102501; CAP pages 2 and 4, roof contract pages 1–2).</p>
-      <p>The roofing contract&apos;s October 26 electronic-signature audit (page 4) records that the agreement was sent to the email of the sales consultant named in the solar package. It then records the homeowner&apos;s name being entered during signing. The audit does not establish who operated the device or whether that person had authorization. The 19-versus-17-square discrepancy and different payment provisions call for the dated scope revision, written approval, signing record, invoice and payment documentation. Neither difference alone establishes an unauthorized change.</p>
+      <h2>When the solar design requires roof work: three Massachusetts permit files</h2>
+      <p>The Lancaster project also has a separate roofing agreement. Comparing that agreement with the Sunrun customer approval package (CAP) raises a second question: who approved the scope of the roof work and its cost? Two Bellingham projects provide additional examples of why those documents need to be read together.</p>
+      <h3>Lancaster: $12,600 roofing agreement after solar approval</h3>
+      <p>The August 25, 2026 CAP requires an entire-home reroof, states that plywood is not needed and assigns responsibility for permits, payment, coordination and inspections to the customer or their contractor (page 4). A later roofing agreement dated October 22, filed with <a href={lancasterRoof} target="_blank" rel="noreferrer">roof application 26-00693</a>, assigns the $12,600 completion payment to a named Sunrun representative acting as authorized agent, with no homeowner payment at completion (pages 2–3). It also makes the homeowner responsible for the full roof cost within seven calendar days if the solar project is canceled. The roofing agreement calls for a deck inspection after tear-off and provides for additional approved decking work at $75 per unit (page 1).</p>
+      <p>The homeowner signature line is blank, while a DocuSign signature displaying the homeowner&apos;s name appears on the authorized agent line (page 4). The recovered packet does not include the completion certificate. The documents leave open who authorized the later roofing terms and whether any revised roofing scope was approved.</p>
+      <h3>Bellingham: 19 roofing squares in the CAP, 17 in the contract</h3>
+      <p>A CAP generated July 29, 2026 specifies an entire-home roof replacement of 19 squares across four roof planes (page 4). The later roofing contract dated October 26 specifies 17 squares (page 1) and a $6,800 price (page 2). Its payment clause reads, &ldquo;Sunrun rep is solely responsible for payment.&rdquo; The CAP assigns payment and coordination responsibility to the homeowner or their contractor. The roof agreement&apos;s Adobe audit report (page 4) records delivery to the Sunrun sales consultant&apos;s email account and the homeowner&apos;s name being entered during signing. It does not independently identify who operated the device or establish whether that person had permission.</p>
+      <p>Source: <a href={bellinghamPermits} target="_blank" rel="noreferrer">Bellingham PermitEyes public records</a>, solar application 100915 (permit S-26-0074) and roofing application 102501, attachments recovered November 26, 2026. The documents do not explain the two-square difference or establish the roof area actually replaced.</p>
+      <h3>Bellingham: $6,600 solar subsidy and customer-managed roofing</h3>
+      <p>In a separate 2025 project, a Sunrun CAP dated June 25 identifies customer-managed roof work (page 3). A July 14 roofing agreement lists a $0 homeowner price and a $6,600 Sunrun subsidy (page 2), with repayment due within seven calendar days if the subsidizing solar project is canceled (page 3). The agreement&apos;s apparent homeowner signature is an embedded cursive font text object, with a misspelling of the printed name; the recovered five-page agreement contains no electronic signing certificate (page 5). The font alone does not establish who entered or adopted the signature.</p>
+      <p>Source: <a href={bellinghamPermits} target="_blank" rel="noreferrer">Bellingham PermitEyes public records</a>, solar application 93018 (S-25-0071) and roof application 93247 (R-25-0410), attachments recovered November 21, 2026.</p>
+      <p>These three project files were selected because the records connect roof work to Sunrun solar projects. They are not a representative sample. The paperwork establishes discrepancies in scope, payment terms and signing records, not proof of unauthorized changes, actual payment or the identity of the person signing. A later arrangement could explain some differences. The question is whether a dated record explains the change and shows the applicable parties&apos; approval.</p>
+      <p>For other disputes involving roof work and solar agreements, see the <Link href="/research/sunrun-mishler-roofing-lawsuit">Mishler roofing lawsuit</Link> and the <Link href="/companies/sunrun">Sunrun lawsuits, settlements and enforcement record</Link>.</p>
     </section>
 
     <section className="info-section">
@@ -127,6 +136,18 @@ export function SunrunSolarDesignChangesBody() {
       <p>Homeowners can compare the original sales proposal and executed contract with the final layout, building permits, utility interconnection records and installed equipment list. Sunrun&apos;s <a href={sunrunFaq} target="_blank" rel="noreferrer">customer FAQ</a> directs customers to agreement and design documents in the app or online account. The comparison should cover panel models and quantities, total capacity in kilowatts, projected annual generation, production guarantees and payment terms.</p>
       <p>For projects involving roofing, also compare the work-assignment package with the roofer&apos;s contract, including the scope, price, named payer, signature fields and electronic audit trail. Request any separate change order and proof of acceptance; a permit record is not a substitute for those documents.</p>
       <p>When those details changed, the next record to locate is the dated modification or other written approval of the revised specifications. That document connects the proposed system to the design ultimately submitted and installed. It is the practical question raised by Sunrun&apos;s own process and the differences documented in the SEC-filed asset review.</p>
+    </section>
+
+    <section className="info-section">
+      <h2>What to request when Sunrun changes your design or required roof work</h2>
+      <ul>
+        <li>The signed original agreement, customer approval package and each dated amendment or change order.</li>
+        <li>Every design revision, with panel count, equipment models, system capacity, production estimate and revised payment terms.</li>
+        <li>The related roofing permit and contract, including original scope, additional-work authorization and any revised price or subsidy agreement.</li>
+        <li>Electronic signing completion certificates and audit reports, rather than signature appearances alone.</li>
+        <li>Final invoices, proof of payment, inspection records and the installed equipment list.</li>
+      </ul>
+      <p>Ask for a written explanation of which version controls and when the homeowner approved each material change. For Massachusetts-specific complaint and document requests, use the <Link href="/guides/massachusetts-sunrun-complaint">Massachusetts Sunrun complaint center</Link>.</p>
     </section>
 
     <section className="info-section">

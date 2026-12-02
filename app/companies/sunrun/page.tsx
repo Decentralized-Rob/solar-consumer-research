@@ -27,13 +27,13 @@ export const metadata: Metadata = {
     description,
     url: sunrunHub.href,
     type: "website",
-    images: [{ url: "https://solarcomplaint.com/sunrun/og-lawsuits.png", width: 1200, height: 630, alt: "Solar Consumer Research: Sunrun lawsuits" }],
+    images: [{ url: "https://solarcomplaint.com/og.png", width: 1200, height: 630, alt: "Solar Consumer Research" }],
   },
   twitter: {
     card: "summary_large_image",
     title: sunrunHub.title,
     description,
-    images: ["https://solarcomplaint.com/sunrun/og-lawsuits.png"],
+    images: ["https://solarcomplaint.com/og.png"],
   },
 };
 
@@ -207,6 +207,7 @@ export default function SunrunCompanyPage() {
 
         <section className="info-section" aria-labelledby="sunrun-contract">
           <h2 id="sunrun-contract">Sunrun leases and power purchase agreements</h2>
+          <p><Link href="/guides/selling-house-leased-solar-panels">Selling a house with leased solar panels: compare buyout and transfer options</Link>.</p>
           <p><Link href="/research/sunrun-25-year-solar-contracts">Read what Sunrun’s long-term agreements say about payments, transfers, and buyouts</Link>.</p>
           <p><Link href="/research/sunrun-solar-design-changes-change-orders">Sunrun change orders: Massachusetts panel-count discrepancies, roofing contracts and changes to PPA approval language.</Link></p>
         </section>

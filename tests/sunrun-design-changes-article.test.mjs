@@ -67,7 +67,7 @@ test("Sunrun and Massachusetts hub sitemaps reflect the linked investigation dat
 test("expanded permit investigation identifies specific records and links related research", async () => {
   const path = "/research/sunrun-solar-design-changes-change-orders";
   const html = await render(path);
-  for (const fact of ["26-00693", "100915", "102501", "19-square", "17 squares", "TPO_1.17", "TPO_V1_1.0", "five-business-day", "companywide rollout date"]) {
+  for (const fact of ["26-00693", "100915", "102501", "19 squares", "17 squares", "$12,600", "$6,600", "93247", "What to request when Sunrun changes", "TPO_1.17", "TPO_V1_1.0", "five-business-day", "companywide rollout date"]) {
     assert.ok(html.includes(fact), `Missing evidence detail: ${fact}`);
   }
   assert.ok(html.includes('href="/guides/massachusetts-sunrun-complaint"'));
