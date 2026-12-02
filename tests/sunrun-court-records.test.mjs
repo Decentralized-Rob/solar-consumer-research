@@ -92,6 +92,7 @@ test("Sunrun index is prominently linked on the homepage, not hidden in a filter
   assert.equal(response.status,200);
   const html = await response.text();
   assert.match(html, /id="home-court-index-title">Sunrun Legal Record/);
+  assert.ok(html.indexOf('id="home-court-index-title"') < html.indexOf('aria-label="Latest stories"'), "records feature must precede Latest Stories");
   assert.match(html, /href="\/cases\/sunrun-court-records"[^>]*>Search the Sunrun Legal Record/);
   const robots = await worker.fetch(new Request("http://localhost/robots.txt"),env,ctx);
   assert.equal(robots.status,200);
