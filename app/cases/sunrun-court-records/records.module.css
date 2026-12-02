@@ -1,3 +1,5 @@
+.page :global(.info-main > .info-lede){max-width:48rem;margin-bottom:1.5rem}
+@media(max-width:36rem){.page :global(.info-main > .info-lede){margin-top:1rem;margin-bottom:.75rem}}
 .form,.card{border:1px solid #cad7df;border-radius:1rem;padding:1.2rem;background:#fff;color:#172637}
 .form a,.card a{color:#0c606c;text-underline-offset:.2em}
 .form label,.form legend{font-weight:650}
