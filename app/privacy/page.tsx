@@ -37,7 +37,7 @@ export default function PrivacyPage() {
       </section>
       <section className="info-section">
         <h2>Service providers and requests</h2>
-        <p>Supabase stores submitted questions and source suggestions. FormSubmit delivers the notification email to the site team. Cloudflare hosts the site, processes normal web requests, and provides form verification. To request access, correction, or deletion of submitted information, use the <Link href="/#questions">direct contact email</Link> and identify the message as a privacy request.</p>
+        <p>Supabase stores historical question and source-suggestion submissions. New questions and suggestions can be sent directly by email. Cloudflare hosts the site and processes normal web requests. To request access, correction, or deletion of submitted information, use the <Link href="/#questions">direct contact email</Link> and identify the message as a privacy request.</p>
       </section>
     </InfoPage>
   );
