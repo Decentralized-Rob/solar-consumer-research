@@ -29,7 +29,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
       seen.add(key);
     }
     for (const [,url] of r.sources) {
-      assert.ok(["azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov"].includes(new URL(url).hostname),url);
+      assert.ok(["azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov"].includes(new URL(url).hostname),url);
       assert.equal(new URL(url).protocol,"https:");
     }
   }
@@ -53,6 +53,21 @@ test("production search handles no-result and filtered requests", async () => {
     assert.deepEqual(ids(html),expected,query);
     if (!expected.length) assert.match(html,/No matching records/);
   }
+});
+
+test("search finds the signature cases and links the Diaz excerpt to the opinion page", async () => {
+  const relatedCases = ["diaz-v-sunrun", "valerio-v-sunrun", "pereira-v-sunrun", "sf-c27", "sf-c28"];
+  const matches = filterCourtRecords({q:"forged signature"});
+  assert.deepEqual(matches.filter(r => r.state === "New Jersey").map(r => r.id), relatedCases);
+  assert.ok(matches.some(r => r.id === "connecticut-v-sunrun"));
+
+  const query = new URLSearchParams({q:"strikingly similar allegations of forged customer signatures"});
+  const response = await worker.fetch(new Request("http://localhost"+path+"?"+query),env,ctx);
+  assert.equal(response.status,200);
+  const html = await response.text();
+  assert.deepEqual(ids(html), ["diaz-v-sunrun"]);
+  assert.match(html, /<blockquote[^>]*><p>In this District alone, Sunrun has been sued on numerous occasions based upon strikingly similar allegations of forged customer signatures\.<\/p><\/blockquote>/);
+  assert.match(html, /href="https:\/\/www\.govinfo\.gov\/content\/pkg\/USCOURTS-njd-1_24-cv-11462\/pdf\/USCOURTS-njd-1_24-cv-11462-0\.pdf#page=4"/);
 });
 test("discovery links and sitemap point to the canonical index", async () => {
   for (const p of ["/companies/sunrun","/lawsuits-settlements","/sitemap.xml"]) {

@@ -247,17 +247,18 @@
     "dockets": [
       "3:22-cv-02072 (also preliminary 2:22-cv-02072 listing)"
     ],
-    "topic": "Consumer and property",
+    "topic": "Signature disputes",
     "evidence": "Docket reference",
     "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "summary": "Judge Bumb cited Baldassano in Diaz as a case involving similar allegations of forged customer signatures. The dispute concerned signatures and acknowledgments on a solar agreement.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/new-jersey/njdce/3%3A2022cv02072/494151"
-      ]
+      ],
+      ["Citation in the Diaz opinion (PDF)", "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4"]
     ],
-    "related": null
+    "related": "/research/sunrun-new-jersey-complaints-lawsuits"
   },
   {
     "id": "sf-c28",
@@ -267,17 +268,18 @@
     "dockets": [
       "2:22-cv-06955"
     ],
-    "topic": "Consumer and property",
+    "topic": "Signature disputes",
     "evidence": "Docket reference",
     "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "summary": "Judge Bumb cited Tighe in Diaz as a case involving similar allegations of forged customer signatures. The docket lists Sunrun, Bright Planet Solar and Green State Energy Solutions.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/new-jersey/njdce/2%3A2022cv06955/505238"
-      ]
+      ],
+      ["Citation in the Diaz opinion (PDF)", "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4"]
     ],
-    "related": null
+    "related": "/research/sunrun-new-jersey-complaints-lawsuits"
   },
   {
     "id": "sf-c30",
