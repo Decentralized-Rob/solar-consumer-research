@@ -23,6 +23,7 @@ export default function LawsuitsAndSettlementsPage() {
       </section>
       <nav className="editorial-shortcuts" aria-label="More topics">
         <Link href="/companies/sunrun">Sunrun lawsuits and settlements</Link>
+        <Link href="/cases/sunrun-court-records">Search Sunrun court records</Link>
         <Link href="/stories">Latest stories</Link>
         <Link href="/search">Search reporting</Link>
       </nav>

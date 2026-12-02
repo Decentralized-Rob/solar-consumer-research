@@ -1,0 +1,107 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { courtRecords, filterCourtRecords } from "../lib/sunrun-court-records.ts";
+import { default as worker } from "../dist/server/index.js";
+
+const path = "/cases/sunrun-court-records";
+const ctx = { waitUntil() {}, passThroughOnException() {} };
+const env = { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } };
+function ids(html) {
+  return [...html.matchAll(/<article\b[^>]*\bid="([^"]+)"/g)].map(m=>m[1]);
+}
+
+test("search matches companion docket numbers and combines facets", () => {
+  assert.deepEqual(filterCourtRecords({q:"1:24-cv-11462"}).map(r=>r.id),["diaz-v-sunrun"]);
+  assert.deepEqual(filterCourtRecords({q:"CAM L 3134 24"}).map(r=>r.id),["diaz-v-sunrun"]);
+  assert.deepEqual(filterCourtRecords({state:"Massachusetts",evidence:"Docket only"}).map(r=>r.id),["karam-v-sunrun"]);
+  assert.equal(filterCourtRecords({q:"nothing matches this",state:"Connecticut"}).length,0);
+});
+test("court data only contains stable unique records and public HTTPS evidence", () => {
+  assert.equal(new Set(courtRecords.map(r=>r.id)).size,courtRecords.length);
+  const seen = new Set();
+  for (const r of courtRecords) {
+    if (r.evidence === "Regulatory archive summary") { assert.equal(r.dockets.length, 0); assert.equal(r.sources.length, 0); continue; }
+    assert.ok(r.dockets.length && r.sources.length);
+    if (r.eventDate) assert.ok(Number.isFinite(Date.parse(r.eventDate)));
+    for (const docket of r.dockets) {
+      const key = r.court+":"+docket;
+      assert.ok(!seen.has(key),key);
+      seen.add(key);
+    }
+    for (const [,url] of r.sources) {
+      assert.ok(["azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov"].includes(new URL(url).hostname),url);
+      assert.equal(new URL(url).protocol,"https:");
+    }
+  }
+});
+test("production route renders cases and sources without client JavaScript", async () => {
+  const response = await worker.fetch(new Request("http://localhost"+path),env,ctx);
+  assert.equal(response.status,200);
+  const html = await response.text();
+  assert.match(html,/<h1[^>]*>Sunrun Legal Record<\/h1>/);
+  assert.match(html,/rel="canonical"[^>]*href="https:\/\/solarcomplaint\.com\/cases\/sunrun-court-records"/i);
+  assert.match(html,/property="og:url" content="https:\/\/solarcomplaint\.com\/cases\/sunrun-court-records"/);
+  assert.doesNotMatch(html,/<meta[^>]+name="robots"[^>]+content="noindex/);
+  assert.equal(ids(html).length,courtRecords.length);
+  assert.match(html, /href="https:\/\/www.govinfo.gov\/app\/details\/USCOURTS-njd-1_24-cv-11462"/);
+});
+test("production search handles no-result and filtered requests", async () => {
+  for (const [query,expected] of [["?q=CAM-L-3134-24",["diaz-v-sunrun"]],["?state=Massachusetts&evidence=Docket+only",["karam-v-sunrun"]],["?q=no-such-docket",[]]]) {
+    const response = await worker.fetch(new Request("http://localhost"+path+query),env,ctx);
+    assert.equal(response.status,200,query);
+    const html = await response.text();
+    assert.deepEqual(ids(html),expected,query);
+    if (!expected.length) assert.match(html,/No matching records/);
+  }
+});
+test("discovery links and sitemap point to the canonical index", async () => {
+  for (const p of ["/companies/sunrun","/lawsuits-settlements","/sitemap.xml"]) {
+    const response = await worker.fetch(new Request("http://localhost"+p),env,ctx);
+    assert.equal(response.status,200,p);
+    const html = await response.text();
+    assert.ok(html.includes(path),p);
+    if (p==="/sitemap.xml") {
+      assert.equal(html.split("https://solarcomplaint.com"+path).length-1,1);
+      assert.ok(!html.includes(path+"?"));
+    }
+  }
+});
+
+test("expanded index searches regulatory matters and keeps them separate from dockets", () => {
+  assert.ok(courtRecords.length > 50);
+  assert.equal(filterCourtRecords({q:"signature", state:"Illinois"})[0]?.id, "il-signatures");
+  assert.equal(filterCourtRecords({q:"C-24-CV-25-002165"})[0]?.id, "taylor-v-sunrun");
+  assert.equal(filterCourtRecords({state:"Illinois", evidence:"Court order"}).length, 0);
+});
+
+test("four archive additions surface their documents by docket or alias", () => {
+  for (const [q,id,evidence] of [
+    ["2484-CV-03201", "lara-v-sunrun", "Court filing"],
+    ["PAS-L-1446-23", "darko-v-sunrun", "Court order"],
+    ["TTD CV 25 6032106 S", "langevin-v-sunrun", "Court filing"],
+    ["2025CUNP049224", "state-farm-v-sunrun", "Court order"]
+  ]) {
+    const [record] = filterCourtRecords({q,evidence});
+    assert.equal(record?.id,id);
+    assert.ok(record.sources.length >= 1);
+  }
+});
+
+test("Sunrun index is prominently linked on the homepage, not hidden in a filter", async () => {
+  const response = await worker.fetch(new Request("http://localhost/"),env,ctx);
+  assert.equal(response.status,200);
+  const html = await response.text();
+  assert.match(html, /id="home-court-index-title">Sunrun Legal Record/);
+  assert.match(html, /href="\/cases\/sunrun-court-records"[^>]*>Search the Sunrun Legal Record/);
+  const robots = await worker.fetch(new Request("http://localhost/robots.txt"),env,ctx);
+  assert.equal(robots.status,200);
+  const rules = await robots.text();
+  assert.ok(rules.includes("Disallow: /cases/sunrun-court-records?*"));
+  assert.ok(!rules.split("\n").includes("Disallow: /cases/sunrun-court-records"));
+});
+test("tentative rulings and filed decisions remain separate in search", () => {
+  assert.equal(filterCourtRecords({q:"25CECG03536",evidence:"Tentative ruling"})[0]?.id,"calderon-v-sunrun");
+  assert.equal(filterCourtRecords({q:"26CECG00082",evidence:"Court order"}).length,0);
+  assert.equal(filterCourtRecords({q:"22STCV25672",evidence:"Court order"})[0]?.id,"mondragon-v-sunrun");
+  assert.equal(filterCourtRecords({q:"2:24-cv-00034"})[0]?.id,"vivint-v-sunrun");
+});
