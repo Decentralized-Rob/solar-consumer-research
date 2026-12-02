@@ -26,7 +26,8 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
   const selected = Object.fromEntries(options.map(({field,choices})=>{const v=readText(params[field]);return [field,choices.some(choice=>choice===v)?v:""];}));
   const results = filterCourtRecords({q,...selected});
   return (
-    <InfoPage eyebrow="Court and enforcement records" title="Sunrun Legal Record" className={styles.page} lede="Search court cases, dockets, regulatory complaints and enforcement records about Sunrun. Find Sunrun lawsuits, arbitration rulings and settlements, with links to court and agency records.">
+    <InfoPage eyebrow="Court and enforcement records" title="Sunrun Legal Record" className={styles.page} lede="Search court cases, dockets, regulatory complaints and enforcement records about Sunrun.">
+      <p className={styles.introDetail}>Find Sunrun lawsuits, arbitration rulings and settlements, with links to source records.</p>
       <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/companies/sunrun">Sunrun research</Link><span aria-current="page">Court records</span></nav>
       <p className={styles.meta}>{courtRecords.length} indexed records · {new Set(courtRecords.map(r=>r.state)).size} states · Index updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
       <form action={courtRecordsPath} method="get" role="search" aria-label="Search Sunrun court and complaint records" className={styles.form}>
