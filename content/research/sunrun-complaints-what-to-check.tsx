@@ -56,6 +56,7 @@ export function SunrunComplaintsBody() {
 
     <section className="info-section">
       <h2>When the complaint is about the contract itself</h2>
+      <p>If a solar design or payment changed after signing, compare your documents with the <Link href="/research/sunrun-solar-design-changes-change-orders">Massachusetts permit and Sunrun change-order investigation</Link>. For disputes that reached court or a state enforcement agency, consult the <Link href="/companies/sunrun">Sunrun lawsuits and settlements tracker</Link>.</p>
       <p>Connecticut’s attorney general alleged that some homeowners were locked into long-term Sunrun contracts without their consent. Under the October 2026 settlement, Sunrun must investigate covered fraud complaints and respond within 60 days. If it substantiates fraud, relief can include a payment, an account credit, cancellation or removal of the system. The settlement has no cap on restitution. <a href={connecticutAnnouncement}>Connecticut Attorney General’s announcement</a> · <Link href="/cases/connecticut-attorney-general-sunrun-lawsuit">SolarComplaint’s coverage of the case</Link></p>
     </section>
 

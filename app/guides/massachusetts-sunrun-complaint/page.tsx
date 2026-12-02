@@ -12,8 +12,8 @@ const law = "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter142
 const consent = "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter142A/Section17";
 export const metadata: Metadata = {
   title, description, alternates: { canonical: path },
-  openGraph: { title, description, url: path, type: "article", images: [{url:"https://solarcomplaint.com/sunrun/og-ma-complaints.png",width:1200,height:630,alt:"Solar Consumer Research: Massachusetts Sunrun complaints"}] },
-  twitter: { card: "summary_large_image", title, description, images:["https://solarcomplaint.com/sunrun/og-ma-complaints.png"] },
+  openGraph: { title, description, url: path, type: "article", images: [{url:"https://solarcomplaint.com/og.png",width:1200,height:630,alt:"Solar Consumer Research"}] },
+  twitter: { card: "summary_large_image", title, description, images:["https://solarcomplaint.com/og.png"] },
 };
 
 export default function MassachusettsSunrunComplaintPage() {
@@ -21,7 +21,7 @@ export default function MassachusettsSunrunComplaintPage() {
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Article", "@id": `${url}#article`, headline: title, description, image: ["https://solarcomplaint.com/sunrun/og-ma-complaints.png"], datePublished: "2026-11-24", mainEntityOfPage: { "@id": url }, author: { "@id": "https://solarcomplaint.com/#publisher" }, publisher: { "@id": "https://solarcomplaint.com/#publisher" } },
+      { "@type": "Article", "@id": `${url}#article`, headline: title, description, image: ["https://solarcomplaint.com/og.png"], datePublished: "2026-11-24", mainEntityOfPage: { "@id": url }, author: { "@id": "https://solarcomplaint.com/#publisher" }, publisher: { "@id": "https://solarcomplaint.com/#publisher" } },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://solarcomplaint.com/" },
         { "@type": "ListItem", position: 2, name: "Sunrun lawsuits and settlements", item: "https://solarcomplaint.com/companies/sunrun" },

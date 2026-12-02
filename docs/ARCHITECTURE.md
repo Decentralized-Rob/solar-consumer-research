@@ -69,13 +69,11 @@ The Supabase URL, publishable key, and Turnstile site key are public client conf
 | POST | `/api/contact` | Public, Turnstile protected | Store a private research-help request and attempt a team notification |
 | POST | `/api/source-submissions` | Public, Turnstile protected | Store a private proposed public-source link for review |
 
-The search endpoint exists and is rate-limited at the Cloudflare edge, but the public site search interface remains intentionally disabled while the content and update process are refined.
+Public editorial search at `/search` uses the generated research registry, published destinations and curated guide/state metadata. It is linked from desktop and mobile navigation and the footer, and operates without Supabase. The separate rate-limited `/api/search` endpoint searches published database resources, guides and updates; it is not the backend for editorial search. Keep the two paths separate until database availability and consumer requirements are verified.
 
 ## Earlier authenticated intake code
 
-The repository still contains `/api/profile`, `/api/questions`, related authentication helpers, and database tables from an earlier passwordless-account design. The current public interface does not call those endpoints.
-
-They are retained for now rather than being removed as part of a documentation change. A separate cleanup should decide whether to retire them or deliberately reintroduce an authenticated workflow.
+The earlier passwordless-account routes and unused authentication helper have been removed. Historical database tables are retained pending a reviewed database rollout; see [legacy intake retirement](legacy-intake-retirement.md). Browser access must be revoked separately, including column-level grants.
 
 ## AI-native engineering workflow
 
@@ -89,8 +87,8 @@ Pull requests run the repository `Verify` workflow, which installs dependencies,
 
 ## Known cleanup items
 
-- decide whether to remove the unused authenticated profile/question routes
+- complete and verify the database-side legacy intake retirement
 - move editorial dates and page metadata closer to the content records they describe
 - continue separating large research datasets from page-rendering components
 - keep private submission writes behind server-side validation and access controls
-- expose a public search interface only when the research update process is ready for it
+- expand editorial search coverage through shared publishing metadata; review whether the independent database search endpoint is still required

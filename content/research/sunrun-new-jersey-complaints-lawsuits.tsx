@@ -14,7 +14,7 @@ export const story = {
   lede: "A New Jersey judge identified five Sunrun cases involving disputed customer signatures. The court record shows a recurring question about what customers saw and approved when sales documents were signed electronically.",
   publishedAt: "November 5, 2026",
   datePublished: "2026-11-05",
-  dateModified: "2026-11-05",
+  dateModified: "2026-12-02",
   stateCodes: ["NJ"],
   companies: ["Sunrun"],
   topics: ["New Jersey Sunrun lawsuits", "electronic signatures", "solar power purchase agreements", "consumer consent", "Diaz v Sunrun"],
@@ -93,6 +93,7 @@ export function SunrunNewJerseyBody() {
 
     <section className="info-section">
       <h2>What a homeowner can check</h2>
+      <p>A separate California case, <Link href="/research/everbright-sher-solar-lawsuit-arbitration">Sher v. EverBright</Link>, examines a disputed electronic signature, account details and automatic payments. That court denied arbitration and reconsideration; the article also identifies later public appeal activity. It involves a different company and record.</p>
       <p>The signing history can reveal details a finished agreement leaves out. Compare every version of the agreement, the device and email used to view and sign it, the time stamps, acknowledgment boxes and the delivered copy. The Diaz opinion shows why a judge examined those details instead of treating the displayed signatures as the end of the inquiry.</p>
       <p>For New Jersey complaint filing and consumer help, see <Link href="/states/new-jersey">New Jersey solar consumer resources</Link>. The <a href={njConsumer} target="_blank" rel="noreferrer">Office of Consumer Protection</a> handles consumer business complaints. The <a href={njBpu} target="_blank" rel="noreferrer">Board of Public Utilities</a> provides assistance with regulated utility matters. Related reporting covers <Link href="/research/sunrun-25-year-solar-contracts">Sunrun&apos;s long-term contracts</Link> and a <Link href="/guides/solar-complaint-record-checklist">checklist for preserving solar records</Link>.</p>
     </section>
