@@ -1,4 +1,4 @@
-.section,.courtFeatureWrap{max-width:1080px;margin-inline:auto}
+.section,.courtFeatureWrap,.stateFinder{max-width:1080px;margin-inline:auto}
 .section{padding-top:24px;padding-bottom:34px}
 .topGrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,3vw,30px);padding:16px 0 0}
 .lead{align-self:start;padding:clamp(14px,2vw,22px);background:#f0eee6;border-top:3px solid #0b4d3b}
@@ -9,8 +9,6 @@
 .storyList{display:grid;align-content:start;border-top:1px solid #c6cbc1}
 .story{padding:9px 0;border-bottom:1px solid #c6cbc1}
 .story h3{font:600 1.04rem/1.32 Georgia,serif;margin:.2rem 0 0}
-.quickLinks{display:flex;flex-wrap:wrap;gap:.45rem .9rem;margin-top:16px}
-.quickLinks a{display:inline-flex;align-items:center;min-height:32px;font-size:.85rem;font-weight:800;color:#0b4d3b;text-decoration:underline}
 .courtFeatureWrap{padding-top:clamp(.75rem,2vw,1.35rem)}
 .courtFeature{padding:clamp(.95rem,2.3vw,1.45rem);border-top:4px solid #0b4d3b;background:#e5eae2;color:#18201d}
 .courtFeature h1{font:500 clamp(1.65rem,4vw,2.65rem)/1.14 Georgia,serif;letter-spacing:-.025em;margin:.3rem 0 .48rem;max-width:29ch}
@@ -21,8 +19,8 @@
 .stateHelpLink{background:#fffdfa;color:#0b4d3b}
 .actions a:hover{text-decoration:underline;text-underline-offset:3px}
 .actions a:focus-visible{outline:2px solid #0b4d3b;outline-offset:3px}
-.stateFinder{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,380px);gap:32px;align-items:center;padding-top:26px;padding-bottom:30px;border-top:5px solid #e6aa18;border-bottom:1px solid #b9b8b0}
-.stateCopy h2{margin:7px 0 8px;font:500 clamp(28px,3vw,40px)/1.05 Georgia,serif}
+.stateFinder{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,380px);gap:32px;align-items:center;padding-top:26px;padding-bottom:30px;border-top:5px solid #e6aa18;margin-bottom:24px}
+.stateCopy h2{margin:0 0 8px;font:500 clamp(24px,3vw,32px)/1.05 Georgia,serif}
 .stateCopy>p:last-child{max-width:620px;margin:0;color:#566159;font-size:13px;line-height:1.5}
 .stateControl label{display:block;margin-bottom:7px;font-size:10px;font-weight:900;letter-spacing:.1em;text-transform:uppercase}
 .stateControl select{width:100%;height:46px;padding:0 12px;border:1px solid #aeb3aa;border-radius:6px;background:#fffdfa;color:#18201d}

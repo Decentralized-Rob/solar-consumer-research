@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { getSharedPreferredSourcePaths } from "../lib/published-destinations";
 import styles from "./google-preferred-source.module.css";
 
-const exactPaths = new Set(["/", "/research", "/updates"]);
+const exactPaths = new Set(["/research", "/updates"]);
 const publishedPreferredSourcePaths = new Set(getSharedPreferredSourcePaths());
 
 type PreferredSourceClient = { init: () => void };
@@ -18,6 +18,7 @@ declare global {
 }
 
 function shouldShowPreferredSource(pathname: string) {
+  if (pathname === "/") return false;
   if (exactPaths.has(pathname)) return true;
 
   if (publishedPreferredSourcePaths.has(pathname)) return true;
