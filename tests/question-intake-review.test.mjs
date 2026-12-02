@@ -55,3 +55,10 @@ test("forms leave a direct email route available when intake is unavailable", as
     assert.match(view, /TurnstileWidget/);
   }
 });
+
+test("public contact panel replaces the broken form with direct email", async () => {
+  const source = await read("components/account-panel.tsx");
+  const publicPanel = source.split("export function AccountPanel")[1].split("export function PrivateQuestionForm")[0];
+  assert.match(publicPanel, /mailto:contact@solarcomplaint.com/);
+  assert.doesNotMatch(publicPanel, /<form|<input|<textarea|TurnstileWidget/);
+});

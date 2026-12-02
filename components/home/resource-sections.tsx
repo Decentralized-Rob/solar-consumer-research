@@ -160,7 +160,7 @@ export function QuestionsSection() {
             </article>
           </div>
           <p className="home-question-boundary">
-            This site provides research help, not legal advice. Use the form if you need help finding the public
+            This site provides research help, not legal advice. Email us if you need help finding the public
             resources that may fit your situation.
           </p>
         </div>
