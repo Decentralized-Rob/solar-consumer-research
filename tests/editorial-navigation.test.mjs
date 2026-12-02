@@ -176,6 +176,8 @@ test("every published page template has the same masthead and footer navigation"
     assert.equal([...html.matchAll(/class="home-footer"/g)].length, 1, path + " shared footer");
     assert.match(html, /aria-label="Primary navigation"/, path);
     assert.match(html, /aria-label="Footer navigation"/, path);
+    assert.doesNotMatch(html, /id="(?:question-email|research-question|suggested-link)"|Submit link for review|Send question/i, path);
+    assert.match(html, /<footer\b[^>]*>[\s\S]*?href="mailto:contact@solarcomplaint\.com"[\s\S]*?<\/footer>/, path);
     for (const href of ["/stories", "/companies/sunrun", "/lawsuits-settlements", "/guides", "/resources", "/search"]) {
       assert.ok(html.includes('href="' + href + '"'), path + " missing " + href);
     }
