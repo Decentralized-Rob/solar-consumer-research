@@ -206,7 +206,7 @@ export default function MaineHubPage() {
         <section id="research" className="maine-final-cta" aria-labelledby="research-title">
           <p className="eyebrow">Public-source research help</p>
           <h2 id="research-title">Still need help locating the record?</h2>
-          <p>Use the question form with your Maine town, the company involved, and a brief description. We can help identify relevant public records and official sources. Do not send account numbers, passwords, government ID, or unredacted contracts.</p>
+          <p>In your email, include your Maine town, the company involved, and a brief description. We can help identify relevant public records and official sources. Do not send account numbers, passwords, government ID, or unredacted contracts.</p>
           <AccountPanel defaultStateCode="ME" />
         </section>
       </InfoPage>
