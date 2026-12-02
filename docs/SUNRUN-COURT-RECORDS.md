@@ -4,7 +4,7 @@ Canonical route: `/cases/sunrun-court-records`. Default HTML exposes source link
 
 ## Coverage
 
-The December 2 review includes 61 indexed entries: eight previously reviewed case or enforcement entries (including Taylor), 42 additional public docket references, and 11 anonymized complaint and oversight topics drawn from the Illinois Shines FOIA archive. They are not counts of lawsuits or individual complaints. A record reference is not a finding; companion dockets do not necessarily represent separate disputes.
+The December 2 review includes 65 indexed entries: 12 reviewed case or enforcement entries (including Lara, Darko, Langevin and State Farm), 42 additional public docket references, and 11 anonymized complaint and oversight topics drawn from the Illinois Shines FOIA archive. They are not counts of lawsuits or individual complaints. A record reference is not a finding; companion dockets do not necessarily represent separate disputes.
 
 The November 22 national workbook contains 139 court index rows. Some lack an adequately matched public source or have an uncertain venue. They are not silently promoted to published findings. The associated archive contains 74 original PDF files, including 68 assigned to 18 Sunrun case groups and six precedent files; neither that archive nor the private FOIA files are redistributed here. The data file is a reviewed publication projection, not a copy of the workbook. It excludes unpublished analysis, ZIPs, private links, source filenames and individual Illinois complainant details.
 

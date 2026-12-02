@@ -51,7 +51,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
       </section>
       <section id="methodology"><h2>How to read this index</h2>
         <p>This index combines reviewed decisions, public docket references, and anonymized regulatory archive topics. It is not a count of distinct lawsuits or all complaints against Sunrun. Related dockets may represent one dispute. Dates describe the cited records and do not necessarily reflect the latest events.</p>
-        <p><strong>Court order</strong> cites a filed decision, order, or court-approved agreement. <strong>Official agency record</strong> cites a government announcement or record. <strong>Docket reference</strong> or <strong>Docket only</strong> identifies a source to consult, not a verified outcome. <strong>Regulatory archive summary</strong> records a topic, not an individual complaint or an adjudication. Allegations are not findings, and a settlement is not a court ruling on liability.</p>
+        <p><strong>Court order</strong> cites a filed decision, order, or court-approved agreement. <strong>Court filing</strong> identifies a pleading, notice, or other filed document rather than a ruling. <strong>Official agency record</strong> cites a government announcement or record. <strong>Docket reference</strong> or <strong>Docket only</strong> identifies a source to consult, not a verified outcome. <strong>Regulatory archive summary</strong> records a topic, not an individual complaint or an adjudication. Allegations are not findings, and a settlement is not a court ruling on liability.</p>
         <p><Link href="/methodology">Editorial methodology</Link> · <Link href="/corrections">Request a correction</Link></p>
       </section>
     </InfoPage>

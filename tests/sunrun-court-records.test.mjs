@@ -29,7 +29,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
       seen.add(key);
     }
     for (const [,url] of r.sources) {
-      assert.ok(["azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.nycourts.gov","www2.mdd.uscourts.gov"].includes(new URL(url).hostname),url);
+      assert.ok(["azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov"].includes(new URL(url).hostname),url);
       assert.equal(new URL(url).protocol,"https:");
     }
   }
@@ -72,4 +72,17 @@ test("expanded index searches regulatory matters and keeps them separate from do
   assert.equal(filterCourtRecords({q:"signature", state:"Illinois"})[0]?.id, "il-signatures");
   assert.equal(filterCourtRecords({q:"C-24-CV-25-002165"})[0]?.id, "taylor-v-sunrun");
   assert.equal(filterCourtRecords({state:"Illinois", evidence:"Court order"}).length, 0);
+});
+
+test("four archive additions surface their documents by docket or alias", () => {
+  for (const [q,id,evidence] of [
+    ["2484-CV-03201", "lara-v-sunrun", "Court filing"],
+    ["PAS-L-1446-23", "darko-v-sunrun", "Court order"],
+    ["TTD CV 25 6032106 S", "langevin-v-sunrun", "Court filing"],
+    ["2025CUNP049224", "state-farm-v-sunrun", "Court order"]
+  ]) {
+    const [record] = filterCourtRecords({q,evidence});
+    assert.equal(record?.id,id);
+    assert.ok(record.sources.length >= 1);
+  }
 });

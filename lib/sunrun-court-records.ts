@@ -5,7 +5,7 @@ export const courtRecordsTitle = "Sunrun Legal Record: Search Cases and Complain
 export const courtRecordsDescription = "Search Sunrun court cases, dockets and regulatory complaints by state, keyword, record type or docket number.";
 export const courtRecordsUpdated = "2026-12-01";
 
-type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Docket only" | "Docket reference" | "Regulatory archive summary"; eventDate: string | null; summary: string; sources: [string,string][]; related: string | null };
+type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary"; eventDate: string | null; summary: string; sources: [string,string][]; related: string | null };
 const reviewed: Case[] = [
   {
     "id": "connecticut-v-sunrun",
@@ -177,6 +177,41 @@ reviewed.push({
   sources: [["Signed federal order", "https://www2.mdd.uscourts.gov/Opinions/Opinions/25-1381%20Taylor%20Opinion%20re%20dismissal.pdf#page=19"], ["Federal docket and state removal reference (mirror)", "https://dockets.justia.com/docket/maryland/mddce/1:2025cv01381/581506"]],
   related: null,
 });
+
+reviewed.push(
+  {
+    id: "lara-v-sunrun", name: "Lara v. Sunrun", state: "Massachusetts",
+    court: "Massachusetts Superior Court, Suffolk County", dockets: ["2484-CV-03201"],
+    topic: "Signatures and solar billing", evidence: "Court filing", eventDate: "2024-12-10",
+    summary: "The complaint alleges that the consumer never signed the solar contract and was billed despite an inoperable system. Co-counsel National Consumer Law Center reports a favorable resolution for the consumer but does not give the terms on its case page.",
+    sources: [["Filed complaint (co-counsel copy)", "https://www.nclc.org/wp-content/uploads/2024/12/2024.12.10_Cases_Lara-Complaint.pdf"], ["Co-counsel report of resolution", "https://www.nclc.org/resources/lara-v-sunrun-inc-et-al/"]],
+    related: null,
+  },
+  {
+    id: "darko-v-sunrun", name: "Darko v. Sunrun Installation Service", state: "New Jersey",
+    court: "New Jersey Superior Court, Appellate Division", dockets: ["A-0471-24", "PAS-L-1446-23"],
+    topic: "Solar installation and property claims", evidence: "Court order", eventDate: "2026-05-22",
+    summary: "In a dispute arising from solar installation, the Appellate Division affirmed summary judgment for Sunrun. The opinion is unpublished and is not binding precedent.",
+    sources: [["May 22 appellate opinion (court text, mirror)", "https://law.justia.com/cases/new-jersey/appellate-division-unpublished/2026/a-0471-24.html"]],
+    related: null,
+  },
+  {
+    id: "langevin-v-sunrun", name: "Langevin v. Sunrun", state: "Connecticut",
+    court: "Connecticut Superior Court, Tolland", dockets: ["TTD-CV25-6032106-S"],
+    topic: "Solar installation and arbitration", evidence: "Court filing", eventDate: "2026-10-16",
+    summary: "A withdrawal signed October 16 states the plaintiffs withdrew the action as to all defendants without costs. The filing gives no reason for the withdrawal or terms of any agreement.",
+    sources: [["Withdrawal of action (Connecticut court filing)", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33808728"]],
+    related: null,
+  },
+  {
+    id: "state-farm-v-sunrun", name: "State Farm v. Sunrun", state: "California",
+    court: "California Superior Court, Ventura County", dockets: ["2025CUNP049224"],
+    topic: "Insurance and arbitration", evidence: "Court order", eventDate: "2026-08-13",
+    summary: "The court granted Sunrun’s motion to compel arbitration on February 9, 2026. A later notice filed August 13 reports that the clerk entered a dismissal. The arbitration order did not resolve the underlying claims.",
+    sources: [["February 9 arbitration order (Ventura Superior Court)", "https://www2.ventura.courts.ca.gov/CaseInquiry/ViewFile/8999897"], ["August 13 notice of entry of dismissal", "https://www2.ventura.courts.ca.gov/CaseInquiry/ViewFile/9276379"]],
+    related: null,
+  },
+);
 
 export const courtRecords: Case[] = [...reviewed, ...corpus as Case[]];
 
