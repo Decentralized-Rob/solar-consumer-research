@@ -84,7 +84,7 @@ export function SunrunQ3EarningsBody() {
       <h2>The customer contracts behind Sunrun\&rsquo;s earnings</h2>
       <p>Sunrun released its third-quarter results November 4, 2026, and held an earnings call at 4:30 p.m. Eastern. <a href={sunrunQ3Results} target="_blank" rel="noreferrer">Its report</a> showed revenue growth alongside weaker year-over-year subscriber additions. The October 23 Connecticut settlement requires Sunrun to investigate covered claims of deceptive or unauthorized sales, with remedies that can include refunds, cancellations and equipment removal. The underlying agreements are central to the business: Sunrun expects payments from customers over decades, and those projected payments also underpin financing transactions.</p>
 
-      <p>The connection between consumer contracts and Wall Street&rsquo;s interests has surfaced before. Reports of an SEC inquiry into Sunrun&rsquo;s handling of canceled contracts shook the stock in 2017. The latest settlement brings that history back into focus just as analysts are revising their financial expectations for the business.</p>
+      <p>The connection between consumer contracts and Wall Street&rsquo;s interests has surfaced before. Reports of an SEC inquiry into Sunrun&rsquo;s handling of canceled contracts shook the stock in 2017. The latest settlement brings that history back into focus just as analysts are revising their financial expectations for the business. The <Link href="/companies/sunrun">Sunrun lawsuits, class actions and settlements tracker</Link> collects the underlying court and enforcement records.</p>
     </section>
 
     <section id="estimates" className="info-section">
@@ -122,7 +122,8 @@ export function SunrunQ3EarningsBody() {
 
     <section id="sources" className="info-section">
       <p><strong>Reporting sources:</strong> <a href={sunrunQ3Results} target="_blank" rel="noreferrer">Sunrun&apos;s November 4 Q3 earnings release</a>, <a href={zacksForecast} target="_blank" rel="noreferrer">Zacks earnings forecast</a>, <a href={marketbeatForecast} target="_blank" rel="noreferrer">MarketBeat estimates</a>, <a href={ctSettlement} target="_blank" rel="noreferrer">Connecticut Attorney General</a>, <a href={kbra} target="_blank" rel="noreferrer">KBRA&rsquo;s securitization report</a>, <a href={gbh} target="_blank" rel="noreferrer">GBH&rsquo;s Massachusetts investigation</a>, <a href={wsj2017} target="_blank" rel="noreferrer">The Wall Street Journal</a> and <a href={simplyWallSt} target="_blank" rel="noreferrer">Simply Wall St</a>. Original pre-earnings research checked November 2, 2026; results and analysis updated November 7.</p>
-      <p>Related coverage: <Link href="/companies/sunrun">Sunrun Research Center</Link>, <Link href="/cases/connecticut-attorney-general-sunrun-lawsuit">Connecticut&rsquo;s Sunrun case</Link> and <Link href="/research/sunrun-25-year-solar-contracts">Sunrun&rsquo;s 25-year solar agreements</Link>.</p>
+      <p>For the underlying contract data and municipal records, see <Link href="/research/sunrun-solar-design-changes-change-orders">Sunrun solar design changes and change orders</Link>.</p>
+      <p>Related coverage: <Link href="/companies/sunrun">Sunrun lawsuits and settlements</Link>, <Link href="/cases/connecticut-attorney-general-sunrun-lawsuit">Connecticut&rsquo;s Sunrun case</Link> and <Link href="/research/sunrun-25-year-solar-contracts">Sunrun&rsquo;s 25-year solar agreements</Link>.</p>
     </section>
   </>;
 }

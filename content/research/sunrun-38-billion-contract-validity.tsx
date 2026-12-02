@@ -66,6 +66,7 @@ export function SunrunContractValidityBody() {
 
     <section className="info-section">
       <h2>Five New Jersey lawsuits over signatures</h2>
+      <p>Our <Link href="/companies/sunrun">Sunrun lawsuits, class actions and settlements index</Link> collects the related court and enforcement records. Separate from these cases, our <Link href="/research/sunrun-solar-design-changes-change-orders">Massachusetts permit research</Link> compares approval packages, roofing agreements and electronic signing records.</p>
       <p>In <a href={diaz} target="_blank" rel="noreferrer"><em>Diaz v. Sunrun</em></a>, decided July 18, 2025, Chief U.S. District Judge Renée Marie Bumb reviewed a 25-year agreement a homeowner said she never signed. Sunrun&apos;s email asking her to review and sign the agreement was sent at 2:27 p.m. The contract already carried an electronic signature time-stamped 11:30 a.m. Its related data indicated the document had been sent, viewed and signed in less than three minutes.</p>
       <p>Judge Bumb identified four other New Jersey lawsuits involving similar signature disputes: <em>Valerio</em>, <em>Pereira</em>, <em>Tighe</em> and <em>Baldassano</em>. She wrote:</p>
       <blockquote><p>In this District alone, Sunrun has been sued on numerous occasions based upon strikingly similar allegations of forged customer signatures.</p></blockquote>

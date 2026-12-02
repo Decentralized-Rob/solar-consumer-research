@@ -26,32 +26,32 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
   const selected = Object.fromEntries(options.map(({field,choices})=>{const v=readText(params[field]);return [field,choices.some(choice=>choice===v)?v:""];}));
   const results = filterCourtRecords({q,...selected});
   return (
-    <InfoPage eyebrow="Court and enforcement records" title="Sunrun Legal Record" lede="Search court cases, rulings and settlements. Find the docket and read what the source actually says.">
+    <InfoPage eyebrow="Court and enforcement records" title="Sunrun Legal Record" lede="Search court cases, dockets, regulatory complaints and enforcement records about Sunrun.">
       <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/companies/sunrun">Sunrun research</Link><span aria-current="page">Court records</span></nav>
-      <p className={styles.meta}>{courtRecords.length} selected matters · {new Set(courtRecords.map(r=>r.state)).size} states · Index updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
-      <form action={courtRecordsPath} method="get" role="search" aria-label="Search Sunrun court records" className={styles.form}>
+      <p className={styles.meta}>{courtRecords.length} indexed records · {new Set(courtRecords.map(r=>r.state)).size} states · Index updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
+      <form action={courtRecordsPath} method="get" role="search" aria-label="Search Sunrun court and complaint records" className={styles.form}>
         <label htmlFor="court-query">Case name, docket number or keyword</label>
-        <div className={styles.search}><input type="search" id="court-query" name="q" defaultValue={q} maxLength={120} placeholder="Diaz or 1:24-cv-11462" /><button type="submit">Search</button></div>
+        <div className={styles.search}><input type="search" id="court-query" name="q" defaultValue={q} maxLength={120} placeholder="Arbitration, signatures or 1:24-cv-11462" /><button type="submit">Search</button></div>
         <fieldset className={styles.facets}><legend>Filter records</legend>
           {options.map(({field,label,choices})=><label key={field}>{label}<select name={field} defaultValue={selected[field]}><option value="">All</option>{choices.map(option=><option key={option} value={option}>{option}</option>)}</select></label>)}
         </fieldset>
         <Link href={courtRecordsPath}>Clear search and filters</Link>
       </form>
       <section aria-labelledby="court-results">
-        <h2 id="court-results">{results.length} of {courtRecords.length} matters</h2>
+        <h2 id="court-results">{results.length} of {courtRecords.length} records</h2>
         {results.length ? <div className={styles.list}>{results.map(r=><article className={styles.card} id={r.id} key={r.id} aria-labelledby={r.id+"-name"}>
           <p className={styles.meta}>{r.state} · {r.topic} · {r.evidence}</p>
           <h3 id={r.id+"-name"}><Link href={courtRecordsPath+"#"+r.id}>{r.name}</Link></h3>
-          <p>{r.court}<br/><strong>Docket {r.dockets.length===1?"number":"numbers"}:</strong> {r.dockets.join(" · ")}
+          <p>{r.court}{r.dockets.length ? <><br/><strong>Docket {r.dockets.length===1?"number":"numbers"}:</strong> {r.dockets.join(" · ")}</> : null}
           {r.eventDate ? <><br/><strong>Record cited:</strong> <time dateTime={r.eventDate}>{formatDate(r.eventDate)}</time></> : null}</p>
           <p>{r.summary}</p>
-          <ul className={styles.sources}>{r.sources.map(([label,url])=><li key={url}><a href={url}>{label}</a></li>)}
-          {r.related ? <li><Link href={r.related}>Related SolarComplaint reporting</Link></li> : null}</ul>
-        </article>)}</div> : <p>No matching cases. Try a shorter term or clear one of the filters.</p>}
+          {r.sources.length || r.related ? <ul className={styles.sources}>{r.sources.map(([label,url])=><li key={url}><a href={url}>{label}</a></li>)}
+          {r.related ? <li><Link href={r.related}>Related SolarComplaint reporting</Link></li> : null}</ul> : null}
+        </article>)}</div> : <p>No matching records. Try a shorter term or clear one of the filters.</p>}
       </section>
       <section id="methodology"><h2>How to read this index</h2>
-        <p>This is a selection of reviewed public records, not a complete count of Sunrun lawsuits. Related state and federal dockets can share one entry. Dates describe the cited records and do not necessarily reflect the latest events.</p>
-        <p><strong>Court order</strong> cites a filed decision, order, or court-approved agreement. <strong>Official agency record</strong> cites a government announcement or record. <strong>Docket only</strong> relies on a listing or status, not the underlying ruling. Allegations are not findings, and a settlement is not a court ruling on liability.</p>
+        <p>This index combines reviewed decisions, public docket references, and anonymized regulatory archive topics. It is not a count of distinct lawsuits or all complaints against Sunrun. Related dockets may represent one dispute. Dates describe the cited records and do not necessarily reflect the latest events.</p>
+        <p><strong>Court order</strong> cites a filed decision, order, or court-approved agreement. <strong>Official agency record</strong> cites a government announcement or record. <strong>Docket reference</strong> or <strong>Docket only</strong> identifies a source to consult, not a verified outcome. <strong>Regulatory archive summary</strong> records a topic, not an individual complaint or an adjudication. Allegations are not findings, and a settlement is not a court ruling on liability.</p>
         <p><Link href="/methodology">Editorial methodology</Link> · <Link href="/corrections">Request a correction</Link></p>
       </section>
     </InfoPage>

@@ -1,10 +1,12 @@
+import corpus from "./sunrun-court-corpus.json" with { type: "json" };
+
 export const courtRecordsPath = "/cases/sunrun-court-records";
-export const courtRecordsTitle = "Sunrun Legal Record: Search Court Cases";
-export const courtRecordsDescription = "Search a source-linked index of selected Sunrun court cases by docket number, state, issue or evidence type.";
+export const courtRecordsTitle = "Sunrun Legal Record: Search Cases and Complaints";
+export const courtRecordsDescription = "Search Sunrun court cases, dockets and regulatory complaints by state, keyword, record type or docket number.";
 export const courtRecordsUpdated = "2026-12-01";
 
-type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Docket only"; eventDate: string | null; summary: string; sources: [string,string][]; related: string | null };
-export const courtRecords: Case[] = [
+type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Docket only" | "Docket reference" | "Regulatory archive summary"; eventDate: string | null; summary: string; sources: [string,string][]; related: string | null };
+const reviewed: Case[] = [
   {
     "id": "connecticut-v-sunrun",
     "name": "State of Connecticut v. Sunrun et al.",
@@ -162,11 +164,27 @@ export const courtRecords: Case[] = [
   }
 ];
 
+reviewed.push({
+  id: "taylor-v-sunrun",
+  name: "Taylor v. Sunrun",
+  state: "Maryland",
+  court: "U.S. District Court, District of Maryland",
+  dockets: ["1:25-cv-01381-JKB", "C-24-CV-25-002165"],
+  topic: "Roofing and arbitration",
+  evidence: "Court order",
+  eventDate: "2025-08-19",
+  summary: "The homeowners alleged roof leaks after installation. The federal court compelled arbitration and dismissed the claims without prejudice. It did not decide responsibility for the roof. The federal docket's removal entry identifies the related state docket.",
+  sources: [["Signed federal order", "https://www2.mdd.uscourts.gov/Opinions/Opinions/25-1381%20Taylor%20Opinion%20re%20dismissal.pdf#page=19"], ["Federal docket and state removal reference (mirror)", "https://dockets.justia.com/docket/maryland/mddce/1:2025cv01381/581506"]],
+  related: null,
+});
+
+export const courtRecords: Case[] = [...reviewed, ...corpus as Case[]];
+
 const fold = (value: string) => value.toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "").replace(/[^a-z0-9]/g, "");
 export function filterCourtRecords({q="",state="",topic="",evidence=""}: {q?:string;state?:string;topic?:string;evidence?:string}) {
   const terms = q.trim().slice(0,120).split(/\s+/).map(fold).filter(Boolean);
   return courtRecords.filter(r => {
-    const haystack = fold([r.name,r.state,r.court,r.topic,r.evidence,r.summary,...r.dockets].join(" "));
+    const haystack = fold(["Sunrun",r.name,r.state,r.court,r.topic,r.evidence,r.summary,...r.dockets].join(" "));
     return (!state || state === r.state) && (!topic || topic === r.topic) && (!evidence || evidence === r.evidence) && terms.every(t => haystack.includes(t));
   });
 }

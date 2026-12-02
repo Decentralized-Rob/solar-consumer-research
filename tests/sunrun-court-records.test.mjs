@@ -20,6 +20,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
   assert.equal(new Set(courtRecords.map(r=>r.id)).size,courtRecords.length);
   const seen = new Set();
   for (const r of courtRecords) {
+    if (r.evidence === "Regulatory archive summary") { assert.equal(r.dockets.length, 0); assert.equal(r.sources.length, 0); continue; }
     assert.ok(r.dockets.length && r.sources.length);
     if (r.eventDate) assert.ok(Number.isFinite(Date.parse(r.eventDate)));
     for (const docket of r.dockets) {
@@ -28,7 +29,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
       seen.add(key);
     }
     for (const [,url] of r.sources) {
-      assert.ok(["azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com"].includes(new URL(url).hostname),url);
+      assert.ok(["azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.nycourts.gov","www2.mdd.uscourts.gov"].includes(new URL(url).hostname),url);
       assert.equal(new URL(url).protocol,"https:");
     }
   }
@@ -50,7 +51,7 @@ test("production search handles no-result and filtered requests", async () => {
     assert.equal(response.status,200,query);
     const html = await response.text();
     assert.deepEqual(ids(html),expected,query);
-    if (!expected.length) assert.match(html,/No matching cases/);
+    if (!expected.length) assert.match(html,/No matching records/);
   }
 });
 test("discovery links and sitemap point to the canonical index", async () => {
@@ -64,4 +65,11 @@ test("discovery links and sitemap point to the canonical index", async () => {
       assert.ok(!html.includes(path+"?"));
     }
   }
+});
+
+test("expanded index searches regulatory matters and keeps them separate from dockets", () => {
+  assert.ok(courtRecords.length > 50);
+  assert.equal(filterCourtRecords({q:"signature", state:"Illinois"})[0]?.id, "il-signatures");
+  assert.equal(filterCourtRecords({q:"C-24-CV-25-002165"})[0]?.id, "taylor-v-sunrun");
+  assert.equal(filterCourtRecords({state:"Illinois", evidence:"Court order"}).length, 0);
 });
