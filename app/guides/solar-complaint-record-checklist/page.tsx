@@ -100,6 +100,7 @@ export default function SolarComplaintRecordChecklistPage() {
 
         <section className="info-section">
           <h2>Start with the contract and financing file</h2>
+          <p>The <Link href="/research/everbright-sher-solar-lawsuit-arbitration">Sher v. EverBright solar lawsuit</Link> shows why an electronic-signature certificate, the email account used and payment history can matter when a homeowner disputes an agreement.</p>
           <ul>
             <li>Solar purchase agreement, lease, or power purchase agreement.</li>
             <li>Loan agreement, financing disclosures, payment schedule, and lender correspondence.</li>

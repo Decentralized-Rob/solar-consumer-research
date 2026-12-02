@@ -29,7 +29,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
       seen.add(key);
     }
     for (const [,url] of r.sources) {
-      assert.ok(["azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov"].includes(new URL(url).hostname),url);
+      assert.ok(["azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov"].includes(new URL(url).hostname),url);
       assert.equal(new URL(url).protocol,"https:");
     }
   }
@@ -85,4 +85,23 @@ test("four archive additions surface their documents by docket or alias", () => 
     assert.equal(record?.id,id);
     assert.ok(record.sources.length >= 1);
   }
+});
+
+test("Sunrun index is prominently linked on the homepage, not hidden in a filter", async () => {
+  const response = await worker.fetch(new Request("http://localhost/"),env,ctx);
+  assert.equal(response.status,200);
+  const html = await response.text();
+  assert.match(html, /id="home-court-index-title">Sunrun Legal Record/);
+  assert.match(html, /href="\/cases\/sunrun-court-records"[^>]*>Search the Sunrun Legal Record/);
+  const robots = await worker.fetch(new Request("http://localhost/robots.txt"),env,ctx);
+  assert.equal(robots.status,200);
+  const rules = await robots.text();
+  assert.ok(rules.includes("Disallow: /cases/sunrun-court-records?*"));
+  assert.ok(!rules.split("\n").includes("Disallow: /cases/sunrun-court-records"));
+});
+test("tentative rulings and filed decisions remain separate in search", () => {
+  assert.equal(filterCourtRecords({q:"25CECG03536",evidence:"Tentative ruling"})[0]?.id,"calderon-v-sunrun");
+  assert.equal(filterCourtRecords({q:"26CECG00082",evidence:"Court order"}).length,0);
+  assert.equal(filterCourtRecords({q:"22STCV25672",evidence:"Court order"})[0]?.id,"mondragon-v-sunrun");
+  assert.equal(filterCourtRecords({q:"2:24-cv-00034"})[0]?.id,"vivint-v-sunrun");
 });

@@ -3,9 +3,9 @@ import corpus from "./sunrun-court-corpus.json" with { type: "json" };
 export const courtRecordsPath = "/cases/sunrun-court-records";
 export const courtRecordsTitle = "Sunrun Legal Record: Search Cases and Complaints";
 export const courtRecordsDescription = "Search Sunrun court cases, dockets and regulatory complaints by state, keyword, record type or docket number.";
-export const courtRecordsUpdated = "2026-12-01";
+export const courtRecordsUpdated = "2026-12-02";
 
-type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary"; eventDate: string | null; summary: string; sources: [string,string][]; related: string | null };
+type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary" | "Tentative ruling"; eventDate: string | null; summary: string; sources: [string,string][]; related: string | null };
 const reviewed: Case[] = [
   {
     "id": "connecticut-v-sunrun",
@@ -212,6 +212,110 @@ reviewed.push(
     related: null,
   },
 );
+
+reviewed.push(...([
+  {
+    "id": "mondragon-v-sunrun",
+    "name": "Mondragon v. Sunrun",
+    "state": "California",
+    "court": "California Court of Appeal, Second District",
+    "dockets": [
+      "B328425",
+      "22STCV25672"
+    ],
+    "topic": "Employment and arbitration",
+    "evidence": "Court order",
+    "eventDate": "2024-04-23",
+    "summary": "The published appellate opinion affirmed the denial of Sunrun’s motion to compel arbitration of an employee’s individual Private Attorneys General Act claims. It decided arbitration, not the underlying labor allegations.",
+    "sources": [
+      [
+        "Filed appellate opinion",
+        "https://lebelaw.com/wp-content/uploads/2024/05/B328425_OPF_Mondragon-v.-Sunrun-Inc.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "vivint-v-sunrun",
+    "name": "Vivint v. Sunrun",
+    "state": "Utah",
+    "court": "U.S. District Court, District of Utah",
+    "dockets": [
+      "2:24-cv-00034-JNP-DBP"
+    ],
+    "topic": "Commercial litigation",
+    "evidence": "Court order",
+    "eventDate": "2024-07-16",
+    "summary": "The court denied Vivint’s motion for a preliminary injunction in a commercial dispute over former employees, alleged interference with contracts and alleged misuse of trade secrets. It was not a final judgment.",
+    "sources": [
+      [
+        "Federal order, document 174",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-utd-2_24-cv-00034/pdf/USCOURTS-utd-2_24-cv-00034-3.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "calderon-v-sunrun",
+    "name": "Calderon v. Sunrun Installation Services",
+    "state": "California",
+    "court": "California Superior Court, Fresno County",
+    "dockets": [
+      "25CECG03536"
+    ],
+    "topic": "Signatures and arbitration",
+    "evidence": "Tentative ruling",
+    "eventDate": "2026-04-02",
+    "summary": "The court’s tentative ruling proposed denying Sunrun’s motion to compel arbitration and stay the case. Electronic assent was disputed. No final minute order was verified.",
+    "sources": [
+      [
+        "April 2 tentative ruling",
+        "https://www.fresno.courts.ca.gov/system/files/tentative-rulings/04-02-26-dept-502.pdf#page=7"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "blair-v-sunrun",
+    "name": "Blair v. Sunrun Installation Services",
+    "state": "California",
+    "court": "California Superior Court, Fresno County",
+    "dockets": [
+      "26CECG00082"
+    ],
+    "topic": "Arbitration",
+    "evidence": "Tentative ruling",
+    "eventDate": "2026-09-03",
+    "summary": "The tentative ruling proposed compelling arbitration as to Sunrun Installation Services, severing a fee-shifting clause and staying the Sunrun and GoodLeap claims. No final minute order was verified.",
+    "sources": [
+      [
+        "September 3 tentative ruling",
+        "https://www.fresno.courts.ca.gov/system/files/tentative-rulings/09-03-26-dept-502-qop.pdf#page=3"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "farahmand-v-sunrun",
+    "name": "Farahmand v. Sunrun",
+    "state": "California",
+    "court": "California Superior Court, El Dorado County",
+    "dockets": [
+      "25CV0066"
+    ],
+    "topic": "Counsel withdrawal",
+    "evidence": "Tentative ruling",
+    "eventDate": "2026-09-11",
+    "summary": "The court tentatively proposed allowing another defendant’s counsel to withdraw, absent objection. It did not decide the claims against Sunrun.",
+    "sources": [
+      [
+        "September 11 tentative ruling",
+        "https://www.eldorado.courts.ca.gov/system/files/tentative-rulings/tr-d-09-2026-09-11.pdf#page=1"
+      ]
+    ],
+    "related": null
+  }
+] satisfies Case[]));
 
 export const courtRecords: Case[] = [...reviewed, ...corpus as Case[]];
 

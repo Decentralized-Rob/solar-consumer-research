@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { stateSlug, states } from "../lib/content";
 import { getPublicationSitemapEntries } from "../lib/published-destinations";
 import { getLatestResearchModifiedDate, getResearchStoriesForState, researchStories } from "../lib/research-stories";
+import { courtRecordsUpdated } from "../lib/sunrun-court-records";
 import { titanStateBankruptcyByCode } from "../lib/titan-state-research";
 
 const baseUrl = "https://solarcomplaint.com";
@@ -59,7 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   return [
-    { url: baseUrl, lastModified: new Date("2026-08-27"), changeFrequency: "weekly", priority: 1 },
+    { url: baseUrl, lastModified: new Date(courtRecordsUpdated), changeFrequency: "weekly", priority: 1 },
     { url: `${baseUrl}/research`, lastModified: new Date(getLatestResearchModifiedDate()), changeFrequency: "weekly", priority: 0.95 },
     { url: `${baseUrl}/stories`, lastModified: new Date(getLatestResearchModifiedDate()), changeFrequency: "daily", priority: 0.95 },
     { url: `${baseUrl}/lawsuits-settlements`, lastModified: new Date(getLatestResearchModifiedDate()), changeFrequency: "weekly", priority: 0.9 },

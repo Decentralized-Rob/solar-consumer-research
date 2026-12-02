@@ -25,6 +25,14 @@ export function LatestResearchSection() {
           <Link href="/lawsuits-settlements">More lawsuits &amp; settlements</Link>
         </aside>
       </div>
+      <section className={styles.courtFeature} aria-labelledby="home-court-index-title">
+        <div>
+          <p className={styles.label}>Public records · Sunrun</p>
+          <h2 id="home-court-index-title">Sunrun Legal Record</h2>
+          <p>Search Sunrun lawsuits, court filings and regulatory records by state, issue or docket number.</p>
+        </div>
+        <Link className={styles.courtFeatureLink} href="/cases/sunrun-court-records">Search the Sunrun Legal Record</Link>
+      </section>
       <div className={styles.latestGrid}>
         {others.map(story => <article key={story.href} className={styles.story}>
           <div>
