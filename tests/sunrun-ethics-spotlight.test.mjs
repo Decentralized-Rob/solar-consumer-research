@@ -34,7 +34,7 @@ test("uses the redesigned homepage for the latest research collection", async ()
   assert.match(html, /Latest stories/i);
   const latestLinks = latestResearchStoryLinks(html);
   assert.ok(latestLinks.length >= 1, "homepage should link to recent research stories");
-  assert.match(html, /href="\/cases\/connecticut-attorney-general-sunrun-lawsuit"/i);
+  assert.match(html, /href="\/stories"[^>]*>All stories<\/a>/i);
   assert.doesNotMatch(html, /Featured company watch/i);
   assert.doesNotMatch(html, /New research guide/i);
 });
