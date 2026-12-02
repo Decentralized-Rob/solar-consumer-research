@@ -30,6 +30,19 @@ if (!solarSalesFinancingStory) {
   throw new Error("Missing solar-sales-financing-after-complaint research story");
 }
 
+export const sunrunHub = {
+  href: "/companies/sunrun",
+  title: "Sunrun Lawsuits, Class Actions and Settlements",
+  dateModified: "2026-11-15",
+};
+
+const latestSunrunResearchDate = researchStories
+  .filter((story) => story.companies.some((name) => name.toLowerCase() === "sunrun"))
+  .reduce(
+    (latest, story) => story.dateModified > latest ? story.dateModified : latest,
+    sunrunHub.dateModified,
+  );
+
 export const publishedDestinations: PublishedDestination[] = [
   {
     id: solarSalesFinancingStory.id,
@@ -43,17 +56,17 @@ export const publishedDestinations: PublishedDestination[] = [
   },
   {
     id: "sunrun",
-    href: "/companies/sunrun",
-    title: "Sunrun lawsuits, investigations and consumer resources",
+    href: sunrunHub.href,
+    title: sunrunHub.title,
     kind: "company",
     published: true,
     preferredSource: "shared",
     menuLabel: "Sunrun Research",
-    researchMenuOrder: 20,
-    trackerLabel: "Sunrun lawsuits, investigations, settlements and consumer resources",
+    researchMenuOrder: 5,
+    trackerLabel: sunrunHub.title,
     showInTrackerDiscovery: true,
     sitemap: {
-      lastModified: "2026-10-12",
+      lastModified: latestSunrunResearchDate,
       changeFrequency: "weekly",
       priority: 0.9,
     },
@@ -110,16 +123,16 @@ export const publishedDestinations: PublishedDestination[] = [
   {
     id: "connecticut-ag-sunrun",
     href: "/cases/connecticut-attorney-general-sunrun-lawsuit",
-    title: "Connecticut Attorney General lawsuit involving Sunrun",
+    title: "Connecticut Sunrun settlement and continuing Bright Planet case",
     kind: "case",
     published: true,
     preferredSource: "shared",
-    trackerLabel: "Connecticut Attorney General lawsuit involving Sunrun",
+    trackerLabel: "Connecticut Sunrun settlement, contract-fraud relief and continuing Bright Planet case",
     showInTrackerDiscovery: true,
     sitemap: {
-      lastModified: "2026-09-07",
-      changeFrequency: "monthly",
-      priority: 0.8,
+      lastModified: "2026-10-31",
+      changeFrequency: "weekly",
+      priority: 0.9,
     },
   },
 ];

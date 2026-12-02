@@ -1,9 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
 import { GooglePreferredSource } from "../components/google-preferred-source";
 import "./globals.css";
 import "./site-skin.css";
+import "./newsroom.css";
 import "./mobile-app-scale.css";
+import "./article-share.css";
+import { SiteFooter } from "../components/home/navigation";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://solarcomplaint.com"),
@@ -61,11 +63,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="antialiased">
-        <Script
-          async
-          src="https://news.google.com/swg/js/v1/publisher.js"
-          strategy="beforeInteractive"
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -96,6 +93,7 @@ export default function RootLayout({
         />
         {children}
         <GooglePreferredSource />
+        <SiteFooter />
       </body>
     </html>
   );

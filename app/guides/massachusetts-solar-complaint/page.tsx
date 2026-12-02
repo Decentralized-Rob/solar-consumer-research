@@ -4,7 +4,7 @@ import { InfoPage } from "../../../components/info-page";
 
 const canonicalUrl = "https://solarcomplaint.com/guides/massachusetts-solar-complaint";
 const publishedDate = "2026-09-04";
-const reviewedDate = "2026-09-04";
+const reviewedDate = "2026-11-24";
 const agoComplaintUrl = "https://www.mass.gov/how-to/file-a-consumer-complaint";
 
 export const metadata: Metadata = {
@@ -72,6 +72,7 @@ export default function MassachusettsSolarComplaintGuidePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
       <InfoPage
+        shareHref="/guides/massachusetts-solar-complaint"
         eyebrow="Massachusetts consumer guide"
         title="How to file a solar complaint with the Massachusetts Attorney General"
         lede="Massachusetts consumers can file a complaint with the Attorney General's Consumer Advocacy & Response Division online or by mail. The AGO says it can help with most consumer issues, including home-improvement contracts, business closures, debt collection, financing, and utility-bill disputes."
@@ -101,6 +102,7 @@ export default function MassachusettsSolarComplaintGuidePage() {
 
         <section className="info-section">
           <h2>What should you prepare before filing?</h2>
+          <p>If your complaint involves Sunrun, use the <Link href="/guides/massachusetts-sunrun-complaint">Massachusetts Sunrun complaint center</Link> to identify the contract, roof, permit, system design or billing records relevant to your dispute before filing.</p>
           <p>
             Build a short factual timeline first. Note the important dates, company and salesperson names, amounts paid or financed, what was promised in writing, what was installed or not completed, and what remains unresolved. Keep the contract, proposal, financing documents, permits, inspection records, utility bills, production records, service records, and written communications together.
           </p>
@@ -131,6 +133,7 @@ export default function MassachusettsSolarComplaintGuidePage() {
 
         <section className="info-section">
           <h2>Related SolarComplaint.com research</h2>
+          <p><Link href="/companies/sunrun">Sunrun lawsuits, settlements and consumer resources</Link></p>
           <p>
             <Link href="/states/massachusetts">Massachusetts solar complaint and consumer resources</Link>
           </p>

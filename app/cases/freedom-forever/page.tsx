@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
+import { GooglePreferredSourceControl } from "../../../components/google-preferred-source";
 import "./freedom-hub.css";
 import "./freedom-hub-redesign.css";
 
@@ -99,11 +99,6 @@ function Chevron() {
 }
 
 export default function FreedomForeverHub() {
-  const preferredSourceAttributes = {
-    "google-add-preferred-source-btn": "",
-    "data-theme": "light",
-  };
-
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
@@ -152,52 +147,7 @@ export default function FreedomForeverHub() {
         Need help with a solar issue? <strong>Free research assistance</strong> <span aria-hidden="true">→</span>
       </Link>
 
-      <header className="ffr-header">
-        <Link className="ffr-wordmark" href="/" aria-label="SolarComplaint home">
-          <Image src="/brand/solarcomplaint.svg" alt="" width={650} height={110} priority unoptimized />
-        </Link>
 
-        <details className="ffr-menu">
-          <summary aria-label="Open site menu"><span aria-hidden="true">☰</span><span className="ffr-menu-label">Menu</span></summary>
-          <div className="ffr-menu-panel">
-            <div className="ffr-menu-top">
-              <Link href="/" aria-label="SolarComplaint home">
-                <Image src="/brand/solarcomplaint.svg" alt="" width={650} height={110} unoptimized />
-              </Link>
-              <span>Close ×</span>
-            </div>
-
-            <nav aria-label="Site navigation">
-              <details open>
-                <summary>Research <span>⌃</span></summary>
-                <div>
-                  <Link href="/research">Latest research</Link>
-                  <Link href="/companies/sunrun">Sunrun Research</Link>
-                  <Link href="/cases/freedom-forever">Freedom Forever</Link>
-                  <Link href="/cases/titan-solar-power">Titan Solar Power</Link>
-                </div>
-              </details>
-              <Link className="ffr-menu-row" href="/resources">States <Chevron /></Link>
-              <details>
-                <summary>Guides &amp; Resources <span>⌄</span></summary>
-                <div>
-                  <Link href="/federal-resources">Federal resources</Link>
-                  <Link href="/guides">Consumer guides</Link>
-                </div>
-              </details>
-              <Link className="ffr-menu-row" href="/#questions">Ask SolarComplaint <Chevron /></Link>
-              <Link className="ffr-menu-row" href="/about">About <Chevron /></Link>
-            </nav>
-
-            <div className="ffr-menu-feature">
-              <span>Featured research</span>
-              <strong>Freedom Forever</strong>
-              <p>2 of 6 stories published</p>
-              <Link href="/cases/freedom-forever/warning-signs">Read the latest investigation →</Link>
-            </div>
-          </div>
-        </details>
-      </header>
 
       <main className="ffr-main">
         <nav className="ffr-breadcrumbs" aria-label="Breadcrumb">
@@ -214,6 +164,8 @@ export default function FreedomForeverHub() {
             <span>Claim deadline: Oct. 16, 2026</span>
           </div>
           <p className="ffr-reviewed">Last reviewed September 13, 2026</p>
+          <p className="ffr-reviewed">2 of 6 stories published in the Freedom Forever research series</p>
+          <p className="ffr-feature-cta"><Link href="/cases/freedom-forever/warning-signs">Read the latest investigation →</Link></p>
         </section>
 
         <section className="ffr-editorial" aria-label="Freedom Forever research and reporting">
@@ -223,6 +175,13 @@ export default function FreedomForeverHub() {
             <p>The case was converted from Chapter 11 to Chapter 7. Current court information identifies claims deadlines and the Chapter 7 trustee.</p>
             <div><time dateTime="2026-09-09">Sep. 9, 2026</time><b>Read update ↗</b></div>
           </ExternalLink>
+
+          <Link className="ffr-story" href="/research/sunrun-freedom-forever-bankruptcy-cash-outlook">
+            <span className="ffr-story-label">Research</span>
+            <h2>What Freedom Forever’s bankruptcy meant for Sunrun</h2>
+            <p>GLJ warned that Sunrun would lose sales. See what Sunrun later told investors and how it revised its cash forecast.</p>
+            <div><time dateTime="2026-11-15">Nov. 15, 2026</time><b>Read report →</b></div>
+          </Link>
 
           <Link className="ffr-story" href="/cases/freedom-forever/what-happened">
             <span className="ffr-story-label">Report</span>
@@ -355,16 +314,12 @@ export default function FreedomForeverHub() {
             <h2>Choose SolarComplaint.com as a Preferred Source.</h2>
           </div>
           <div className="ffr-preferred-action">
-            <div {...preferredSourceAttributes} />
+            <GooglePreferredSourceControl />
           </div>
         </section>
       </main>
 
-      <footer className="ffr-footer">
-        <strong>SolarComplaint</strong>
-        <p>Independent consumer research. General information only; not legal or financial advice.</p>
-        <div><Link href="/about">About</Link><Link href="/methodology">Methodology</Link><Link href="/corrections">Corrections</Link><a href="#top">Back to top ↑</a></div>
-      </footer>
+      
     </div>
   );
 }

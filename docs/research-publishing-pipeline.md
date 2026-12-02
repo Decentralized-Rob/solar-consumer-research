@@ -26,6 +26,7 @@ The metadata registry automatically drives:
 - related research on state pages
 - author story listings for registered bylines
 - research sitemap URLs and research-index freshness
+- editorial site search at `/search`, including title, summary, companies, topics and state metadata
 
 ## Guardrails
 

@@ -1,0 +1,42 @@
+/* Editorial share links are local HTML/CSS; no Meta or X SDK is loaded. */
+.sc-share {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0 28px;
+  padding: 13px 0;
+  border-top: 1px solid var(--line, #d8d7cf);
+  border-bottom: 1px solid var(--line, #d8d7cf);
+}
+.sc-share__link,
+.sc-share__copy {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  min-height: 42px;
+  padding: 9px 13px;
+  border: 1px solid #c2c9c3;
+  border-radius: 6px;
+  background: #fff;
+  color: #18201d;
+  text-decoration: none;
+  font: 700 13px/1.25 Arial, Helvetica, sans-serif;
+  cursor: pointer;
+}
+.sc-share__link:hover,
+.sc-share__copy:hover { border-color: #5a7865; background: #f3f6f1; }
+.sc-share__link:focus-visible,
+.sc-share__copy:focus-visible { outline: 3px solid #206f9f; outline-offset: 3px; }
+.sc-share__icon { display: block; flex: none; width: 20px; height: 20px; }
+.sc-share__copy svg { flex: none; }
+.sc-share__feedback {
+  min-height: 16px;
+  color: #205c42;
+  font: 700 12px/1.3 Arial, Helvetica, sans-serif;
+}
+@media (max-width: 480px) {
+  .sc-share { gap: 8px; }
+  .sc-share__link, .sc-share__copy { min-height: 44px; padding: 9px 11px; }
+}

@@ -71,6 +71,7 @@ export default function MassachusettsDemandLetterGuidePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
       <InfoPage
+        shareHref="/guides/massachusetts-30-day-demand-letter"
         eyebrow="Massachusetts consumer guide"
         title="Massachusetts 30-day demand letter requirements"
         lede="Massachusetts guidance says consumers asserting certain claims over unfair or deceptive business practices generally must send the business a written demand 30 days before filing the claim in court. The letter must identify the complaint, the harm suffered, and the relief requested."
@@ -145,6 +146,7 @@ export default function MassachusettsDemandLetterGuidePage() {
 
         <section className="info-section">
           <h2>Related SolarComplaint.com guides</h2>
+          <p>If your demand concerns Sunrun, see the <Link href="/companies/sunrun">Sunrun lawsuits, settlements and enforcement records</Link> and the <Link href="/guides/massachusetts-sunrun-complaint">Massachusetts Sunrun complaint guide</Link> for related public records and filing resources.</p>
           <p><Link href="/guides/massachusetts-solar-complaint">How to file a solar complaint with the Massachusetts Attorney General</Link></p>
           <p><Link href="/guides/solar-complaint-record-checklist">Build a solar complaint record before contacting an agency</Link></p>
           <p><Link href="/states/massachusetts">Massachusetts solar complaint and consumer resources</Link></p>

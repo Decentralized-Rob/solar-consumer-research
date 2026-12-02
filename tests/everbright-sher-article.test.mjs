@@ -17,13 +17,23 @@ async function render(path) {
 test("EverBright case gets a crawlable, source-backed search landing page", async () => {
   const href = "/research/everbright-sher-solar-lawsuit-arbitration";
   const html = await render(href);
-  assert.match(html, /<title>EverBright Solar Lawsuit: Judge Denies Arbitration<\/title>/i);
+  assert.match(html, /<title>EverBright Solar Lawsuit: Arbitration Ruling and Appeal<\/title>/i);
   assert.match(html, /rel="canonical"[^>]*href="https:\/\/solarcomplaint\.com\/research\/everbright-sher-solar-lawsuit-arbitration"/i);
   assert.match(html, /"@type":"Article"/);
   assert.match(html, /"@type":"BreadcrumbList"/);
   assert.match(html, /September 10, 2026/);
   assert.match(html, /had not signed or entered the disputed power purchase agreement/i);
   assert.match(html, /did not award damages or resolve the remaining claims/i);
+  assert.match(html, /November 6, 2026/);
+  assert.match(html, /denied reconsideration/i);
+  assert.match(html, /November 24/);
+  assert.match(html, /November 13 notice of appeal/);
+  assert.match(html, /did not obtain the full current district-court or appellate docket/);
+  assert.match(html, /cannot confirm the appeal/);
+  assert.doesNotMatch(html, /That decision kept the case in court|As of this October 16/);
+  assert.match(html, /"datePublished":"2026-12-02"/);
+  assert.match(html, /property="og:type" content="article"/);
+  assert.match(html, /name="twitter:card" content="summary_large_image"/);
   assert.match(html, /25-year power purchase agreement/i);
   assert.match(html, /\$784\.98/);
   assert.match(html, /from the complaint as summarized in the order, not a court finding/i);
@@ -42,4 +52,21 @@ test("research index and sitemap discover the EverBright article", async () => {
   assert.ok(index.includes(`href="${url}"`));
   const sitemap = await render("/sitemap.xml");
   assert.ok(sitemap.includes(`https://solarcomplaint.com${url}`));
+});
+
+test("EverBright report is discoverable from relevant hubs, search and contextual links", async () => {
+  const href = "/research/everbright-sher-solar-lawsuit-arbitration";
+  for (const source of ["/lawsuits-settlements", "/states/california", "/stories", "/search?q=EverBright", "/research/sunrun-new-jersey-complaints-lawsuits", "/guides/solar-complaint-record-checklist"]) {
+    assert.ok((await render(source)).includes(`href="${href}"`), `Missing inbound link: ${source}`);
+  }
+});
+
+test("EverBright report has working internal destinations and both signed-order citations", async () => {
+  const html = await render("/research/everbright-sher-solar-lawsuit-arbitration");
+  for (const link of new Set([...html.matchAll(/<a\b[^>]*href="(\/[^"#?]*)"/g)].map(match => match[1]))) {
+    await render(link);
+  }
+  assert.ok(html.includes("492533/34/"));
+  assert.ok(html.includes("https://casemagic.ai/case/caed/1-26-cv-04646"));
+  assert.ok(html.includes("https://ecf.caed.uscourts.gov/cgi-bin/DktRpt.pl?492533="));
 });

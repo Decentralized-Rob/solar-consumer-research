@@ -73,6 +73,7 @@ export default function SolarComplaintRecordChecklistPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
       <InfoPage
+        shareHref="/guides/solar-complaint-record-checklist"
         eyebrow="Consumer record checklist"
         title="Build a clean solar complaint record before you file"
         lede="Put the contract, financing records, permits, bills, production data, service history, and written communications in date order before contacting a company or agency. A clean record makes it easier to explain what happened without mixing documents, assumptions, and unresolved questions."
@@ -99,6 +100,7 @@ export default function SolarComplaintRecordChecklistPage() {
 
         <section className="info-section">
           <h2>Start with the contract and financing file</h2>
+          <p>The <Link href="/research/everbright-sher-solar-lawsuit-arbitration">Sher v. EverBright solar lawsuit</Link> shows why an electronic-signature certificate, the email account used and payment history can matter when a homeowner disputes an agreement.</p>
           <ul>
             <li>Solar purchase agreement, lease, or power purchase agreement.</li>
             <li>Loan agreement, financing disclosures, payment schedule, and lender correspondence.</li>

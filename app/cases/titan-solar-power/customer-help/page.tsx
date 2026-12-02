@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
+import { SiteHeader } from "../../../../components/site-header";
 import "./customer-help.css";
 
 export const metadata: Metadata = {
@@ -33,10 +33,12 @@ const paths = [
 export default function TitanCustomerHelpPage() {
   return (
     <div className="th-shell">
-      <header className="th-header">
-        <Link href="/" aria-label="Solar Consumer Research home"><Image src="/brand/solar-consumer-research.svg" alt="" width={690} height={104} priority unoptimized /></Link>
-        <nav aria-label="Page navigation"><Link href="/cases/titan-solar-power">Titan updates</Link><a href="#paths">Research paths</a><Link href="/cases/titan-solar-power/warranty-after-bankruptcy">Warranty</Link></nav>
-      </header>
+      <SiteHeader />
+      <nav className="th-section-nav" aria-label="Titan customer help sections">
+        <Link href="/cases/titan-solar-power">Titan updates</Link>
+        <a href="#paths">Research paths</a>
+        <Link href="/cases/titan-solar-power/warranty-after-bankruptcy">Warranty</Link>
+      </nav>
       <main className="th-main">
         <section className="th-hero">
           <p className="th-eyebrow">Titan Solar Power customer research</p>
@@ -61,7 +63,7 @@ export default function TitanCustomerHelpPage() {
           <div className="th-records"><div><h3>System and installation</h3><p>Contract, permits, inspections, PTO/interconnection record, monitoring export, photos, equipment model numbers, and service requests.</p></div><div><h3>Financial and sales records</h3><p>Proposal, signed finance documents, payment history, lender notices, sales texts/emails, and the bills used to support a savings claim.</p></div><div><h3>Home transaction records</h3><p>Title-company requests, payoff information, UCC filings if applicable, system ownership documents, and current production status.</p></div><div><h3>Where to go next</h3><p>Manufacturer support terms, a licensed local technician, your utility or permitting office, the lender’s written dispute process, or your state consumer-protection agency depending on the issue.</p></div></div>
         </section>
       </main>
-      <footer className="th-footer">Solar Consumer Research provides general research information, not legal, financial, or contractor advice.</footer>
+      
     </div>
   );
 }

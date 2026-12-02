@@ -9,27 +9,28 @@ const governanceUrl = "https://investors.sunrun.com/leadership-governance/govern
 const leadershipUrl = "https://investors.sunrun.com/leadership-governance/executive-management";
 const allVoicesUrl = "https://sunrun.allvoices.co/";
 const ethicsLinkedInPost = "https://www.linkedin.com/posts/sunrun_at-sunrun-were-committed-to-upholding-the-activity-7251577600949522435-tGOM";
+const connecticutSettlementSource = "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-settlements-with-sunrun-solar-and-others-to-require-consumer-relief";
 const connecticutSource = "https://portal.ct.gov/ag/press-releases/2024-press-releases/attorney-general-tong-sues-sunrun";
 const floridaRoofOrder = "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2025-02459-10-8-cv=";
 const texasSource = featuredStateSources.TX[0];
 const arizonaSource = featuredStateSources.AZ[0];
 
 export const metadata: Metadata = {
-  title: "Sunrun Ethics Complaint: AllVoices, Code of Conduct & Compliance Guide",
+  title: "How to File a Sunrun Ethics Complaint | AllVoices",
   description:
-    "How to report a Sunrun ethics concern through AllVoices, what Sunrun's current ethics and vendor policies say, who holds relevant leadership roles, and where consumers can go next.",
+    "Learn how to report a Sunrun ethics concern through AllVoices, what the Code of Conduct says, what records to keep and where to escalate consumer complaints.",
   alternates: { canonical: "/companies/sunrun/ethics-compliance" },
   openGraph: {
-    title: "Sunrun Ethics & Compliance: Reporting, Policies and Public Record",
-    description: "An independent, source-first Sunrun ethics and compliance research guide.",
+    title: "How to File a Sunrun Ethics Complaint | AllVoices",
+    description: "Learn how to report a Sunrun ethics concern through AllVoices, what the Code of Conduct says, what records to keep and where to escalate consumer complaints.",
     url: "/companies/sunrun/ethics-compliance",
     type: "article",
     images: [{ url: "https://solarcomplaint.com/og.png", width: 1200, height: 630, alt: "Solar Consumer Research" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sunrun Ethics & Compliance Guide",
-    description: "Current AllVoices reporting, Sunrun policies, leadership roles and consumer resources.",
+    title: "How to File a Sunrun Ethics Complaint | AllVoices",
+    description: "Learn how to report a Sunrun ethics concern through AllVoices, what the Code of Conduct says, what records to keep and where to escalate consumer complaints.",
     images: ["https://solarcomplaint.com/og.png"],
   },
 };
@@ -101,6 +102,14 @@ const timeline = [
     label: "Arizona source",
   },
   {
+    year: "2026",
+    date: "October 23",
+    title: "Connecticut Sunrun settlement requires fraud review and verification safeguards",
+    text: "Sunrun settled without admitting liability. Connecticut announced relief for eligible contract-fraud claims, while Bright Planet remained in litigation.",
+    href: connecticutSettlementSource,
+    label: "Connecticut settlement announcement",
+  },
+  {
     year: "2024",
     date: "July 19",
     title: "Connecticut Attorney General sues Sunrun and other defendants",
@@ -149,6 +158,7 @@ export default function SunrunEthicsCompliancePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
       <InfoPage
+        shareHref="/companies/sunrun/ethics-compliance"
         className={styles.page}
         eyebrow="Company watch · Sunrun"
         title="Sunrun Ethics & Compliance"
@@ -282,7 +292,7 @@ export default function SunrunEthicsCompliancePage() {
           <div className={styles.featuredGrid}>
             <Link href="/companies/sunrun"><span>Company tracker</span><strong>Sunrun investigations, enforcement and documented cases</strong><p>One source-based index for state actions and related SolarComplaint.com research.</p></Link>
             <Link href="/states/florida"><span>Florida</span><strong>Sunrun roof-removal and contract-buyout dispute</strong><p>A federal court order, later procedural history and Florida consumer resources.</p></Link>
-            <Link href="/cases/connecticut-attorney-general-sunrun-lawsuit"><span>Connecticut</span><strong>Connecticut Attorney General v. Sunrun</strong><p>A plain-language guide to the allegations and primary government record.</p></Link>
+            <Link href="/cases/connecticut-attorney-general-sunrun-lawsuit"><span>Connecticut</span><strong>Connecticut Attorney General v. Sunrun</strong><p>Read the settlement, 2024 complaint and consumer-relief conditions.</p></Link>
           </div>
         </section>
 
@@ -301,6 +311,7 @@ export default function SunrunEthicsCompliancePage() {
           <h2>If an ethics report is not the right route</h2>
           <p>SolarComplaint.com keeps internal ethics reporting separate from consumer complaints, contractor complaints, financing complaints and legal claims. The appropriate external route depends on the situation and state.</p>
           <div className={styles.nextGrid}>
+            <Link href="/companies/sunrun">Browse Sunrun lawsuits, settlements and consumer complaint research →</Link>
             <Link href="/resources">Find state complaint resources →</Link>
             <Link href="/guides">Consumer documentation and complaint guides →</Link>
             <Link href="/#questions">Ask for free research assistance →</Link>
