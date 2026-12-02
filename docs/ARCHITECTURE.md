@@ -100,7 +100,7 @@ The Supabase URL, publishable key, and Turnstile site key are public client conf
 | POST | `/api/contact` | Public, Turnstile protected | Store a private research-help request and attempt a team notification |
 | POST | `/api/source-submissions` | Public, Turnstile protected | Store a private proposed public-source link for review |
 
-The search endpoint exists and is rate-limited at the Cloudflare edge, but the public site search interface remains intentionally disabled while the content and update process are refined.
+Public editorial search at `/search` uses the generated research registry, published destinations and curated guide/state metadata. It is linked from desktop and mobile navigation and the footer, and operates without Supabase. The separate rate-limited `/api/search` endpoint searches published database resources, guides and updates; it is not the backend for editorial search. Keep the two paths separate until database availability and consumer requirements are verified.
 
 ## Earlier authenticated intake code
 
@@ -122,4 +122,4 @@ Pull requests run the repository `Verify` workflow, which installs dependencies,
 - move editorial dates and page metadata closer to the content records they describe
 - continue separating large research datasets from page-rendering components
 - keep private submission writes behind server-side validation and access controls
-- expose a public search interface only when the research update process is ready for it
+- expand editorial search coverage through shared publishing metadata; review whether the independent database search endpoint is still required
