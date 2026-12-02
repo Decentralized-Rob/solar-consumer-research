@@ -1,5 +1,5 @@
-.page :global(.info-main > .info-lede){max-width:48rem;margin-bottom:1.5rem}
-@media(max-width:36rem){.page :global(.info-main > .info-lede){margin-top:1rem;margin-bottom:.75rem}}
+.page :global(.info-main > .info-lede){margin-bottom:0}
+.page .introDetail{box-sizing:border-box;min-height:60px;margin:0;padding:4px 0;color:var(--muted);font-size:.875rem;line-height:1.25;max-width:48rem}
 .form,.card{border:1px solid #cad7df;border-radius:1rem;padding:1.2rem;background:#fff;color:#172637}
 .form a,.card a{color:#0c606c;text-underline-offset:.2em}
 .form label,.form legend{font-weight:650}
