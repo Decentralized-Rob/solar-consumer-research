@@ -93,6 +93,7 @@ export function AccountPanel({ defaultStateCode = "" }: AccountPanelProps) {
       {turnstileSiteKey ? <TurnstileWidget siteKey={turnstileSiteKey} onToken={receiveTurnstileToken} resetKey={turnstileResetKey} /> : <p className="form-message" role="alert">This form is temporarily unavailable.</p>}
       <button className="button button--sun" type="submit" disabled={busy || !turnstileSiteKey}>{busy ? "Sending..." : "Send question"}</button>
       <p className="form-note">This is research help, not legal advice.</p>
+      <p className="form-note">If the form is unavailable, <a href="mailto:contact@solarcomplaint.com">email the research team directly</a>. Do not send sensitive documents or account details.</p>
       {message && <p className="form-message" role="alert">{message}</p>}
     </form>
   );

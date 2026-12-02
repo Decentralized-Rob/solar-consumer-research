@@ -62,5 +62,6 @@ export function LinkSubmissionForm() {
     {siteKey ? <TurnstileWidget siteKey={siteKey} onToken={onToken} resetKey={resetKey} /> : <p className="form-message" role="alert">This form is temporarily unavailable.</p>}
     <button className="button button--sun" type="submit" disabled={busy || !siteKey}>{busy ? "Submitting..." : "Submit link for review"}</button>
     {message && <p className="form-message" role="alert">{message}</p>}
+    <p>If the form is unavailable, <a href="mailto:contact@solarcomplaint.com">email the public source link</a> instead.</p>
   </form>;
 }

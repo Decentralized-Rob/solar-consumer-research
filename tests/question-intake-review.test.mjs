@@ -47,3 +47,11 @@ test("featured guides keep their stable slug after the API loads", async () => {
   assert.match(guideRoute, /select\("id,slug,state_code/);
   assert.match(contentHook, /id: item\.slug/);
 });
+
+test("forms leave a direct email route available when intake is unavailable", async () => {
+  for (const file of ["components/account-panel.tsx", "components/link-submission-form.tsx"]) {
+    const view = await read(file);
+    assert.match(view, /href="mailto:contact@solarcomplaint.com"/);
+    assert.match(view, /TurnstileWidget/);
+  }
+});
