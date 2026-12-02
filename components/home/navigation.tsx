@@ -6,6 +6,7 @@ export function SiteFooter() {
         <div>
           <strong>Solar Consumer Research</strong>
           <p>Independent public-source research for residential solar consumers.</p>
+          <p>Contact: <a href="mailto:contact@solarcomplaint.com">contact@solarcomplaint.com</a></p>
         </div>
         <nav aria-label="Footer navigation">
           <Link href="/stories">Latest Stories</Link>
