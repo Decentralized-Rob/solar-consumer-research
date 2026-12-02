@@ -35,13 +35,13 @@ export const courtRecords: Case[] = [
       "HHB-CV25-6096501-S"
     ],
     "topic": "Roofing and contract costs",
-    "evidence": "Docket only",
+    "evidence": "Court order",
     "eventDate": "2026-08-11",
-    "summary": "The docket marked the matter settled. That status does not establish who was responsible for the roof. The linked reporting describes the allegations and later withdrawals.",
+    "summary": "The August 11 order says the parties reported a settlement and takes the pending dates off the calendar. The order does not disclose terms or decide who was responsible for the roof. The linked reporting documents later withdrawals.",
     "sources": [
       [
-        "Connecticut court docket",
-        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV256096501S"
+        "August 11 Connecticut court order (PDF)",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33305031"
       ]
     ],
     "related": "/research/sunrun-mishler-roofing-lawsuit"

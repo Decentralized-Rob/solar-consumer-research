@@ -13,7 +13,7 @@ function ids(html) {
 test("search matches companion docket numbers and combines facets", () => {
   assert.deepEqual(filterCourtRecords({q:"1:24-cv-11462"}).map(r=>r.id),["diaz-v-sunrun"]);
   assert.deepEqual(filterCourtRecords({q:"CAM L 3134 24"}).map(r=>r.id),["diaz-v-sunrun"]);
-  assert.deepEqual(filterCourtRecords({state:"Connecticut",evidence:"Docket only"}).map(r=>r.id),["mishler-v-sunrun"]);
+  assert.deepEqual(filterCourtRecords({state:"Massachusetts",evidence:"Docket only"}).map(r=>r.id),["karam-v-sunrun"]);
   assert.equal(filterCourtRecords({q:"nothing matches this",state:"Connecticut"}).length,0);
 });
 test("court data only contains stable unique records and public HTTPS evidence", () => {
@@ -45,7 +45,7 @@ test("production route renders cases and sources without client JavaScript", asy
   assert.match(html, /href="https:\/\/www.govinfo.gov\/app\/details\/USCOURTS-njd-1_24-cv-11462"/);
 });
 test("production search handles no-result and filtered requests", async () => {
-  for (const [query,expected] of [["?q=CAM-L-3134-24",["diaz-v-sunrun"]],["?state=Connecticut&evidence=Docket+only",["mishler-v-sunrun"]],["?q=no-such-docket",[]]]) {
+  for (const [query,expected] of [["?q=CAM-L-3134-24",["diaz-v-sunrun"]],["?state=Massachusetts&evidence=Docket+only",["karam-v-sunrun"]],["?q=no-such-docket",[]]]) {
     const response = await worker.fetch(new Request("http://localhost"+path+query),env,ctx);
     assert.equal(response.status,200,query);
     const html = await response.text();
