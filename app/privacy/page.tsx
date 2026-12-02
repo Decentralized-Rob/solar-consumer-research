@@ -9,6 +9,7 @@ export const metadata = {
 };
 
 export default function PrivacyPage() {
+  const sheetsIntake = process.env.INTAKE_STORAGE === "google_sheets";
   return (
     <InfoPage
       eyebrow="Privacy"
@@ -20,6 +21,7 @@ export default function PrivacyPage() {
         <ul>
           <li>Email address used to respond to a submitted question</li>
           <li>Selected state</li>
+          <li>City or town provided with a research-help request</li>
           <li>Questions intentionally submitted by the user</li>
           <li>Optional email address and explanation provided with a suggested public source</li>
           <li>Basic technical records needed to operate and protect the service</li>
@@ -37,7 +39,7 @@ export default function PrivacyPage() {
       </section>
       <section className="info-section">
         <h2>Service providers and requests</h2>
-        <p>Supabase stores submitted questions and source suggestions. FormSubmit delivers the notification email to the site team. Cloudflare hosts the site, processes normal web requests, and provides form verification. To request access, correction, or deletion of submitted information, use the <Link href="/#questions">private question form</Link> and identify the message as a privacy request.</p>
+        <p>{sheetsIntake ? "Google Sheets and Google Apps Script store new questions and source suggestions in a private spreadsheet. Historical submissions may remain in Supabase." : "Supabase stores submitted questions and source suggestions."} FormSubmit delivers the notification email to the site team. Cloudflare hosts the site, processes normal web requests, and provides form verification. To request access, correction, or deletion of submitted information, email <a href="mailto:contact@solarcomplaint.com">contact@solarcomplaint.com</a> or use the <Link href="/#questions">private question form</Link> and identify the message as a privacy request.</p>
       </section>
     </InfoPage>
   );

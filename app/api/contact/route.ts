@@ -1,5 +1,5 @@
 import { NextRequest } from "next/server";
-import { createSupabaseAdminClient } from "../../../lib/supabase/server";
+import { saveContactRequest } from "../../../lib/intake-storage";
 import { verifyTurnstile } from "../../../lib/turnstile";
 
 type ContactRequest = { email?: unknown; stateCode?: unknown; city?: unknown; question?: unknown; turnstileToken?: unknown; website?: unknown };
@@ -23,10 +23,11 @@ export async function POST(request: NextRequest) {
   if (verification.configurationError) return Response.json({ error: "This form is temporarily unavailable." }, { status: 503 });
   if (!verification.ok) return Response.json({ error: "Complete the verification check and try again." }, { status: 400 });
 
-  const { error: databaseError } = await createSupabaseAdminClient()
-    .from("contact_requests")
-    .insert({ id: crypto.randomUUID(), email, state_code: stateCode, city, body: question });
-  if (databaseError) return Response.json({ error: "Your question could not be recorded. Please try again." }, { status: 500 });
+  try {
+    await saveContactRequest({ email, state_code: stateCode, city, body: question });
+  } catch {
+    return Response.json({ error: "Your question could not be recorded. Please try again later or email contact@solarcomplaint.com." }, { status: 503 });
+  }
 
   try {
     const emailResponse = await fetch("https://formsubmit.co/ajax/contact@solarcomplaint.com", {

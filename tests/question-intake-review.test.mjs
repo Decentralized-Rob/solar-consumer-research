@@ -21,7 +21,7 @@ test("direct contact intake records the request and notifies the research team",
   assert.match(accountPanel, /TurnstileWidget/);
   assert.match(accountPanel, /Question received/);
   assert.match(contactRoute, /verifyTurnstile/);
-  assert.match(contactRoute, /createSupabaseAdminClient/);
+  assert.match(contactRoute, /saveContactRequest/);
   assert.match(contactRoute, /formsubmit\.co\/ajax\/contact@solarcomplaint\.com/);
   assert.match(contactRoute, /_captcha: "false"/);
   assert.match(contactRoute, /emailResult\?\.success === true \|\| emailResult\?\.success === "true"/);
@@ -46,4 +46,12 @@ test("featured guides keep their stable slug after the API loads", async () => {
 
   assert.match(guideRoute, /select\("id,slug,state_code/);
   assert.match(contentHook, /id: item\.slug/);
+});
+
+test("both public forms expose a direct email alternative without bypassing verification", async () => {
+  for (const file of ["components/account-panel.tsx", "components/link-submission-form.tsx"]) {
+    const view = await read(file);
+    assert.match(view, /href="mailto:contact@solarcomplaint.com"/);
+    assert.match(view, /TurnstileWidget/);
+  }
 });
