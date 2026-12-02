@@ -1,0 +1,67 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { courtRecords, filterCourtRecords } from "../lib/sunrun-court-records.ts";
+import { default as worker } from "../dist/server/index.js";
+
+const path = "/cases/sunrun-court-records";
+const ctx = { waitUntil() {}, passThroughOnException() {} };
+const env = { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } };
+function ids(html) {
+  return [...html.matchAll(/<article\b[^>]*\bid="([^"]+)"/g)].map(m=>m[1]);
+}
+
+test("search matches companion docket numbers and combines facets", () => {
+  assert.deepEqual(filterCourtRecords({q:"1:24-cv-11462"}).map(r=>r.id),["diaz-v-sunrun"]);
+  assert.deepEqual(filterCourtRecords({q:"CAM L 3134 24"}).map(r=>r.id),["diaz-v-sunrun"]);
+  assert.deepEqual(filterCourtRecords({state:"Connecticut",evidence:"Docket only"}).map(r=>r.id),["mishler-v-sunrun"]);
+  assert.equal(filterCourtRecords({q:"nothing matches this",state:"Connecticut"}).length,0);
+});
+test("court data only contains stable unique records and public HTTPS evidence", () => {
+  assert.equal(new Set(courtRecords.map(r=>r.id)).size,courtRecords.length);
+  const seen = new Set();
+  for (const r of courtRecords) {
+    assert.ok(r.dockets.length && r.sources.length);
+    if (r.eventDate) assert.ok(Number.isFinite(Date.parse(r.eventDate)));
+    for (const docket of r.dockets) {
+      const key = r.court+":"+docket;
+      assert.ok(!seen.has(key),key);
+      seen.add(key);
+    }
+    for (const [,url] of r.sources) {
+      assert.ok(["azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com"].includes(new URL(url).hostname),url);
+      assert.equal(new URL(url).protocol,"https:");
+    }
+  }
+});
+test("production route renders cases and sources without client JavaScript", async () => {
+  const response = await worker.fetch(new Request("http://localhost"+path),env,ctx);
+  assert.equal(response.status,200);
+  const html = await response.text();
+  assert.match(html,/<h1[^>]*>Sunrun Legal Record<\/h1>/);
+  assert.match(html,/rel="canonical"[^>]*href="https:\/\/solarcomplaint\.com\/cases\/sunrun-court-records"/i);
+  assert.match(html,/property="og:url" content="https:\/\/solarcomplaint\.com\/cases\/sunrun-court-records"/);
+  assert.doesNotMatch(html,/<meta[^>]+name="robots"[^>]+content="noindex/);
+  assert.equal(ids(html).length,courtRecords.length);
+  assert.match(html, /href="https:\/\/www.govinfo.gov\/app\/details\/USCOURTS-njd-1_24-cv-11462"/);
+});
+test("production search handles no-result and filtered requests", async () => {
+  for (const [query,expected] of [["?q=CAM-L-3134-24",["diaz-v-sunrun"]],["?state=Connecticut&evidence=Docket+only",["mishler-v-sunrun"]],["?q=no-such-docket",[]]]) {
+    const response = await worker.fetch(new Request("http://localhost"+path+query),env,ctx);
+    assert.equal(response.status,200,query);
+    const html = await response.text();
+    assert.deepEqual(ids(html),expected,query);
+    if (!expected.length) assert.match(html,/No matching cases/);
+  }
+});
+test("discovery links and sitemap point to the canonical index", async () => {
+  for (const p of ["/companies/sunrun","/lawsuits-settlements","/sitemap.xml"]) {
+    const response = await worker.fetch(new Request("http://localhost"+p),env,ctx);
+    assert.equal(response.status,200,p);
+    const html = await response.text();
+    assert.ok(html.includes(path),p);
+    if (p==="/sitemap.xml") {
+      assert.equal(html.split("https://solarcomplaint.com"+path).length-1,1);
+      assert.ok(!html.includes(path+"?"));
+    }
+  }
+});

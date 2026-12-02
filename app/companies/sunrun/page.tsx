@@ -147,6 +147,7 @@ export default function SunrunCompanyPage() {
         <p><small>Updated <time dateTime={sunrunHub.dateModified}>November 15, 2026</time></small></p>
         <nav className="editorial-shortcuts sunrun-topic-nav" aria-label="Browse Sunrun reporting">
           <a href="#sunrun-settlements-title">Settlements</a>
+          <Link href="/cases/sunrun-court-records">Search court records</Link>
           <a href="#sunrun-actions-title">Lawsuits &amp; investigations</a>
           <a href="#sunrun-contract">Contracts</a>
           <a href="#sunrun-complaint-help">Complaint help</a>
