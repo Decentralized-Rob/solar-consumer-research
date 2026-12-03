@@ -4,7 +4,7 @@ What does this pull request change?
 
 ## Why
 
-Why is this change needed?
+What does this change improve for readers or site operation? Use public, source-backed context only.
 
 ## Research and source checks
 
@@ -25,6 +25,7 @@ Complete this section if the pull request changes public research, editorial cop
 ## Privacy and security
 
 - [ ] This pull request contains no personal information, credentials, API keys, or private documents.
+- [ ] I checked the PR title, body, comments, commits, files, links, and any preview for nonpublic material. They do not include personal motives, private dispute information, correspondence, or internal research notes.
 - [ ] I did not use a public issue or pull request to report a security vulnerability.
 
 ## AI assistance

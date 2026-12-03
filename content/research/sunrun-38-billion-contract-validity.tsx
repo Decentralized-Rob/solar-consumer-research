@@ -5,14 +5,14 @@ export const story = {
   id: "sunrun-38-billion-contract-validity",
   slug: "sunrun-38-billion-contract-validity",
   href: "/research/sunrun-38-billion-contract-validity",
-  title: "Sunrun Reports $38.9 Billion in Future Revenue. Courts Are Questioning Customer Signatures.",
+  title: "Sunrun Reports $38.9 Billion in Contracted Revenue. Homeowners Dispute Signatures.",
   deck: "A sentence about signed customer agreements survived 21 SEC reports. New Jersey courts and Connecticut regulators have been examining how those contracts were obtained.",
   summary: "Sunrun reported $38.9 billion in future contracted revenue in November 2026. Five years of SEC statements meet New Jersey signature cases, Connecticut cancellation remedies and Supreme Court disclosure precedent.",
   seoTitle: "Sunrun $38.9B Future Revenue and Disputed Customer Signatures",
   seoDescription: "Sunrun's November 2026 10-Q reports $38.9B in future contract revenue. Read the repeated SEC wording, New Jersey signature cases, and Connecticut remedies.",
   keywords: ["Sunrun $38.9 billion", "Sunrun investor disclosure", "Sunrun forged signature lawsuit", "Sunrun signed customer agreements", "Sunrun Q3 2026 10-Q", "Macquarie securities law", "Sunrun contract cancellation"],
   openGraphTitle: "Sunrun's $38.9 Billion Contract Question",
-  socialDescription: "Twenty-one Sunrun SEC reports describe signed customer agreements. New Jersey judges and Connecticut regulators have been examining how those agreements were executed.",
+  socialDescription: "Sunrun’s SEC filings describe signed customer agreements. In New Jersey, homeowners disputed signatures and courts ordered limited discovery into whether agreements were formed.",
   twitterDescription: "Sunrun Q3 2026: $38.9B in future contracted revenue, repeated signed-agreement language, and court disputes over signatures.",
   lede: "Sunrun's November 4 SEC filing reports $38.9 billion in contracted but unrecognized revenue. Five years of language about signed customer agreements now sit beside federal litigation over who actually signed them.",
   publishedAt: "November 5, 2026",
@@ -57,7 +57,7 @@ export function SunrunContractValidityBody() {
     <p className="page-updated">By <Link href="/authors/jules-young">Jules Young</Link></p>
 
     <section className="info-section">
-      <p><strong>TL;DR:</strong> Sunrun&apos;s November 4, 2026 filing puts contracted but unrecognized revenue at $38.9 billion. Its statement about signed customer agreements has survived five years of quarterly and annual reports. During that period, New Jersey federal judges examined disputed signatures and Connecticut imposed a process that can end in contract cancellations. Those proceedings raise a financial reporting question: what do the company&apos;s contract-authentication records show?</p>
+      <p><strong>TL;DR:</strong> Sunrun&apos;s November 4, 2026 filing puts contracted but unrecognized revenue at $38.9 billion. Its statement about signed customer agreements has survived five years of quarterly and annual reports. During that period, Homeowners in New Jersey disputed signatures attributed to them. In Diaz, the court ordered limited discovery into whether the parties formed an agreement. Connecticut’s settlement created a separate review process that can lead to contract cancellations. Those proceedings raise a financial reporting question: what do the company&apos;s contract-authentication records show?</p>
       <p>Sunrun&apos;s <a href={q3} target="_blank" rel="noreferrer">third-quarter Form 10-Q</a> reported $38.9 billion in contracted revenue that it has yet to recognize. Most of it is expected over the remaining life of customer leases and power purchase agreements. The same filing lists $17.41 billion in net energy-system assets. These are separate accounting measures, both tied to a business built on customer contracts lasting decades.</p>
       <p>In Note 5, under energy-system assets, Sunrun states:</p>
       <blockquote><p>All energy systems, including construction-in-progress, have been leased to or are subject to signed Customer Agreements with customers.</p></blockquote>
@@ -67,7 +67,7 @@ export function SunrunContractValidityBody() {
     <section className="info-section">
       <h2>Five New Jersey lawsuits over signatures</h2>
       <p>Our <Link href="/companies/sunrun">Sunrun lawsuits, class actions and settlements index</Link> collects the related court and enforcement records. Separate from these cases, our <Link href="/research/sunrun-solar-design-changes-change-orders">Massachusetts permit research</Link> compares approval packages, roofing agreements and electronic signing records.</p>
-      <p>In <a href={diaz} target="_blank" rel="noreferrer"><em>Diaz v. Sunrun</em></a>, decided July 18, 2025, Chief U.S. District Judge Renée Marie Bumb reviewed a 25-year agreement a homeowner said she never signed. Sunrun&apos;s email asking her to review and sign the agreement was sent at 2:27 p.m. The contract already carried an electronic signature time-stamped 11:30 a.m. Its related data indicated the document had been sent, viewed and signed in less than three minutes.</p>
+      <p>In <a href={diaz} target="_blank" rel="noreferrer"><em>Diaz v. Sunrun</em></a>, decided July 18, 2025, Chief U.S. District Judge Renée Marie Bumb considered Sunrun&apos;s motion to compel arbitration under a 25-year agreement. The opinion recounts the homeowner&apos;s allegation that Sunrun&apos;s email inviting her to review the agreement arrived at 2:27 p.m., after an electronic signature attributed to her was time-stamped 11:30 a.m. She also cited records showing the document as sent, viewed and signed in less than three minutes.</p>
       <p>Judge Bumb identified four other New Jersey lawsuits involving similar signature disputes: <em>Valerio</em>, <em>Pereira</em>, <em>Tighe</em> and <em>Baldassano</em>. She wrote:</p>
       <blockquote><p>In this District alone, Sunrun has been sued on numerous occasions based upon strikingly similar allegations of forged customer signatures.</p></blockquote>
       <p>The judge declined to compel arbitration at that stage and ordered limited discovery into whether the agreement had been formed. An earlier court had also ordered examination of agreement execution in <em>Baldassano</em>. The court records show exactly what became disputed: the identity of the signer, the timing of electronic acceptance and the customer&apos;s opportunity to review the contract.</p>
