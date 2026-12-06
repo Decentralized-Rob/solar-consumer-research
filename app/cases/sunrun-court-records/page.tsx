@@ -31,7 +31,8 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
       <p className={styles.meta}>{courtRecords.length} indexed records · {new Set(courtRecords.map(r=>r.state)).size} states · Index updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
       <form action={courtRecordsPath} method="get" role="search" aria-label="Search Sunrun court and complaint records" className={styles.form}>
         <label htmlFor="court-query">Case name, docket number or keyword</label>
-        <div className={styles.search}><input type="search" id="court-query" name="q" defaultValue={q} maxLength={120} placeholder="Arbitration, signatures or 1:24-cv-11462" /><button type="submit">Search</button></div>
+        <div className={styles.search}><input type="search" id="court-query" name="q" defaultValue={q} maxLength={120} placeholder="Arbitration, forged signature or 1:24-cv-11462" aria-describedby="court-search-help" /><button type="submit">Search</button></div>
+        <p id="court-search-help" className={styles.meta}>Search case entries and selected source excerpts. Open the source links to read the full documents.</p>
         <fieldset className={styles.facets}><legend>Filter records</legend>
           {options.map(({field,label,choices})=><label key={field}>{label}<select name={field} defaultValue={selected[field]}><option value="">All</option>{choices.map(option=><option key={option} value={option}>{option}</option>)}</select></label>)}
         </fieldset>
@@ -45,6 +46,10 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           <p>{r.court}{r.dockets.length ? <><br/><strong>Docket {r.dockets.length===1?"number":"numbers"}:</strong> {r.dockets.join(" · ")}</> : null}
           {r.eventDate ? <><br/><strong>Record cited:</strong> <time dateTime={r.eventDate}>{formatDate(r.eventDate)}</time></> : null}</p>
           <p>{r.summary}</p>
+          {r.sourceExcerpt ? <figure>
+            <blockquote cite={r.sourceExcerpt.url}><p>{r.sourceExcerpt.text}</p></blockquote>
+            <figcaption><a href={r.sourceExcerpt.url}>{r.sourceExcerpt.label}</a></figcaption>
+          </figure> : null}
           {r.sources.length || r.related ? <ul className={styles.sources}>{r.sources.map(([label,url])=><li key={url}><a href={url}>{label}</a></li>)}
           {r.related ? <li><Link href={r.related}>Related SolarComplaint reporting</Link></li> : null}</ul> : null}
         </article>)}</div> : <p>No matching records. Try a shorter term or clear one of the filters.</p>}
