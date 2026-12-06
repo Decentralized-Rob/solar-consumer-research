@@ -50,7 +50,7 @@ test("renders product metadata and the latest research homepage", async () => {
   assert.match(html, productTitle);
   assert.match(html, productDescription);
   assert.match(html, /Latest stories/i);
-  assert.match(html, /href="\/cases\/connecticut-attorney-general-sunrun-lawsuit"/i);
+  assert.match(html, /href="\/cases\/sunrun-court-records"/i);
   assert.match(html, /href="\/lawsuits-settlements"/i);
   assert.match(html, /href="\/search"/i);
   const latestLinks = latestResearchStoryLinks(html);

@@ -7,7 +7,17 @@ import { TurnstileWidget } from "./turnstile-widget";
 
 type AccountPanelProps = { defaultStateCode?: string };
 
-export function AccountPanel({ defaultStateCode = "" }: AccountPanelProps) {
+export function AccountPanel(_: AccountPanelProps) {
+  return (
+    <div className="contact-confirmation">
+      <h3>Email the research team</h3>
+      <a className="button button--sun" href="mailto:contact@solarcomplaint.com">contact@solarcomplaint.com</a>
+      <small>Include your city and state. Do not send account numbers or confidential documents.</small>
+    </div>
+  );
+}
+
+export function PrivateQuestionForm({ defaultStateCode = "" }: AccountPanelProps) {
   const [email, setEmail] = useState("");
   const [selectedState, setSelectedState] = useState(defaultStateCode);
   const lockedState = states.find((state) => state.code === defaultStateCode);
@@ -93,7 +103,7 @@ export function AccountPanel({ defaultStateCode = "" }: AccountPanelProps) {
       {turnstileSiteKey ? <TurnstileWidget siteKey={turnstileSiteKey} onToken={receiveTurnstileToken} resetKey={turnstileResetKey} /> : <p className="form-message" role="alert">This form is temporarily unavailable.</p>}
       <button className="button button--sun" type="submit" disabled={busy || !turnstileSiteKey}>{busy ? "Sending..." : "Send question"}</button>
       <p className="form-note">This is research help, not legal advice.</p>
-      <p className="form-note">If the form is unavailable, <a href="mailto:contact@solarcomplaint.com">email our research team</a> instead.</p>
+      <p className="form-note">If the form is unavailable, <a href="mailto:contact@solarcomplaint.com">email the research team directly</a>. Do not send sensitive documents or account details.</p>
       {message && <p className="form-message" role="alert">{message}</p>}
     </form>
   );

@@ -364,7 +364,7 @@ export function FloridaResourcePage() {
       <section id="research-help" className="florida-research-cta" aria-labelledby="research-help-title">
         <p className="florida-kicker">Free Research Assistance</p>
         <h2 id="research-help-title">Need help finding the Florida record that fits your situation?</h2>
-        <p>Use the form with your Florida city or town, the company involved, and a brief description. We can help identify relevant public records and official sources. Do not send account numbers, passwords, government ID, or unredacted contracts.</p>
+        <p>In your email, include your Florida city or town, the company involved, and a brief description. We can help identify relevant public records and official sources. Do not send account numbers, passwords, government ID, or unredacted contracts.</p>
         <AccountPanel defaultStateCode="FL" />
       </section>
     </InfoPage>

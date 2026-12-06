@@ -14,8 +14,8 @@ async function render(path) {
   return response.text();
 }
 
-test("Connecticut settlement is linked from all discovery routes", async () => {
-  for (const path of ["/", "/stories", "/lawsuits-settlements", "/companies/sunrun"]) {
+test("Connecticut settlement is linked from the reporting archive and case hubs", async () => {
+  for (const path of ["/stories", "/lawsuits-settlements", "/companies/sunrun"]) {
     const html = await render(path);
     assert.ok(html.includes('href="/cases/connecticut-attorney-general-sunrun-lawsuit"'), path);
   }
@@ -71,7 +71,7 @@ test("newsroom story cards are image-free, link to articles, and retain recommen
     assert.doesNotMatch(html, /\/editorial\/(court-records|financial-records|solar-roof|consumer-records|solar-research)\.svg/);
   }
   const home = await render("/");
-  assert.match(home, /href="\/cases\/connecticut-attorney-general-sunrun-lawsuit"/);
+  assert.match(home, /href="\/cases\/sunrun-court-records"/);
   assert.match(home, /data-engagement-placement="homepage_story"/);
   const archive = await render("/stories");
   assert.match(archive, /class="editorial-archive-card"/);
@@ -176,6 +176,8 @@ test("every published page template has the same masthead and footer navigation"
     assert.equal([...html.matchAll(/class="home-footer"/g)].length, 1, path + " shared footer");
     assert.match(html, /aria-label="Primary navigation"/, path);
     assert.match(html, /aria-label="Footer navigation"/, path);
+    assert.doesNotMatch(html, /id="(?:question-email|research-question|suggested-link)"|Submit link for review|Send question/i, path);
+    assert.match(html, /<footer\b[^>]*>[\s\S]*?href="mailto:contact@solarcomplaint\.com"[\s\S]*?<\/footer>/, path);
     for (const href of ["/stories", "/companies/sunrun", "/lawsuits-settlements", "/guides", "/resources", "/search"]) {
       assert.ok(html.includes('href="' + href + '"'), path + " missing " + href);
     }
@@ -198,4 +200,36 @@ test("mobile menu uses the same navigation and a keyboard-accessible native disc
   assert.match(header, /onClick={closeMobileMenu}/, "mobile selection should close the menu");
   assert.match(header, /event.key === "Escape"/, "Escape should dismiss the menu");
   assert.match(header, /closeOnOutsidePointer/, "outside pointer interaction should dismiss the menu");
+});
+
+test("homepage keeps a short main area with three stories and a working state directory fallback", async () => {
+  const html = await render("/");
+  const start = html.indexOf('aria-label="Latest stories"');
+  const end = html.indexOf('id="start"', start);
+  assert.ok(start >= 0 && end > start);
+  assert.equal((html.slice(start, end).match(/<article\b/g) ?? []).length, 3);
+  assert.match(html, /href="\/stories"[^>]*>All stories<\/a>/i);
+  assert.match(html, /id="home-state-select"/);
+  assert.match(html, /<option value="MA">Massachusetts<\/option>/);
+  assert.match(html, /href="\/resources"[^>]*>Browse all states/i);
+  assert.match(html, /id="questions"/);
+  assert.doesNotMatch(html, /id="(?:home-story-search|notebook-title|paths-title|search-later-title)"|aria-label="Google Preferred Sources"/);
+  assert.match(html, /href="mailto:contact@solarcomplaint\.com"/);
+});
+
+test("technology explains AI, source review, publishing and direct contact", async () => {
+  const html = await render("/technology");
+  for (const phrase of [
+    "How SolarComplaint is built",
+    "built and maintained with AI assistance",
+    "The findings stand on the records we cite",
+    "A person reviews the original source",
+    "GitHub pull requests",
+    "Cloudflare Workers",
+    "Vinext",
+    'href="mailto:contact@solarcomplaint.com"',
+  ]) {
+    assert.ok(html.includes(phrase), phrase);
+  }
+  assert.doesNotMatch(html, /<form\b|Turnstile|FormSubmit/i);
 });

@@ -87,4 +87,4 @@ Current private submissions can use Google Sheets independently of Supabase. Fol
 
 ## Status
 
-The public site is live at [solarcomplaint.com](https://solarcomplaint.com). State pages, federal resources, public guides, research pages, company and case research, and the private research-help flow are active. Public editorial search is available at `/search`. The separate public `GET /api/search` endpoint is rate-limited at the Cloudflare edge and searches database-backed content rather than the editorial registry.
+The public site is live at [solarcomplaint.com](https://solarcomplaint.com). State pages, federal resources, public guides, research pages, company and case research, and direct email for research help are active. Public editorial search is available at `/search`. The separate public `GET /api/search` endpoint is rate-limited at the Cloudflare edge and searches database-backed content rather than the editorial registry.
