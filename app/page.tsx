@@ -1,16 +1,19 @@
 import type { Metadata } from "next";
 import { ResearchApp } from "../components/research-app";
 
+const homeTitle = "Sunrun Complaints, Lawsuits, and Court Records | Solar Consumer Research";
+const homeDescription =
+  "Sunrun court records, lawsuits, and settlements. Find out where to file a complaint and which records to gather.";
+
 export const metadata: Metadata = {
-  title: "Sunrun Research and Solar Consumer Help | Solar Consumer Research",
-  description:
-    "Find Sunrun lawsuits, settlement instructions, contract research, and complaint help. Browse official solar consumer resources by state.",
+  title: homeTitle,
+  description: homeDescription,
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Sunrun Research and Solar Consumer Help | Solar Consumer Research",
-    description:
-      "Find Sunrun lawsuits, settlement instructions, contract research, and complaint help. Browse official solar consumer resources by state.",
+    title: homeTitle,
+    description: homeDescription,
     url: "/",
+    type: "website",
     images: [
       {
         url: "https://solarcomplaint.com/og.png",
@@ -22,9 +25,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sunrun Research and Solar Consumer Help | Solar Consumer Research",
-    description:
-      "Find Sunrun lawsuits, settlement instructions, contract research, and complaint help. Browse official solar consumer resources by state.",
+    title: homeTitle,
+    description: homeDescription,
     images: ["https://solarcomplaint.com/og.png"],
   },
 };
