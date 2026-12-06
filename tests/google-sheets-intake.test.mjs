@@ -84,3 +84,80 @@ test('server signs verified intake and requires a matching confirmed append, not
  await assert.rejects(saveGoogleSheetsIntake(intake),/storage is unavailable/);
  assert.equal(fetchMock.mock.callCount(),calls);
 });
+
+test('both Worker intake routes verify, store in the expected tab, and handle notification delivery', async t => {
+  const endpoint = 'https://script.google.com/macros/s/test-deployment/exec';
+  const environment = {
+    INTAKE_STORAGE: 'google_sheets',
+    TURNSTILE_SECRET_KEY: 'test-turnstile-secret',
+    GOOGLE_SHEETS_INTAKE_URL: endpoint,
+    GOOGLE_SHEETS_INTAKE_SECRET: secret,
+  };
+  const previous = Object.fromEntries(Object.keys(environment).map(name => [name, process.env[name]]));
+  Object.assign(process.env, environment);
+  t.after(() => {
+    for (const [name, value] of Object.entries(previous)) {
+      if (value === undefined) delete process.env[name];
+      else process.env[name] = value;
+    }
+  });
+
+  const harness = receiverHarness();
+  const notifications = [];
+  let storageAvailable = true;
+  t.mock.method(globalThis, 'fetch', async (url, options) => {
+    if (String(url) === 'https://challenges.cloudflare.com/turnstile/v0/siteverify') {
+      return Response.json({ success: options.body.get('response') === 'verified-test-token' });
+    }
+    if (String(url) === endpoint) {
+      if (!storageAvailable) return new Response('Unavailable', { status: 503 });
+      return Response.json(harness.post(JSON.parse(options.body)));
+    }
+    if (String(url) === 'https://formsubmit.co/ajax/contact@solarcomplaint.com') {
+      notifications.push(JSON.parse(options.body));
+      return Response.json({ success: true });
+    }
+    throw new Error('Unexpected provider request in intake test');
+  });
+
+  const { default: worker } = await import('../dist/server/index.js');
+
+  function submit(path, payload) {
+    return worker.fetch(new Request('http://localhost' + path, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(payload),
+    }), { ASSETS: { fetch: async () => new Response('Not found', { status: 404 }) } }, {
+      waitUntil() {},
+      passThroughOnException() {},
+    });
+  }
+
+  const question = { email: 'test@example.com', stateCode: 'MA', city: 'Leominster',
+    question: 'Synthetic contact request for the intake integration test.',
+    turnstileToken: 'verified-test-token' };
+  const source = { url: 'https://example.com/record', title: 'Synthetic source',
+    note: 'Synthetic source submission for the intake integration test.',
+    turnstileToken: 'verified-test-token' };
+
+  const contactResult = await submit('/api/contact', question);
+  assert.equal(contactResult.status, 201, await contactResult.clone().text());
+  assert.deepEqual(await contactResult.json(), { received: true, notificationSent: true });
+  assert.equal(harness.rows.get('Contact requests')[1][5], question.question);
+  assert.equal(notifications[0]?.question, question.question);
+
+  const sourceResult = await submit('/api/source-submissions', source);
+  assert.equal(sourceResult.status, 201);
+  assert.deepEqual(await sourceResult.json(), { received: true });
+  assert.equal(harness.rows.get('Source submissions')[1][3], source.url);
+  assert.equal(notifications.length, 1);
+
+  const invalid = await submit('/api/source-submissions', { ...source, turnstileToken: 'invalid-test-token' });
+  assert.equal(invalid.status, 400);
+  storageAvailable = false;
+  const unavailable = await submit('/api/contact', question);
+  assert.equal(unavailable.status, 503);
+  assert.equal(harness.rows.get('Source submissions').length, 2);
+  assert.equal(harness.rows.get('Contact requests').length, 2);
+  assert.equal(notifications.length, 1);
+});
