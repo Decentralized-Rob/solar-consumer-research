@@ -93,6 +93,11 @@ export default function ResearchPage() {
           <h2><Link href="/cases/connecticut-attorney-general-sunrun-lawsuit">Connecticut Sunrun Settlement: Verification Call, Disputed Lease and Consumer Relief</Link></h2>
           <p><Link href="/stories">Browse the latest reporting</Link></p>
         </section>
+        <section className="info-section" aria-labelledby="everbright-case-title">
+          <h2 id="everbright-case-title"><Link href="/research/everbright-sher-solar-lawsuit-arbitration">EverBright solar lawsuit: Sher v. EverBright</Link></h2>
+          <p>Read the arbitration rulings on a disputed solar agreement and follow the appeal in the public docket.</p>
+        </section>
+
         <SunrunEthicsSpotlight variant="feature" context="New company research" />
 
         <section className="info-section">
