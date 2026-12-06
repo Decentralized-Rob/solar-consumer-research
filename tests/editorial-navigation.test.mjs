@@ -216,3 +216,20 @@ test("homepage keeps a short main area with three stories and a working state di
   assert.doesNotMatch(html, /id="(?:home-story-search|notebook-title|paths-title|search-later-title)"|aria-label="Google Preferred Sources"/);
   assert.match(html, /href="mailto:contact@solarcomplaint\.com"/);
 });
+
+test("technology explains AI, source review, publishing and direct contact", async () => {
+  const html = await render("/technology");
+  for (const phrase of [
+    "How SolarComplaint is built",
+    "built and maintained with AI assistance",
+    "The findings stand on the records we cite",
+    "A person reviews the original source",
+    "GitHub pull requests",
+    "Cloudflare Workers",
+    "Vinext",
+    'href="mailto:contact@solarcomplaint.com"',
+  ]) {
+    assert.ok(html.includes(phrase), phrase);
+  }
+  assert.doesNotMatch(html, /<form\b|Turnstile|FormSubmit/i);
+});
