@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef } from "react";
 import type { ReactNode } from "react";
 
-export type EngagementPlacement = "homepage_story" | "read_next" | "search_result" | "story_archive";
+export type EngagementPlacement = "homepage_story" | "homepage_sunrun" | "read_next" | "search_result" | "story_archive";
 
 function track(kind: "click" | "impression", placement: EngagementPlacement, destination = "") {
   if (typeof window === "undefined") return;

@@ -10,11 +10,16 @@ export function LatestResearchSection() {
       <section className={`home-wrap ${styles.courtFeatureWrap}`} aria-labelledby="home-court-index-title">
         <div className={styles.courtFeature}>
           <p className={styles.label}>Independent solar consumer research</p>
-          <h1 id="home-court-index-title">Solar complaints, court records, and consumer help</h1>
-          <p className={styles.intro}>Find public court and agency records, research solar companies, and see where to file a complaint.</p>
+          <h1 id="home-court-index-title">Sunrun complaints, lawsuits, and court records</h1>
+          <p className={styles.intro}>Look up Sunrun cases and settlements, read court and agency documents, and find out where to file a complaint.</p>
+          <TrackedImpression placement="homepage_sunrun" />
           <div className={styles.actions}>
-            <Link className={styles.courtFeatureLink} href="/cases/sunrun-court-records">Search Sunrun court records</Link>
-            <Link className={styles.stateHelpLink} href="#start">Find complaint help by state</Link>
+            <TrackedLink className={styles.courtFeatureLink} href="/cases/sunrun-court-records" placement="homepage_sunrun">
+              Search Sunrun court records
+            </TrackedLink>
+            <TrackedLink className={styles.complaintLink} href="/research/sunrun-complaints-what-to-check#how-to-file" placement="homepage_sunrun">
+              How to file a Sunrun complaint
+            </TrackedLink>
           </div>
         </div>
       </section>
