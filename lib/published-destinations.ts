@@ -1,4 +1,5 @@
 import { researchStories } from "./research-stories";
+import { courtRecordsPath, courtRecordsTitle, courtRecordsUpdated } from "./sunrun-court-records";
 
 export type PublicationKind = "research" | "company" | "bankruptcy" | "case";
 export type SitemapChangeFrequency = "daily" | "weekly" | "monthly" | "yearly";
@@ -44,6 +45,7 @@ const latestSunrunResearchDate = researchStories
   );
 
 export const publishedDestinations: PublishedDestination[] = [
+  { id: "sunrun-court-records", href: courtRecordsPath, title: courtRecordsTitle, kind: "case", published: true, sitemap: { lastModified: courtRecordsUpdated, changeFrequency: "weekly", priority: 0.85 } },
   {
     id: solarSalesFinancingStory.id,
     href: solarSalesFinancingStory.href,

@@ -5,7 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/api/"],
+      disallow: ["/api/", "/cases/sunrun-court-records?*"],
     },
     sitemap: "https://solarcomplaint.com/sitemap.xml",
     host: "https://solarcomplaint.com",

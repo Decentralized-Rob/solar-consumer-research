@@ -31,7 +31,7 @@ Do not submit or post:
 - Legal advice, legal conclusions, or attorney referrals
 - Credentials, API keys, security vulnerabilities, or instructions to bypass security controls
 
-For an individual research request, use the private form at [solarcomplaint.com](https://solarcomplaint.com). Security concerns must follow the repository's security policy and must not be reported in a public issue.
+For an individual research request, email [contact@solarcomplaint.com](mailto:contact@solarcomplaint.com). Security concerns must follow the repository's security policy and must not be reported in a public issue.
 
 ## Research correction standard
 
@@ -87,7 +87,7 @@ For a website or research change:
    npm test
    ```
 
-6. Explain what changed, why it changed, and how you verified it.
+6. Explain what changed, what it improves for readers or site operation, and how you verified it. Keep personal motives, individual disputes, and private research notes out of PR descriptions, comments, commit messages, files, and previews. A draft or closed PR in this public repository should not be treated as private.
 7. Do not include unrelated formatting changes, private data, or credentials.
 
 All pull requests require maintainer review before merge.

@@ -1,0 +1,17 @@
+.form,.card{border:1px solid #cad7df;border-radius:1rem;padding:1.2rem;background:#fff;color:#172637}
+.form a,.card a{color:#0c606c;text-underline-offset:.2em}
+.form label,.form legend{font-weight:650}
+.search{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem;margin:.35rem 0 1rem}
+.form input,.form button,.form select{font:inherit;min-height:2.75rem;border:1px solid #a8bbc6;border-radius:.5rem;padding:.45rem .65rem}
+.form input,.form select{width:100%;min-width:0;color:#172637;background:#fff}
+.form button{cursor:pointer;border-color:#10606a;background:#10606a;color:white;font-weight:700}
+.facets{border:0;margin:0 0 .7rem;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+.facets legend{margin-bottom:.35rem}
+.facets select{display:block;margin-top:.2rem}
+.list{display:grid;gap:.8rem}
+.meta{font-size:.9rem;font-weight:650;margin:.25rem 0;color:inherit}
+.card .meta{color:#166065}
+.card h3{font-family:Georgia,serif;margin:.55rem 0}
+.card h3 a{color:#102e42}
+.sources{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem}
+@media(max-width:36rem){.facets{grid-template-columns:1fr}.form,.card{padding:.85rem}}
