@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-const productTitle = /<title>Sunrun Research and Solar Consumer Help \| Solar Consumer Research<\/title>/i;
+const productTitle = /<title>Sunrun Complaints, Lawsuits, and Court Records \| Solar Consumer Research<\/title>/i;
 const productDescription =
-  /<meta(?=[^>]*\bname=["']description["'])(?=[^>]*\bcontent=["']Find Sunrun lawsuits, settlement instructions, contract research, and complaint help. Browse official solar consumer resources by state\.["'])[^>]*>/i;
+  /<meta(?=[^>]*\bname=["']description["'])(?=[^>]*\bcontent=["']Sunrun court records, lawsuits, and settlements\. Find out where to file a complaint and which records to gather\.["'])[^>]*>/i;
 const featuredResearchTitle = /Solar Sales, Financing and What Happens After a Complaint/i;
 
 function latestResearchStoryLinks(html) {
@@ -49,6 +49,9 @@ test("renders product metadata and the latest research homepage", async () => {
   const html = await response.text();
   assert.match(html, productTitle);
   assert.match(html, productDescription);
+  assert.match(html, /<meta property="og:title" content="Sunrun Complaints, Lawsuits, and Court Records \| Solar Consumer Research"/);
+  assert.match(html, /<meta property="og:description" content="Sunrun court records, lawsuits, and settlements\. Find out where to file a complaint and which records to gather\."/);
+  assert.match(html, /<meta property="og:type" content="website"/);
   assert.match(html, /Latest stories/i);
   assert.match(html, /href="\/cases\/sunrun-court-records"/i);
   assert.match(html, /href="\/lawsuits-settlements"/i);
