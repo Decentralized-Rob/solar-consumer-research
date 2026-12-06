@@ -102,14 +102,19 @@ test("four archive additions surface their documents by docket or alias", () => 
   }
 });
 
-test("Sunrun index is prominently linked on the homepage, not hidden in a filter", async () => {
+test("Homepage leads with Sunrun court records and complaint filing", async () => {
   const response = await worker.fetch(new Request("http://localhost/"),env,ctx);
   assert.equal(response.status,200);
   const html = await response.text();
-  assert.match(html, /<h1 id="home-court-index-title">Solar complaints, court records, and consumer help<\/h1>/);
+  assert.match(html, /<h1 id="home-court-index-title">Sunrun complaints, lawsuits, and court records<\/h1>/);
   assert.ok(html.indexOf('id="home-court-index-title"') < html.indexOf('aria-label="Latest stories"'), "records feature must precede Latest Stories");
   assert.match(html, /href="\/cases\/sunrun-court-records"[^>]*>Search Sunrun court records/);
-  assert.match(html, /href="#start"[^>]*>Find complaint help by state/);
+  assert.match(html, /href="\/research\/sunrun-complaints-what-to-check#how-to-file"[^>]*>How to file a Sunrun complaint/);
+  assert.equal([...html.matchAll(/data-engagement-placement="homepage_sunrun"/g)].length, 2);
+  assert.match(html, /data-engagement-impression="homepage_sunrun"/);
+  const guide = await worker.fetch(new Request("http://localhost/research/sunrun-complaints-what-to-check"),env,ctx);
+  assert.equal(guide.status,200);
+  assert.match(await guide.text(), /id="how-to-file">How to file a complaint against Sunrun/);
   assert.match(html, /id="start"/);
   assert.equal([...html.matchAll(/<h1\b/g)].length,1);
   const robots = await worker.fetch(new Request("http://localhost/robots.txt"),env,ctx);
