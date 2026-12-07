@@ -40,13 +40,15 @@ test("production route renders cases and sources without client JavaScript", asy
   const html = await response.text();
   assert.match(html,/<h1[^>]*>Sunrun Legal Record<\/h1>/);
   assert.match(html,/<title>Sunrun Lawsuits and Court Records/);
-  assert.match(html,/<div class="info-lede"><p[^>]*>Search Sunrun lawsuits, court filings, and regulatory records across the United States\. The index links to publicly available complaints, motions, court orders, and enforcement actions\.<\/p><p[^>]*>Look up a case by name or docket number/);
-  assert.match(html,/<nav[^>]*aria-label="Breadcrumb"[^>]*>[\s\S]*?Sunrun research[\s\S]*?<\/nav>/);
+  assert.match(html,/<div class="info-lede"><p[^>]*>Search Sunrun lawsuits, court filings, and regulatory records across the United States\.[^<]*<\/p><p[^>]*>Read what the parties alleged/);
   assert.match(html,/rel="canonical"[^>]*href="https:\/\/solarcomplaint\.com\/cases\/sunrun-court-records"/i);
   assert.match(html,/property="og:url" content="https:\/\/solarcomplaint\.com\/cases\/sunrun-court-records"/);
   assert.doesNotMatch(html,/<meta[^>]+name="robots"[^>]+content="noindex/);
-  assert.equal(ids(html).length,courtRecords.length);
-  assert.match(html, /href="https:\/\/www.govinfo.gov\/app\/details\/USCOURTS-njd-1_24-cv-11462"/);
+  assert.deepEqual(ids(html), courtRecords.slice(0,5).map(record=>record.id));
+  assert.match(html, /href="\/cases\/sunrun-court-records\?page=2"[^>]*>See all /);
+  const nav = html.indexOf('aria-label="Court record pages"');
+  assert.ok(nav > html.indexOf('id="'+courtRecords[4].id+'"'));
+  assert.match(html.slice(nav), /href="\/companies\/sunrun"[^>]*>Sunrun Research/);
 });
 test("production search handles no-result and filtered requests", async () => {
   for (const [query,expected] of [["?q=CAM-L-3134-24",["diaz-v-sunrun"]],["?state=Massachusetts&evidence=Docket+only",["karam-v-sunrun"]],["?q=no-such-docket",[]]]) {
@@ -124,6 +126,7 @@ test("Homepage leads with Sunrun court records and complaint filing", async () =
   assert.equal(robots.status,200);
   const rules = await robots.text();
   assert.ok(rules.includes("Disallow: /cases/sunrun-court-records?*"));
+  assert.ok(rules.includes("Allow: /cases/sunrun-court-records?page=2$"));
   assert.ok(!rules.split("\n").includes("Disallow: /cases/sunrun-court-records"));
 });
 test("tentative rulings and filed decisions remain separate in search", () => {
@@ -143,9 +146,29 @@ test("Pinellas filings are findable by docket or roofing terms", () => {
 });
 
 
-test("court search explains word variations before the input", async () => {
+test("court search shows one wording tip and collapses filters by default", async () => {
   const response = await worker.fetch(new Request("http://localhost"+path),env,ctx);
   assert.equal(response.status,200);
   const html = await response.text();
-  assert.match(html, /id="court-search-tip"[^>]*>Search matches the wording in the index\. Try “forged” and “forgery” separately\.<\/p>[\s\S]*?<input[^>]*aria-describedby="court-search-tip court-search-help"/);
+  assert.match(html, /id="court-search-tip"[^>]*>Try similar words separately\. “Forged” and “forgery” can return different results\.<\/p>[\s\S]*?<input[^>]*aria-describedby="court-search-tip"/);
+  assert.match(html, /<details[^>]*><summary>Filters<\/summary>/);
+  assert.doesNotMatch(html, /id="court-search-help"/);
+});
+
+test("page two contains each remaining record once and has its own canonical URL", async () => {
+  const response = await worker.fetch(new Request("http://localhost"+path+"?page=2"), env, ctx);
+  assert.equal(response.status,200);
+  const html = await response.text();
+  assert.deepEqual(ids(html),courtRecords.slice(5).map(record=>record.id));
+  assert.match(html,/rel="canonical"[^>]*href="https:\/\/solarcomplaint\.com\/cases\/sunrun-court-records\?page=2"/);
+  assert.match(html,/href="\/cases\/sunrun-court-records\?page=2#diaz-v-sunrun"/);
+  assert.match(html,/href="https:\/\/www\.govinfo\.gov\/app\/details\/USCOURTS-njd-1_24-cv-11462"/);
+});
+
+test("keyword searching still covers the records on page two", async () => {
+  const query = "forged signature";
+  const response = await worker.fetch(new Request("http://localhost"+path+"?q="+encodeURIComponent(query)), env, ctx);
+  const html = await response.text();
+  assert.equal(response.status,200);
+  assert.deepEqual(ids(html),filterCourtRecords({q:query}).map(record=>record.id));
 });
