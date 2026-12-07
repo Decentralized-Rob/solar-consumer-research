@@ -29,7 +29,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
       seen.add(key);
     }
     for (const [,url] of r.sources) {
-      assert.ok(["azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov"].includes(new URL(url).hostname),url);
+      assert.ok(["azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov"].includes(new URL(url).hostname),url);
       assert.equal(new URL(url).protocol,"https:");
     }
   }
@@ -128,4 +128,13 @@ test("tentative rulings and filed decisions remain separate in search", () => {
   assert.equal(filterCourtRecords({q:"26CECG00082",evidence:"Court order"}).length,0);
   assert.equal(filterCourtRecords({q:"22STCV25672",evidence:"Court order"})[0]?.id,"mondragon-v-sunrun");
   assert.equal(filterCourtRecords({q:"2:24-cv-00034"})[0]?.id,"vivint-v-sunrun");
+});
+
+
+test("Pinellas filings are findable by docket or roofing terms", () => {
+  assert.deepEqual(filterCourtRecords({q:"26-005923-CI",state:"Florida"}).map(r=>r.id),["lombardi-v-sunrun"]);
+  assert.deepEqual(filterCourtRecords({q:"24-004406-CI",state:"Florida"}).map(r=>r.id),["smith-v-sunrun-pinellas"]);
+  const matches = filterCourtRecords({q:"solar penetrations",state:"Florida",evidence:"Court filing"});
+  assert.ok(matches.some(r=>r.id==="lombardi-v-sunrun"));
+  assert.ok(matches.some(r=>r.id==="smith-v-sunrun-pinellas"));
 });
