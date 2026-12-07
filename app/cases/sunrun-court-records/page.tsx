@@ -40,7 +40,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
   const visible = searching ? results : more ? results.slice(firstPageCount) : results.slice(0, firstPageCount);
   const filtersActive = Object.values(selected).some(Boolean);
   return (
-    <InfoPage eyebrow="Court and enforcement records" title="Sunrun Legal Record" className={styles.page} lede={["Search Sunrun lawsuits, court filings, and regulatory records across the United States. Find source links to complaints, motions, rulings, and enforcement actions.","Read what the parties alleged, what they argued, and what a court or regulator decided."]}>
+    <InfoPage eyebrow="Court and enforcement records" title="Sunrun Legal Record" showLegalNotice={false} className={styles.page} lede={["Search Sunrun lawsuits, court filings, and regulatory records across the United States. Find source links to complaints, motions, rulings, and enforcement actions.","Read what the parties alleged, what they argued, and what a court or regulator decided."]}>
       {showMore && <LegacyRecordAnchor ids={results.slice(firstPageCount).map(r=>r.id)} nextPage={reviewPagePath} />}
       <p className={styles.meta}>{courtRecords.length} indexed records · {new Set(courtRecords.map(r=>r.state)).size} states · Updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
       <form action={courtRecordsPath} method="get" role="search" aria-label="Search Sunrun court and complaint records" className={styles.form}>
@@ -76,10 +76,26 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           <Link href="/companies/sunrun">Sunrun Research</Link>
         </nav>}
       </section>
-      <section id="methodology"><h2>How to read this index</h2>
-        <p>This index combines reviewed decisions, public docket references, and anonymized regulatory archive topics. It is not a count of distinct lawsuits or all complaints against Sunrun. Related dockets may represent one dispute. Dates describe the cited records and do not necessarily reflect the latest events.</p>
-        <p><strong>Court order</strong> cites a filed decision, order, or court-approved agreement. <strong>Court filing</strong> identifies a pleading, notice, or other filed document rather than a ruling. <strong>Tentative ruling</strong> is the court’s proposed action, not a verified final order. <strong>Official agency record</strong> cites a government announcement or record. <strong>Docket reference</strong> or <strong>Docket only</strong> identifies a source to consult, not a verified outcome. <strong>Regulatory archive summary</strong> records a topic, not an individual complaint or an adjudication. Allegations are not findings, and a settlement is not a court ruling on liability.</p>
-        <p><Link href="/methodology">Editorial methodology</Link> · <Link href="/corrections">Request a correction</Link></p>
+      <section id="methodology" className={styles.indexNotes} aria-label="About the court index">
+        <p>These are selected records, not a complete list. Allegations are not court findings.</p>
+        <details className={styles.recordGuide}>
+          <summary>How to read this index</summary>
+          <p>One dispute can have several docket numbers. The date shown is for the cited record, not necessarily the latest activity.</p>
+          <dl>
+            <dt>Court order</dt><dd>A filed decision, order, or court-approved agreement.</dd>
+            <dt>Court filing</dt><dd>A document filed in the case, not a ruling.</dd>
+            <dt>Tentative ruling</dt><dd>A proposed decision, not a verified final order.</dd>
+            <dt>Docket only or docket reference</dt><dd>A case listing or reference, not a verified outcome.</dd>
+            <dt>Official agency record</dt><dd>A government record or announcement.</dd>
+            <dt>Regulatory archive summary</dt><dd>A summary of a topic, not an individual complaint or a finding.</dd>
+          </dl>
+          <p>A settlement is not a court ruling on liability.</p>
+        </details>
+        <nav className={styles.indexLinks} aria-label="Editorial information">
+          <Link href="/methodology">Editorial methodology</Link>
+          <Link href="/corrections">Request a correction</Link>
+          <Link href="/disclaimer">Legal disclaimer</Link>
+        </nav>
       </section>
     </InfoPage>
   );

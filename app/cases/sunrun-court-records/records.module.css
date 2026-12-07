@@ -29,3 +29,13 @@
 .pageBreak .continue{background:#10606a;color:white;border-radius:.5rem;padding:.65rem .85rem;text-decoration:none}
 .pageBreak .continue:hover{text-decoration:underline}
 .card{scroll-margin-top:6rem}
+
+.indexNotes{margin-block:1.25rem 0;color:var(--ink);font-size:1rem;line-height:1.55}
+.indexNotes > p{margin:0 0 .35rem}
+.recordGuide summary{width:fit-content;padding:.4rem 0;min-height:2.5rem;cursor:pointer;color:#0c606c;font-weight:650}
+.recordGuide dl{margin:.65rem 0 1rem;display:grid;gap:.15rem}
+.recordGuide dt{font-weight:700}
+.recordGuide dd{margin:0 0 .55rem}
+.recordGuide > p{margin:.45rem 0 .8rem}
+.indexLinks{display:flex;flex-wrap:wrap;gap:.15rem 1.1rem}
+.indexLinks a{display:inline-flex;align-items:center;min-height:2.5rem;color:#0c606c;text-decoration:underline;text-underline-offset:.2em}
