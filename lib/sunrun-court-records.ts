@@ -1,8 +1,8 @@
 import corpus from "./sunrun-court-corpus.json" with { type: "json" };
 
 export const courtRecordsPath = "/cases/sunrun-court-records";
-export const courtRecordsTitle = "Sunrun Legal Record: Search Cases and Complaints";
-export const courtRecordsDescription = "Search Sunrun court cases, dockets and regulatory complaints by state, keyword, record type or docket number.";
+export const courtRecordsTitle = "Sunrun Lawsuits and Court Records";
+export const courtRecordsDescription = "Search Sunrun lawsuits, court filings and regulatory complaints involving solar contracts, arbitration, disputed signatures and roof damage. Filter by state or docket.";
 export const courtRecordsUpdated = "2026-12-06";
 
 const diazFootnote = "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4";
