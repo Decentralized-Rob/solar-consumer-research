@@ -26,7 +26,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
   const selected = Object.fromEntries(options.map(({field,choices})=>{const v=readText(params[field]);return [field,choices.some(choice=>choice===v)?v:""];}));
   const results = filterCourtRecords({q,...selected});
   return (
-    <InfoPage eyebrow="Court and enforcement records" title="Sunrun Legal Record" lede={["Search Sunrun lawsuits, court filings, and regulatory complaints involving solar contracts, arbitration, disputed signatures, and roof damage.","See what homeowners alleged, how Sunrun responded, and what courts decided, where the public record shows it. Search by case name or docket number, or filter by state."]}>
+    <InfoPage eyebrow="Court and enforcement records" title="Sunrun Legal Record" lede={["Search Sunrun lawsuits, court filings, and regulatory records across the United States. The index links to publicly available complaints, motions, court orders, and enforcement actions.","Look up a case by name or docket number, or filter by state, issue, or record type. Case summaries distinguish what the parties alleged or argued from what a court or regulator decided."]}>
       <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/companies/sunrun">Sunrun research</Link><span aria-current="page">Court records</span></nav>
       <p className={styles.meta}>{courtRecords.length} indexed records · {new Set(courtRecords.map(r=>r.state)).size} states · Index updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
       <form action={courtRecordsPath} method="get" role="search" aria-label="Search Sunrun court and complaint records" className={styles.form}>
