@@ -18,7 +18,7 @@ export function InfoPage({
 }: {
   eyebrow: string;
   title: string;
-  lede: string;
+  lede: string | readonly string[];
   children: ReactNode;
   showLegalNotice?: boolean;
   currentStoryHref?: string;
@@ -34,7 +34,7 @@ export function InfoPage({
       <main className="info-main">
         <p className="eyebrow">{eyebrow}</p>
         <h1>{title}</h1>
-        <p className="info-lede">{lede}</p>
+        {typeof lede === "string" ? <p className="info-lede">{lede}</p> : lede.map((paragraph, index) => <p className="info-lede" key={index}>{paragraph}</p>)}
         {byline}
         {showShareButtons && shareDestination ? <ArticleShareButtons href={shareDestination} title={title} /> : null}
         {children}
