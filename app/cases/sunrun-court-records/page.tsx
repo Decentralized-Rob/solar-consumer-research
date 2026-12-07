@@ -3,8 +3,11 @@ import Link from "next/link";
 import { InfoPage } from "../../../components/info-page";
 import { courtRecords, courtRecordsDescription, courtRecordsPath, courtRecordsTitle, courtRecordsUpdated, filterCourtRecords } from "../../../lib/sunrun-court-records";
 import styles from "./records.module.css";
+import { LegacyRecordAnchor } from "./legacy-record-anchor";
 
-export const metadata: Metadata = {
+const reviewPagePath = courtRecordsPath + "?page=2";
+const firstPageCount = 5;
+const metadata: Metadata = {
   title: courtRecordsTitle,
   description: courtRecordsDescription,
   alternates: { canonical: courtRecordsPath },
@@ -13,7 +16,13 @@ export const metadata: Metadata = {
 };
 
 const fields = [["state","State"],["topic","Issue"],["evidence","Evidence type"]] as const;
-type Filters = { q?:string|string[]; state?:string|string[]; topic?:string|string[]; evidence?:string|string[] };
+type Filters = { q?:string|string[]; state?:string|string[]; topic?:string|string[]; evidence?:string|string[]; page?:string|string[] };
+
+export async function generateMetadata({ searchParams }: { searchParams: Promise<Filters> }): Promise<Metadata> {
+  const params = await searchParams;
+  if (params.page !== "2" || [params.q, params.state, params.topic, params.evidence].some(readText)) return metadata;
+  return { ...metadata, alternates: { canonical: reviewPagePath }, openGraph: { ...metadata.openGraph, url: reviewPagePath } };
+}
 function readText(value: string|string[]|undefined) {
   return typeof value === "string" ? value.trim().slice(0,120) : "";
 }
@@ -25,25 +34,33 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
   const options = fields.map(([field,label]) => ({ field,label,choices:[...new Set(courtRecords.map(r=>r[field]))].sort() }));
   const selected = Object.fromEntries(options.map(({field,choices})=>{const v=readText(params[field]);return [field,choices.some(choice=>choice===v)?v:""];}));
   const results = filterCourtRecords({q,...selected});
+  const searching = Boolean(q || Object.values(selected).some(Boolean));
+  const more = !searching && params.page === "2" && results.length > firstPageCount;
+  const showMore = !searching && !more && results.length > firstPageCount;
+  const visible = searching ? results : more ? results.slice(firstPageCount) : results.slice(0, firstPageCount);
+  const filtersActive = Object.values(selected).some(Boolean);
   return (
-    <InfoPage eyebrow="Court and enforcement records" title="Sunrun Legal Record" lede={["Search Sunrun lawsuits, court filings, and regulatory records across the United States. The index links to publicly available complaints, motions, court orders, and enforcement actions.","Look up a case by name or docket number, or filter by state, issue, or record type. Case summaries distinguish what the parties alleged or argued from what a court or regulator decided."]}>
-      <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/companies/sunrun">Sunrun research</Link><span aria-current="page">Court records</span></nav>
-      <p className={styles.meta}>{courtRecords.length} indexed records · {new Set(courtRecords.map(r=>r.state)).size} states · Index updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
+    <InfoPage eyebrow="Court and enforcement records" title="Sunrun Legal Record" className={styles.page} lede={["Search Sunrun lawsuits, court filings, and regulatory records across the United States. Find source links to complaints, motions, rulings, and enforcement actions.","Read what the parties alleged, what they argued, and what a court or regulator decided."]}>
+      {showMore && <LegacyRecordAnchor ids={results.slice(firstPageCount).map(r=>r.id)} nextPage={reviewPagePath} />}
+      <p className={styles.meta}>{courtRecords.length} indexed records · {new Set(courtRecords.map(r=>r.state)).size} states · Updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
       <form action={courtRecordsPath} method="get" role="search" aria-label="Search Sunrun court and complaint records" className={styles.form}>
-        <label htmlFor="court-query">Case name, docket number or keyword</label>
-        <p id="court-search-tip" className={styles.meta}>{"Search matches the wording in the index. Try “forged” and “forgery” separately."}</p>
-        <div className={styles.search}><input type="search" id="court-query" name="q" defaultValue={q} maxLength={120} placeholder="Arbitration, forged signature or 1:24-cv-11462" aria-describedby="court-search-tip court-search-help" /><button type="submit">Search</button></div>
-        <p id="court-search-help" className={styles.meta}>Search case entries and selected source excerpts. Open the source links to read the full documents.</p>
-        <fieldset className={styles.facets}><legend>Filter records</legend>
-          {options.map(({field,label,choices})=><label key={field}>{label}<select name={field} defaultValue={selected[field]}><option value="">All</option>{choices.map(option=><option key={option} value={option}>{option}</option>)}</select></label>)}
-        </fieldset>
-        <Link href={courtRecordsPath}>Clear search and filters</Link>
+        <label htmlFor="court-query">Search court records</label>
+        <p id="court-search-tip" className={styles.tip}>Try similar words separately. “Forged” and “forgery” can return different results.</p>
+        <div className={styles.search}><input type="search" id="court-query" name="q" defaultValue={q} maxLength={120} placeholder="Name, docket number, or keyword" aria-describedby="court-search-tip" /><button type="submit">Search</button></div>
+        <details className={styles.filterDetails} open={filtersActive || undefined}>
+          <summary>Filters</summary>
+          <fieldset className={styles.facets} aria-label="Filter court records">
+            {options.map(({field,label,choices})=><label key={field}>{label}<select name={field} defaultValue={selected[field]}><option value="">All</option>{choices.map(option=><option key={option} value={option}>{option}</option>)}</select></label>)}
+          </fieldset>
+          <button type="submit">Apply filters</button>
+        </details>
+        {searching && <Link className={styles.clear} href={courtRecordsPath}>Clear search and filters</Link>}
       </form>
       <section aria-labelledby="court-results">
-        <h2 id="court-results">{results.length} of {courtRecords.length} records</h2>
-        {results.length ? <div className={styles.list}>{results.map(r=><article className={styles.card} id={r.id} key={r.id} aria-labelledby={r.id+"-name"}>
+        <h2 id="court-results">{searching ? `${results.length} ${results.length === 1 ? "result" : "results"}` : more ? `Records ${firstPageCount + 1}–${results.length} of ${results.length}` : `First ${visible.length} of ${results.length} records`}</h2>
+        {visible.length ? <div className={styles.list}>{visible.map(r=><article className={styles.card} id={r.id} key={r.id} aria-labelledby={r.id+"-name"}>
           <p className={styles.meta}>{r.state} · {r.topic} · {r.evidence}</p>
-          <h3 id={r.id+"-name"}><Link href={courtRecordsPath+"#"+r.id}>{r.name}</Link></h3>
+          <h3 id={r.id+"-name"}><Link href={(courtRecords.indexOf(r) < firstPageCount ? courtRecordsPath : reviewPagePath)+"#"+r.id}>{r.name}</Link></h3>
           <p>{r.court}{r.dockets.length ? <><br/><strong>Docket {r.dockets.length===1?"number":"numbers"}:</strong> {r.dockets.join(" · ")}</> : null}
           {r.eventDate ? <><br/><strong>Record cited:</strong> <time dateTime={r.eventDate}>{formatDate(r.eventDate)}</time></> : null}</p>
           <p>{r.summary}</p>
@@ -54,6 +71,10 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           {r.sources.length || r.related ? <ul className={styles.sources}>{r.sources.map(([label,url])=><li key={url}><a href={url}>{label}</a></li>)}
           {r.related ? <li><Link href={r.related}>Related SolarComplaint reporting</Link></li> : null}</ul> : null}
         </article>)}</div> : <p>No matching records. Try a shorter term or clear one of the filters.</p>}
+        {(showMore || more) && <nav className={styles.pageBreak} aria-label="Court record pages">
+          {showMore ? <Link className={styles.continue} href={reviewPagePath}>See all {results.length - firstPageCount} remaining records</Link> : <Link className={styles.continue} href={courtRecordsPath}>Back to the first {firstPageCount} records</Link>}
+          <Link href="/companies/sunrun">Sunrun Research</Link>
+        </nav>}
       </section>
       <section id="methodology"><h2>How to read this index</h2>
         <p>This index combines reviewed decisions, public docket references, and anonymized regulatory archive topics. It is not a count of distinct lawsuits or all complaints against Sunrun. Related dockets may represent one dispute. Dates describe the cited records and do not necessarily reflect the latest events.</p>
