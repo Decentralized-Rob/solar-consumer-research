@@ -39,6 +39,9 @@ test("production route renders cases and sources without client JavaScript", asy
   assert.equal(response.status,200);
   const html = await response.text();
   assert.match(html,/<h1[^>]*>Sunrun Legal Record<\/h1>/);
+  assert.match(html,/<title>Sunrun Lawsuits and Court Records/);
+  assert.match(html,/<div class="info-lede"><p[^>]*>Search Sunrun lawsuits, court filings, and regulatory records across the United States\. The index links to publicly available complaints, motions, court orders, and enforcement actions\.<\/p><p[^>]*>Look up a case by name or docket number/);
+  assert.match(html,/<nav[^>]*aria-label="Breadcrumb"[^>]*>[\s\S]*?Sunrun research[\s\S]*?<\/nav>/);
   assert.match(html,/rel="canonical"[^>]*href="https:\/\/solarcomplaint\.com\/cases\/sunrun-court-records"/i);
   assert.match(html,/property="og:url" content="https:\/\/solarcomplaint\.com\/cases\/sunrun-court-records"/);
   assert.doesNotMatch(html,/<meta[^>]+name="robots"[^>]+content="noindex/);
@@ -137,4 +140,12 @@ test("Pinellas filings are findable by docket or roofing terms", () => {
   const matches = filterCourtRecords({q:"solar penetrations",state:"Florida",evidence:"Court filing"});
   assert.ok(matches.some(r=>r.id==="lombardi-v-sunrun"));
   assert.ok(matches.some(r=>r.id==="smith-v-sunrun-pinellas"));
+});
+
+
+test("court search explains word variations before the input", async () => {
+  const response = await worker.fetch(new Request("http://localhost"+path),env,ctx);
+  assert.equal(response.status,200);
+  const html = await response.text();
+  assert.match(html, /id="court-search-tip"[^>]*>Search matches the wording in the index\. Try “forged” and “forgery” separately\.<\/p>[\s\S]*?<input[^>]*aria-describedby="court-search-tip court-search-help"/);
 });
