@@ -15,3 +15,13 @@
 .card h3 a{color:#102e42}
 .sources{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem}
 @media(max-width:36rem){.facets{grid-template-columns:1fr}.form,.card{padding:.85rem}}
+
+.recordPage :global(.info-main){padding-top:2.75rem;scroll-margin-top:5rem}
+.recordPage :global(.info-main) > :global(.eyebrow){margin:0 0 .45rem}
+.recordPage :global(.info-main) > h1{font-size:clamp(2.1rem, 6vw, 3.65rem);line-height:1.08}
+.recordPage :global(.info-lede){max-width:42rem;margin:.65rem 0 .85rem;font-size:clamp(1.06rem, 2vw, 1.25rem);line-height:1.45}
+.breadcrumb{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem;margin:0 0 .6rem;font-size:.85rem;line-height:1.4}
+.breadcrumb a{color:var(--green);text-decoration:underline;text-underline-offset:.18em}
+.breadcrumb + .meta{margin:0 0 .6rem}
+.card{scroll-margin-top:6rem}
+@media(max-width:36rem){.recordPage :global(.info-main){padding-top:1.5rem}.search{margin-bottom:.6rem}}
