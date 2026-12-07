@@ -34,7 +34,7 @@ export function InfoPage({
       <main className="info-main">
         <p className="eyebrow">{eyebrow}</p>
         <h1>{title}</h1>
-        {typeof lede === "string" ? <p className="info-lede">{lede}</p> : lede.map((paragraph, index) => <p className="info-lede" key={index}>{paragraph}</p>)}
+        {typeof lede === "string" ? <p className="info-lede">{lede}</p> : <div className="info-lede">{lede.map((paragraph, index) => <p key={index} style={{ margin: index === 0 ? 0 : ".5em 0 0" }}>{paragraph}</p>)}</div>}
         {byline}
         {showShareButtons && shareDestination ? <ArticleShareButtons href={shareDestination} title={title} /> : null}
         {children}
