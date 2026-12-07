@@ -141,3 +141,11 @@ test("Pinellas filings are findable by docket or roofing terms", () => {
   assert.ok(matches.some(r=>r.id==="lombardi-v-sunrun"));
   assert.ok(matches.some(r=>r.id==="smith-v-sunrun-pinellas"));
 });
+
+
+test("court search explains word variations before the input", async () => {
+  const response = await worker.fetch(new Request("http://localhost"+path),env,ctx);
+  assert.equal(response.status,200);
+  const html = await response.text();
+  assert.match(html, /id="court-search-tip"[^>]*>Word variations can return different results\. Try “forged” and “forgery” separately\.<\/p>[\s\S]*?<input[^>]*aria-describedby="court-search-tip court-search-help"/);
+});
