@@ -3,7 +3,7 @@ import corpus from "./sunrun-court-corpus.json" with { type: "json" };
 export const courtRecordsPath = "/cases/sunrun-court-records";
 export const courtRecordsTitle = "Sunrun Legal Record: Search Cases and Complaints";
 export const courtRecordsDescription = "Search Sunrun court cases, dockets and regulatory complaints by state, keyword, record type or docket number.";
-export const courtRecordsUpdated = "2026-12-02";
+export const courtRecordsUpdated = "2026-12-06";
 
 const diazFootnote = "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4";
 const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-lawsuits";
@@ -11,6 +11,46 @@ const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-laws
 type SourceExcerpt = { text: string; label: string; url: string };
 type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary" | "Tentative ruling"; eventDate: string | null; summary: string; sources: [string,string][]; related: string | null; sourceExcerpt?: SourceExcerpt };
 const reviewed: Case[] = [
+  {
+    "id": "lombardi-v-sunrun",
+    "name": "Lombardi v. Sunrun Installation Services",
+    "state": "Florida",
+    "court": "Pinellas County Circuit Court",
+    "dockets": [
+      "26-005923-CI"
+    ],
+    "topic": "Roofing and contract costs",
+    "evidence": "Court filing",
+    "eventDate": "2026-11-05",
+    "summary": "The complaint alleges roof leaks after solar installation and refusal to remove panels for repairs. The filed lease lists five years of weather-tightness coverage for solar penetrations. Sunrun moved to compel arbitration on November 5, 2026. No ruling on that motion has been verified.",
+    "sources": [
+      [
+        "Pinellas County Clerk case search (docket entries 3 and 7)",
+        "https://courtrecords.mypinellasclerk.gov/MyCr/Cases/Search"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "smith-v-sunrun-pinellas",
+    "name": "Smith v. Sunrun Installation Services",
+    "state": "Florida",
+    "court": "Pinellas County Circuit Court",
+    "dockets": [
+      "24-004406-CI"
+    ],
+    "topic": "Roofing and contract costs",
+    "evidence": "Court filing",
+    "eventDate": "2025-04-24",
+    "summary": "Sunrun’s motion to set aside default includes a signed lease listing ten years of weather-tightness coverage for solar penetrations. The plaintiffs filed a voluntary dismissal with prejudice on April 24, 2025. The notice does not disclose terms or decide liability.",
+    "sources": [
+      [
+        "Pinellas County Clerk case search (docket entries 2, 6 and 8)",
+        "https://courtrecords.mypinellasclerk.gov/MyCr/Cases/Search"
+      ]
+    ],
+    "related": null
+  },
   {
     "id": "connecticut-v-sunrun",
     "name": "State of Connecticut v. Sunrun et al.",
