@@ -172,3 +172,16 @@ test("keyword searching still covers the records on page two", async () => {
   assert.equal(response.status,200);
   assert.deepEqual(ids(html),filterCourtRecords({q:query}).map(record=>record.id));
 });
+
+
+test("court index notes keep definitions out of the default view", async () => {
+  for (const suffix of ["", "?page=2"]) {
+    const response = await worker.fetch(new Request("http://localhost"+path+suffix), env, ctx);
+    assert.equal(response.status,200);
+    const html = await response.text();
+    assert.match(html,/These are selected records, not a complete list\. Allegations are not court findings\./);
+    assert.match(html,/<details(?![^>]*\bopen\b)[^>]*><summary>How to read this index<\/summary>[\s\S]*?<dt>Tentative ruling<\/dt>/);
+    assert.match(html,/<nav[^>]*aria-label="Editorial information"[^>]*>[\s\S]*?href="\/disclaimer"[^>]*>Legal disclaimer<\/a>/);
+    assert.doesNotMatch(html,/aria-label="Legal information disclaimer"/);
+  }
+});
