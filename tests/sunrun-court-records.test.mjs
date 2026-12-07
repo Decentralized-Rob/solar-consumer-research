@@ -39,6 +39,10 @@ test("production route renders cases and sources without client JavaScript", asy
   assert.equal(response.status,200);
   const html = await response.text();
   assert.match(html,/<h1[^>]*>Sunrun Legal Record<\/h1>/);
+  assert.match(html,/<title>Sunrun Lawsuits and Court Records/);
+  assert.match(html,/Search Sunrun lawsuits, court filings, and regulatory complaints\./);
+  assert.match(html,/solar contracts, arbitration, disputed signatures, and roof damage/);
+  assert.match(html,/<nav[^>]*aria-label="Breadcrumb"[^>]*>[\s\S]*?Sunrun research[\s\S]*?<\/nav>/);
   assert.match(html,/rel="canonical"[^>]*href="https:\/\/solarcomplaint\.com\/cases\/sunrun-court-records"/i);
   assert.match(html,/property="og:url" content="https:\/\/solarcomplaint\.com\/cases\/sunrun-court-records"/);
   assert.doesNotMatch(html,/<meta[^>]+name="robots"[^>]+content="noindex/);
