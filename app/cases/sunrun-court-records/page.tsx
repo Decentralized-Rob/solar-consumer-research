@@ -31,7 +31,8 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
       <p className={styles.meta}>{courtRecords.length} indexed records · {new Set(courtRecords.map(r=>r.state)).size} states · Index updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
       <form action={courtRecordsPath} method="get" role="search" aria-label="Search Sunrun court and complaint records" className={styles.form}>
         <label htmlFor="court-query">Case name, docket number or keyword</label>
-        <div className={styles.search}><input type="search" id="court-query" name="q" defaultValue={q} maxLength={120} placeholder="Arbitration, forged signature or 1:24-cv-11462" aria-describedby="court-search-help" /><button type="submit">Search</button></div>
+        <p id="court-search-tip" className={styles.meta}>{"Word variations can return different results. Try “forged” and “forgery” separately."}</p>
+        <div className={styles.search}><input type="search" id="court-query" name="q" defaultValue={q} maxLength={120} placeholder="Arbitration, forged signature or 1:24-cv-11462" aria-describedby="court-search-tip court-search-help" /><button type="submit">Search</button></div>
         <p id="court-search-help" className={styles.meta}>Search case entries and selected source excerpts. Open the source links to read the full documents.</p>
         <fieldset className={styles.facets}><legend>Filter records</legend>
           {options.map(({field,label,choices})=><label key={field}>{label}<select name={field} defaultValue={selected[field]}><option value="">All</option>{choices.map(option=><option key={option} value={option}>{option}</option>)}</select></label>)}
