@@ -55,3 +55,32 @@ test("renders resources as a decision hub with crawlable internal paths", async 
   assert.match(html, /"@type":"ItemList"/i);
   assert.doesNotMatch(html, /noindex/i);
 });
+
+test("redirects the legacy states URL and links directly to the state directory", async () => {
+  const worker = await loadWorker();
+  const requestPage = (path) => worker.fetch(
+    new Request(`http://localhost${path}`, { headers: { accept: "text/html" } }),
+    env,
+    ctx,
+  );
+
+  const legacyResponse = await requestPage("/states");
+  assert.equal(legacyResponse.status, 308);
+  assert.equal(new URL(legacyResponse.headers.get("location"), "http://localhost").pathname, "/resources");
+
+  const directory = await requestPage("/resources");
+  assert.equal(directory.status, 200);
+  assert.match(await directory.text(), /id="state-directory"/);
+
+  for (const path of [
+    "/research/sunrun-25-year-solar-contracts",
+    "/research/sunrun-home-depot-sales-home-visit",
+    "/goodleap/resources",
+  ]) {
+    const response = await requestPage(path);
+    assert.equal(response.status, 200, path);
+    const html = await response.text();
+    assert.match(html, /href="\/resources#state-directory"/, path);
+    assert.doesNotMatch(html, /href="\/states"/, path);
+  }
+});
