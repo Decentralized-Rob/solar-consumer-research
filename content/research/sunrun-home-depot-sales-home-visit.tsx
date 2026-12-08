@@ -81,7 +81,7 @@ export function SunrunHomeDepotBody() {
         <p>Sunrun’s leases and power purchase agreements can run for decades. We’ve spent considerably more time looking at what happens on the other end of those conversations: the contracts, complaints, investigations and court cases that can come years later.</p>
         <p>So if someone approaches you about solar while you’re shopping, there’s no emergency.</p>
         <p>Finish buying the faucet. Then do the homework.</p>
-        <p><Link href="/research/sunrun-25-year-solar-contracts">See how Sunrun’s long-term solar contracts work →</Link><br/><Link href="/companies/sunrun">Research Sunrun complaints, investigations and consumer resources →</Link><br/><Link href="/states">Find solar consumer resources in your state →</Link></p>
+        <p><Link href="/research/sunrun-25-year-solar-contracts">See how Sunrun’s long-term solar contracts work →</Link><br/><Link href="/companies/sunrun">Research Sunrun complaints, investigations and consumer resources →</Link><br/><Link href="/resources#state-directory">Find solar consumer resources in your state →</Link></p>
       </section>
 
       <section className="info-section">
