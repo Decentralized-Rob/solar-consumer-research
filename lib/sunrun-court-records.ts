@@ -588,6 +588,27 @@ reviewed.push(...([
   }
 ] satisfies Case[]));
 
+reviewed.push({
+  "id": "griffin-v-sunrun-national-grid",
+  "name": "Griffin v. Sunrun and National Grid",
+  "state": "Massachusetts",
+  "court": "Massachusetts Superior Court, Bristol County",
+  "dockets": [
+    "2673CV00415"
+  ],
+  "topic": "Consumer protection",
+  "evidence": "Docket reference",
+  "eventDate": "2026-05-11",
+  "summary": "The public docket mirror identifies Sunrun and National Grid as defendants and lists a May 11, 2026 Chapter 93A claim, complaint and notice to the Massachusetts Attorney General. The source was last refreshed May 12, 2026. Later case activity and any ruling have not been verified.",
+  "sources": [
+    [
+      "Public docket and May 11, 2026 entries (mirror)",
+      "https://trellis.law/case/25005/2673cv00415/griffin-brendan-vs-sunrun-inc-a-delaware-corporation-et-al"
+    ]
+  ],
+  "related": null
+});
+
 export const courtRecords: Case[] = [...reviewed, ...corpus as Case[]];
 
 export const courtRecordStats = {
