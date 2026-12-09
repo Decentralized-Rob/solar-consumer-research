@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { InfoPage } from "../../../components/info-page";
-import { courtRecords, courtRecordsDescription, courtRecordsPath, courtRecordsTitle, courtRecordsUpdated, filterCourtRecords } from "../../../lib/sunrun-court-records";
+import { courtRecords, courtRecordStats, courtRecordsDescription, courtRecordsPath, courtRecordsTitle, courtRecordsUpdated, filterCourtRecords } from "../../../lib/sunrun-court-records";
 import styles from "./records.module.css";
 import { LegacyRecordAnchor } from "./legacy-record-anchor";
 
@@ -15,7 +15,7 @@ const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: courtRecordsTitle, description: courtRecordsDescription, images: ["/og.png"] },
 };
 
-const fields = [["state","State"],["topic","Issue"],["evidence","Evidence type"]] as const;
+const fields = [["state","State or territory"],["topic","Issue"],["evidence","Evidence type"]] as const;
 type Filters = { q?:string|string[]; state?:string|string[]; topic?:string|string[]; evidence?:string|string[]; page?:string|string[] };
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<Filters> }): Promise<Metadata> {
@@ -42,7 +42,8 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
   return (
     <InfoPage eyebrow="Court and enforcement records" title="Sunrun Legal Record" showLegalNotice={false} className={styles.page} lede={["Search Sunrun lawsuits, court filings, and regulatory records across the United States. Find source links to complaints, motions, rulings, and enforcement actions.","Read what the parties alleged, what they argued, and what a court or regulator decided."]}>
       {showMore && <LegacyRecordAnchor ids={results.slice(firstPageCount).map(r=>r.id)} nextPage={reviewPagePath} />}
-      <p className={styles.meta}>{courtRecords.length} indexed records · {new Set(courtRecords.map(r=>r.state)).size} states · Updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
+      <p className={styles.meta}>{courtRecordStats.indexedRecords} indexed records · {courtRecordStats.jurisdictions} states and territories · Updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
+      <p className={styles.meta}>{courtRecordStats.courtCaseEntries} court case entries · {courtRecordStats.regulatoryTopics} regulatory topics</p>
       <form action={courtRecordsPath} method="get" role="search" aria-label="Search Sunrun court and complaint records" className={styles.form}>
         <label htmlFor="court-query">Search court records</label>
         <p id="court-search-tip" className={styles.tip}>Try similar words separately. “Forged” and “forgery” can return different results.</p>
@@ -80,7 +81,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
         <p>These are selected records, not a complete list. Allegations are not court findings.</p>
         <details className={styles.recordGuide}>
           <summary>How to read this index</summary>
-          <p>One dispute can have several docket numbers. The date shown is for the cited record, not necessarily the latest activity.</p>
+          <p>One dispute can have several docket numbers. Some cases name Sunrun as plaintiff. The date shown is for the cited record, not necessarily the latest activity.</p>
           <dl>
             <dt>Court order</dt><dd>A filed decision, order, or court-approved agreement.</dd>
             <dt>Court filing</dt><dd>A document filed in the case, not a ruling.</dd>

@@ -3,7 +3,7 @@ import corpus from "./sunrun-court-corpus.json" with { type: "json" };
 export const courtRecordsPath = "/cases/sunrun-court-records";
 export const courtRecordsTitle = "Sunrun Lawsuits and Court Records";
 export const courtRecordsDescription = "Search Sunrun lawsuits, court filings and regulatory records. Find complaints, motions, court orders and enforcement actions by case name, docket, state or issue.";
-export const courtRecordsUpdated = "2026-12-06";
+export const courtRecordsUpdated = "2026-12-09";
 
 const diazFootnote = "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4";
 const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-lawsuits";
@@ -393,7 +393,209 @@ reviewed.push(...([
   }
 ] satisfies Case[]));
 
+reviewed.push(...([
+  {
+    "id": "allstate-nicholson-v-bright-planet-sunrun",
+    "name": "Allstate Insurance Co. v. Bright Planet Solar and Sunrun",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Waterbury",
+    "dockets": [
+      "UWY-CV26-6097582-S"
+    ],
+    "topic": "Installer responsibility",
+    "evidence": "Court filing",
+    "eventDate": "2026-08-14",
+    "summary": "Sunrun's cross-complaint seeks indemnification and reimbursement from Bright Planet Solar over alleged installation damage. It identifies a February 7, 2017 Master Turnkey Contract for the work at issue and quotes its indemnity and insurance provisions. Sunrun denies liability. These are party allegations; no finding of liability was verified.",
+    "sources": [
+      [
+        "Sunrun's August 14, 2026 cross-complaint (court PDF)",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33333140"
+      ],
+      [
+        "Sunrun's August 14, 2026 answer (court PDF)",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33332525"
+      ],
+      [
+        "Connecticut court docket",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=UWYCV266097582S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "sierra-lugo-v-sunrun",
+    "name": "Sierra Lugo v. Sunrun PR Operations and Máximo Solar",
+    "state": "Puerto Rico",
+    "court": "Supreme Court of Puerto Rico",
+    "dockets": [
+      "CC-2024-0599"
+    ],
+    "topic": "Signatures and arbitration",
+    "evidence": "Court order",
+    "eventDate": "2026-07-10",
+    "summary": "The homeowner challenged consent to a Sunrun lease after alleged system failures. Installer Máximo Solar invoked the lease's arbitration clause. The Puerto Rico Supreme Court held that the arbitrator must decide scope and applicability where the delegation clause was not specifically challenged, set aside the ordered evidentiary hearing, and stayed proceedings pending arbitration.",
+    "sources": [
+      [
+        "July 10, 2026 opinion and judgment (official PDF)",
+        "https://dts.poderjudicial.pr/ts/2026/2026tspr76.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "sunrun-v-currier",
+    "name": "Sunrun v. Currier",
+    "state": "Massachusetts",
+    "court": "Massachusetts Superior Court, Plymouth County",
+    "dockets": [
+      "2483CV00609"
+    ],
+    "topic": "Contract collection",
+    "evidence": "Court filing",
+    "eventDate": "2025-02-18",
+    "summary": "A joint pretrial memorandum identifies Sunrun as the plaintiff in a contract dispute. It sets out Sunrun’s payment claim and the homeowner’s contention that she did not receive promised savings. The document presents the parties’ positions, not court findings. No final judgment has been verified.",
+    "sources": [
+      [
+        "Filed joint pretrial memorandum preview (mirror)",
+        "https://trellis.law/doc/266782903/sunrun-inc-f-d-b-a-vivint-solar-developer-llc-colette-currier-also-known-as-colette-jeanne-currier-a-k-a-colette-jeanne-wildman-s-jointmemorandum-pre-trial-memorandum"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "seals-v-sunrun",
+    "name": "Seals v. Sunrun",
+    "state": "Maryland",
+    "court": "U.S. District Court, District of Maryland",
+    "dockets": [
+      "8:24-cv-01534"
+    ],
+    "topic": "Arbitration and waiver",
+    "evidence": "Court order",
+    "eventDate": "2024-12-05",
+    "summary": "The court granted Sunrun’s motion to compel arbitration and stayed the action. Seals accepted that an arbitration agreement existed but argued Sunrun had waived enforcement through litigation. The court rejected waiver; it did not decide the underlying claims. The order was signed December 4 and filed December 5, 2024.",
+    "sources": [
+      [
+        "Signed federal arbitration order (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-mdd-8_24-cv-01534/pdf/USCOURTS-mdd-8_24-cv-01534-0.pdf"
+      ],
+      [
+        "GovInfo court record",
+        "https://www.govinfo.gov/app/details/USCOURTS-mdd-8_24-cv-01534"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "summit-v-oppong-sunrun",
+    "name": "Summit Solar Solutions v. Oppong and Sunrun",
+    "state": "Massachusetts",
+    "court": "Massachusetts Superior Court, Worcester County",
+    "dockets": [
+      "2385CV00200"
+    ],
+    "topic": "Commercial contract",
+    "evidence": "Docket reference",
+    "eventDate": "2023-06-12",
+    "summary": "The public docket mirror names Sunrun as a defendant in a commercial contract action filed by Summit Solar Solutions. It lists a notice of voluntary dismissal as to Sunrun on June 12, 2023. That entry does not establish a ruling on the merits.",
+    "sources": [
+      [
+        "Public docket (mirror)",
+        "https://trellis.law/case/25027/2385cv00200/summit-solar-solutions-llc-d-b-a-summit-energy-group-vs-oppong-francis-et-al"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "sunrun-v-spencer",
+    "name": "Sunrun v. Spencer",
+    "state": "Massachusetts",
+    "court": "Massachusetts Superior Court, Plymouth County",
+    "dockets": [
+      "2483CV00914"
+    ],
+    "topic": "Contract collection and counterclaim",
+    "evidence": "Docket reference",
+    "eventDate": "2024-12-13",
+    "summary": "Sunrun brought this contract action as plaintiff. The docket mirror records Spencer’s counterclaim in December 2024 and Sunrun’s answer and motion to dismiss that counterclaim on December 13. No ruling on the counterclaim has been verified.",
+    "sources": [
+      [
+        "Public docket (mirror)",
+        "https://trellis.law/case/25023/2483cv00914/sunrun-inc-f-d-b-a-vivint-solar-developer-llc-vs-alafia-spencer-also-known-as-alafia-rochshell-spencer"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "sunrun-v-marcotte",
+    "name": "Sunrun v. Marcotte",
+    "state": "Massachusetts",
+    "court": "Massachusetts Superior Court, Middlesex County",
+    "dockets": [
+      "2481CV02611"
+    ],
+    "topic": "Contract collection",
+    "evidence": "Docket reference",
+    "eventDate": "2024-12-04",
+    "summary": "Sunrun filed this contract action as plaintiff on October 4, 2024. The docket mirror records receipt of Marcotte’s answer on December 4. No judgment or other outcome has been verified.",
+    "sources": [
+      [
+        "Public docket (mirror)",
+        "https://trellis.law/case/25017/2481cv02611/sunrun-inc-f-d-b-a-vivint-solar-developer-llc-vs-william-marcotte-also-known-as-william-roland-marcotte"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "sunrun-v-nkuubi",
+    "name": "Sunrun v. Nkuubi",
+    "state": "Massachusetts",
+    "court": "Massachusetts Superior Court, Middlesex County (Lowell)",
+    "dockets": [
+      "2481CV02127"
+    ],
+    "topic": "Contract collection",
+    "evidence": "Court order",
+    "eventDate": "2025-03-10",
+    "summary": "The cited court form records a clerk’s default judgment for Sunrun in a contract collection action. It lists $80,115.44 in damages and $7,459.31 in interest, totaling $87,574.75. The judgment was entered under Rule 55(b)(1). Later disposition has not been verified.",
+    "sources": [
+      [
+        "March 10, 2025 default judgment preview (court form, mirror)",
+        "https://trellis.law/doc/266906132/judgment-entered-on-this-date-default-judgment-mrcp-55-b-1-by-clerk-presiding-hon-brent-a-tingle-judgment-for-sunrun-inc-f-d-b-a-vivint-solar-developer-llc-judgment-against-trevor-nkuubi-terms-judgment-interest-begins-05-31-2024-jdgmnt-date-03-10"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "acuna-v-sunrun",
+    "name": "Acuna v. Sunrun Installation Services",
+    "state": "California",
+    "court": "California Superior Court, Los Angeles County",
+    "dockets": [
+      "26STCV19004"
+    ],
+    "topic": "Signatures and arbitration",
+    "evidence": "Tentative ruling",
+    "eventDate": "2026-11-06",
+    "summary": "The reproduced tentative ruling proposes denying Sunrun’s motion to compel arbitration. It describes Acuna’s unrebutted account that he could electronically sign the agreement but could not review its contents, and analyzes fraud in the execution and electronic-record retention. A final order adopting the tentative ruling has not been verified.",
+    "sources": [
+      [
+        "November 6, 2026 tentative ruling text (mirror)",
+        "https://www.decisiondepot.legal/cases/384697"
+      ]
+    ],
+    "related": null
+  }
+] satisfies Case[]));
+
 export const courtRecords: Case[] = [...reviewed, ...corpus as Case[]];
+
+export const courtRecordStats = {
+  indexedRecords: courtRecords.length,
+  courtCaseEntries: courtRecords.filter(record => record.dockets.length > 0).length,
+  regulatoryTopics: courtRecords.filter(record => record.evidence === "Regulatory archive summary").length,
+  jurisdictions: new Set(courtRecords.map(record => record.state)).size,
+};
 
 const fold = (value: string) => value.toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "").replace(/[^a-z0-9]/g, "");
 export function filterCourtRecords({q="",state="",topic="",evidence=""}: {q?:string;state?:string;topic?:string;evidence?:string}) {

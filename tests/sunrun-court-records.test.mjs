@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { courtRecords, filterCourtRecords } from "../lib/sunrun-court-records.ts";
+import { courtRecords, courtRecordStats, filterCourtRecords } from "../lib/sunrun-court-records.ts";
 import { default as worker } from "../dist/server/index.js";
 
 const path = "/cases/sunrun-court-records";
@@ -29,7 +29,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
       seen.add(key);
     }
     for (const [,url] of r.sources) {
-      assert.ok(["azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov"].includes(new URL(url).hostname),url);
+      assert.ok(["azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal"].includes(new URL(url).hostname),url);
       assert.equal(new URL(url).protocol,"https:");
     }
   }
@@ -89,6 +89,9 @@ test("discovery links and sitemap point to the canonical index", async () => {
 
 test("expanded index searches regulatory matters and keeps them separate from dockets", () => {
   assert.ok(courtRecords.length > 50);
+  assert.equal(courtRecordStats.courtCaseEntries + courtRecordStats.regulatoryTopics, courtRecordStats.indexedRecords);
+  assert.equal(courtRecordStats.regulatoryTopics, 11);
+  assert.equal(filterCourtRecords({state:"Puerto Rico"}).length, 1);
   assert.equal(filterCourtRecords({q:"signature", state:"Illinois"})[0]?.id, "il-signatures");
   assert.equal(filterCourtRecords({q:"C-24-CV-25-002165"})[0]?.id, "taylor-v-sunrun");
   assert.equal(filterCourtRecords({state:"Illinois", evidence:"Court order"}).length, 0);
@@ -132,6 +135,8 @@ test("Homepage leads with Sunrun court records and complaint filing", async () =
 test("tentative rulings and filed decisions remain separate in search", () => {
   assert.equal(filterCourtRecords({q:"25CECG03536",evidence:"Tentative ruling"})[0]?.id,"calderon-v-sunrun");
   assert.equal(filterCourtRecords({q:"26CECG00082",evidence:"Court order"}).length,0);
+  assert.equal(filterCourtRecords({q:"26STCV19004",evidence:"Court order"}).length,0);
+  assert.equal(filterCourtRecords({q:"26STCV19004",evidence:"Tentative ruling"})[0]?.id,"acuna-v-sunrun");
   assert.equal(filterCourtRecords({q:"22STCV25672",evidence:"Court order"})[0]?.id,"mondragon-v-sunrun");
   assert.equal(filterCourtRecords({q:"2:24-cv-00034"})[0]?.id,"vivint-v-sunrun");
 });
