@@ -79,14 +79,14 @@ export const researchStories: ResearchStory[] = [
   id: "sunrun-38-billion-contract-validity",
   slug: "sunrun-38-billion-contract-validity",
   href: "/research/sunrun-38-billion-contract-validity",
-  title: "Sunrun Reports $38.9 Billion in Future Revenue. Courts Are Questioning Customer Signatures.",
+  title: "Sunrun Reports $38.9 Billion in Contracted Revenue. Homeowners Dispute Signatures.",
   deck: "A sentence about signed customer agreements survived 21 SEC reports. New Jersey courts and Connecticut regulators have been examining how those contracts were obtained.",
   summary: "Sunrun reported $38.9 billion in future contracted revenue in November 2026. Five years of SEC statements meet New Jersey signature cases, Connecticut cancellation remedies and Supreme Court disclosure precedent.",
   seoTitle: "Sunrun $38.9B Future Revenue and Disputed Customer Signatures",
   seoDescription: "Sunrun's November 2026 10-Q reports $38.9B in future contract revenue. Read the repeated SEC wording, New Jersey signature cases, and Connecticut remedies.",
   keywords: ["Sunrun $38.9 billion", "Sunrun investor disclosure", "Sunrun forged signature lawsuit", "Sunrun signed customer agreements", "Sunrun Q3 2026 10-Q", "Macquarie securities law", "Sunrun contract cancellation"],
   openGraphTitle: "Sunrun's $38.9 Billion Contract Question",
-  socialDescription: "Twenty-one Sunrun SEC reports describe signed customer agreements. New Jersey judges and Connecticut regulators have been examining how those agreements were executed.",
+  socialDescription: "Sunrun’s SEC filings describe signed customer agreements. In New Jersey, homeowners disputed signatures and courts ordered limited discovery into whether agreements were formed.",
   twitterDescription: "Sunrun Q3 2026: $38.9B in future contracted revenue, repeated signed-agreement language, and court disputes over signatures.",
   lede: "Sunrun's November 4 SEC filing reports $38.9 billion in contracted but unrecognized revenue. Five years of language about signed customer agreements now sit beside federal litigation over who actually signed them.",
   publishedAt: "November 5, 2026",
@@ -269,6 +269,36 @@ export const researchStories: ResearchStory[] = [
   authorSlug: "jules-young",
   section: "Research",
   featured: false,
+},
+  {
+  id: "sunrun-sec-filings-contractor-risk",
+  slug: "sunrun-sec-filings-contractor-risk",
+  href: "/research/sunrun-sec-filings-contractor-risk",
+  title: "Sunrun’s SEC Filings Warn About Installation Risk. A Roofing Lawsuit Shows Where It Draws the Line.",
+  deck: "Sunrun says it is responsible for every energy system installation. In Connecticut, it called a roofing introduction a personal referral and sought reimbursement for money it said it paid the roofer.",
+  summary: "Sunrun’s SEC filings, earnings remarks, court filings and Massachusetts permit records show which contractor risks the affiliate sales figures don’t measure.",
+  seoTitle: "Sunrun (RUN) Contractor Risk: SEC Filings and Roofing Litigation",
+  seoDescription: "Sunrun’s SEC filings describe its installation risk. Court filings and permit records show how it handles roofing tied to solar sales.",
+  socialDescription: "Sunrun reports installation risk in its SEC filings. A Connecticut roofing case and Massachusetts permit records show where the company draws the line.",
+  stateCodes: [
+    "CT",
+    "MA"
+  ],
+  companies: [
+    "Sunrun"
+  ],
+  topics: [
+    "Sunrun SEC filings",
+    "Sunrun earnings",
+    "Sunrun roofing litigation",
+    "contractor risk",
+    "Mishler v. Sunrun"
+  ],
+  publishedAt: "December 10, 2026",
+  datePublished: "2026-12-10",
+  dateModified: "2026-12-10",
+  author: "Solar Consumer Research",
+  section: "Research"
 },
   {
   id: "sunrun-solar-design-changes-change-orders",

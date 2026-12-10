@@ -12,8 +12,9 @@ import { article as article9 } from "./sunrun-new-jersey-complaints-lawsuits";
 import { article as article10 } from "./sunrun-parra-roof-arbitration";
 import { article as article11 } from "./sunrun-q3-2026-earnings";
 import { article as article12 } from "./sunrun-sales-controls-investor-reporting";
-import { article as article13 } from "./sunrun-solar-design-changes-change-orders";
-import { article as article14 } from "./titan-solar-power-loan-holder-rule";
+import { article as article13 } from "./sunrun-sec-filings-contractor-risk";
+import { article as article14 } from "./sunrun-solar-design-changes-change-orders";
+import { article as article15 } from "./titan-solar-power-loan-holder-rule";
 
 const discoveredArticles = [
   article0,
@@ -31,6 +32,7 @@ const discoveredArticles = [
   article12,
   article13,
   article14,
+  article15,
 ];
 
 export const researchArticles = new Map(
