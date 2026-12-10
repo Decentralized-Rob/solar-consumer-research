@@ -1,5 +1,5 @@
 import { NextRequest } from "next/server";
-import { createSupabaseAdminClient } from "../../../lib/supabase/server";
+import { saveSourceSubmission } from "../../../lib/intake-storage";
 import { verifyTurnstile } from "../../../lib/turnstile";
 
 type SourceSubmission = { url?: unknown; title?: unknown; note?: unknown; email?: unknown; turnstileToken?: unknown; website?: unknown };
@@ -24,10 +24,11 @@ export async function POST(request: NextRequest) {
   if (verification.configurationError) return Response.json({ error: "This form is temporarily unavailable." }, { status: 503 });
   if (!verification.ok) return Response.json({ error: "Complete the verification check and try again." }, { status: 400 });
 
-  const { error: databaseError } = await createSupabaseAdminClient().from("source_submissions").insert({
-    id: crypto.randomUUID(), url, title: title || null, note, email: email || null,
-  });
-  if (databaseError) return Response.json({ error: "Your link could not be recorded. Please try again." }, { status: 500 });
+  try {
+    await saveSourceSubmission({ url, title: title || null, note, email: email || null });
+  } catch {
+    return Response.json({ error: "Your link could not be recorded. Please try again later or email contact@solarcomplaint.com." }, { status: 503 });
+  }
 
   return Response.json({ received: true }, { status: 201 });
 }

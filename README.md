@@ -39,7 +39,8 @@ Public-source corrections and focused website improvements are welcome. Read [CO
 ## Technical overview
 
 - React 19 with Next-compatible routing through Vinext
-- Supabase Postgres for public research data and private intake
+- Supabase Postgres for database-backed public research and historical intake
+- Private Google Sheets intake through a signed Apps Script receiver (enabled separately at cutover)
 - Server-side Cloudflare Turnstile verification for public submission routes
 - Public editorial search over local published research metadata, independent of Supabase
 - Separate PostgreSQL full-text search infrastructure with weighted indexes
@@ -82,6 +83,8 @@ npm test
 
 Migrations live in `supabase/migrations/` and should be applied in timestamp order. The schema includes public research content, private intake, administrative controls, audit records, source-domain enforcement, and indexed full-text search. Historical authenticated-intake tables are retained; the obsolete application routes have been removed. See [legacy intake retirement](docs/legacy-intake-retirement.md) for the separate database rollout.
 
+Current private submissions can use Google Sheets independently of Supabase. Follow [Google Sheets intake setup](docs/google-sheets-intake.md). The storage provider remains Supabase until the receiver is deployed and the server sets `INTAKE_STORAGE=google_sheets`.
+
 ## Status
 
-The public site is live at [solarcomplaint.com](https://solarcomplaint.com). State pages, federal resources, public guides, research pages, company and case research, and the private research-help flow are active. Public editorial search is available at `/search`. The separate public `GET /api/search` endpoint is rate-limited at the Cloudflare edge and searches database-backed content rather than the editorial registry.
+The public site is live at [solarcomplaint.com](https://solarcomplaint.com). State pages, federal resources, public guides, research pages, company and case research, and direct email for research help are active. Public editorial search is available at `/search`. The separate public `GET /api/search` endpoint is rate-limited at the Cloudflare edge and searches database-backed content rather than the editorial registry.
