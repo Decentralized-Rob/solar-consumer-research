@@ -94,6 +94,7 @@ export function SunrunMishlerRoofingBody() {
 
     <section className="info-section">
       <h2>Related research</h2>
+      <p><Link href="/research/sunrun-sec-filings-contractor-risk">See what Sunrun tells investors about contractor risk</Link>.</p>
       <p><Link href="/companies/sunrun">Sunrun lawsuits, investigations and consumer resources →</Link></p>
       <p><Link href="/states/connecticut">Connecticut solar consumer resources →</Link></p>
       <p><Link href="/research/sunrun-parra-roof-arbitration">California Sunrun roof dispute →</Link></p>

@@ -96,6 +96,7 @@ export function SunrunQ3EarningsBody() {
 
       <p>Sunrun&rsquo;s second-quarter report helps explain the scrutiny. It recorded 19,793 new subscribers, down 31% from a year earlier, and reduced its 2026 cash-generation outlook to $200 million–$375 million, excluding specified equipment investments. <a href={q2Independent} target="_blank" rel="noreferrer">Utility Dive reported</a> that Sunrun was moving away from reliance on outside sales affiliates and expanding its direct-sales operation, with Freedom Forever&rsquo;s bankruptcy adding to the disruption. Those were measurable pressures entering the November 4 report. The underlying second-quarter operating figures are available in the <a href={q2Source} target="_blank" rel="noreferrer">second-quarter results</a>.</p>
       <p><Link href="/research/sunrun-freedom-forever-bankruptcy-cash-outlook">Read GLJ’s April warning and what Sunrun later said about Freedom Forever’s bankruptcy</Link>.</p>
+      <p><Link href="/research/sunrun-sec-filings-contractor-risk">Read how Sunrun’s SEC filings and court records describe contractor risk</Link>.</p>
     </section>
 
     <section id="settlement" className="info-section">
