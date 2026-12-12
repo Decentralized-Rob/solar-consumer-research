@@ -3,14 +3,120 @@ import corpus from "./sunrun-court-corpus.json" with { type: "json" };
 export const courtRecordsPath = "/cases/sunrun-court-records";
 export const courtRecordsTitle = "Sunrun Lawsuits and Court Records";
 export const courtRecordsDescription = "Search Sunrun lawsuits, court filings and regulatory records. Find complaints, motions, court orders and enforcement actions by case name, docket, state or issue.";
-export const courtRecordsUpdated = "2026-12-09";
+export const courtRecordsUpdated = "2026-12-12";
 
 const diazFootnote = "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4";
 const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-lawsuits";
 
 type SourceExcerpt = { text: string; label: string; url: string };
-type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary" | "Tentative ruling"; eventDate: string | null; summary: string; sources: [string,string][]; related: string | null; sourceExcerpt?: SourceExcerpt };
+type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary" | "Tentative ruling"; eventDate: string | null; summary: string; sources: [string,string][]; related: string | null; attachments?: string[]; sourceExcerpt?: SourceExcerpt };
 const reviewed: Case[] = [
+  {
+    "id": "gol-v-sunrun",
+    "name": "Gol v. Sunrun Inc.",
+    "state": "California",
+    "court": "U.S. District Court, Southern District of California",
+    "dockets": [
+      "3:26-cv-07036"
+    ],
+    "topic": "Telemarketing",
+    "evidence": "Court filing",
+    "eventDate": "2026-12-11",
+    "summary": "In a proposed class action filed December 11, 2026, Gol alleges he received three marketing texts despite being on the National Do Not Call Registry. Screenshots on pages 4 and 5 advertise three months of solar for $3 and say California homeowners may qualify for a backup battery at no additional cost. The complaint attributes the messages to Sunrun. The screenshots alone do not establish who sent them.",
+    "sources": [
+      [
+        "Original complaint with text messages, pages 4–5 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.casd.881837/gov.uscourts.casd.881837.1.0.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "strickland-v-sunrun",
+    "name": "Strickland v. Sunrun Inc.",
+    "state": "California",
+    "court": "U.S. District Court, Northern District of California",
+    "dockets": [
+      "4:23-cv-05034",
+      "5:23-cv-05034"
+    ],
+    "topic": "Telemarketing",
+    "evidence": "Court filing",
+    "eventDate": "2026-11-19",
+    "summary": "Sunrun said Astoria Company supplied a lead from a QuoteWallet form. Sunrun attributed the calls to its former subsidiary Clean Energy Experts LLC (Solar America) and identified Zeus as Solar America’s dialing platform. Strickland denied submitting her information for a solar quote on or about July 8, 2023. The parties’ 2025 discovery responses were filed on November 19, 2026, in a dispute over substituting a plaintiff. These are competing accounts of consent.",
+    "attachments": [
+      "101-1 • Declaration supporting the sealing request",
+      "101-2 • Proposed sealing order",
+      "101-3 • Deposition excerpts filed with the sealing request",
+      "102-3 • Deposition excerpts filed with the opposition",
+      "102-5 • Plea agreement from a separate 2012 proceeding"
+    ],
+    "sources": [
+      [
+        "Sunrun’s answers on lead sources and consent, pages 3–6 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.418865/gov.uscourts.cand.418865.102.2.pdf"
+      ],
+      [
+        "Strickland’s answers to requests for admission, page 2 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.418865/gov.uscourts.cand.418865.102.4.pdf"
+      ],
+      [
+        "Sunrun’s opposition and discussion of web forms, page 10 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.418865/gov.uscourts.cand.418865.102.0.pdf"
+      ],
+      [
+        "Counsel’s declaration identifying the exhibits (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.418865/gov.uscourts.cand.418865.102.1.pdf"
+      ],
+      [
+        "Motion concerning sealing (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.418865/gov.uscourts.cand.418865.101.0.pdf"
+      ]
+    ],
+    "related": null,
+    "sourceExcerpt": {
+      "text": "Sunrun further responds that it did not make any calls that Plaintiff alleges to have received.",
+      "label": "Sunrun’s amended discovery answers, page 4 (PDF)",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.418865/gov.uscourts.cand.418865.102.2.pdf#page=4"
+    }
+  },
+  {
+    "id": "banks-v-sunrun",
+    "name": "Banks v. Sunrun Inc.",
+    "state": "California",
+    "court": "U.S. District Court, Northern District of California",
+    "dockets": [
+      "4:24-cv-07877"
+    ],
+    "topic": "Telemarketing",
+    "evidence": "Court order",
+    "eventDate": "2026-12-07",
+    "summary": "Sunrun asked for records of settlements involving other telephone marketing claims. Banks objected on confidentiality and burden grounds. On December 7, 2026, Judge Peter H. Kang ordered Banks to search for and produce responsive documents. The order addressed discovery and did not decide whether Sunrun violated the Telephone Consumer Protection Act (TCPA).",
+    "attachments": [
+      "87-1 • Supplemental responses to document requests",
+      "87-2 • Privilege log",
+      "88-1 • Responses and objections to document requests"
+    ],
+    "sources": [
+      [
+        "December 7 discovery order, pages 6–7 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.439158/gov.uscourts.cand.439158.90.0.pdf"
+      ],
+      [
+        "November 18 joint letter with both parties’ positions (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.439158/gov.uscourts.cand.439158.88.0.pdf"
+      ],
+      [
+        "November 24 order on private judicial review (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.439158/gov.uscourts.cand.439158.89.0.pdf"
+      ],
+      [
+        "November 16 joint status report (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.439158/gov.uscourts.cand.439158.87.0.pdf"
+      ]
+    ],
+    "related": null
+  },
   {
     "id": "lombardi-v-sunrun",
     "name": "Lombardi v. Sunrun Installation Services",
@@ -622,7 +728,7 @@ const fold = (value: string) => value.toLowerCase().normalize("NFKD").replace(/\
 export function filterCourtRecords({q="",state="",topic="",evidence=""}: {q?:string;state?:string;topic?:string;evidence?:string}) {
   const terms = q.trim().slice(0,120).split(/\s+/).map(fold).filter(Boolean);
   return courtRecords.filter(r => {
-    const haystack = fold(["Sunrun",r.name,r.state,r.court,r.topic,r.evidence,r.summary,r.sourceExcerpt?.text,...r.dockets].join(" "));
+    const haystack = fold(["Sunrun",r.name,r.state,r.court,r.topic,r.evidence,r.summary,r.sourceExcerpt?.text,...(r.attachments ?? []),...r.sources.map(([label]) => label),...r.dockets].join(" "));
     return (!state || state === r.state) && (!topic || topic === r.topic) && (!evidence || evidence === r.evidence) && terms.every(t => haystack.includes(t));
   });
 }

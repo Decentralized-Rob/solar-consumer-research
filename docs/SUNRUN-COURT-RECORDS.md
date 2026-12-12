@@ -4,11 +4,15 @@ Canonical route: `/cases/sunrun-court-records`. Default HTML exposes source link
 
 ## Coverage
 
-The December 9, 2026 update includes **84 indexed entries: 73 court case entries and 11 regulatory topics**, covering **13 states and Puerto Rico**. The court entries span 12 states and Puerto Rico; Illinois contributes the regulatory topics. Counts are derived from the published records in `courtRecordStats` and displayed separately on the page.
+The December 12, 2026 update includes **87 indexed entries: 76 court case entries and 11 regulatory topics**, covering **13 states and Puerto Rico**. The court entries span 12 states and Puerto Rico; Illinois contributes the regulatory topics. Counts are derived from the published records in `courtRecordStats` and displayed separately on the page.
 
-The 73 court entries include cases in which Sunrun is a plaintiff, commercial and employment disputes, enforcement cases, and consumer cases. They are not a count of consumer lawsuits against Sunrun. Related and companion dockets are grouped where established. Regulatory topics summarize the Illinois Shines archive and are not individual complaints. Evidence categories and cited dates describe the source reviewed, not necessarily the latest case activity.
+The 76 court entries include cases in which Sunrun is a plaintiff, commercial and employment disputes, enforcement cases, and consumer cases. They are not a count of consumer lawsuits against Sunrun. Related and companion dockets are grouped where established. Regulatory topics summarize the Illinois Shines archive and are not individual complaints. Evidence categories and cited dates describe the source reviewed, not necessarily the latest case activity.
 
-The public projection contains 31 individually reviewed entries and 53 corpus entries (42 additional docket references and 11 regulatory topics). The research archive has a broader intake queue, including uncertain venues and historical comparators. Those rows and archived PDF totals are not public case counts. Private consumer documents, analysis, ZIPs and source storage links are not redistributed here.
+The public projection contains 34 individually reviewed entries and 53 corpus entries (42 additional docket references and 11 regulatory topics). The research archive has a broader intake queue, including uncertain venues and historical comparators. Those rows and archived PDF totals are not public case counts. Private consumer documents, analysis, ZIPs and source storage links are not redistributed here.
+
+## December 12 additions
+
+Gol (3:26-cv-07036) links to the December 11 complaint and identifies the screenshot pages. Strickland groups both docket prefixes and pairs the November 2025 discovery responses filed November 19, 2026. Banks links the December 7 discovery order to the parties’ submissions. These entries link to selected public RECAP copies. The private ledger retains the full exhibit inventory. Search includes source labels and quoted excerpts.
 
 ## December 9 additions
 

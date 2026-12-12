@@ -29,7 +29,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
       seen.add(key);
     }
     for (const [,url] of r.sources) {
-      assert.ok(["azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal"].includes(new URL(url).hostname),url);
+      assert.ok(["storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal"].includes(new URL(url).hostname),url);
       assert.equal(new URL(url).protocol,"https:");
     }
   }
@@ -189,4 +189,14 @@ test("court index notes keep definitions out of the default view", async () => {
     assert.match(html,/<nav[^>]*aria-label="Editorial information"[^>]*>[\s\S]*?href="\/disclaimer"[^>]*>Legal disclaimer<\/a>/);
     assert.doesNotMatch(html,/aria-label="Legal information disclaimer"/);
   }
+});
+
+test("federal filings distinguish allegations, disputed consent and discovery", () => {
+  for (const [q,id] of [["07036","gol"],["QuoteWallet","strickland"],["5:23-cv-05034","strickland"],["4:23-cv-05034","strickland"],["07877","banks"],["joint letter","banks"],["privilege log","banks"],["102-3 deposition","strickland"]]) {
+    assert.deepEqual(filterCourtRecords({q}).map(r=>r.id),[id+"-v-sunrun"]);
+  }
+  const [record] = filterCourtRecords({q:"QuoteWallet"});
+  assert.match(record.summary,/Strickland denied/);
+  assert.match(record.sourceExcerpt.url,/102\.2\.pdf#page=4$/);
+  assert.equal(filterCourtRecords({q:"07877"})[0].eventDate,"2026-12-07");
 });
