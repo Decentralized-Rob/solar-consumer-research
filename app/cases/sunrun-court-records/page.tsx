@@ -71,6 +71,10 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           </figure> : null}
           {r.sources.length || r.related ? <ul className={styles.sources}>{r.sources.map(([label,url])=><li key={url}><a href={url}>{label}</a></li>)}
           {r.related ? <li><Link href={r.related}>Related SolarComplaint reporting</Link></li> : null}</ul> : null}
+          {r.attachments?.length ? <details open={searching}>
+            <summary>Additional exhibits ({r.attachments.length})</summary>
+            <ul>{r.attachments.map(item => <li key={item}>{item}</li>)}</ul>
+          </details> : null}
         </article>)}</div> : <p>No matching records. Try a shorter term or clear one of the filters.</p>}
         {(showMore || more) && <nav className={styles.pageBreak} aria-label="Court record pages">
           {showMore ? <Link className={styles.continue} href={reviewPagePath}>See all {results.length - firstPageCount} remaining records</Link> : <Link className={styles.continue} href={courtRecordsPath}>Back to the first {firstPageCount} records</Link>}
