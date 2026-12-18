@@ -169,7 +169,7 @@ test("renders the research hub as an indexable collection", async () => {
 
   assert.equal(response.status, 200);
   const html = await response.text();
-  assert.match(html, /Source-backed research on residential solar/i);
+  assert.match(html, /<h1[^>]*>Solar Contract Research and Customer Complaints<\/h1>/i);
   assert.match(html, featuredResearchTitle);
   assert.match(html, /"@type":"CollectionPage"/i);
   assert.match(html, /href=["']\/companies\/sunrun["']/i);
