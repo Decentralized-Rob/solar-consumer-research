@@ -5,6 +5,8 @@ import "./site-skin.css";
 import "./newsroom.css";
 import "./mobile-app-scale.css";
 import "./article-share.css";
+import "./site-link-policy.css";
+import { SiteLinkPolicy } from "../components/site-link-policy";
 import { SiteFooter } from "../components/home/navigation";
 
 export const metadata: Metadata = {
@@ -91,6 +93,7 @@ export default function RootLayout({
             }),
           }}
         />
+        <SiteLinkPolicy />
         {children}
         <GooglePreferredSource />
         <SiteFooter />
