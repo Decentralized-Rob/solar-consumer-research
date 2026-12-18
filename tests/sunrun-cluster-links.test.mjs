@@ -59,7 +59,9 @@ test("connects Sunrun-relevant state hubs to the company research hub", async ()
 
 test("uses the updates page as an internal research discovery surface", async () => {
   const html = await render("/updates");
-  assert.match(html, /Solar Consumer Protection, Lawsuit (?:&amp;|&) Enforcement Updates/i);
+  assertInternalLink(html, "/research/everbright-sher-solar-lawsuit-arbitration");
+  assertInternalLink(html, "/cases/sunrun-court-records");
+  assert.match(html, /<title>Solar Lawsuit Updates and State Settlements<\/title>/i);
   assertInternalLink(html, "/companies/sunrun");
   assertInternalLink(html, "/cases/connecticut-attorney-general-sunrun-lawsuit");
   assertInternalLink(html, "/cases/titan-solar-power");
@@ -112,4 +114,16 @@ test("indexes the Mishler Sunrun case with source links and reciprocal context",
   assertInternalLink(connecticut, href);
   const parra = await render("/research/sunrun-parra-roof-arbitration");
   assertInternalLink(parra, href);
+});
+
+test("research links to the matching Sunrun contract sections", async () => {
+  const html = await render("/research");
+  assert.match(html, /<title>Solar Contract Research and Customer Complaints<\/title>/i);
+  assertInternalLink(html, "/research/sunrun-complaints-what-to-check");
+  const path = "/research/sunrun-25-year-solar-contracts";
+  const contract = await render(path);
+  for (const id of ["guarantee", "transfer", "end"]) {
+    assertInternalLink(html, path + "#" + id);
+    assert.ok(contract.includes('id="' + id + '"'), id);
+  }
 });

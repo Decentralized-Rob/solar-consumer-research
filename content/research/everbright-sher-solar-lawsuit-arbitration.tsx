@@ -8,14 +8,14 @@ export const story = {
   title: "EverBright Solar Lawsuit: Judge Rejects Arbitration Over Disputed 25-Year Contract",
   deck: "A judge rejected arbitration over a disputed 25-year EverBright PPA, then denied reconsideration. Public docket activity lists a later appeal.",
   summary: "Sher v. EverBright: disputed electronic signatures, automatic payments, a denied arbitration motion and denied reconsideration. Public docket activity lists a later appeal.",
-  seoTitle: "EverBright Solar Lawsuit: Arbitration Ruling and Appeal",
-  seoDescription: "Read the Sher v. EverBright solar lawsuit rulings on a disputed signature and 25-year PPA, the denied reconsideration and reported appeal activity.",
+  seoTitle: "EverBright Solar Lawsuit Update: California Ruling and Appeal",
+  seoDescription: "A California judge denied arbitration in Sher v. EverBright. Read the orders and see what the November 2026 docket says about the Ninth Circuit appeal.",
   socialDescription: "EverBright presented a signed 25-year solar agreement. The judge found that the homeowner had not entered it and rejected arbitration.",
   twitterDescription: "Read the EverBright solar lawsuit orders on a disputed signature, denied arbitration and reconsideration, with a dated public docket update.",
   lede: "A California homeowner disputed a 25-year EverBright solar agreement that, according to her complaint, included rising monthly payments. EverBright presented an electronically signed contract. A federal judge found that she had not entered it and denied the company’s request for arbitration.",
   publishedAt: "December 2, 2026",
   datePublished: "2026-12-02",
-  dateModified: "2026-12-02",
+  dateModified: "2026-12-18",
   stateCodes: ["CA"],
   companies: ["EverBright"],
   topics: ["EverBright solar lawsuit", "Sher v EverBright", "solar power purchase agreement", "disputed electronic signature", "arbitration", "California solar contracts"],
@@ -97,7 +97,7 @@ export function EverbrightSherLawsuitBody() {
     </section>
 
     <section className="info-section" id="docket-status">
-      <h2>Later docket activity</h2>
+      <h2>What did EverBright appeal?</h2>
       <p>EverBright filed a notice of appeal on November 12, 2026, challenging the arbitration and reconsideration orders. The appeal was processed to the Ninth Circuit on November 13 (<a href={docketActivity} target="_blank" rel="noreferrer">docket entries 35 and 36</a>). On November 24, Judge Sherriff denied the company&apos;s stay motion without prejudice and vacated the January 19, 2027 hearing. The minute order instructed the parties to review the court&apos;s Standing Order and meet and confer before filing motions (entry 39).</p>
       <p>The earlier arbitration order also notes that the slander-of-title claim had been dismissed with prejudice by agreement.</p>
     </section>

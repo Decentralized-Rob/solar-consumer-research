@@ -9,12 +9,12 @@ import type { Update } from "../../lib/types";
 
 export const dynamic = "force-dynamic";
 export const metadata = {
-  title: "Solar Consumer Protection, Lawsuit & Enforcement Updates",
-  description: "Verified solar consumer protection updates, lawsuits, enforcement actions, company trackers, state resources, and source-backed research.",
+  title: "Solar Lawsuit Updates and State Settlements",
+  description: "Follow the EverBright arbitration appeal and Connecticut Sunrun settlement. Search Sunrun court filings and find state enforcement notices.",
   alternates: { canonical: "/updates" },
   openGraph: {
-    title: "Solar Consumer Protection, Lawsuit & Enforcement Updates",
-    description: "Verified public-record updates with links to company trackers, case summaries, state resources, and source-backed research.",
+    title: "Solar Lawsuit Updates and State Settlements",
+    description: "Follow the EverBright arbitration appeal and Connecticut Sunrun settlement. Search Sunrun court filings and find state enforcement notices.",
     url: "/updates",
     type: "website",
   },
@@ -52,16 +52,20 @@ export default async function UpdatesPage() {
   return (
     <InfoPage
       eyebrow="News and updates"
-      title="Solar Consumer Protection, Lawsuit & Enforcement Updates"
-      lede="Verified public-record updates with direct paths into company trackers, case summaries, state resources, and source-backed research."
+      title="Solar Lawsuit Updates and State Settlements"
+      lede="Find court decisions and settlement terms by company. The latest reporting and official notices appear below."
     >
+      <section className="info-section" aria-labelledby="case-updates">
+        <h2 id="case-updates">Cases to follow</h2>
+        <p><Link href="/research/everbright-sher-solar-lawsuit-arbitration">EverBright solar lawsuit update</Link> · In November 2026, EverBright appealed a California judge’s refusal to send Sher’s case to arbitration.</p>
+        <p><Link href="/companies/sunrun">Sunrun lawsuits and settlements</Link> · Check the <Link href="/cases/connecticut-attorney-general-sunrun-lawsuit">Connecticut settlement terms</Link> or <Link href="/cases/sunrun-court-records">search court filings by case or state</Link>.</p>
+      </section>
       <section className="info-section" aria-labelledby="latest-reporting-title">
         <h2 id="latest-reporting-title">Latest SolarComplaint reporting</h2>
         <p>New investigations and case reporting appear here independently of the official-source updates below. <Link href="/stories">See all latest stories</Link>.</p>
         {getLatestEditorialStories(6).map(story => (
           <p key={story.href}><time dateTime={story.date}>{story.date}</time> · <Link href={story.href}>{story.title}</Link></p>
         ))}
-        <p><Link href="/cases/connecticut-attorney-general-sunrun-lawsuit">Read the Connecticut Sunrun settlement report</Link></p>
       </section>
       <section className="info-section" aria-labelledby="company-case-trackers-title">
         <h2 id="company-case-trackers-title">Company and case trackers</h2>
