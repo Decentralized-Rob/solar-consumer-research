@@ -1,0 +1,49 @@
+import { courtRecords } from "./sunrun-court-records";
+
+export const caseGuides = [
+  {
+    slug: "new-jersey",
+    label: "New Jersey signature disputes",
+    title: "Sunrun Lawsuits in New Jersey | Diaz, Valerio and Pereira",
+    heading: "New Jersey Sunrun lawsuits over disputed signatures",
+    description: "Follow the cases cited in the Diaz arbitration opinion. Compare three federal dockets and see why one Pereira case number differs from the printed opinion.",
+    question: "Which docket number should I search?",
+    detail: "For Pereira, search the federal docket using 1:24-cv-06651. The Diaz opinion prints 06551. For Diaz, the number beginning CAM is the New Jersey state case number. Use 1:24-cv-11462 for the federal opinion.",
+    context: "Start with page 4 of the Diaz opinion for the connection between these cases. The judge’s reference to similar allegations does not establish that anyone forged a signature.",
+    ids: ["diaz-v-sunrun", "valerio-v-sunrun", "pereira-v-sunrun"],
+  },
+  {
+    slug: "vivint",
+    label: "Vivint and Sunrun cases",
+    title: "Vivint and Sunrun Lawsuits | Arizona Settlement and Utah Order",
+    heading: "Which Vivint and Sunrun lawsuit are you looking for?",
+    description: "Find the Arizona Sunrun and Vivint Solar consumer agreement and filing instructions, or read the Utah commercial dispute order in Vivint v. Sunrun.",
+    question: "Where can homeowners find the consumer agreement?",
+    detail: "Look for the Arizona case numbered CV2025-017541. The state brought that case against Sunrun and Vivint Solar. The Arizona attorney general links the consumer instructions to that agreement.",
+    context: "The Utah docket starts with 2:24-cv-00034. Vivint brought that case against Sunrun. Document 174 addresses a request for a preliminary injunction in a commercial dispute.",
+    ids: ["arizona-v-sunrun", "vivint-v-sunrun"],
+  },
+  {
+    slug: "2026",
+    label: "2026 filings and court orders",
+    title: "Sunrun Lawsuits in 2026 | Court Orders and Case Filings",
+    heading: "Sunrun lawsuits with court activity in 2026",
+    description: "Read selected 2026 Sunrun filings and orders on marketing texts, roof costs and contract disputes, with docket numbers and links to source documents.",
+    question: "Which cases were filed in 2026?",
+    detail: "Gol is a December 2026 complaint about marketing texts. Banks began in 2024. Its December 2026 order concerns the exchange of documents. The date on a filing can be years after a lawsuit began.",
+    context: "For roofing disputes, compare the August order in Mishler with the April entry in Dow. Both mention reported settlements. Neither discloses the terms. The dates below refer to the documents cited in this selection.",
+    ids: ["gol-v-sunrun", "banks-v-sunrun", "strickland-v-sunrun", "mishler-v-sunrun", "dow-v-sunrun"],
+  },
+];
+
+export function guidePath(slug: string) {
+  return "/cases/sunrun/" + slug;
+}
+
+export function guideRecords(guide: typeof caseGuides[number]) {
+  return guide.ids.map(id => {
+    const record = courtRecords.find(item => item.id === id);
+    if (!record) throw new Error("Unknown Sunrun case ID " + id);
+    return record;
+  });
+}

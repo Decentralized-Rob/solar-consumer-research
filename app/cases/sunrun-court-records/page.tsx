@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { InfoPage } from "../../../components/info-page";
 import { courtRecords, courtRecordStats, courtRecordsDescription, courtRecordsPath, courtRecordsTitle, courtRecordsUpdated, filterCourtRecords } from "../../../lib/sunrun-court-records";
+import { caseGuides, guidePath } from "../../../lib/sunrun-case-guides";
 import styles from "./records.module.css";
 import { LegacyRecordAnchor } from "./legacy-record-anchor";
 
@@ -21,7 +22,14 @@ type Filters = { q?:string|string[]; state?:string|string[]; topic?:string|strin
 export async function generateMetadata({ searchParams }: { searchParams: Promise<Filters> }): Promise<Metadata> {
   const params = await searchParams;
   if (params.page !== "2" || [params.q, params.state, params.topic, params.evidence].some(readText)) return metadata;
-  return { ...metadata, alternates: { canonical: reviewPagePath }, openGraph: { ...metadata.openGraph, url: reviewPagePath } };
+  const title = "Sunrun Court Records Archive | Lawsuits and Agency Actions";
+  const description = "Browse the remaining Sunrun court filings, rulings and regulatory records. Find docket numbers and source documents across states and territories.";
+  return {
+    ...metadata, title, description,
+    alternates: { canonical: reviewPagePath },
+    openGraph: { ...metadata.openGraph, title, description, url: reviewPagePath },
+    twitter: { card: "summary_large_image", title, description, images: ["/og.png"] },
+  };
 }
 function readText(value: string|string[]|undefined) {
   return typeof value === "string" ? value.trim().slice(0,120) : "";
@@ -57,6 +65,11 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
         </details>
         {searching && <Link className={styles.clear} href={courtRecordsPath}>Clear search and filters</Link>}
       </form>
+      {!searching && (
+        <nav className={styles.indexLinks} aria-label="Browse Sunrun lawsuits">
+          {caseGuides.map(guide => <Link key={guide.slug} href={guidePath(guide.slug)}>{guide.label}</Link>)}
+        </nav>
+      )}
       <section aria-labelledby="court-results">
         <h2 id="court-results">{searching ? `${results.length} ${results.length === 1 ? "result" : "results"}` : more ? `Records ${firstPageCount + 1}–${results.length} of ${results.length}` : `First ${visible.length} of ${results.length} records`}</h2>
         {visible.length ? <div className={styles.list}>{visible.map(r=><article className={styles.card} id={r.id} key={r.id} aria-labelledby={r.id+"-name"}>

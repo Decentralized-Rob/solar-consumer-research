@@ -190,6 +190,7 @@ export default function SunrunCompanyPage() {
         <section className="state-source-section" aria-labelledby="sunrun-actions-title">
           <div className="state-source-section-heading">
             <h2 id="sunrun-actions-title">Other lawsuits and investigations</h2>
+            <p>Compare <Link href="/cases/sunrun/new-jersey">New Jersey signature cases</Link>, find the <Link href="/cases/sunrun/vivint">Arizona Vivint Solar settlement and Utah court order</Link>, or browse <Link href="/cases/sunrun/2026">2026 Sunrun court filings</Link>.</p>
           </div>
           <div className="state-source-grid">
             {otherActions.map((action) => (
