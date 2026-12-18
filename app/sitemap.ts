@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { stateSlug, states } from "../lib/content";
 import { getPublicationSitemapEntries } from "../lib/published-destinations";
 import { getLatestResearchModifiedDate, getResearchStoriesForState, researchStories } from "../lib/research-stories";
+import { caseGuides, guidePath } from "../lib/sunrun-case-guides";
 import { courtRecordsUpdated } from "../lib/sunrun-court-records";
 import { titanStateBankruptcyByCode } from "../lib/titan-state-research";
 
@@ -60,6 +61,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   return [
+    ...caseGuides.map(({ slug }) => ({ url: baseUrl + guidePath(slug) })),
     { url: baseUrl, lastModified: new Date(courtRecordsUpdated), changeFrequency: "weekly", priority: 1 },
     { url: `${baseUrl}/research`, lastModified: new Date(getLatestResearchModifiedDate()), changeFrequency: "weekly", priority: 0.95 },
     { url: `${baseUrl}/stories`, lastModified: new Date(getLatestResearchModifiedDate()), changeFrequency: "daily", priority: 0.95 },
