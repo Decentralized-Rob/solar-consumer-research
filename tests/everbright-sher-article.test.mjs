@@ -17,7 +17,7 @@ async function render(path) {
 test("EverBright case gets a crawlable, source-backed search landing page", async () => {
   const href = "/research/everbright-sher-solar-lawsuit-arbitration";
   const html = await render(href);
-  assert.match(html, /<title>EverBright Solar Lawsuit: Arbitration Ruling and Appeal<\/title>/i);
+  assert.match(html, /<title>EverBright Solar Lawsuit Update: California Ruling and Appeal<\/title>/i);
   assert.match(html, /rel="canonical"[^>]*href="https:\/\/solarcomplaint\.com\/research\/everbright-sher-solar-lawsuit-arbitration"/i);
   assert.match(html, /"@type":"Article"/);
   assert.match(html, /"@type":"BreadcrumbList"/);
@@ -26,6 +26,7 @@ test("EverBright case gets a crawlable, source-backed search landing page", asyn
   assert.match(html, /These orders addressed arbitration; the remaining claims were not decided/i);
   assert.match(html, /November 6, 2026/);
   assert.match(html, /denied reconsideration/i);
+  assert.match(html, /What did EverBright appeal\?/);
   assert.match(html, /November 24/);
   assert.match(html, /notice of appeal on November 12, 2026/);
   assert.match(html, /processed to the Ninth Circuit on November 13/);
