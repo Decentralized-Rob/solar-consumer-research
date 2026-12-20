@@ -89,7 +89,7 @@ export default function TitanSolarPowerPage() {
             <aside className="tt-status-card" aria-label="Current company status">
               <p>Current status</p>
               <dl><div><dt>Operations</dt><dd>Closed</dd></div><div><dt>Bankruptcy</dt><dd>Chapter 7</dd></div><div><dt>Filed</dt><dd>June 20, 2024</dd></div><div><dt>Jurisdiction</dt><dd>District of Arizona</dd></div></dl>
-              <ExternalLink href="https://www.azb.uscourts.gov/re-titan-solar-power-inc-and-its-affiliates">View the court case hub <span>↗</span></ExternalLink>
+              <ExternalLink href="https://www.azb.uscourts.gov/re-titan-solar-power-inc-and-its-affiliates">View the court case hub</ExternalLink>
             </aside>
           </div>
         </section>
@@ -97,28 +97,28 @@ export default function TitanSolarPowerPage() {
         <section className="tt-context" aria-label="Important context">
           <b>Verified context</b>
           <p><strong>EnergyAid says it acquired selected assets</strong> to offer support options, but it did not take over Titan or assume its warranties, debts or legal obligations.</p>
-          <ExternalLink href="https://energyaid.net/titan-solar-power-is-out-of-business/">Read the FAQ ↗</ExternalLink>
+          <ExternalLink href="https://energyaid.net/titan-solar-power-is-out-of-business/">Read the FAQ</ExternalLink>
         </section>
 
         <section className="tt-section" id="who-took-over">
           <div className="tt-section-heading"><div><p>Quick answer</p><h2>Who took over Titan Solar Power?</h2></div><span>No company identified in the sources reviewed by this site took over Titan Solar Power itself.</span></div>
           <p>EnergyAid says it acquired selected Titan assets, including intellectual property, so it could offer service options to former customers. EnergyAid also says it did not acquire Titan, Titan&apos;s liabilities, or Titan&apos;s warranties.</p>
-          <ExternalLink href="https://energyaid.net/titan-solar-power-is-out-of-business/">Read EnergyAid&apos;s Titan FAQ ↗</ExternalLink>
+          <ExternalLink href="https://energyaid.net/titan-solar-power-is-out-of-business/">Read EnergyAid&apos;s Titan FAQ</ExternalLink>
         </section>
 
         <section className="tt-section" id="what-happened">
           <div className="tt-section-heading"><div><p>Quick answer</p><h2>What happened to Titan Solar Power?</h2></div><span>Titan ceased operations in June 2024 and then entered Chapter 7 bankruptcy.</span></div>
           <p>Reporting at the time said Titan closed after a prospective investment did not materialize. On June 20, 2024, Titan Solar Power and affiliated companies entered Chapter 7 proceedings in the U.S. Bankruptcy Court for the District of Arizona.</p>
           <div className="tt-actions">
-            <ExternalLink className="tt-button tt-button-secondary" href="https://www.ktnv.com/news/embattled-firm-titan-solar-power-goes-out-of-business">Read the closure reporting ↗</ExternalLink>
-            <ExternalLink className="tt-button tt-button-secondary" href="https://www.azb.uscourts.gov/re-titan-solar-power-inc-and-its-affiliates">Open the bankruptcy court hub ↗</ExternalLink>
+            <ExternalLink className="tt-button tt-button-secondary" href="https://www.ktnv.com/news/embattled-firm-titan-solar-power-goes-out-of-business">Read the closure reporting</ExternalLink>
+            <ExternalLink className="tt-button tt-button-secondary" href="https://www.azb.uscourts.gov/re-titan-solar-power-inc-and-its-affiliates">Open the bankruptcy court hub</ExternalLink>
           </div>
         </section>
 
         <section className="tt-section" id="bankruptcy-status">
           <div className="tt-section-heading"><div><p>Quick answer</p><h2>Titan Solar Power bankruptcy status</h2></div><span>The bankruptcy is a Chapter 7 proceeding in the U.S. Bankruptcy Court for the District of Arizona.</span></div>
           <p>The court&apos;s Titan case hub is the primary source for case numbers, notices and claims information. Bankruptcy does not by itself determine what happens to an individual customer&apos;s financing agreement, equipment warranty, service obligation or claim.</p>
-          <ExternalLink href="https://www.azb.uscourts.gov/re-titan-solar-power-inc-and-its-affiliates">View the official Titan bankruptcy case hub ↗</ExternalLink>
+          <ExternalLink href="https://www.azb.uscourts.gov/re-titan-solar-power-inc-and-its-affiliates">View the official Titan bankruptcy case hub</ExternalLink>
         </section>
 
         <section className="tt-section" id="customer-help-now">
@@ -135,7 +135,7 @@ export default function TitanSolarPowerPage() {
           <div className="tt-section-heading"><div><p>Latest developments</p><h2>What happened, and what changed</h2></div><span>Updates are summarized from court records, service-provider statements and local reporting.</span></div>
           <div className="tt-timeline">{developments.map((item, index) => <article key={item.title}>
             <i>{String(index + 1).padStart(2, "0")}</i>
-            <div><time>{item.date}</time><h3>{item.title}</h3><p>{item.copy}</p><ExternalLink href={item.href}>{item.source} ↗</ExternalLink></div>
+            <div><time>{item.date}</time><h3>{item.title}</h3><p>{item.copy}</p><ExternalLink href={item.href}>{item.source}</ExternalLink></div>
           </article>)}</div>
         </section>
 
@@ -151,12 +151,12 @@ export default function TitanSolarPowerPage() {
 
         <section className="tt-section tt-muted" id="tt-resources">
           <div className="tt-section-heading"><div><p>Customer resources</p><h2>Start with the verified sources</h2></div><span>These links lead to the most relevant official, service and historical pages we found.</span></div>
-          <div className="tt-resource-grid">{resources.map((item, index) => <ExternalLink className="tt-resource-card" href={item.href} key={item.label}><b>{String(index + 1).padStart(2, "0")}</b><small>{item.tag}</small><h3>{item.label}</h3><p>{item.meta}</p><span>Open source ↗</span></ExternalLink>)}</div>
+          <div className="tt-resource-grid">{resources.map((item, index) => <ExternalLink className="tt-resource-card" href={item.href} key={item.label}><b>{String(index + 1).padStart(2, "0")}</b><small>{item.tag}</small><h3>{item.label}</h3><p>{item.meta}</p><span>Open source</span></ExternalLink>)}</div>
           <div className="tt-presence"><div><p>Online presence</p><h3>Former Titan channels are no longer reliable support paths.</h3></div><div><p><span>Website</span><strong>Historical / may change</strong></p><p><span>LinkedIn</span><strong>Profile remains available</strong></p><p><span>Instagram</span><strong>Dormant</strong></p><p><span>X / Twitter</span><strong>Deactivated</strong></p></div></div>
         </section>
 
         <section className="tt-section" id="tt-community">
-          <div className="tt-community"><div><p className="tt-label">Community discussions</p><h2>Compare notes with other customers</h2><p>These spaces may help surface shared experiences and local leads. Posts are user-generated and have not been independently verified.</p></div><div>{community.map((item) => <ExternalLink href={item.href} key={item.href}><span><small>{item.meta}</small><strong>{item.title}</strong></span><b>↗</b></ExternalLink>)}</div></div>
+          <div className="tt-community"><div><p className="tt-label">Community discussions</p><h2>Compare notes with other customers</h2><p>These spaces may help surface shared experiences and local leads. Posts are user-generated and have not been independently verified.</p></div><div>{community.map((item) => <ExternalLink href={item.href} key={item.href}><span><small>{item.meta}</small><strong>{item.title}</strong></span></ExternalLink>)}</div></div>
         </section>
 
         <section className="tt-subscribe" id="tt-subscribe">

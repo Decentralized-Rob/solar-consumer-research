@@ -83,7 +83,7 @@ export function TitanHolderRuleBody() {
     <section className="info-section">
       <p>
         Titan Solar Power shut down in June 2024 and entered Chapter 7 bankruptcy on June 20. The{" "}
-        <a href={titanBankruptcy} target="_blank" rel="noreferrer">U.S. Bankruptcy Court for the District of Arizona keeps the official case records here ↗</a>.
+        <a href={titanBankruptcy} target="_blank" rel="noreferrer">U.S. Bankruptcy Court for the District of Arizona keeps the official case records here</a>.
       </p>
       <p>
         For customers with financed systems, that did not make the monthly loan disappear. It also does not mean the
@@ -100,7 +100,7 @@ export function TitanHolderRuleBody() {
         Search the agreement for a notice beginning: <strong>&ldquo;ANY HOLDER OF THIS CONSUMER CREDIT CONTRACT IS SUBJECT TO ALL CLAIMS AND DEFENSES...&rdquo;</strong>
       </p>
       <p>
-        That is the <a href={ftcHolderRule} target="_blank" rel="noreferrer">FTC Holder Rule, 16 CFR Part 433 ↗</a>.
+        That is the <a href={ftcHolderRule} target="_blank" rel="noreferrer">FTC Holder Rule, 16 CFR Part 433</a>.
         It was created to stop certain consumer financing arrangements from cutting the financing company off from problems
         with the underlying sale.
       </p>
@@ -111,13 +111,13 @@ export function TitanHolderRuleBody() {
       <p>
         There are limits. The rule does not create a claim just because Titan went bankrupt, and finding the notice does
         not automatically cancel a loan. The homeowner still needs an underlying claim or defense against the seller.
-        The FTC&apos;s <a href={ftcHolderOpinion} target="_blank" rel="noreferrer">2012 advisory opinion ↗</a> also says
+        The FTC&apos;s <a href={ftcHolderOpinion} target="_blank" rel="noreferrer">2012 advisory opinion</a> also says
         affirmative recovery under the Holder Rule itself is limited to the amount paid under the contract.
       </p>
       <p>
         The same opinion says the rule is not limited to cases where the product or service was completely worthless or
         where rescission would otherwise be available. The FTC reviewed the rule again in 2019 and{" "}
-        <a href={ftcHolderReview} target="_blank" rel="noreferrer">kept it in place ↗</a>.
+        <a href={ftcHolderReview} target="_blank" rel="noreferrer">kept it in place</a>.
       </p>
     </section>
 
@@ -128,7 +128,7 @@ export function TitanHolderRuleBody() {
         loan. The financing can be presented during the same sales process as the panels.
       </p>
       <p>
-        The <a href={cfpbSolar} target="_blank" rel="noreferrer">Consumer Financial Protection Bureau&apos;s 2024 report on solar financing ↗</a>
+        The <a href={cfpbSolar} target="_blank" rel="noreferrer">Consumer Financial Protection Bureau&apos;s 2024 report on solar financing</a>
         describes installers working with solar-specific lenders so financing can be offered as part of the sale. From the
         homeowner&apos;s side of the table, the salesperson, installer and financing can feel like one transaction.
       </p>
@@ -151,14 +151,14 @@ export function TitanHolderRuleBody() {
         not received working systems and to help customers reporting other installation and performance problems.
       </p>
       <p>
-        The <a href={ncPinkEnergy} target="_blank" rel="noreferrer">North Carolina Attorney General&apos;s announcement ↗</a>
+        The <a href={ncPinkEnergy} target="_blank" rel="noreferrer">North Carolina Attorney General&apos;s announcement</a>
         described complaints about systems that allegedly underperformed, malfunctioned, did not work at all, or had not
         received utility approval to connect to the grid. Those were consumer complaints being investigated, not findings
         that every lender or every transaction violated the law.
       </p>
       <p>
         Minnesota went further in a separate 2022 case. The{" "}
-        <a href={mnSolarLenders} target="_blank" rel="noreferrer">Minnesota Attorney General sued solar sellers and lenders ↗</a>
+        <a href={mnSolarLenders} target="_blank" rel="noreferrer">Minnesota Attorney General sued solar sellers and lenders</a>
         and said the lenders had partnered with the sellers to finance the transactions and were subject to consumer claims
         and defenses arising from those sales.
       </p>
@@ -202,31 +202,31 @@ export function TitanHolderRuleBody() {
       <h2>Sources</h2>
       <p>
         <strong>Federal Trade Commission.</strong>{" "}
-        <a href={ftcHolderRule} target="_blank" rel="noreferrer">Holder in Due Course Rule, 16 CFR Part 433 ↗</a>.
+        <a href={ftcHolderRule} target="_blank" rel="noreferrer">Holder in Due Course Rule, 16 CFR Part 433</a>.
       </p>
       <p>
         <strong>Federal Trade Commission.</strong>{" "}
-        <a href={ftcHolderReview} target="_blank" rel="noreferrer">2019 review of the Holder Rule ↗</a>.
+        <a href={ftcHolderReview} target="_blank" rel="noreferrer">2019 review of the Holder Rule</a>.
       </p>
       <p>
         <strong>Federal Trade Commission.</strong>{" "}
-        <a href={ftcHolderOpinion} target="_blank" rel="noreferrer">2012 Holder Rule advisory opinion ↗</a>.
+        <a href={ftcHolderOpinion} target="_blank" rel="noreferrer">2012 Holder Rule advisory opinion</a>.
       </p>
       <p>
         <strong>Consumer Financial Protection Bureau.</strong>{" "}
-        <a href={cfpbSolar} target="_blank" rel="noreferrer">Issue Spotlight: Solar Financing ↗</a>.
+        <a href={cfpbSolar} target="_blank" rel="noreferrer">Issue Spotlight: Solar Financing</a>.
       </p>
       <p>
         <strong>North Carolina Department of Justice.</strong>{" "}
-        <a href={ncPinkEnergy} target="_blank" rel="noreferrer">Nine-state Pink Energy lender request ↗</a>.
+        <a href={ncPinkEnergy} target="_blank" rel="noreferrer">Nine-state Pink Energy lender request</a>.
       </p>
       <p>
         <strong>Minnesota Attorney General.</strong>{" "}
-        <a href={mnSolarLenders} target="_blank" rel="noreferrer">2022 solar seller and lender lawsuit announcement ↗</a>.
+        <a href={mnSolarLenders} target="_blank" rel="noreferrer">2022 solar seller and lender lawsuit announcement</a>.
       </p>
       <p>
         <strong>U.S. Bankruptcy Court for the District of Arizona.</strong>{" "}
-        <a href={titanBankruptcy} target="_blank" rel="noreferrer">Titan Solar Power bankruptcy case hub ↗</a>.
+        <a href={titanBankruptcy} target="_blank" rel="noreferrer">Titan Solar Power bankruptcy case hub</a>.
       </p>
     </section>
 

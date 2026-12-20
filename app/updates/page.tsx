@@ -100,7 +100,7 @@ export default async function UpdatesPage() {
               <span>{item.publishedAt}</span>
               <strong>{item.title}</strong>
               <p>{item.summary}</p>
-              <small>{item.publisher} ↗</small>
+              <small>{item.publisher}</small>
             </a>
           ))}
         </div>

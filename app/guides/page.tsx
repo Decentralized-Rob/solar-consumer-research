@@ -74,7 +74,7 @@ export default async function GuidesPage() {
               <ol>
                 {guide.steps.map((step) => <li key={step.title}><strong>{step.title}</strong><span>{step.detail}</span></li>)}
               </ol>
-              <div className="guide-page-source"><span>Verified {guide.lastVerified}</span><a href={guide.sourceUrl} target="_blank" rel="noreferrer">{guide.sourceTitle} ↗</a></div>
+              <div className="guide-page-source"><span>Verified {guide.lastVerified}</span><a href={guide.sourceUrl} target="_blank" rel="noreferrer">{guide.sourceTitle}</a></div>
             </section>
           );
         })}

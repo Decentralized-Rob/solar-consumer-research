@@ -158,9 +158,9 @@ export default function SolarComplaintRecordChecklistPage() {
 
         <section className="info-section">
           <h2>Primary consumer guidance</h2>
-          <p><a href={ftcResolutionUrl} target="_blank" rel="noreferrer">FTC: Solving Problems With a Business ↗</a></p>
-          <p><a href={ftcComplaintUrl} target="_blank" rel="noreferrer">FTC: Sample Customer Complaint Letter ↗</a></p>
-          <p><a href={massComplaintRecordUrl} target="_blank" rel="noreferrer">Mass.gov: Resolving a consumer complaint ↗</a></p>
+          <p><a href={ftcResolutionUrl} target="_blank" rel="noreferrer">FTC: Solving Problems With a Business</a></p>
+          <p><a href={ftcComplaintUrl} target="_blank" rel="noreferrer">FTC: Sample Customer Complaint Letter</a></p>
+          <p><a href={massComplaintRecordUrl} target="_blank" rel="noreferrer">Mass.gov: Resolving a consumer complaint</a></p>
         </section>
 
         <section className="info-section">

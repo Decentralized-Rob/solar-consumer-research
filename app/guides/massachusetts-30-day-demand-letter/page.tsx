@@ -140,7 +140,7 @@ export default function MassachusettsDemandLetterGuidePage() {
         <section className="info-section">
           <h2>Read the official Massachusetts instructions</h2>
           <p>
-            <a href={officialDemandLetterUrl} target="_blank" rel="noreferrer">Mass.gov: 30 Day Demand Letter ↗</a>
+            <a href={officialDemandLetterUrl} target="_blank" rel="noreferrer">Mass.gov: 30 Day Demand Letter</a>
           </p>
         </section>
 

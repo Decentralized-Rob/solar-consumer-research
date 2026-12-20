@@ -190,8 +190,8 @@ export function FloridaResourcePage() {
             Dow then sought to cancel. The court order says Sunrun demanded a $35,000 buyout. She retained an attorney and later sued, alleging three violations of the Florida Consumer Collection Practices Act. Those claims were allegations, not findings that Sunrun violated the law.
           </p>
           <div className="florida-case-actions">
-            <a href={sources.firstFederalOrder.url} target="_blank" rel="noreferrer">Read the federal court order ↗</a>
-            <a href={sources.laterFederalDocket.url} target="_blank" rel="noreferrer">See the later docket and settlement ↗</a>
+            <a href={sources.firstFederalOrder.url} target="_blank" rel="noreferrer">Read the federal court order</a>
+            <a href={sources.laterFederalDocket.url} target="_blank" rel="noreferrer">See the later docket and settlement</a>
           </div>
         </div>
 
@@ -221,7 +221,7 @@ export function FloridaResourcePage() {
         <p>
           In deciding whether the first federal case belonged in federal court, Judge Kathryn Kimball Mizelle rejected Sunrun&apos;s attempt to include the $8,000 panel-removal cost in the amount in controversy. The order called that theory a “red herring” and later said of Sunrun&apos;s additional theories, “None are persuasive.” Those statements addressed federal jurisdiction, not whether Sunrun committed the consumer-law violations Dow alleged.
         </p>
-        <a href={sources.firstFederalOrder.url} target="_blank" rel="noreferrer">Read the relevant court order ↗</a>
+        <a href={sources.firstFederalOrder.url} target="_blank" rel="noreferrer">Read the relevant court order</a>
       </section>
 
       <section className="florida-timeline" aria-labelledby="florida-timeline-title">
@@ -278,8 +278,8 @@ export function FloridaResourcePage() {
           <strong>Important distinction</strong>
           <p>The Dow lawsuit did not establish that Sunrun violated § 520.23. The disclosure requirements are included here so Florida homeowners can compare their own paperwork with the current statute.</p>
           <div>
-            <a href={sources.solarDisclosure.url} target="_blank" rel="noreferrer">Read Florida § 520.23 ↗</a>
-            <a href={sources.solarPenalties.url} target="_blank" rel="noreferrer">Read Florida § 520.25 penalties ↗</a>
+            <a href={sources.solarDisclosure.url} target="_blank" rel="noreferrer">Read Florida § 520.23</a>
+            <a href={sources.solarPenalties.url} target="_blank" rel="noreferrer">Read Florida § 520.25 penalties</a>
           </div>
         </div>
       </section>
@@ -290,7 +290,7 @@ export function FloridaResourcePage() {
         <p>
           Section 520.25 says a seller who willfully and intentionally violates this part may face a noncriminal fine up to the cost of the distributed-energy system. It also provides a potential owner recovery or setoff involving finance charges and fees, plus attorney fees and costs. Whether that provision applies to a particular agreement depends on the facts and the law governing that transaction.
         </p>
-        <a href={sources.solarPenalties.url} target="_blank" rel="noreferrer">Read the current Florida statute ↗</a>
+        <a href={sources.solarPenalties.url} target="_blank" rel="noreferrer">Read the current Florida statute</a>
       </section>
 
       <section id="florida-routes" className="florida-routes" aria-labelledby="florida-routes-title">
@@ -303,19 +303,19 @@ export function FloridaResourcePage() {
             <span>Consumer transaction</span>
             <strong>Florida Attorney General complaint</strong>
             <p>For complaints about deceptive or unfair business conduct in a consumer transaction.</p>
-            <b>Open official complaint route ↗</b>
+            <b>Open official complaint route</b>
           </a>
           <a href={sources.dbprLicense.url} target="_blank" rel="noreferrer">
             <span>Contractor check</span>
             <strong>Verify a Florida license</strong>
             <p>Check the contractor or business name, license type, current status, and public license record.</p>
-            <b>Search DBPR records ↗</b>
+            <b>Search DBPR records</b>
           </a>
           <a href={sources.dbprComplaint.url} target="_blank" rel="noreferrer">
             <span>Licensed or unlicensed activity</span>
             <strong>File a DBPR complaint</strong>
             <p>DBPR explains complaint routes for regulated professionals and suspected unlicensed activity.</p>
-            <b>Open DBPR complaint information ↗</b>
+            <b>Open DBPR complaint information</b>
           </a>
           <Link href="/companies/sunrun">
             <span>SolarComplaint.com research</span>
@@ -332,7 +332,7 @@ export function FloridaResourcePage() {
           <h2 id="florida-enforcement-title">{floridaEnforcement.title}</h2>
           <p>{floridaEnforcement.summary}</p>
           <small>{floridaEnforcement.publisher} · Source dated {floridaEnforcement.publishedAt}</small>
-          <a href={floridaEnforcement.url} target="_blank" rel="noreferrer">Read the Florida Attorney General source ↗</a>
+          <a href={floridaEnforcement.url} target="_blank" rel="noreferrer">Read the Florida Attorney General source</a>
         </section>
       )}
 
@@ -343,7 +343,7 @@ export function FloridaResourcePage() {
           <p>
             The U.S. Bankruptcy Court for the District of Arizona lists <strong>{titanBankruptcy.debtorName}</strong> as an associated Titan debtor under case <strong>{titanBankruptcy.caseNumber}</strong>. That listing identifies the Florida-named debtor; it does not determine the status of an individual customer&apos;s contract, loan, warranty, or bankruptcy claim.
           </p>
-          <a href={titanBankruptcyCourtUrl} target="_blank" rel="noreferrer">View the official Titan bankruptcy case hub ↗</a>
+          <a href={titanBankruptcyCourtUrl} target="_blank" rel="noreferrer">View the official Titan bankruptcy case hub</a>
           <p><Link href="/cases/titan-solar-power/warranty-after-bankruptcy">Titan Solar Power warranty after bankruptcy →</Link></p>
         </section>
       )}

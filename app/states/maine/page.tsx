@@ -89,7 +89,7 @@ export default function MaineHubPage() {
           <div>
             <p>WGME reported in August 2026 that customers were trying to determine what service and warranty coverage remained after the installer entered liquidation. The story reports that the Maine Attorney General had received 72 Freedom Forever complaints since 2023.</p>
             <p><Link href="/cases/freedom-forever">Freedom Forever bankruptcy, Chapter 7 and customer-help research →</Link></p>
-            <a href={sources.wgmeFreedom} target="_blank" rel="noreferrer">Read the reporting ↗</a>
+            <a href={sources.wgmeFreedom} target="_blank" rel="noreferrer">Read the reporting</a>
           </div>
         </section>
 
@@ -102,17 +102,17 @@ export default function MaineHubPage() {
             <article>
               <strong>97</strong>
               <p>complaints against solar providers received by the Maine PUC&apos;s Consumer Assistance and Safety Division in 2025.</p>
-              <a href={sources.pucReport} target="_blank" rel="noreferrer">Read the 2025 PUC annual report ↗</a>
+              <a href={sources.pucReport} target="_blank" rel="noreferrer">Read the 2025 PUC annual report</a>
             </article>
             <article>
               <strong>1,732</strong>
               <p>consumer complaints received by that division in 2025, across the issues it handles.</p>
-              <a href={sources.pucReport} target="_blank" rel="noreferrer">See the PUC complaint data ↗</a>
+              <a href={sources.pucReport} target="_blank" rel="noreferrer">See the PUC complaint data</a>
             </article>
             <article>
               <strong>10/16/24</strong>
               <p>Maine&apos;s Attorney General published a consumer advisory about misleading solar advertisements and financing claims.</p>
-              <a href={sources.agAds} target="_blank" rel="noreferrer">Read the AG advisory ↗</a>
+              <a href={sources.agAds} target="_blank" rel="noreferrer">Read the AG advisory</a>
             </article>
           </div>
           <p className="maine-source-note">Complaint counts describe reports received. They are not findings about every complaint, company, or transaction.</p>
@@ -127,15 +127,15 @@ export default function MaineHubPage() {
               <h3>Company or system problems</h3>
               <p>For an installer closure, missing service, equipment issue, warranty question, or roof work. Start by separating the installer&apos;s promise from any manufacturer warranty, monitoring account, financing agreement, permit, and utility records.</p>
               <p>The Maine Attorney General&apos;s solar guidance specifically flags maintenance responsibilities, warranties, monitoring, roof repair or replacement, and removal costs as terms worth reviewing.</p>
-              <a href={sources.agSolar} target="_blank" rel="noreferrer">Read Maine AG solar guidance ↗</a>
+              <a href={sources.agSolar} target="_blank" rel="noreferrer">Read Maine AG solar guidance</a>
             </div>
             <div>
               <h3>Bills, contracts, and solar sales</h3>
               <p>For savings claims, a proposal that does not match the bills, financing, a community-solar subscription, cancellation, or a sales representation. Keep the proposal, signed contract, utility bills, solar-company bills, production information, and sales messages together.</p>
               <p>Community solar can involve utility credits and a separate provider bill. Maine&apos;s Office of the Public Advocate explains the billing, credit, and cancellation framework.</p>
               <div className="maine-source-links">
-                <a href={sources.opaSolar} target="_blank" rel="noreferrer">Community solar guide ↗</a>
-                <a href={sources.agAds} target="_blank" rel="noreferrer">AG advertising advisory ↗</a>
+                <a href={sources.opaSolar} target="_blank" rel="noreferrer">Community solar guide</a>
+                <a href={sources.agAds} target="_blank" rel="noreferrer">AG advertising advisory</a>
               </div>
             </div>
           </div>
@@ -151,37 +151,37 @@ export default function MaineHubPage() {
               <span>Maine Attorney General</span>
               <strong>Business or consumer complaint</strong>
               <p>For a complaint about a solar business, contractor, sales practice, or consumer transaction.</p>
-              <b>Open complaint route ↗</b>
+              <b>Open complaint route</b>
             </a>
             <a href={sources.pucComplaint} target="_blank" rel="noreferrer">
               <span>Maine Public Utilities Commission</span>
               <strong>Utility billing, service, or regulated issue</strong>
               <p>Consumer Assistance explains the PUC complaint process and its scope.</p>
-              <b>Open PUC complaint route ↗</b>
+              <b>Open PUC complaint route</b>
             </a>
             <a href={sources.opaSolar} target="_blank" rel="noreferrer">
               <span>Office of the Public Advocate</span>
               <strong>Community solar billing and cancellation</strong>
               <p>State guidance on subscriptions, utility credits, separate bills, and cancellation timing.</p>
-              <b>Open community solar guide ↗</b>
+              <b>Open community solar guide</b>
             </a>
             <a href={sources.solarDisclosure} target="_blank" rel="noreferrer">
               <span>Department of Energy Resources</span>
               <strong>Solar disclosure forms</strong>
               <p>Standard ownership and leasing forms for customer-sited solar equipment.</p>
-              <b>Open disclosure forms ↗</b>
+              <b>Open disclosure forms</b>
             </a>
             <a href={sources.agSolar} target="_blank" rel="noreferrer">
               <span>Maine Attorney General</span>
               <strong>Solar contracts, warranties, and questions to ask</strong>
               <p>Official consumer guidance on terms, promises, and responsibilities that may appear in a solar agreement.</p>
-              <b>Open solar guidance ↗</b>
+              <b>Open solar guidance</b>
             </a>
             <a href={sources.warrantyLaw} target="_blank" rel="noreferrer">
               <span>Maine Legislature</span>
               <strong>Solar warranty statute</strong>
               <p>Read the state&apos;s statutory provisions concerning warranties for solar energy equipment.</p>
-              <b>Read the statute ↗</b>
+              <b>Read the statute</b>
             </a>
           </div>
         </section>

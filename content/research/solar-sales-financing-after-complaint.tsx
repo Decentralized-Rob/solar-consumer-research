@@ -113,7 +113,7 @@ export function SolarSalesFinancingBody() {
           </p>
           <p>
             <a href={michiganSource.url} target="_blank" rel="noreferrer">
-              Read the Michigan Attorney General complaint ↗
+              Read the Michigan Attorney General complaint
             </a>
           </p>
         </section>
@@ -152,7 +152,7 @@ export function SolarSalesFinancingBody() {
           </p>
           <p>
             <a href={texasSource.url} target="_blank" rel="noreferrer">
-              Read the Texas Attorney General announcement ↗
+              Read the Texas Attorney General announcement
             </a>
           </p>
         </section>
@@ -183,8 +183,8 @@ export function SolarSalesFinancingBody() {
             <Link href="/states/arizona">See the Arizona solar complaint and enforcement resources →</Link>
           </p>
           <p>
-            <a href={arizonaSettlementPage} target="_blank" rel="noreferrer">Read Arizona&apos;s Sunrun settlement information ↗</a><br />
-            <a href={arizonaAgreement.url} target="_blank" rel="noreferrer">Read the stipulated consent agreement ↗</a>
+            <a href={arizonaSettlementPage} target="_blank" rel="noreferrer">Read Arizona&apos;s Sunrun settlement information</a><br />
+            <a href={arizonaAgreement.url} target="_blank" rel="noreferrer">Read the stipulated consent agreement</a>
           </p>
         </section>
 
@@ -215,16 +215,16 @@ export function SolarSalesFinancingBody() {
           <h2>Primary sources and documents</h2>
           <p>
             <strong>Michigan Attorney General · July 15, 2026.</strong>{" "}
-            <a href={michiganSource.url} target="_blank" rel="noreferrer">Complaint against Climax Solar and finance defendants ↗</a>
+            <a href={michiganSource.url} target="_blank" rel="noreferrer">Complaint against Climax Solar and finance defendants</a>
           </p>
           <p>
             <strong>Texas Attorney General · April 3, 2026.</strong>{" "}
-            <a href={texasSource.url} target="_blank" rel="noreferrer">Residential solar investigation announcement involving Sunrun ↗</a>
+            <a href={texasSource.url} target="_blank" rel="noreferrer">Residential solar investigation announcement involving Sunrun</a>
           </p>
           <p>
             <strong>Arizona Attorney General · May 22, 2025.</strong>{" "}
-            <a href={arizonaSettlementPage} target="_blank" rel="noreferrer">Consumer settlement information ↗</a>{" · "}
-            <a href={arizonaAgreement.url} target="_blank" rel="noreferrer">Stipulated consent agreement ↗</a>
+            <a href={arizonaSettlementPage} target="_blank" rel="noreferrer">Consumer settlement information</a>{" · "}
+            <a href={arizonaAgreement.url} target="_blank" rel="noreferrer">Stipulated consent agreement</a>
           </p>
         </section>
 

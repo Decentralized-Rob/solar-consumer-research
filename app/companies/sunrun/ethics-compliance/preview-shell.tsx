@@ -80,7 +80,7 @@ export function SunrunEthicsWebsitePreview({ variant }: { variant: "a" | "b" }) 
                 <h2 style={{ margin: "0 0 14px", fontSize: "clamp(28px, 4vw, 46px)", lineHeight: 1.04 }}>How the company says concerns can be reported</h2>
                 <p style={{ margin: 0, fontSize: 17, lineHeight: 1.55, color: "#e8eee9" }}>Current AllVoices reporting, Sunrun’s published ethics documents, leadership responsibilities and related public records.</p>
               </div>
-              <a href={allVoicesUrl} target="_blank" rel="noreferrer" style={{ display: "inline-flex", width: "fit-content", marginTop: 28, background: "#fffdf6", color: palette.deep, padding: "12px 16px", borderRadius: 10, fontWeight: 800, textDecoration: "none" }}>Open Sunrun AllVoices ↗</a>
+              <a href={allVoicesUrl} target="_blank" rel="noreferrer" style={{ display: "inline-flex", width: "fit-content", marginTop: 28, background: "#fffdf6", color: palette.deep, padding: "12px 16px", borderRadius: 10, fontWeight: 800, textDecoration: "none" }}>Open Sunrun AllVoices</a>
             </div>
             <figure style={{ margin: 0, overflow: "hidden", borderRadius: 18, border: `1px solid ${palette.border}`, background: palette.panel }}>
               <Image src={image} alt="Sunrun ethics source dossier preview" width={1200} height={630} priority unoptimized style={{ width: "100%", height: "100%", minHeight: 320, objectFit: "cover", display: "block" }} />
@@ -93,8 +93,8 @@ export function SunrunEthicsWebsitePreview({ variant }: { variant: "a" | "b" }) 
           <h2 style={{ fontSize: "clamp(24px, 3vw, 34px)", margin: "0 0 12px" }}>Current reporting information</h2>
           <p style={{ maxWidth: 760, color: palette.muted, lineHeight: 1.65 }}>Sunrun’s current governance library lists an October 2025 Code of Business Conduct and Ethics and a 2026 Speak-Up Policy (Whistleblower Reporting). The Code identifies AllVoices as a reporting resource. Consumers should verify the live route against Sunrun’s governance materials before submitting.</p>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(210px,1fr))", gap: 12, marginTop: 20 }}>
-            <a href={allVoicesUrl} target="_blank" rel="noreferrer" style={{ padding: 18, border: `1px solid ${palette.border}`, borderRadius: 12, background: palette.panel, color: palette.ink, textDecoration: "none" }}><small style={{ color: palette.muted }}>Reporting portal</small><strong style={{ display: "block", marginTop: 5, fontSize: 20 }}>AllVoices</strong><span>sunrun.allvoices.co ↗</span></a>
-            <a href={governanceUrl} target="_blank" rel="noreferrer" style={{ padding: 18, border: `1px solid ${palette.border}`, borderRadius: 12, background: palette.panel, color: palette.ink, textDecoration: "none" }}><small style={{ color: palette.muted }}>Current policy set</small><strong style={{ display: "block", marginTop: 5, fontSize: 20 }}>2025–2026</strong><span>Verify with Sunrun ↗</span></a>
+            <a href={allVoicesUrl} target="_blank" rel="noreferrer" style={{ padding: 18, border: `1px solid ${palette.border}`, borderRadius: 12, background: palette.panel, color: palette.ink, textDecoration: "none" }}><small style={{ color: palette.muted }}>Reporting portal</small><strong style={{ display: "block", marginTop: 5, fontSize: 20 }}>AllVoices</strong><span>sunrun.allvoices.co</span></a>
+            <a href={governanceUrl} target="_blank" rel="noreferrer" style={{ padding: 18, border: `1px solid ${palette.border}`, borderRadius: 12, background: palette.panel, color: palette.ink, textDecoration: "none" }}><small style={{ color: palette.muted }}>Current policy set</small><strong style={{ display: "block", marginTop: 5, fontSize: 20 }}>2025–2026</strong><span>Verify with Sunrun</span></a>
           </div>
         </section>
 
@@ -105,7 +105,7 @@ export function SunrunEthicsWebsitePreview({ variant }: { variant: "a" | "b" }) 
             {timeline.map(([year, date, title, text, href]) => (
               <article key={`${year}-${date}-${title}`} style={{ display: "grid", gridTemplateColumns: "100px minmax(0,1fr)", gap: 22, padding: "22px 0", borderTop: `1px solid ${palette.border}` }}>
                 <div><strong style={{ fontSize: 22 }}>{year}</strong><span style={{ display: "block", marginTop: 4, color: palette.muted, fontSize: 13 }}>{date}</span></div>
-                <div><h3 style={{ margin: "0 0 8px", fontSize: 21 }}>{title}</h3><p style={{ margin: "0 0 9px", color: palette.muted, lineHeight: 1.6 }}>{text}</p><a href={href} target="_blank" rel="noreferrer" style={{ color: palette.deep, fontWeight: 700 }}>Open source ↗</a></div>
+                <div><h3 style={{ margin: "0 0 8px", fontSize: 21 }}>{title}</h3><p style={{ margin: "0 0 9px", color: palette.muted, lineHeight: 1.6 }}>{text}</p><a href={href} target="_blank" rel="noreferrer" style={{ color: palette.deep, fontWeight: 700 }}>Open source</a></div>
               </article>
             ))}
           </div>
@@ -126,7 +126,7 @@ export function SunrunEthicsWebsitePreview({ variant }: { variant: "a" | "b" }) 
               <a key={title} href={href} target="_blank" rel="noreferrer" style={{ background: palette.panel, border: `1px solid ${palette.border}`, borderRadius: isA ? 8 : 14, padding: 18, textDecoration: "none", color: palette.ink }}>
                 <strong style={{ display: "block", fontSize: 17, lineHeight: 1.3 }}>{title}</strong>
                 <span style={{ display: "block", marginTop: 7, color: palette.muted, fontSize: 13 }}>{meta}</span>
-                <span style={{ display: "block", marginTop: 16, color: palette.deep, fontWeight: 700 }}>Open source ↗</span>
+                <span style={{ display: "block", marginTop: 16, color: palette.deep, fontWeight: 700 }}>Open source</span>
               </a>
             ))}
           </div>
@@ -143,7 +143,7 @@ export function SunrunEthicsWebsitePreview({ variant }: { variant: "a" | "b" }) 
               </div>
             ))}
           </div>
-          <a href={leadershipUrl} target="_blank" rel="noreferrer" style={{ display: "inline-block", marginTop: 16, color: palette.deep, fontWeight: 800 }}>Verify executive roles with Sunrun ↗</a>
+          <a href={leadershipUrl} target="_blank" rel="noreferrer" style={{ display: "inline-block", marginTop: 16, color: palette.deep, fontWeight: 800 }}>Verify executive roles with Sunrun</a>
         </section>
 
         <section style={sectionStyle}>
@@ -161,7 +161,7 @@ export function SunrunEthicsWebsitePreview({ variant }: { variant: "a" | "b" }) 
           <div>
             <article style={{ padding: "16px 0", borderTop: `1px solid ${palette.border}` }}><small style={{ color: palette.muted }}>September 28, 2026</small><h3 style={{ margin: "5px 0" }}>Sunrun ethics and compliance source guide</h3><p style={{ color: palette.muted, margin: 0 }}>AllVoices reporting, ethics documents, vendor standards and leadership responsibilities.</p></article>
             <article style={{ padding: "16px 0", borderTop: `1px solid ${palette.border}` }}><small style={{ color: palette.muted }}>September 6, 2026</small><h3 style={{ margin: "5px 0" }}><Link href="/states/florida">Florida Sunrun roof dispute and consumer resource hub</Link></h3><p style={{ color: palette.muted, margin: 0 }}>Federal court source, Florida disclosure rules and reciprocal Sunrun research links.</p></article>
-            <article style={{ padding: "16px 0", borderTop: `1px solid ${palette.border}` }}><small style={{ color: palette.muted }}>April 3, 2026</small><h3 style={{ margin: "5px 0" }}><a href={texasSource} target="_blank" rel="noreferrer">Texas residential-solar investigation involving Sunrun ↗</a></h3><p style={{ color: palette.muted, margin: 0 }}>Primary Attorney General source. Investigation status is kept separate from any finding.</p></article>
+            <article style={{ padding: "16px 0", borderTop: `1px solid ${palette.border}` }}><small style={{ color: palette.muted }}>April 3, 2026</small><h3 style={{ margin: "5px 0" }}><a href={texasSource} target="_blank" rel="noreferrer">Texas residential-solar investigation involving Sunrun</a></h3><p style={{ color: palette.muted, margin: 0 }}>Primary Attorney General source. Investigation status is kept separate from any finding.</p></article>
           </div>
         </section>
 

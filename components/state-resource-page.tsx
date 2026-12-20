@@ -128,7 +128,7 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
         <h2 id="consumer-protection-title">{consumerProtection.title}</h2>
         <p>{consumerProtection.summary}</p>
         <p className="state-source-note">For a residential-solar complaint, keep the sales proposal, signed or electronic contract, financing or lease documents, utility bills, production records, permits, inspection records, cancellation attempts, and company correspondence.</p>
-        <a href={consumerProtection.url} target="_blank" rel="noreferrer">Open the official {state.name} complaint page ↗</a>
+        <a href={consumerProtection.url} target="_blank" rel="noreferrer">Open the official {state.name} complaint page</a>
         {sunrunHubState && <p><Link href="/research/sunrun-complaints-what-to-check">Sunrun complaints: common problems and how to file</Link></p>}
         {state.code === "MA" && <p><Link href="/guides/massachusetts-sunrun-complaint">Massachusetts Sunrun complaint center: filing routes and records to gather →</Link></p>}
       </section>
@@ -146,7 +146,7 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
                 <h3>{item.title}</h3>
                 <p>{item.summary}</p>
                 <small>{item.publisher} · Source dated {item.publishedAt}</small>
-                <a href={item.url} target="_blank" rel="noreferrer">Read {item.title} ↗</a>
+                <a href={item.url} target="_blank" rel="noreferrer">Read {item.title}</a>
                 {state.code === "TX" && item.id === "tx-sunrun-solar-investigation-2026" && (
                   <Link href="/companies/sunrun">Browse related Sunrun investigations, lawsuits and settlements →</Link>
                 )}
@@ -182,7 +182,7 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
           <h2 id="titan-solar-power-title">Titan Solar Power resources for {state.name}</h2>
           <p>The U.S. Bankruptcy Court for the District of Arizona lists <strong>{titanBankruptcy.debtorName}</strong> as an associated Titan debtor under case <strong>{titanBankruptcy.caseNumber}</strong>. The listing identifies the state-named debtor; it does not determine the status of any individual customer&apos;s contract, loan, warranty, or bankruptcy claim.</p>
           <small>U.S. Bankruptcy Court for the District of Arizona</small>
-          <a href={titanBankruptcyCourtUrl} target="_blank" rel="noreferrer">View the official Titan bankruptcy case hub ↗</a>
+          <a href={titanBankruptcyCourtUrl} target="_blank" rel="noreferrer">View the official Titan bankruptcy case hub</a>
           <Link href="/cases/titan-solar-power/warranty-after-bankruptcy">Titan Solar Power warranty after bankruptcy →</Link>
           <Link href="/cases/titan-solar-power">Titan Solar Power closure and bankruptcy tracker →</Link>
         </section>
@@ -194,7 +194,7 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
           <h2 id="solar-case-title">{displayedSolarCase.title}</h2>
           <p>{displayedSolarCase.summary}</p>
           <small>{displayedSolarCase.publisher} · Source dated {displayedSolarCase.publishedAt}</small>
-          <a href={displayedSolarCase.url} target="_blank" rel="noreferrer">Read the source and case details ↗</a>
+          <a href={displayedSolarCase.url} target="_blank" rel="noreferrer">Read the source and case details</a>
           {state.code === "CT" && (
             <Link href="/cases/connecticut-attorney-general-sunrun-lawsuit">Read the SolarComplaint.com Connecticut Attorney General v. Sunrun case summary →</Link>
           )}
@@ -217,7 +217,7 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
                 <h3>{item.title}</h3>
                 <p>{item.summary}</p>
                 <small>{item.publisher} · Verified {item.lastVerified}</small>
-                <a href={item.url} target="_blank" rel="noreferrer">Read {item.title} ↗</a>
+                <a href={item.url} target="_blank" rel="noreferrer">Read {item.title}</a>
               </article>
             ))}
           </div>

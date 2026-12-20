@@ -154,7 +154,6 @@ export function FeaturedSection({ guides, resources }: { guides: Guide[]; resour
           {resources.map((resource) => (
             <a href={resource.url} target="_blank" rel="noreferrer" key={resource.id}>
               <span><small>{resource.publisher}</small><strong>{resource.title}</strong></span>
-              <ArrowIcon />
             </a>
           ))}
         </aside>

@@ -55,7 +55,7 @@ export function SunrunHomeDepotBody() {
         <p>Problem solved, right?</p>
         <p>Apparently not.</p>
         <p>The shopper later wrote on Reddit that someone showed up at his house while he was sleeping. The story was picked up September 16 by The Cool Down, where it turned into a debate over an increasingly familiar part of shopping at big-box stores: getting pitched on home services when you came in for something else.</p>
-        <p><a href={coolDownSource} target="_blank" rel="noreferrer">Read The Cool Down’s September 16 report ↗</a></p>
+        <p><a href={coolDownSource} target="_blank" rel="noreferrer">Read The Cool Down’s September 16 report</a></p>
       </section>
 
       <section className="info-section">
@@ -63,7 +63,7 @@ export function SunrunHomeDepotBody() {
         <p>Home Depot announced in 2019 that Sunrun would become its leading home-solar vendor in 15 states, with representatives planned for nearly 700 stores. Sunrun said in 2021 that its Home Depot presence had expanded further.</p>
         <p>And the retail strategy is bigger than one hardware chain. In its latest annual filing, Sunrun says it finds customers through retail, canvassing, field marketing, in-home sales and strategic retail partnerships.</p>
         <p>In other words, meeting Sunrun while shopping is part of the sales model, not an accident.</p>
-        <p><a href={homeDepotPartnership} target="_blank" rel="noreferrer">Read Home Depot’s partnership announcement ↗</a><br/><a href={sunrun10k} target="_blank" rel="noreferrer">Read Sunrun’s latest annual filing at the SEC ↗</a></p>
+        <p><a href={homeDepotPartnership} target="_blank" rel="noreferrer">Read Home Depot’s partnership announcement</a><br/><a href={sunrun10k} target="_blank" rel="noreferrer">Read Sunrun’s latest annual filing at the SEC</a></p>
       </section>
 
       <section className="info-section">
@@ -71,7 +71,7 @@ export function SunrunHomeDepotBody() {
         <p>The Reddit story isn’t the only recent sign of Sunrun salespeople inside Home Depot stores.</p>
         <p>Home Depot’s own store-review pages contain 2026 comments from shoppers in California mentioning Sunrun salespeople in Mission Viejo, Burbank, Yucca Valley and Placerville. The reactions aren’t all the same. Some shoppers complained about being approached. One Placerville reviewer described a Home Depot-Sunrun salesperson as professional and not pushy.</p>
         <p>That mix is more useful than pretending every store encounter goes the same way. What it does show is that the Sunrun pitch inside Home Depot is still very much a thing shoppers are encountering in 2026.</p>
-        <p><a href={missionViejoReviews} target="_blank" rel="noreferrer">Mission Viejo Home Depot reviews ↗</a><br/><a href={burbankReviews} target="_blank" rel="noreferrer">Burbank Home Depot reviews ↗</a><br/><a href={yuccaValleyReviews} target="_blank" rel="noreferrer">Yucca Valley Home Depot reviews ↗</a><br/><a href={placervilleReviews} target="_blank" rel="noreferrer">Placerville Home Depot reviews ↗</a></p>
+        <p><a href={missionViejoReviews} target="_blank" rel="noreferrer">Mission Viejo Home Depot reviews</a><br/><a href={burbankReviews} target="_blank" rel="noreferrer">Burbank Home Depot reviews</a><br/><a href={yuccaValleyReviews} target="_blank" rel="noreferrer">Yucca Valley Home Depot reviews</a><br/><a href={placervilleReviews} target="_blank" rel="noreferrer">Placerville Home Depot reviews</a></p>
       </section>
 
       <section className="info-section">
@@ -86,10 +86,10 @@ export function SunrunHomeDepotBody() {
 
       <section className="info-section">
         <h2>Sources</h2>
-        <p><strong>The Cool Down.</strong> <a href={coolDownSource} target="_blank" rel="noreferrer">Home Depot shopper gives Sunrun fake number, says a rep showed up at his house anyway ↗</a>, September 16, 2026.</p>
-        <p><strong>Sunrun annual report / SEC.</strong> <a href={sunrun10k} target="_blank" rel="noreferrer">Sunrun 2025 annual report ↗</a> — current description of retail, field and in-home customer-acquisition channels.</p>
-        <p><strong>The Home Depot.</strong> <a href={homeDepotPartnership} target="_blank" rel="noreferrer">2019 Sunrun retail expansion announcement ↗</a>.</p>
-        <p><strong>Sunrun.</strong> <a href={sunrunHomeDepot} target="_blank" rel="noreferrer">2021 Home Depot expansion announcement ↗</a>.</p>
+        <p><strong>The Cool Down.</strong> <a href={coolDownSource} target="_blank" rel="noreferrer">Home Depot shopper gives Sunrun fake number, says a rep showed up at his house anyway</a>, September 16, 2026.</p>
+        <p><strong>Sunrun annual report / SEC.</strong> <a href={sunrun10k} target="_blank" rel="noreferrer">Sunrun 2025 annual report</a> — current description of retail, field and in-home customer-acquisition channels.</p>
+        <p><strong>The Home Depot.</strong> <a href={homeDepotPartnership} target="_blank" rel="noreferrer">2019 Sunrun retail expansion announcement</a>.</p>
+        <p><strong>Sunrun.</strong> <a href={sunrunHomeDepot} target="_blank" rel="noreferrer">2021 Home Depot expansion announcement</a>.</p>
         <p><strong>The Home Depot store reviews.</strong> 2026 shopper reviews from Mission Viejo, Burbank, Yucca Valley and Placerville mentioning Sunrun salespeople in stores.</p>
       </section>
 

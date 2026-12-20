@@ -213,7 +213,7 @@ export default function FreedomForeverWhatHappened() {
           <section className="ff-article-sources" aria-labelledby="sources-heading">
             <h2 id="sources-heading">Sources used in this article</h2>
             <ol>
-              {sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.name} ↗</a></li>)}
+              {sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.name}</a></li>)}
             </ol>
           </section>
 
