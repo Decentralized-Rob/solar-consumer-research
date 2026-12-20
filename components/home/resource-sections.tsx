@@ -1,7 +1,7 @@
 import { AccountPanel } from "../account-panel";
 import { stateSlug, topics } from "../../lib/content";
 import type { Resource, Update } from "../../lib/types";
-import { ArrowIcon, SourceType, type State, type TopicFilter } from "./shared";
+import { SourceType, type State, type TopicFilter } from "./shared";
 
 export function ResourceDirectory({
   selectedState,
@@ -63,7 +63,7 @@ export function ResourceDirectory({
               rel="noreferrer"
               aria-label={`Open ${resource.title}`}
             >
-              Open source <ArrowIcon />
+              Open source
             </a>
           </article>
         )) : (

@@ -151,13 +151,13 @@ export function ArizonaResourcePage() {
             <span>Vision Solar · July 27, 2023</span>
             <h3>Arizona joined a solar-sales and telemarketing lawsuit</h3>
             <p>Arizona, the U.S. Department of Justice and the Federal Trade Commission sued Vision Solar and related defendants over alleged telemarketing violations and alleged misrepresentations involving residential solar sales. The allegations are claims in the case, not findings by this site.</p>
-            <a href={sources.visionSolar.url} target="_blank" rel="noreferrer">Read the Arizona AG announcement ↗</a>
+            <a href={sources.visionSolar.url} target="_blank" rel="noreferrer">Read the Arizona AG announcement</a>
           </article>
           <article>
             <span>APS rooftop-solar surcharge · June 16, 2026</span>
             <h3>Court of Appeals vacated the surcharge decision</h3>
             <p>The Arizona Attorney General reports that the Court of Appeals vacated the Corporation Commission decision authorizing a special APS rooftop-solar surcharge and sent the matter back for further proceedings. This is a utility-rate issue.</p>
-            <a href={sources.apsSolarSurcharge.url} target="_blank" rel="noreferrer">Read the Arizona AG update ↗</a>
+            <a href={sources.apsSolarSurcharge.url} target="_blank" rel="noreferrer">Read the Arizona AG update</a>
           </article>
           <article>
             <span>Titan Solar Power · Chapter 7</span>
@@ -179,25 +179,25 @@ export function ArizonaResourcePage() {
             <span>Sales, advertising, contracts</span>
             <h3>Arizona Attorney General</h3>
             <p>The Attorney General investigates consumer complaints involving deceptive or unfair practices in the sale or advertising of goods and services. Its complaint guidance asks for events in date order and copies of contracts, advertisements, warranties, proof of payment and other supporting records.</p>
-            <a href={sources.agComplaint.url} target="_blank" rel="noreferrer">File an Arizona consumer complaint ↗</a>
+            <a href={sources.agComplaint.url} target="_blank" rel="noreferrer">File an Arizona consumer complaint</a>
           </article>
           <article>
             <span>Installation, workmanship, licensing</span>
             <h3>Arizona Registrar of Contractors</h3>
             <p>The ROC investigates alleged violations of licensed and unlicensed contracting laws. A workmanship complaint can lead to a jobsite inspection and, when the investigator finds work below minimum industry standards, a written directive for corrective work.</p>
-            <a href={sources.rocComplaint.url} target="_blank" rel="noreferrer">Open the ROC complaint process ↗</a>
+            <a href={sources.rocComplaint.url} target="_blank" rel="noreferrer">Open the ROC complaint process</a>
           </article>
           <article>
             <span>Utility rates, billing, utility service</span>
             <h3>Arizona Corporation Commission</h3>
             <p>The ACC can investigate certain disputes involving regulated utilities, including rates, billing responsibility, utility service and utility procedures. Its Consumer Services page specifically says it cannot assist with complaints regarding solar companies.</p>
-            <a href={sources.accConsumer.url} target="_blank" rel="noreferrer">ACC Utilities Consumer Services ↗</a>
+            <a href={sources.accConsumer.url} target="_blank" rel="noreferrer">ACC Utilities Consumer Services</a>
           </article>
           <article>
             <span>Sunrun and Vivint Solar</span>
             <h3>Arizona settlement complaint route</h3>
             <p>The Attorney General has a dedicated page for consumers seeking relief under the 2025 Sunrun agreement. It also explains what to do when the complaint involves a new Sunrun or Vivint Solar issue outside the settlement process.</p>
-            <a href={sources.sunrunSettlement.url} target="_blank" rel="noreferrer">Arizona AG Sunrun settlement page ↗</a>
+            <a href={sources.sunrunSettlement.url} target="_blank" rel="noreferrer">Arizona AG Sunrun settlement page</a>
           </article>
         </div>
         <p><Link href="/resources">Compare complaint resources for other states →</Link></p>
@@ -218,8 +218,8 @@ export function ArizonaResourcePage() {
         <p className="state-source-note">
           The consent agreement says only the State and the defendants may enforce its terms and that it creates no private right of action. It also says the agreement does not limit private parties&apos; other remedies under applicable law.
         </p>
-        <a href={sources.sunrunSettlement.url} target="_blank" rel="noreferrer">Arizona AG settlement instructions ↗</a><br />
-        <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Read the consent agreement, including ¶¶ 62–63 ↗</a>
+        <a href={sources.sunrunSettlement.url} target="_blank" rel="noreferrer">Arizona AG settlement instructions</a><br />
+        <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Read the consent agreement, including ¶¶ 62–63</a>
         <p><Link href="/research/solar-sales-financing-after-complaint">Read our broader research on solar sales, financing and complaint handling →</Link></p>
       </section>
 
@@ -233,25 +233,25 @@ export function ArizonaResourcePage() {
             <span>Tracking</span>
             <h3>Unique complaint number</h3>
             <p>An Arizona consumer who contacts customer service with an issue or question must be assigned a unique complaint number so the issue and outcome can be tracked.</p>
-            <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Agreement ¶ 17 ↗</a>
+            <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Agreement ¶ 17</a>
           </article>
           <article>
             <span>Initial response</span>
             <h3>Two-business-day response target</h3>
             <p>Sunrun must use commercially reasonable efforts to staff customer service at levels sufficient to provide a response within two business days. A read receipt or generic automated reply does not count.</p>
-            <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Agreement ¶ 18 ↗</a>
+            <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Agreement ¶ 18</a>
           </article>
           <article>
             <span>Still unresolved</span>
             <h3>Written status updates</h3>
             <p>If the issue is still unresolved 60 days after the initial response, the agreement requires a written status update. It then calls for commercially reasonable efforts to send another written update at least every 30 days while the matter remains unresolved.</p>
-            <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Agreement ¶ 21 ↗</a>
+            <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Agreement ¶ 21</a>
           </article>
           <article>
             <span>180-day provisions</span>
             <h3>There are two separate 180-day timeframes</h3>
             <p>For general complaint handling, the agreement requires at least 180 days of resolution efforts after the initial response before Sunrun determines that a mutually agreeable resolution cannot be reached. For an Eligible Complaint under the restitution process, the agreement calls for 180 days of informal resolution efforts after receipt before an additional resolution attempt and specified options.</p>
-            <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Agreement ¶¶ 21 and 43–45 ↗</a>
+            <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Agreement ¶¶ 21 and 43–45</a>
           </article>
         </div>
       </section>
@@ -265,7 +265,7 @@ export function ArizonaResourcePage() {
         <p>
           Those are categories allowed by the agreement. They are not a promise that every eligible consumer will receive a particular remedy or dollar amount.
         </p>
-        <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Read the restitution provisions ↗</a>
+        <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Read the restitution provisions</a>
       </section>
 
       <section className="state-source-section" aria-labelledby="sunrun-specific-problems-title">
@@ -279,14 +279,14 @@ export function ArizonaResourcePage() {
             <h3>If the panels have to come off for roof work</h3>
             <p>The agreement requires a written estimate of the cost to remove and reinstall the system. If the customer agrees to pay that cost, Sunrun must use commercially reasonable efforts to schedule the work, with a goal of completing removal within 90 days of the customer&apos;s notification. After the customer reports that the roof or other construction work is finished, the agreement sets another 90-day goal for reinstallation and reactivation.</p>
             <p>When delay beyond those periods is not caused by forces outside Sunrun&apos;s control, the agreement provides for credits, refunds or payments for certain lease payments, fees or charges that accrue during the excess delay.</p>
-            <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Agreement ¶¶ 30–32 ↗</a>
+            <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Agreement ¶¶ 30–32</a>
           </article>
           <article>
             <span>Home sale and lease transfer</span>
             <h3>If you are selling a home with Sunrun solar</h3>
             <p>After notice of a pending or completed home sale, the agreement requires a reasonable lease-assignment form and an updated buyout price within 30 days. It also sets timelines for any required credit review and for moving invoices to an approved assignee after closing.</p>
             <p>The agreement says Sunrun and Vivint Solar may not unreasonably hinder or delay an assignment.</p>
-            <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Agreement ¶¶ 33–37 ↗</a>
+            <a href={sources.sunrunAgreement.url} target="_blank" rel="noreferrer">Agreement ¶¶ 33–37</a>
           </article>
         </div>
       </section>
@@ -303,7 +303,7 @@ export function ArizonaResourcePage() {
         <p className="state-source-note">
           Savings claims have additional rules. A sales document or presentation that states or suggests financial savings must substantiate the methodology used to calculate those savings. The statute also contains rules for historical and projected utility-rate comparisons and warns that utility rates, rate structures and tax incentives can change. Section 44-1763 also contains an exception for certain transactions involving the sale or transfer of the real property.
         </p>
-        <a href={sources.contracts.url} target="_blank" rel="noreferrer">Read A.R.S. § 44-1763 ↗</a>
+        <a href={sources.contracts.url} target="_blank" rel="noreferrer">Read A.R.S. § 44-1763</a>
       </section>
 
       <section className="state-source-section" aria-labelledby="contract-check-title">
@@ -316,25 +316,25 @@ export function ArizonaResourcePage() {
             <span>Price and financing</span>
             <h3>Contract, financing and payment schedule</h3>
             <p>Keep the signed agreement, financing documents and proposal showing the system price, installation or service fees, payment amount, payment frequency and any annual increase.</p>
-            <a href={sources.contracts.url} target="_blank" rel="noreferrer">Arizona contract disclosures ↗</a>
+            <a href={sources.contracts.url} target="_blank" rel="noreferrer">Arizona contract disclosures</a>
           </article>
           <article>
             <span>Savings claims</span>
             <h3>Utility bill and savings projections</h3>
             <p>Keep screenshots, proposals, emails and texts showing projected utility bills or savings. Arizona law specifically addresses the methodology and rate assumptions behind savings claims.</p>
-            <a href={sources.contracts.url} target="_blank" rel="noreferrer">Read the savings provisions ↗</a>
+            <a href={sources.contracts.url} target="_blank" rel="noreferrer">Read the savings provisions</a>
           </article>
           <article>
             <span>Tax claims</span>
             <h3>Tax-credit and incentive statements</h3>
             <p>Keep written statements about tax credits, rebates or eligibility. Arizona&apos;s contract statute requires certain incentive disclosures, and the Attorney General&apos;s solar-sales guide warns about promises of a tax credit to a consumer who does not have taxable income.</p>
-            <a href={sources.solarSalesGuide.url} target="_blank" rel="noreferrer">Arizona AG solar sales guide ↗</a>
+            <a href={sources.solarSalesGuide.url} target="_blank" rel="noreferrer">Arizona AG solar sales guide</a>
           </article>
           <article>
             <span>Home sale or transfer</span>
             <h3>Transfer restrictions and approvals</h3>
             <p>Arizona law requires disclosure of certain restrictions or third-party approvals affecting transfer of the system or the real property. Keep transfer documents and communications about selling or refinancing the home.</p>
-            <a href={sources.contracts.url} target="_blank" rel="noreferrer">Read the transfer provisions ↗</a>
+            <a href={sources.contracts.url} target="_blank" rel="noreferrer">Read the transfer provisions</a>
           </article>
         </div>
       </section>
@@ -349,25 +349,25 @@ export function ArizonaResourcePage() {
             <span>Warranty and performance</span>
             <h3>Written warranty information</h3>
             <p>A.R.S. § 44-1762 sets warranty or energy-production-output requirements for covered solar devices and requires a written statement describing warranty responsibilities and performance data.</p>
-            <a href={sources.warranties.url} target="_blank" rel="noreferrer">Read A.R.S. § 44-1762 ↗</a>
+            <a href={sources.warranties.url} target="_blank" rel="noreferrer">Read A.R.S. § 44-1762</a>
           </article>
           <article>
             <span>Contractor license</span>
             <h3>Check the installer</h3>
             <p>For covered installations, Arizona law requires an individual installing a photovoltaic device to possess the appropriate contractor&apos;s license. The Registrar of Contractors provides the state license search.</p>
-            <a href={sources.rocSearch.url} target="_blank" rel="noreferrer">Search Arizona contractor licenses ↗</a>
+            <a href={sources.rocSearch.url} target="_blank" rel="noreferrer">Search Arizona contractor licenses</a>
           </article>
           <article>
             <span>Installation standards</span>
             <h3>Fire, safety and building codes</h3>
             <p>A.R.S. § 44-1762 requires covered solar installations to comply with applicable fire, safety and building codes and other applicable federal, state and local laws.</p>
-            <a href={sources.warranties.url} target="_blank" rel="noreferrer">Read the installation standards ↗</a>
+            <a href={sources.warranties.url} target="_blank" rel="noreferrer">Read the installation standards</a>
           </article>
           <article>
             <span>Workmanship complaint</span>
             <h3>Photos, permits and inspection records</h3>
             <p>For workmanship concerns, keep photos, inspection reports, permits, repair estimates and license information. The ROC complaint process may include a jobsite inspection.</p>
-            <a href={sources.rocComplaint.url} target="_blank" rel="noreferrer">Arizona ROC formal complaint ↗</a>
+            <a href={sources.rocComplaint.url} target="_blank" rel="noreferrer">Arizona ROC formal complaint</a>
           </article>
         </div>
       </section>
@@ -381,8 +381,8 @@ export function ArizonaResourcePage() {
         <p>
           Separately, A.R.S. § 44-1763 says recurring payments under a distributed-energy system lease may not begin until the system is energized and interconnected. For disputes with a regulated utility over rates, billing, service or procedures, the ACC may be the relevant route. The ACC says it does not handle complaints against solar companies.
         </p>
-        <a href={sources.interconnection.url} target="_blank" rel="noreferrer">Read A.R.S. § 44-1764 ↗</a><br />
-        <a href={sources.accConsumer.url} target="_blank" rel="noreferrer">Arizona Corporation Commission Consumer Services ↗</a>
+        <a href={sources.interconnection.url} target="_blank" rel="noreferrer">Read A.R.S. § 44-1764</a><br />
+        <a href={sources.accConsumer.url} target="_blank" rel="noreferrer">Arizona Corporation Commission Consumer Services</a>
       </section>
 
       <section id="sales-red-flags" className="state-source-section" aria-labelledby="sales-red-flags-title">
@@ -395,25 +395,25 @@ export function ArizonaResourcePage() {
             <span>Pressure to sign</span>
             <h3>Claims that you must sign immediately</h3>
             <p>The Attorney General warns about salespeople insisting that a contract must be signed then and there. Keep messages, appointment notes and any claimed deadline.</p>
-            <a href={sources.solarSalesGuide.url} target="_blank" rel="noreferrer">Read the Arizona AG guide ↗</a>
+            <a href={sources.solarSalesGuide.url} target="_blank" rel="noreferrer">Read the Arizona AG guide</a>
           </article>
           <article>
             <span>Cost and savings</span>
             <h3>Claims that solar costs nothing or creates instant savings</h3>
             <p>The AG warns about claims that solar will cost nothing or produce instant savings. Arizona law also requires substantiation when a solar sales document or presentation states or suggests financial savings.</p>
-            <a href={sources.solarSalesGuide.url} target="_blank" rel="noreferrer">Arizona AG solar sales guide ↗</a>
+            <a href={sources.solarSalesGuide.url} target="_blank" rel="noreferrer">Arizona AG solar sales guide</a>
           </article>
           <article>
             <span>Utility affiliation</span>
             <h3>Claims of working for or with a utility</h3>
             <p>The AG guide tells consumers to verify claims that a salesperson works for or with a utility. In a separate 2023 lawsuit, Arizona also alleged that Vision Solar telemarketers at times falsely claimed affiliation with a utility company or government agency. Those allegations were claims in the lawsuit, not findings by this site.</p>
-            <a href={sources.visionSolar.url} target="_blank" rel="noreferrer">Read the Arizona enforcement record ↗</a>
+            <a href={sources.visionSolar.url} target="_blank" rel="noreferrer">Read the Arizona enforcement record</a>
           </article>
           <article>
             <span>Electronic documents</span>
             <h3>Email accounts and signatures</h3>
             <p>The AG specifically warns consumers not to allow a company to create an email account for them or sign documents on their behalf. Keep the complete electronic contract package and any records showing how documents were sent or signed.</p>
-            <a href={sources.solarSalesGuide.url} target="_blank" rel="noreferrer">Read the Arizona AG guide ↗</a>
+            <a href={sources.solarSalesGuide.url} target="_blank" rel="noreferrer">Read the Arizona AG guide</a>
           </article>
         </div>
       </section>
@@ -424,7 +424,7 @@ export function ArizonaResourcePage() {
         <p>
           Keep the sales proposal, complete signed or electronic contract, financing or lease documents, tax-credit or savings statements, utility bills from before and after installation, production records, permits, inspections, contractor-license information, roof or repair records, cancellation attempts, complaint numbers and company correspondence. The Arizona Attorney General recommends putting events in date order, using dates when possible, sending copies of supporting records and keeping the originals.
         </p>
-        <a href={sources.agComplaint.url} target="_blank" rel="noreferrer">Arizona Attorney General complaint guidance ↗</a>
+        <a href={sources.agComplaint.url} target="_blank" rel="noreferrer">Arizona Attorney General complaint guidance</a>
         <p><Link href="/guides">Browse Solar Consumer Research consumer guides →</Link></p>
       </section>
 
@@ -472,7 +472,7 @@ export function ArizonaResourcePage() {
               <span>Official source</span>
               <h3>{source.name}</h3>
               <p>{source.publisher}</p>
-              <a href={source.url} target="_blank" rel="noreferrer">Open source ↗</a>
+              <a href={source.url} target="_blank" rel="noreferrer">Open source</a>
             </article>
           ))}
         </div>

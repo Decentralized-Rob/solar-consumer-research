@@ -234,7 +234,7 @@ export default function FreedomForeverWarningSigns() {
             <ol>
               {sources.map((source) => (
                 <li key={source.url}>
-                  <a href={source.url} target="_blank" rel="noreferrer">{source.name} ↗</a>
+                  <a href={source.url} target="_blank" rel="noreferrer">{source.name}</a>
                   <span> · {source.type}</span>
                 </li>
               ))}

@@ -192,8 +192,8 @@ export default function SunrunEthicsCompliancePage() {
           <div className={styles.sectionLabel}>At a glance</div>
           <h2 id="at-glance-title">Current ethics reporting information</h2>
           <div className={styles.factStrip} style={{ gridTemplateColumns: "repeat(2, minmax(0, 1fr))" }}>
-            <div><span>Reporting portal</span><strong>AllVoices</strong><a href={allVoicesUrl} target="_blank" rel="noreferrer">sunrun.allvoices.co ↗</a></div>
-            <div><span>Current policy set</span><strong>2025–2026</strong><a href={governanceUrl} target="_blank" rel="noreferrer">Verify with Sunrun ↗</a></div>
+            <div><span>Reporting portal</span><strong>AllVoices</strong><a href={allVoicesUrl} target="_blank" rel="noreferrer">sunrun.allvoices.co</a></div>
+            <div><span>Current policy set</span><strong>2025–2026</strong><a href={governanceUrl} target="_blank" rel="noreferrer">Verify with Sunrun</a></div>
           </div>
         </section>
 
@@ -208,7 +208,7 @@ export default function SunrunEthicsCompliancePage() {
               <h3>Use the current Sunrun reporting route</h3>
               <p>Before submitting, verify the live reporting information against Sunrun’s current governance materials.</p>
             </div>
-            <a className={styles.reportButton} href={allVoicesUrl} target="_blank" rel="noreferrer">Open Sunrun AllVoices ↗</a>
+            <a className={styles.reportButton} href={allVoicesUrl} target="_blank" rel="noreferrer">Open Sunrun AllVoices</a>
           </div>
           <div className={styles.callout}>
             <strong>Keep the report factual.</strong> A billing error, scheduling delay or service disagreement is not automatically an ethics issue. If the concern involves conduct you believe conflicts with a published policy, identify the conduct, dates, people involved and supporting records.
@@ -226,7 +226,7 @@ export default function SunrunEthicsCompliancePage() {
                 <div>
                   <h3>{item.title}</h3>
                   <p>{item.text}</p>
-                  <a href={item.href} target="_blank" rel="noreferrer">{item.label} ↗</a>
+                  <a href={item.href} target="_blank" rel="noreferrer">{item.label}</a>
                 </div>
               </article>
             ))}
@@ -238,11 +238,11 @@ export default function SunrunEthicsCompliancePage() {
           <h2>Sunrun’s published ethics documents</h2>
           <p>Sunrun may change direct PDF addresses. Open the latest documents through its official governance library.</p>
           <div className={styles.sourceList}>
-            <div className={styles.sourceItem}><span>Official company library</span><div><strong>Code of Business Conduct and Ethics</strong><p>Sunrun’s October 2025 company ethics code.</p></div><a href={governanceUrl} target="_blank" rel="noreferrer">Find in Sunrun library ↗</a></div>
-            <div className={styles.sourceItem}><span>Official company library</span><div><strong>Speak-Up Policy (Whistleblower Reporting)</strong><p>Sunrun’s governance library now publishes a 2026 Speak-Up Policy in place of the prior Whistleblower Policy listing.</p></div><a href={governanceUrl} target="_blank" rel="noreferrer">Find in Sunrun library ↗</a></div>
-            <div className={styles.sourceItem}><span>Official company library</span><div><strong>Vendor Code of Conduct</strong><p>Separately published standards for Sunrun vendors and third-party relationships.</p></div><a href={governanceUrl} target="_blank" rel="noreferrer">Find in Sunrun library ↗</a></div>
-            <div className={styles.sourceItem}><span>Company library</span><div><strong>Governance documents</strong><p>The current Sunrun index for governance and ethics materials.</p></div><a href={governanceUrl} target="_blank" rel="noreferrer">Open ↗</a></div>
-            <div className={styles.sourceItem}><span>Public LinkedIn</span><div><strong>Sunrun Ethics &amp; Compliance Week post</strong><p>A public company statement about integrity, accountability and transparency.</p></div><a href={ethicsLinkedInPost} target="_blank" rel="noreferrer">Open ↗</a></div>
+            <div className={styles.sourceItem}><span>Official company library</span><div><strong>Code of Business Conduct and Ethics</strong><p>Sunrun’s October 2025 company ethics code.</p></div><a href={governanceUrl} target="_blank" rel="noreferrer">Find in Sunrun library</a></div>
+            <div className={styles.sourceItem}><span>Official company library</span><div><strong>Speak-Up Policy (Whistleblower Reporting)</strong><p>Sunrun’s governance library now publishes a 2026 Speak-Up Policy in place of the prior Whistleblower Policy listing.</p></div><a href={governanceUrl} target="_blank" rel="noreferrer">Find in Sunrun library</a></div>
+            <div className={styles.sourceItem}><span>Official company library</span><div><strong>Vendor Code of Conduct</strong><p>Separately published standards for Sunrun vendors and third-party relationships.</p></div><a href={governanceUrl} target="_blank" rel="noreferrer">Find in Sunrun library</a></div>
+            <div className={styles.sourceItem}><span>Company library</span><div><strong>Governance documents</strong><p>The current Sunrun index for governance and ethics materials.</p></div><a href={governanceUrl} target="_blank" rel="noreferrer">Open</a></div>
+            <div className={styles.sourceItem}><span>Public LinkedIn</span><div><strong>Sunrun Ethics &amp; Compliance Week post</strong><p>A public company statement about integrity, accountability and transparency.</p></div><a href={ethicsLinkedInPost} target="_blank" rel="noreferrer">Open</a></div>
           </div>
         </section>
 
@@ -252,7 +252,7 @@ export default function SunrunEthicsCompliancePage() {
           <p>
             A homeowner may deal with a salesperson, installer, roofer, dealer, contractor or other third party rather than a direct Sunrun employee. Sunrun publishes a separate Vendor Code of Conduct, so it is worth documenting the person’s company, role, how the relationship to Sunrun was represented and which documents identify the vendor or partner.
           </p>
-          <p><a href={governanceUrl} target="_blank" rel="noreferrer">Read the Sunrun Vendor Code of Conduct ↗</a></p>
+          <p><a href={governanceUrl} target="_blank" rel="noreferrer">Read the Sunrun Vendor Code of Conduct</a></p>
         </section>
 
         <section className="info-section" id="what-to-document">
@@ -279,11 +279,11 @@ export default function SunrunEthicsCompliancePage() {
               <article key={person.name}>
                 <div><span>{person.role}</span><h3>{person.name}</h3></div>
                 <p>{person.relevance}</p>
-                <a href={person.source} target="_blank" rel="noreferrer">Verify role ↗</a>
+                <a href={person.source} target="_blank" rel="noreferrer">Verify role</a>
               </article>
             ))}
           </div>
-          <p><a href={leadershipUrl} target="_blank" rel="noreferrer">Sunrun executive management source ↗</a></p>
+          <p><a href={leadershipUrl} target="_blank" rel="noreferrer">Sunrun executive management source</a></p>
         </section>
 
         <section className="info-section">
@@ -302,7 +302,7 @@ export default function SunrunEthicsCompliancePage() {
           <div className={styles.latestList}>
             <article><time dateTime="2026-09-28">Sep. 28, 2026</time><div><strong>Sunrun ethics and compliance source guide</strong><p>Current AllVoices reporting, ethics documents, vendor standards and leadership responsibilities reviewed.</p></div></article>
             <article><time dateTime="2026-09-06">Sep. 6, 2026</time><div><Link href="/states/florida">Florida Sunrun roof dispute and consumer resource hub</Link><p>Expanded with the federal court source, Florida solar disclosure rules and reciprocal Sunrun research links.</p></div></article>
-            <article><time dateTime="2026-04-03">Apr. 3, 2026</time><div><a href={texasSource.url} target="_blank" rel="noreferrer">Texas announces residential-solar investigation involving Sunrun ↗</a><p>Primary Attorney General source; investigation status is kept separate from any finding.</p></div></article>
+            <article><time dateTime="2026-04-03">Apr. 3, 2026</time><div><a href={texasSource.url} target="_blank" rel="noreferrer">Texas announces residential-solar investigation involving Sunrun</a><p>Primary Attorney General source; investigation status is kept separate from any finding.</p></div></article>
           </div>
         </section>
 

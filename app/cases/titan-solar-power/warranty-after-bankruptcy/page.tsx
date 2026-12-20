@@ -48,8 +48,8 @@ export default function TitanWarrantyPage() {
       <section className="info-section">
         <h2>What happened to Titan&apos;s workmanship warranty?</h2>
         <p>The U.S. Bankruptcy Court for the District of Arizona says Titan Solar Power is no longer operational and will not provide services to customers. EnergyAid says it did not acquire Titan or assume Titan&apos;s warranties or liabilities.</p>
-        <p><a href="https://www.azb.uscourts.gov/re-titan-solar-power-inc-and-its-affiliates" target="_blank" rel="noreferrer">U.S. Bankruptcy Court: Titan Solar Power case hub ↗</a></p>
-        <p><a href="https://energyaid.net/titan-solar-power-is-out-of-business/" target="_blank" rel="noreferrer">EnergyAid: Titan customer FAQ ↗</a></p>
+        <p><a href="https://www.azb.uscourts.gov/re-titan-solar-power-inc-and-its-affiliates" target="_blank" rel="noreferrer">U.S. Bankruptcy Court: Titan Solar Power case hub</a></p>
+        <p><a href="https://energyaid.net/titan-solar-power-is-out-of-business/" target="_blank" rel="noreferrer">EnergyAid: Titan customer FAQ</a></p>
       </section>
 
       <section className="info-section">
@@ -60,21 +60,21 @@ export default function TitanWarrantyPage() {
       <section className="info-section">
         <h2>SolarEdge equipment</h2>
         <p>SolarEdge tells system owners whose installer went out of business that certain components may still be covered under warranty. It also provides a path to find another installer and request a system health check.</p>
-        <p><a href="https://www.solaredge.com/us/support/system-owner/my-installer-went-out-of-business" target="_blank" rel="noreferrer">SolarEdge: My installer went out of business ↗</a></p>
-        <p><a href="https://www.solaredge.com/us/support/system-owner/i-have-a-warranty-question" target="_blank" rel="noreferrer">SolarEdge warranty support ↗</a></p>
+        <p><a href="https://www.solaredge.com/us/support/system-owner/my-installer-went-out-of-business" target="_blank" rel="noreferrer">SolarEdge: My installer went out of business</a></p>
+        <p><a href="https://www.solaredge.com/us/support/system-owner/i-have-a-warranty-question" target="_blank" rel="noreferrer">SolarEdge warranty support</a></p>
       </section>
 
       <section className="info-section">
         <h2>Enphase equipment</h2>
         <p>Enphase says that if the installer has gone out of business, Enphase warranties still cover applicable Enphase components. Homeowners can also review product-specific warranty terms through Enphase.</p>
-        <p><a href="https://enphase.com/learn/home-energy/using-your-system/enphase-energy-system-warranties" target="_blank" rel="noreferrer">Enphase: Energy System warranties ↗</a></p>
-        <p><a href="https://enphase.com/warranty/us" target="_blank" rel="noreferrer">Enphase U.S. warranty terms ↗</a></p>
+        <p><a href="https://enphase.com/learn/home-energy/using-your-system/enphase-energy-system-warranties" target="_blank" rel="noreferrer">Enphase: Energy System warranties</a></p>
+        <p><a href="https://enphase.com/warranty/us" target="_blank" rel="noreferrer">Enphase U.S. warranty terms</a></p>
       </section>
 
       <section className="info-section">
         <h2>Before paying to “reinstate” a warranty</h2>
         <p>EnergyAid says a manufacturer warranty that is still valid does not need to be reinstated. Check directly with the equipment manufacturer before paying another company for a claimed warranty reinstatement.</p>
-        <p><a href="https://energyaid.net/titan-facts/" target="_blank" rel="noreferrer">EnergyAid: Titan manufacturer warranty Q&amp;A ↗</a></p>
+        <p><a href="https://energyaid.net/titan-facts/" target="_blank" rel="noreferrer">EnergyAid: Titan manufacturer warranty Q&amp;A</a></p>
       </section>
 
       <section className="info-section">

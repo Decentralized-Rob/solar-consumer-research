@@ -173,7 +173,7 @@ export default function FreedomForeverHub() {
             <span className="ffr-story-label">Update</span>
             <h2>Freedom Forever is now in Chapter 7 liquidation</h2>
             <p>The case was converted from Chapter 11 to Chapter 7. Current court information identifies claims deadlines and the Chapter 7 trustee.</p>
-            <div><time dateTime="2026-09-09">Sep. 9, 2026</time><b>Read update ↗</b></div>
+            <div><time dateTime="2026-09-09">Sep. 9, 2026</time><b>Read update</b></div>
           </ExternalLink>
 
           <Link className="ffr-story" href="/research/sunrun-freedom-forever-bankruptcy-cash-outlook">
@@ -242,7 +242,7 @@ export default function FreedomForeverHub() {
             <div className="ffr-detail-body">
               <p><strong>Current status:</strong> Chapter 7 liquidation, U.S. Bankruptcy Court for the District of Delaware, case 26-10522.</p>
               <p>Current reporting identifies October 16, 2026 as the proof-of-claim deadline for standard creditors, former employees and customers with certain unfulfilled deposits or warranty claims.</p>
-              <p><ExternalLink href={courtUrl}>Open the court notice ↗</ExternalLink> <ExternalLink href={currentBankruptcyReport}>Read the current bankruptcy update ↗</ExternalLink></p>
+              <p><ExternalLink href={courtUrl}>Open the court notice</ExternalLink> <ExternalLink href={currentBankruptcyReport}>Read the current bankruptcy update</ExternalLink></p>
             </div>
           </details>
 
@@ -258,7 +258,7 @@ export default function FreedomForeverHub() {
             <summary><span>Financing partners</span><span>+</span></summary>
             <div className="ffr-detail-body">
               <p>September 9 bankruptcy reporting identifies former financing or project partners including {financePartners.join(", ")}. The report says the court authorized contractual remedies related to stranded projects. The effect depends on the homeowner&apos;s actual agreement.</p>
-              <p><ExternalLink href={currentBankruptcyReport}>Read the source reporting ↗</ExternalLink></p>
+              <p><ExternalLink href={currentBankruptcyReport}>Read the source reporting</ExternalLink></p>
             </div>
           </details>
 
@@ -273,9 +273,9 @@ export default function FreedomForeverHub() {
           <details id="regulatory-record">
             <summary><span>Regulatory actions</span><span>+</span></summary>
             <div className="ffr-detail-body ffr-source-links">
-              <ExternalLink href={californiaOrderUrl}><strong>California CSLB disciplinary order</strong><span>Official contractor-license record ↗</span></ExternalLink>
-              <ExternalLink href={texasAgUrl}><strong>Texas Attorney General solar investigation</strong><span>Official AG announcement ↗</span></ExternalLink>
-              <ExternalLink href={massSmartUrl}><strong>Massachusetts SMART compliance history</strong><span>Official state program record ↗</span></ExternalLink>
+              <ExternalLink href={californiaOrderUrl}><strong>California CSLB disciplinary order</strong><span>Official contractor-license record</span></ExternalLink>
+              <ExternalLink href={texasAgUrl}><strong>Texas Attorney General solar investigation</strong><span>Official AG announcement</span></ExternalLink>
+              <ExternalLink href={massSmartUrl}><strong>Massachusetts SMART compliance history</strong><span>Official state program record</span></ExternalLink>
             </div>
           </details>
 
@@ -300,10 +300,10 @@ export default function FreedomForeverHub() {
               {sources.map((source) => (
                 <ExternalLink href={source.href} key={source.title}>
                   <strong>{source.title}</strong>
-                  <span>{source.type} · {source.copy} ↗</span>
+                  <span>{source.type} · {source.copy}</span>
                 </ExternalLink>
               ))}
-              <ExternalLink href={reutersUrl}><strong>Reuters, February 5, 2026</strong><span>Market exits and workforce reduction reporting ↗</span></ExternalLink>
+              <ExternalLink href={reutersUrl}><strong>Reuters, February 5, 2026</strong><span>Market exits and workforce reduction reporting</span></ExternalLink>
             </div>
           </details>
         </section>

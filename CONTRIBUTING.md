@@ -37,7 +37,7 @@ For an individual research request, email [contact@solarcomplaint.com](mailto:co
 
 Internal pages and in-page anchors stay in the same tab. External web links and source documents (including locally hosted PDFs) open in a new tab. New-tab links receive a small icon and an accessible description automatically once the site loads.
 
-Use an ordinary anchor with `data-source-document` for an internal source-document endpoint without a recognizable file extension. Use an ordinary anchor with the native `download` attribute only for explicit downloads, not for a link to read a PDF. Prefer a same-origin file for downloads; a cross-origin download requires the remote server to send an attachment response. Do not hardcode link targets or add duplicate new-tab warnings.
+Use an ordinary anchor with `data-source-document` for an internal source-document endpoint without a recognizable file extension. Use an ordinary anchor with the native `download` attribute only for explicit downloads, not for a link to read a PDF. Prefer a same-origin file for downloads; a cross-origin download requires the remote server to send an attachment response. Do not hardcode link targets or add your own external-link arrows or new-tab warnings; the shared policy supplies both the visual icon and the accessible description. Keep directional arrows on ordinary internal navigation where useful.
 
 ## Research correction standard
 

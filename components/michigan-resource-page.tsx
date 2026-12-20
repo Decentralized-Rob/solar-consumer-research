@@ -244,9 +244,9 @@ export function MichiganResourcePage() {
         <p className="state-source-note">
           These are allegations in a pending lawsuit, not court findings. The Attorney General is seeking relief that includes restitution, changes or cancellation of certain loans, refunds or credits, credit-reporting corrections, release of liens or UCC filings, and civil penalties where authorized.
         </p>
-        <a href={sources.wwmtClimax.url} target="_blank" rel="noreferrer">Read the WWMT homeowner story ↗</a><br />
-        <a href={sources.climaxAnnouncement.url} target="_blank" rel="noreferrer">Michigan Attorney General announcement ↗</a><br />
-        <a href={sources.climaxComplaint.url} target="_blank" rel="noreferrer">Read the full federal complaint ↗</a>
+        <a href={sources.wwmtClimax.url} target="_blank" rel="noreferrer">Read the WWMT homeowner story</a><br />
+        <a href={sources.climaxAnnouncement.url} target="_blank" rel="noreferrer">Michigan Attorney General announcement</a><br />
+        <a href={sources.climaxComplaint.url} target="_blank" rel="noreferrer">Read the full federal complaint</a>
         <p><Link href="/research/solar-sales-financing-after-complaint">See the broader solar sales and financing research →</Link></p>
       </section>
 
@@ -259,9 +259,9 @@ export function MichiganResourcePage() {
         <p>
           In June 2026, the Sixth Circuit held that the Michigan district court lacked personal jurisdiction over the Trivest defendants, reversed the jurisdiction ruling, and vacated the May 23, 2025 order denying their motions to compel arbitration. In July, the Eastern District of Michigan preliminarily approved a proposed class settlement with former Power Home Solar founder William Waller only. That settlement does not resolve the broader litigation against every defendant.
         </p>
-        <a href={sources.pinkEnergyAppeal.url} target="_blank" rel="noreferrer">Read the June 16 Sixth Circuit opinion ↗</a><br />
-        <a href={sources.pinkEnergySettlement.url} target="_blank" rel="noreferrer">Read the July 28 preliminary-approval order ↗</a><br />
-        <a href={sources.pinkEnergySettlementSite.url} target="_blank" rel="noreferrer">Settlement information site ↗</a>
+        <a href={sources.pinkEnergyAppeal.url} target="_blank" rel="noreferrer">Read the June 16 Sixth Circuit opinion</a><br />
+        <a href={sources.pinkEnergySettlement.url} target="_blank" rel="noreferrer">Read the July 28 preliminary-approval order</a><br />
+        <a href={sources.pinkEnergySettlementSite.url} target="_blank" rel="noreferrer">Settlement information site</a>
       </section>
 
       <section className="state-source-section" aria-labelledby="michigan-resources-title">
@@ -273,49 +273,49 @@ export function MichiganResourcePage() {
         <details id="company-problem" className="state-research-status">
           <summary><strong>Problem with the solar company</strong></summary>
           <p>Start by preserving the contract, sales materials, payment records, emails, texts, project timeline, permit records, and photos. Then choose the complaint route that matches the conduct you are documenting.</p>
-          <p><a href={sources.agComplaints.url} target="_blank" rel="noreferrer">Michigan Attorney General complaint directory ↗</a></p>
-          <p><a href={sources.homeImprovementWarning.url} target="_blank" rel="noreferrer">Michigan AG home-improvement consumer warning ↗</a></p>
+          <p><a href={sources.agComplaints.url} target="_blank" rel="noreferrer">Michigan Attorney General complaint directory</a></p>
+          <p><a href={sources.homeImprovementWarning.url} target="_blank" rel="noreferrer">Michigan AG home-improvement consumer warning</a></p>
           <p><Link href="/guides/solar-complaint-record-checklist">Solar complaint record checklist →</Link></p>
         </details>
 
         <details id="system-not-working" className="state-research-status">
           <summary><strong>System installed but not working</strong></summary>
           <p>A system can stall at permitting, inspection, interconnection, utility approval, or later production. Use the records below to identify which step is incomplete before deciding where to complain.</p>
-          <p><a href={sources.solarTips.url} target="_blank" rel="noreferrer">MPSC Solar Power Consumer Tips ↗</a></p>
-          <p><a href={sources.interconnection.url} target="_blank" rel="noreferrer">MPSC: What is interconnection? ↗</a></p>
-          <p><a href={sources.distributedGeneration.url} target="_blank" rel="noreferrer">MPSC Distributed Generation resources ↗</a></p>
-          <p><a href={sources.utilityContacts.url} target="_blank" rel="noreferrer">Utility interconnection contacts ↗</a></p>
+          <p><a href={sources.solarTips.url} target="_blank" rel="noreferrer">MPSC Solar Power Consumer Tips</a></p>
+          <p><a href={sources.interconnection.url} target="_blank" rel="noreferrer">MPSC: What is interconnection?</a></p>
+          <p><a href={sources.distributedGeneration.url} target="_blank" rel="noreferrer">MPSC Distributed Generation resources</a></p>
+          <p><a href={sources.utilityContacts.url} target="_blank" rel="noreferrer">Utility interconnection contacts</a></p>
           <p>The MPSC complaint process is for utility issues within the Commission&apos;s authority; it is not a general complaint route against a solar installer.</p>
-          <p><a href={sources.mpscComplaints.url} target="_blank" rel="noreferrer">MPSC utility complaint information ↗</a></p>
+          <p><a href={sources.mpscComplaints.url} target="_blank" rel="noreferrer">MPSC utility complaint information</a></p>
         </details>
 
         <details id="check-installer" className="state-research-status">
           <summary><strong>Check the installer or contractor</strong></summary>
           <p>Michigan licensing and building authority can depend on the work and location. Check the state licensing record, then identify the authority that handled the permit and inspection.</p>
-          <p><a href={sources.laraVerify.url} target="_blank" rel="noreferrer">Verify a licensed professional or business through LARA ↗</a></p>
-          <p><a href={sources.laraComplaint.url} target="_blank" rel="noreferrer">LARA complaint route ↗</a></p>
-          <p><a href={sources.buildingPermits.url} target="_blank" rel="noreferrer">Michigan building permit information ↗</a></p>
-          <p><a href={sources.electricalPermits.url} target="_blank" rel="noreferrer">Michigan electrical permit information ↗</a></p>
-          <p><a href={sources.jurisdictionList.url} target="_blank" rel="noreferrer">Statewide building-code jurisdiction list ↗</a></p>
-          <p><a href={sources.bccEnforcement.url} target="_blank" rel="noreferrer">Bureau of Construction Codes enforcement ↗</a></p>
+          <p><a href={sources.laraVerify.url} target="_blank" rel="noreferrer">Verify a licensed professional or business through LARA</a></p>
+          <p><a href={sources.laraComplaint.url} target="_blank" rel="noreferrer">LARA complaint route</a></p>
+          <p><a href={sources.buildingPermits.url} target="_blank" rel="noreferrer">Michigan building permit information</a></p>
+          <p><a href={sources.electricalPermits.url} target="_blank" rel="noreferrer">Michigan electrical permit information</a></p>
+          <p><a href={sources.jurisdictionList.url} target="_blank" rel="noreferrer">Statewide building-code jurisdiction list</a></p>
+          <p><a href={sources.bccEnforcement.url} target="_blank" rel="noreferrer">Bureau of Construction Codes enforcement</a></p>
         </details>
 
         <details id="financing-problem" className="state-research-status">
           <summary><strong>Loan or financing problem</strong></summary>
           <p>Keep the loan agreement, payment history, any UCC or lien notices, credit-reporting records, cancellation requests, and communications with both the installer and finance company. A financing complaint may need a different route from an installation complaint.</p>
           <p>If the issue involves a financial institution or consumer lender regulated by Michigan, DIFS investigates complaints involving banks, credit unions, mortgages, and other consumer financial products.</p>
-          <p><a href={sources.difsComplaints.url} target="_blank" rel="noreferrer">Michigan DIFS financial-services complaint information ↗</a></p>
-          <p><a href={sources.cfpbComplaint.url} target="_blank" rel="noreferrer">Consumer Financial Protection Bureau complaint ↗</a></p>
-          <p><a href={sources.ftcReportFraud.url} target="_blank" rel="noreferrer">Federal Trade Commission ReportFraud ↗</a></p>
-          <p><a href={sources.agComplaints.url} target="_blank" rel="noreferrer">Michigan Attorney General complaint directory ↗</a></p>
+          <p><a href={sources.difsComplaints.url} target="_blank" rel="noreferrer">Michigan DIFS financial-services complaint information</a></p>
+          <p><a href={sources.cfpbComplaint.url} target="_blank" rel="noreferrer">Consumer Financial Protection Bureau complaint</a></p>
+          <p><a href={sources.ftcReportFraud.url} target="_blank" rel="noreferrer">Federal Trade Commission ReportFraud</a></p>
+          <p><a href={sources.agComplaints.url} target="_blank" rel="noreferrer">Michigan Attorney General complaint directory</a></p>
           <p><Link href="/federal-resources">Federal solar complaint and consumer resources →</Link></p>
         </details>
 
         <details id="michigan-law" className="state-research-status">
           <summary><strong>Michigan laws and consumer rights</strong></summary>
           <p>These are primary legal sources. SolarComplaint.com does not determine whether a law applies to a particular contract or dispute.</p>
-          <p><a href={sources.consumerProtectionAct.url} target="_blank" rel="noreferrer">Michigan Consumer Protection Act ↗</a></p>
-          <p><a href={sources.homeSolicitationAct.url} target="_blank" rel="noreferrer">Michigan Home Solicitation Sales Act ↗</a></p>
+          <p><a href={sources.consumerProtectionAct.url} target="_blank" rel="noreferrer">Michigan Consumer Protection Act</a></p>
+          <p><a href={sources.homeSolicitationAct.url} target="_blank" rel="noreferrer">Michigan Home Solicitation Sales Act</a></p>
         </details>
 
         <details id="additional-records" className="state-research-status">
@@ -338,8 +338,8 @@ export function MichiganResourcePage() {
             <span>State program · paused</span>
             <h3>MI Solar for All is paused</h3>
             <p>EGLE says the program received a termination letter from the U.S. Environmental Protection Agency dated August 7, 2025 and that Michigan is working with the Attorney General on next steps. EGLE also warns that MI Solar for All has not distributed promotional advertisements and says it is not aware of a state or federal program providing solar installation at no cost.</p>
-            <a href={sources.solarForAll.url} target="_blank" rel="noreferrer">Check the current MI Solar for All status ↗</a><br />
-            <a href={sources.solarForAllAdvisory.url} target="_blank" rel="noreferrer">Read the MI Solar For All consumer advisory ↗</a>
+            <a href={sources.solarForAll.url} target="_blank" rel="noreferrer">Check the current MI Solar for All status</a><br />
+            <a href={sources.solarForAllAdvisory.url} target="_blank" rel="noreferrer">Read the MI Solar For All consumer advisory</a>
           </article>
         </div>
       </section>

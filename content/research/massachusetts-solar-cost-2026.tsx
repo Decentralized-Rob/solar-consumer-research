@@ -47,8 +47,8 @@ export function MassachusettsSolarCostBody() {
 
     <section className="info-section">
       <p>If you take a snapshot of the Massachusetts solar market this fall, a typical residential system lands around $31,910.</p>
-      <p>That figure comes from <a href={energySage} target="_blank" rel="noreferrer">EnergySage’s September data ↗</a>, which puts the average system size at 10.98 kilowatts and the price at $2.91 per watt. Actual costs vary with the house, equipment and installer, but $32,000 gives us a useful starting point.</p>
-      <p>Massachusetts has state incentives that can reduce the cost. The <a href={maTaxCredit} target="_blank" rel="noreferrer">residential renewable energy tax credit ↗</a> covers 15% of eligible net costs, capped at $1,000. The state’s <a href={smart} target="_blank" rel="noreferrer">SMART 3.0 program ↗</a> also provides production-based incentives for qualifying systems, with 2026 rates based on system size and program category.</p>
+      <p>That figure comes from <a href={energySage} target="_blank" rel="noreferrer">EnergySage’s September data</a>, which puts the average system size at 10.98 kilowatts and the price at $2.91 per watt. Actual costs vary with the house, equipment and installer, but $32,000 gives us a useful starting point.</p>
+      <p>Massachusetts has state incentives that can reduce the cost. The <a href={maTaxCredit} target="_blank" rel="noreferrer">residential renewable energy tax credit</a> covers 15% of eligible net costs, capped at $1,000. The state’s <a href={smart} target="_blank" rel="noreferrer">SMART 3.0 program</a> also provides production-based incentives for qualifying systems, with 2026 rates based on system size and program category.</p>
       <p>Once you know the price, another question matters: who owns the equipment?</p>
     </section>
 
@@ -61,7 +61,7 @@ export function MassachusettsSolarCostBody() {
 
     <section className="info-section">
       <h2>Sunrun takes a different route</h2>
-      <p>Sunrun offers third-party-owned solar in Massachusetts. Its <a href={sunrunMa} target="_blank" rel="noreferrer">Massachusetts marketing ↗</a> promotes its subscription lease with as little as $0 down, alongside an option to purchase panels outright. Sunrun also explains <a href={sunrunPpa} target="_blank" rel="noreferrer">power purchase agreements, or PPAs ↗</a>, as arrangements where the provider owns the system and the homeowner buys the electricity it produces.</p>
+      <p>Sunrun offers third-party-owned solar in Massachusetts. Its <a href={sunrunMa} target="_blank" rel="noreferrer">Massachusetts marketing</a> promotes its subscription lease with as little as $0 down, alongside an option to purchase panels outright. Sunrun also explains <a href={sunrunPpa} target="_blank" rel="noreferrer">power purchase agreements, or PPAs</a>, as arrangements where the provider owns the system and the homeowner buys the electricity it produces.</p>
       <p>For a PPA, the starting electricity rate, agreement length and any annual rate increase shape the long-term cost. For a lease, the monthly payment, agreement term and transfer provisions matter.</p>
       <p>SolarComplaint’s <Link href="/companies/sunrun">Sunrun research hub</Link> gathers court filings, government actions, corporate disclosures and other public records involving the company. Our <Link href="/research/sunrun-25-year-solar-contracts">Sunrun contract research</Link> looks more closely at long-term leases, PPAs, escalators and transfers.</p>
     </section>
@@ -78,10 +78,10 @@ export function MassachusettsSolarCostBody() {
 
     <section className="info-section">
       <h2>Sources and further research</h2>
-      <p><strong>EnergySage.</strong> <a href={energySage} target="_blank" rel="noreferrer">Massachusetts solar panel cost, updated September 11, 2026 ↗</a> — average system price, size and price per watt.</p>
-      <p><strong>Massachusetts Department of Revenue.</strong> <a href={maTaxCredit} target="_blank" rel="noreferrer">Massachusetts Residential Property Tax Credits ↗</a> — residential renewable energy credit.</p>
-      <p><strong>Massachusetts Department of Energy Resources.</strong> <a href={smart} target="_blank" rel="noreferrer">SMART 3.0 Program Details ↗</a> — 2026 incentive rates and program details.</p>
-      <p><strong>Sunrun.</strong> <a href={sunrunMa} target="_blank" rel="noreferrer">Massachusetts solar plans ↗</a> and <a href={sunrunPpa} target="_blank" rel="noreferrer">PPA explainer ↗</a>.</p>
+      <p><strong>EnergySage.</strong> <a href={energySage} target="_blank" rel="noreferrer">Massachusetts solar panel cost, updated September 11, 2026</a> — average system price, size and price per watt.</p>
+      <p><strong>Massachusetts Department of Revenue.</strong> <a href={maTaxCredit} target="_blank" rel="noreferrer">Massachusetts Residential Property Tax Credits</a> — residential renewable energy credit.</p>
+      <p><strong>Massachusetts Department of Energy Resources.</strong> <a href={smart} target="_blank" rel="noreferrer">SMART 3.0 Program Details</a> — 2026 incentive rates and program details.</p>
+      <p><strong>Sunrun.</strong> <a href={sunrunMa} target="_blank" rel="noreferrer">Massachusetts solar plans</a> and <a href={sunrunPpa} target="_blank" rel="noreferrer">PPA explainer</a>.</p>
       <p><Link href="/states/massachusetts">Massachusetts solar complaints and consumer resources →</Link><br/><Link href="/companies/sunrun">Sunrun lawsuits, investigations and consumer research →</Link><br/><Link href="/federal-resources">Federal solar consumer resources →</Link></p>
     </section>
   </>;

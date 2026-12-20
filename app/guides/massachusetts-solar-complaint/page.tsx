@@ -127,7 +127,7 @@ export default function MassachusettsSolarComplaintGuidePage() {
             Start with the Massachusetts Attorney General&apos;s official instructions. That page contains the current online filing link, mail instructions, hotline information, and filing notes.
           </p>
           <p>
-            <a href={agoComplaintUrl} target="_blank" rel="noreferrer">Massachusetts Attorney General: File a consumer complaint ↗</a>
+            <a href={agoComplaintUrl} target="_blank" rel="noreferrer">Massachusetts Attorney General: File a consumer complaint</a>
           </p>
         </section>
 

@@ -53,7 +53,7 @@ export default function FederalResourcesPage() {
               <h3>{resource.title}</h3>
               <p>{resource.summary}</p>
               <small>{resource.publisher} · Verified {resource.lastVerified}</small>
-              <a href={resource.url} target="_blank" rel="noreferrer">Open official source ↗</a>
+              <a href={resource.url} target="_blank" rel="noreferrer">Open official source</a>
             </article>
           ))}
         </div>
