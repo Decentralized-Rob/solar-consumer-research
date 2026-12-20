@@ -105,7 +105,20 @@ test("mobile disclosure opens, restores focus, closes on outside interaction and
       assert.ok(await summary.evaluate((el) => document.activeElement === el), "Escape must return focus");
       await assertHeaderFocus(page, summary);
       await summary.click();
-      await page.locator("main h1").click();
+      // The open menu overlaps the hero heading on narrow screens. Select an
+      // actual non-interactive point outside the disclosure, not a covered target.
+      const outside = await page.evaluate(() => {
+        const nav = document.querySelector(".site-header-mobile nav").getBoundingClientRect();
+        for (let y = Math.ceil(nav.bottom) + 8; y < innerHeight; y += 12) {
+          for (let x = 12; x < innerWidth; x += 16) {
+            const element = document.elementFromPoint(x, y);
+            if (element?.closest("main") && !element.closest("a, button, input, select, textarea, label, summary")) return { x, y };
+          }
+        }
+        return null;
+      });
+      assert.ok(outside, "a visible outside-click target is required at " + width);
+      await page.mouse.click(outside.x, outside.y);
       assert.equal(await menu.evaluate((el) => el.open), false, "outside click should dismiss");
       await summary.click();
       await nav.getByRole("link", { name: "Search reporting" }).click();
@@ -177,10 +190,8 @@ test("search results, reused state links, runtime document and native download l
     await external.close();
 
     const pdfUrl = base + "/__browser_test__/sample.pdf";
-    const fileUrl = base + "/__browser_test__/download.txt";
-    const payload = "SolarComplaint download fixture";
+    const fileUrl = base + "/llms.txt";
     await context.route(pdfUrl, (route) => route.fulfill({ contentType: "application/pdf", body: pdfFixture() }));
-    await context.route(fileUrl, (route) => route.fulfill({ contentType: "text/plain", body: payload }));
     // Insert real DOM anchors into the running application to exercise the observer
     // without shipping public test endpoints or test documents.
     await page.evaluate(() => {
@@ -190,8 +201,8 @@ test("search results, reused state links, runtime document and native download l
       pdf.href = "/__browser_test__/sample.pdf#page=1";
       pdf.textContent = "Local PDF fixture";
       const download = document.createElement("a");
-      download.href = "/__browser_test__/download.txt";
-      download.download = "download.txt";
+      download.href = "/llms.txt";
+      download.download = "llms.txt";
       download.textContent = "Native download fixture";
       container.append(pdf, document.createTextNode(" "), download);
       document.querySelector("main").prepend(container);
@@ -202,12 +213,21 @@ test("search results, reused state links, runtime document and native download l
     const [pdfTab] = await Promise.all([context.waitForEvent("page"), pdf.click()]);
     await pdfTab.waitForURL(pdfUrl + "#page=1");
     await pdfTab.close();
+    // Downloads must use the real HTTP response, not a fulfilled route (which
+    // can cancel a native Chromium download). Compare bytes to the public file.
+    await context.unroute(externalUrl);
+    await context.unroute(pdfUrl);
+    const response = await page.request.get(fileUrl);
+    assert.equal(response.status(), 200);
+    const payload = await response.body();
+    assert.ok(payload.length > 0, "expected a nonempty public file");
     const downloadLink = page.getByRole("link", { name: "Native download fixture" });
     assert.equal(await downloadLink.getAttribute("target"), null);
     assert.equal(await downloadLink.getAttribute("data-opens-new-tab"), null);
     const [download] = await Promise.all([page.waitForEvent("download"), downloadLink.click()]);
-    assert.equal(download.suggestedFilename(), "download.txt");
-    assert.equal(await readFile(await download.path(), "utf8"), payload);
+    assert.equal(download.suggestedFilename(), "llms.txt");
+    assert.deepEqual(await readFile(await download.path()), payload);
     assert.equal(context.pages().length, 1, "download must not create an extra tab");
   });
 });
+
