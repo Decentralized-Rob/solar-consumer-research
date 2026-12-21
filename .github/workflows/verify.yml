@@ -39,39 +39,3 @@ jobs:
           done
           curl -fsS --max-time 10 http://127.0.0.1:4173/ > /dev/null
           SOLAR_BROWSER_PLAYWRIGHT="$RUNNER_TEMP/solar-browser/node_modules/playwright/index.mjs" node --test tests/browser/site-link-policy.browser.mjs
-
-      - name: Capture mobile preview of Sunrun research article
-        if: github.head_ref == 'research/sunrun-stock-consumer-protection-2026'
-        shell: bash
-        run: |
-          set -euo pipefail
-          npm run dev -- --host 127.0.0.1 --port 4174 --strictPort > "$RUNNER_TEMP/solar-preview-server.log" 2>&1 &
-          server_pid=$!
-          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
-          for attempt in $(seq 1 60); do
-            if curl -fsS --max-time 3 http://127.0.0.1:4174/ > /dev/null; then break; fi
-            sleep 2
-          done
-          mkdir -p "$RUNNER_TEMP/solar-preview"
-          SOLAR_PREVIEW_DIR="$RUNNER_TEMP/solar-preview" SOLAR_BROWSER_PLAYWRIGHT="$RUNNER_TEMP/solar-browser/node_modules/playwright/index.mjs" node --input-type=module <<'JS'
-          const { chromium } = await import(process.env.SOLAR_BROWSER_PLAYWRIGHT);
-          const browser = await chromium.launch({headless:true});
-          const page = await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});
-          const response = await page.goto('http://127.0.0.1:4174/research/sunrun-stock-decline-consumer-protection-2026',{waitUntil:'networkidle'});
-          if (response.status() !== 200) throw new Error('Preview page failed');
-          await page.locator('h1').waitFor();
-          await page.screenshot({path:process.env.SOLAR_PREVIEW_DIR+'/SCR-mobile-top.png'});
-          await page.screenshot({path:process.env.SOLAR_PREVIEW_DIR+'/SCR-mobile-full.png',fullPage:true});
-          await page.getByRole('heading',{name:'Sunrun vs. the solar sector in 2026'}).scrollIntoViewIfNeeded();
-          await page.screenshot({path:process.env.SOLAR_PREVIEW_DIR+'/SCR-mobile-chart.png'});
-          await page.getByRole('heading',{name:'Enforcement extends beyond one state'}).scrollIntoViewIfNeeded();
-          await page.screenshot({path:process.env.SOLAR_PREVIEW_DIR+'/SCR-mobile-timeline.png'});
-          await browser.close();
-          JS
-      - name: Upload mobile preview
-        if: github.head_ref == 'research/sunrun-stock-consumer-protection-2026'
-        uses: actions/upload-artifact@v4
-        with:
-          name: SCR-mobile-preview
-          path: ${{ runner.temp }}/solar-preview/*.png
-          retention-days: 7
