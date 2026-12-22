@@ -2,6 +2,7 @@ import { stateSlug, states } from "./content";
 import { editorialStories } from "./editorial-directory";
 import { publishedDestinations } from "./published-destinations";
 import { researchStories } from "./research-stories";
+import { caseGuides, guidePath } from "./sunrun-case-guides";
 
 export type SiteSearchResult = {
   href: string;
@@ -55,6 +56,13 @@ const searchPages: SiteSearchResult[] = [
     section: story.section,
     date: story.date,
     keywords: [...story.companies, ...story.topics, ...story.stateCodes, ...states.filter(state => story.stateCodes.includes(state.code)).map(state => state.name), ...researchStories.filter(article => article.href === story.href).flatMap(article => [article.summary, article.seoTitle ?? "", article.seoDescription ?? ""])],
+  })),
+  ...caseGuides.map(guide => ({
+    href: guidePath(guide.slug),
+    title: guide.heading,
+    summary: guide.description,
+    section: "Lawsuits & settlements",
+    keywords: [guide.title, guide.label, guide.question],
   })),
   ...directoryPages,
   ...publishedDestinations.filter(page => page.published).map(page => ({

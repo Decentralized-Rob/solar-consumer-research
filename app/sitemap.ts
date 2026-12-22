@@ -3,7 +3,7 @@ import { stateSlug, states } from "../lib/content";
 import { getPublicationSitemapEntries } from "../lib/published-destinations";
 import { getLatestResearchModifiedDate, getResearchStoriesForState, researchStories } from "../lib/research-stories";
 import { caseGuides, guidePath } from "../lib/sunrun-case-guides";
-import { courtRecordsUpdated } from "../lib/sunrun-court-records";
+import { getLatestEditorialStories } from "../lib/editorial-directory";
 import { titanStateBankruptcyByCode } from "../lib/titan-state-research";
 
 const baseUrl = "https://solarcomplaint.com";
@@ -32,6 +32,9 @@ const goodLeapPages = [
 }));
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  // Both feeds display stories in publication order, independent of court data edits.
+  const latestPublication = getLatestEditorialStories(1)[0].date;
+  const updatesPageEdited = "2026-12-22";
   const statePages = states.filter((state) => state.available).map((state) => {
     const reviewedDate = stateLastModifiedByCode[state.code] ?? "2026-08-21";
     const newestRelatedStoryDate = getResearchStoriesForState(state.code).reduce(
@@ -62,7 +65,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     ...caseGuides.map(({ slug }) => ({ url: baseUrl + guidePath(slug) })),
-    { url: baseUrl, lastModified: new Date(courtRecordsUpdated), changeFrequency: "weekly", priority: 1 },
+    { url: baseUrl, lastModified: new Date(latestPublication), changeFrequency: "weekly", priority: 1 },
     { url: `${baseUrl}/research`, lastModified: new Date(getLatestResearchModifiedDate()), changeFrequency: "weekly", priority: 0.95 },
     { url: `${baseUrl}/stories`, lastModified: new Date(getLatestResearchModifiedDate()), changeFrequency: "daily", priority: 0.95 },
     { url: `${baseUrl}/lawsuits-settlements`, lastModified: new Date(getLatestResearchModifiedDate()), changeFrequency: "weekly", priority: 0.9 },
@@ -72,13 +75,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...goodLeapPages,
     { url: `${baseUrl}/resources`, lastModified: new Date("2026-09-07"), changeFrequency: "weekly", priority: 0.9 },
     { url: `${baseUrl}/federal-resources`, lastModified: new Date("2026-08-21"), changeFrequency: "monthly", priority: 0.9 },
-    { url: `${baseUrl}/guides`, lastModified: new Date("2026-09-04"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/guides`, lastModified: new Date("2026-12-22"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/guides/massachusetts-solar-complaint`, lastModified: new Date("2026-11-24"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/guides/massachusetts-sunrun-complaint`, lastModified: new Date("2026-11-24"), changeFrequency: "weekly", priority: 0.9 },
     { url: `${baseUrl}/guides/massachusetts-30-day-demand-letter`, lastModified: new Date("2026-09-04"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/guides/selling-house-leased-solar-panels`, lastModified: new Date("2026-11-29"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/guides/solar-complaint-record-checklist`, lastModified: new Date("2026-09-04"), changeFrequency: "monthly", priority: 0.85 },
-    { url: `${baseUrl}/updates`, lastModified: new Date("2026-09-18"), changeFrequency: "weekly", priority: 0.7 },
+    { url: `${baseUrl}/updates`, lastModified: new Date(latestPublication > updatesPageEdited ? latestPublication : updatesPageEdited), changeFrequency: "weekly", priority: 0.7 },
     { url: `${baseUrl}/about`, lastModified: new Date("2026-08-21"), changeFrequency: "yearly", priority: 0.4 },
     { url: `${baseUrl}/authors/jules-young`, lastModified: new Date(getLatestResearchModifiedDate()), changeFrequency: "monthly", priority: 0.5 },
     { url: `${baseUrl}/methodology`, lastModified: new Date("2026-08-21"), changeFrequency: "yearly", priority: 0.5 },
