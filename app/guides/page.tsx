@@ -54,6 +54,10 @@ export default async function GuidesPage() {
     >
       <div className="guide-page-list">
         <section className="guide-page-item">
+          <h2><Link href="/research/sunrun-complaints-what-to-check">How to file a complaint against Sunrun</Link></h2>
+          <p>Find Sunrun customer service, the BBB complaint form and your state consumer office. See a sample billing complaint.</p>
+        </section>
+        <section className="guide-page-item">
           <h2>Selling a house with leased solar panels</h2>
           <p>Compare transfer, system purchase and service prepayment. Check buyer objections, roof costs, title filings and closing paperwork.</p>
           <p><Link href="/guides/selling-house-leased-solar-panels">Selling with leased solar: buyout or transfer? →</Link></p>

@@ -6,7 +6,7 @@ export const story = {
   slug: "everbright-sher-solar-lawsuit-arbitration",
   href: "/research/everbright-sher-solar-lawsuit-arbitration",
   title: "EverBright Solar Lawsuit: Judge Rejects Arbitration Over Disputed 25-Year Contract",
-  deck: "A judge rejected arbitration over a disputed 25-year EverBright PPA, then denied reconsideration. Public docket activity lists a later appeal.",
+  deck: "EverBright appealed after a California judge denied arbitration over a disputed 25-year solar agreement. Read the orders and the November docket history.",
   summary: "Sher v. EverBright: disputed electronic signatures, automatic payments, a denied arbitration motion and denied reconsideration. Public docket activity lists a later appeal.",
   seoTitle: "EverBright Solar Lawsuit Update: California Ruling and Appeal",
   seoDescription: "A California judge denied arbitration in Sher v. EverBright. Read the orders and see what the November 2026 docket says about the Ninth Circuit appeal.",
@@ -15,7 +15,7 @@ export const story = {
   lede: "A California homeowner disputed a 25-year EverBright solar agreement that, according to her complaint, included rising monthly payments. EverBright presented an electronically signed contract. A federal judge found that she had not entered it and denied the company’s request for arbitration.",
   publishedAt: "December 2, 2026",
   datePublished: "2026-12-02",
-  dateModified: "2026-12-18",
+  dateModified: "2026-12-22",
   stateCodes: ["CA"],
   companies: ["EverBright"],
   topics: ["EverBright solar lawsuit", "Sher v EverBright", "solar power purchase agreement", "disputed electronic signature", "arbitration", "California solar contracts"],
@@ -74,6 +74,13 @@ export function EverbrightSherLawsuitBody() {
       <p>On September 10, 2026, the U.S. District Court for the Eastern District of California <a href={order} target="_blank" rel="noreferrer">denied EverBright&apos;s motion to compel arbitration</a> in <em>Sher v. EverBright, LLC</em>. The judge found that Sonja Sher had not signed or entered the disputed power purchase agreement (PPA). The court denied reconsideration on November 6. These orders addressed arbitration; the remaining claims were not decided.</p>
     </section>
 
+    <section className="info-section" id="docket-status">
+      <h2>What did EverBright appeal?</h2>
+      <p>EverBright filed a notice of appeal on November 12, 2026, challenging the arbitration and reconsideration orders. The appeal was processed to the Ninth Circuit on November 13 (<a href={docketActivity} target="_blank" rel="noreferrer">docket entries 35 and 36</a>).</p>
+      <p>On November 24, Judge Sherriff denied the company&apos;s stay motion without prejudice and vacated the January 19, 2027 hearing. The minute order instructed the parties to review the court&apos;s Standing Order and meet and confer before filing motions (entry 39).</p>
+      <p>The earlier arbitration order also notes that the slander-of-title claim had been dismissed with prejudice by agreement.</p>
+    </section>
+
     <section className="info-section">
       <h2>A solar agreement her family says she never saw</h2>
       <p>According to <a href={order} target="_blank" rel="noreferrer">the court&apos;s summary of her complaint</a>, a salesperson came to Sonja Sher&apos;s home in May 2023, solar panels were later installed, and she did not believe she had received contract paperwork. After her husband died, her daughter Teresa Fiss began helping with the finances and found EverBright bills. Sher sued EverBright in June 2026.</p>
@@ -94,12 +101,6 @@ export function EverbrightSherLawsuitBody() {
       <h2>November 6: the judge also denied reconsideration</h2>
       <p>EverBright later submitted the recording with a motion asking the judge to reconsider. The company argued that it showed Sher knew about the contract. In the <a href={reconsideration} target="_blank" rel="noreferrer">November 6, 2026 order</a>, Judge Kirk E. Sherriff rejected the attempt to treat that recording as new evidence: EverBright had possessed it when it filed the original motion and had deliberately chosen not to submit it.</p>
       <p>The court also found no basis for reconsideration to prevent manifest injustice. A declaration authenticated the recording as a company business record, but the judge noted that it did not establish the speakers&apos; identities.</p>
-    </section>
-
-    <section className="info-section" id="docket-status">
-      <h2>What did EverBright appeal?</h2>
-      <p>EverBright filed a notice of appeal on November 12, 2026, challenging the arbitration and reconsideration orders. The appeal was processed to the Ninth Circuit on November 13 (<a href={docketActivity} target="_blank" rel="noreferrer">docket entries 35 and 36</a>). On November 24, Judge Sherriff denied the company&apos;s stay motion without prejudice and vacated the January 19, 2027 hearing. The minute order instructed the parties to review the court&apos;s Standing Order and meet and confer before filing motions (entry 39).</p>
-      <p>The earlier arbitration order also notes that the slander-of-title claim had been dismissed with prejudice by agreement.</p>
     </section>
 
     <section className="info-section">
