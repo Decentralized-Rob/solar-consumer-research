@@ -82,6 +82,18 @@ npm test
 
 Migrations live in `supabase/migrations/` and should be applied in timestamp order. The schema includes public research content, private intake, administrative controls, audit records, source-domain enforcement, and indexed full-text search. Historical authenticated-intake tables are retained; the obsolete application routes have been removed. See [legacy intake retirement](docs/legacy-intake-retirement.md) for the separate database rollout.
 
+## IndexNow verification
+
+The [public verification file](public/3911d462936643f4b03eca2ed30af46a.txt) proves site ownership for manual IndexNow submissions.
+After a production deployment, run `node scripts/check-indexnow-key.mjs` to check
+the file at the site root. For a local check, append the development server origin.
+The check only reads the file.
+
+Once the production check passes, use the filename without `.txt` in Ahrefs
+under Project settings → Site Audit → Crawl settings → IndexNow. Keep automatic
+submission off. Review the changed pages in Site Audit before any manual submission.
+Sitemap generation and Google Search Console are separate from this process.
+
 ## Status
 
 The public site is live at [solarcomplaint.com](https://solarcomplaint.com). State pages, federal resources, public guides, research pages, company and case research, and the private research-help flow are active. Public editorial search is available at `/search`. The separate public `GET /api/search` endpoint is rate-limited at the Cloudflare edge and searches database-backed content rather than the editorial registry.
