@@ -257,6 +257,11 @@ test("EverBright report keeps the appeal anchor, source links and comparison usa
     assert.equal(await table.getByRole("columnheader").count(), 2);
     for (const width of [320, 390, 768, 1280]) {
       await page.setViewportSize({ width, height: 844 });
+      const section = page.locator("#docket-status");
+      await section.evaluate(el => el.scrollIntoView({ block: "start", behavior: "instant" }));
+      const heading = await section.locator("h2").boundingBox();
+      const header = await page.locator(".site-header").boundingBox();
+      assert.ok(heading && header && heading.y >= header.y + header.height && heading.y < 844, "appeal heading hidden at " + width);
       const bounds = await table.boundingBox();
       assert.ok(bounds && bounds.x >= 0 && bounds.x + bounds.width <= width + 1, "comparison clipped at " + width);
       assert.ok(await table.evaluate(el => [...el.querySelectorAll("th,td")].every(cell => cell.scrollWidth <= cell.clientWidth + 1)));

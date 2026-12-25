@@ -442,6 +442,7 @@
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
 }
+.research-story-page #docket-status { scroll-margin-top: 4rem; }
 .everbright-comparison {
   width: 100%;
   table-layout: fixed;
