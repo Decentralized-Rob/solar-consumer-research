@@ -219,3 +219,17 @@ test("reviewed docket summaries retain one case per dispute and verified sources
   assert.match(html,/560659/);
   assert.doesNotMatch(html,/560873/);
 });
+
+test("Lopez docket source resolves to the verified case and preserves dismissal scope", async () => {
+  const [lopez] = filterCourtRecords({q:"OCN-L-3071-24"});
+  assert.equal(lopez?.id,"sf-c04");
+  assert.equal(lopez.sources[0][1],"https://dockets.justia.com/docket/new-jersey/njdce/3:2025cv00012/560636");
+  assert.match(lopez.summary,/dismissing Sunrun with prejudice/);
+  assert.match(lopez.summary,/denied Sunrun's motion to compel arbitration as moot/);
+  const response = await worker.fetch(new Request("http://localhost"+path+"?q=OCN-L-3071-24"),env,ctx);
+  assert.equal(response.status,200);
+  const html = await response.text();
+  assert.deepEqual(ids(html),["sf-c04"]);
+  assert.match(html,/560636/);
+  assert.doesNotMatch(html,/560863/);
+});
