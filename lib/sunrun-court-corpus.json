@@ -3,18 +3,19 @@
     "id": "sf-c02",
     "name": "Harle v. Sunrun",
     "state": "New Jersey",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of New Jersey",
     "dockets": [
-      "3:25-cv-00030"
+      "3:25-cv-00030",
+      "MER-L-2347-24"
     ],
-    "topic": "Consumer and property",
+    "topic": "Arbitration",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2025-02-05",
+    "summary": "Sunrun Inc. and Vivint Solar Developer removed the Mercer County case on January 2, 2025. The February 5 docketed text order (ECF 7) granted the defendants’ unopposed motion to compel arbitration. It did not resolve the underlying claims.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/new-jersey/njdce/3%3A2025cv00030/560873"
+        "February 5 text order and removal entry (docket mirror)",
+        "https://dockets.justia.com/docket/new-jersey/njdce/3:2025cv00030/560659"
       ]
     ],
     "related": null
@@ -23,18 +24,19 @@
     "id": "sf-c03",
     "name": "Watson v. Sunrun",
     "state": "New Jersey",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of New Jersey",
     "dockets": [
-      "1:25-cv-15328"
+      "1:25-cv-15328",
+      "CAM-L-002633-25"
     ],
-    "topic": "Consumer and property",
+    "topic": "Arbitration and settlement",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2026-02-11",
+    "summary": "Sunrun Inc. and Sunrun Installation Services removed the Camden County case on September 8, 2025. The court administratively terminated the motion to compel arbitration during settlement discussions in November. The February 11, 2026 docket lists administrative termination of the action pending settlement. Final terms, scope and dismissal were not verified.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/new-jersey/njdce/1%3A2025cv15328/582655"
+        "February 11 order listing, ECF 18 (docket mirror)",
+        "https://dockets.justia.com/docket/new-jersey/njdce/1:2025cv15328/582655"
       ]
     ],
     "related": null
@@ -183,18 +185,18 @@
     "id": "sf-c15",
     "name": "Milbank Insurance v. Freedom Forever / Sunrun",
     "state": "Pennsylvania",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Western District of Pennsylvania",
     "dockets": [
       "2:25-cv-01900"
     ],
-    "topic": "Consumer and property",
+    "topic": "Property claims and crossclaim",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2026-04-28",
+    "summary": "Milbank Insurance sued Sunrun Inc., Sunrun Installation Services and two Freedom Forever entities on December 9, 2025. Both Sunrun defendants filed a crossclaim against the Freedom Forever defendants on April 28, 2026 (ECF 29). Bankruptcy notices followed on April 29 and May 4. The crossclaim’s allegations and any disposition were not verified from original filings.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/pennsylvania/pawdce/2%3A2025cv01900/325609"
+        "April 28 crossclaim listing and bankruptcy notices (docket mirror)",
+        "https://dockets.justia.com/docket/pennsylvania/pawdce/2:2025cv01900/325609"
       ]
     ],
     "related": null
@@ -203,18 +205,23 @@
     "id": "sf-c16",
     "name": "Melanson v. Sunrun Installation Services",
     "state": "Florida",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Middle District of Florida",
     "dockets": [
-      "5:25-cv-00583"
+      "5:25-cv-00583",
+      "25-CA-001876"
     ],
-    "topic": "Consumer and property",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status. The private archive catalog has 2 associated court documents.",
+    "topic": "Roofing and arbitration",
+    "evidence": "Court order",
+    "eventDate": "2026-03-02",
+    "summary": "Sunrun Installation Services removed this Lake County solar dispute on September 18, 2025. On March 2, 2026, Judge Kathryn Kimball Mizelle ordered supplemental briefing on whether the agreement delegated enforceability disputes to the arbitrator, distinguishing scope from enforceability. The docket also lists Sunrun’s January 8 third-party complaint against Freedom Forever. The order did not resolve arbitration or the underlying claims.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/florida/flmdce/5%3A2025cv00583/447595"
+        "March 2 signed order, ECF 37 (official PDF)",
+        "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2025-00583-37-5-cv="
+      ],
+      [
+        "Removal and third-party complaint entries (docket mirror)",
+        "https://dockets.justia.com/docket/florida/flmdce/5:2025cv00583/447595"
       ]
     ],
     "related": null
@@ -223,18 +230,18 @@
     "id": "sf-c19",
     "name": "Citation Insurance v. Sunrun",
     "state": "Massachusetts",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of Massachusetts",
     "dockets": [
       "4:26-cv-14283 (formerly 1:26-cv-14283)"
     ],
-    "topic": "Consumer and property",
+    "topic": "Insurance and property claims",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2026-10-06",
+    "summary": "Citation Insurance’s suit against Sunrun Inc. was removed on September 18, 2026 and transferred from the Boston to Worcester division on September 21; the two federal numbers describe one dispute. The October 6 docket lists a state-court record. The original complaint, answer and final disposition have not been verified.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/massachusetts/madce/4%3A2026cv14283/306507"
+        "Removal, transfer and October 6 state-court record listings (docket mirror)",
+        "https://dockets.justia.com/docket/massachusetts/madce/4:2026cv14283/306507"
       ]
     ],
     "related": null
@@ -256,7 +263,10 @@
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/new-jersey/njdce/3%3A2022cv02072/494151"
       ],
-      ["Citation in the Diaz opinion (PDF)", "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4"]
+      [
+        "Citation in the Diaz opinion (PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4"
+      ]
     ],
     "related": "/research/sunrun-new-jersey-complaints-lawsuits"
   },
@@ -277,7 +287,10 @@
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/new-jersey/njdce/2%3A2022cv06955/505238"
       ],
-      ["Citation in the Diaz opinion (PDF)", "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4"]
+      [
+        "Citation in the Diaz opinion (PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4"
+      ]
     ],
     "related": "/research/sunrun-new-jersey-complaints-lawsuits"
   },
