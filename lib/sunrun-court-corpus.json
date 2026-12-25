@@ -45,18 +45,19 @@
     "id": "sf-c04",
     "name": "Lopez v. Pacific Specialty Insurance / Sunrun",
     "state": "New Jersey",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of New Jersey",
     "dockets": [
-      "3:25-cv-00012"
+      "3:25-cv-00012",
+      "OCN-L-3071-24"
     ],
-    "topic": "Consumer and property",
+    "topic": "Arbitration and dismissal",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2025-02-04",
+    "summary": "Pacific Specialty Insurance removed the Ocean County case on January 2, 2025. The docket lists Lopez and Sunrun's January 29 stipulation to arbitrate and the January 30 order dismissing Sunrun with prejudice (ECF 10–11). On February 4, the court denied Sunrun's motion to compel arbitration as moot because of that agreement and dismissal (ECF 12). The court did not decide arbitrability or the underlying claims.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/new-jersey/njdce/3%3A2025cv00012/560863"
+        "January 30 dismissal and February 4 text order (docket mirror)",
+        "https://dockets.justia.com/docket/new-jersey/njdce/3:2025cv00012/560636"
       ]
     ],
     "related": null
