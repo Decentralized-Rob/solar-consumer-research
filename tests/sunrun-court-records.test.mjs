@@ -200,3 +200,22 @@ test("federal filings distinguish allegations, disputed consent and discovery", 
   assert.match(record.sourceExcerpt.url,/102\.2\.pdf#page=4$/);
   assert.equal(filterCourtRecords({q:"07877"})[0].eventDate,"2026-12-07");
 });
+
+test("reviewed docket summaries retain one case per dispute and verified sources", async () => {
+  const [harle] = filterCourtRecords({q:"MER-L-2347-24"});
+  assert.equal(harle?.id,"sf-c02");
+  assert.equal(harle.sources[0][1],"https://dockets.justia.com/docket/new-jersey/njdce/3:2025cv00030/560659");
+  assert.match(harle.summary,/unopposed motion to compel arbitration/);
+  const [watson] = filterCourtRecords({q:"CAM-L-002633-25"});
+  assert.equal(watson?.id,"sf-c03");
+  assert.match(watson.summary,/pending settlement/);
+  const [melanson] = filterCourtRecords({q:"25-CA-001876",evidence:"Court order"});
+  assert.equal(melanson?.id,"sf-c16");
+  assert.equal(melanson.sources[0][1],"https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2025-00583-37-5-cv=");
+  const response = await worker.fetch(new Request("http://localhost"+path+"?q=MER-L-2347-24"),env,ctx);
+  assert.equal(response.status,200);
+  const html = await response.text();
+  assert.deepEqual(ids(html),["sf-c02"]);
+  assert.match(html,/560659/);
+  assert.doesNotMatch(html,/560873/);
+});
