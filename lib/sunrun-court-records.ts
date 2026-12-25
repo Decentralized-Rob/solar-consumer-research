@@ -3,7 +3,7 @@ import corpus from "./sunrun-court-corpus.json" with { type: "json" };
 export const courtRecordsPath = "/cases/sunrun-court-records";
 export const courtRecordsTitle = "Search Sunrun Court Records by Case, State or Issue";
 export const courtRecordsDescription = "Search Sunrun lawsuits, court filings and regulatory records. Find complaints, motions, court orders and enforcement actions by case name, docket, state or issue.";
-export const courtRecordsUpdated = "2026-12-12";
+export const courtRecordsUpdated = "2026-12-25";
 
 const diazFootnote = "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4";
 const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-lawsuits";
