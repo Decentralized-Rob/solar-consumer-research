@@ -38,6 +38,7 @@ test("site search puts matching reports and case guides first", async () => {
     ["how to file a complaint against sunrun", guide],
     ["sunrun customer service complaints", guide],
     ["everbright solar lawsuit update", report],
+    ["gill everbright", report],
     ["sunrun lawsuit 2026", "/cases/sunrun/2026"],
     ["vivint sunrun lawsuit", "/cases/sunrun/vivint"],
     ["sunrun diaz valerio pereira", "/cases/sunrun/new-jersey"],

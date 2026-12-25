@@ -34,7 +34,7 @@ const goodLeapPages = [
 export default function sitemap(): MetadataRoute.Sitemap {
   // Both feeds display stories in publication order, independent of court data edits.
   const latestPublication = getLatestEditorialStories(1)[0].date;
-  const updatesPageEdited = "2026-12-22";
+  const updatesPageEdited = "2026-12-25";
   const statePages = states.filter((state) => state.available).map((state) => {
     const reviewedDate = stateLastModifiedByCode[state.code] ?? "2026-08-21";
     const newestRelatedStoryDate = getResearchStoriesForState(state.code).reduce(
