@@ -57,7 +57,7 @@ export default async function UpdatesPage() {
     >
       <section className="info-section" aria-labelledby="case-updates">
         <h2 id="case-updates">Cases to follow</h2>
-        <p><Link href="/research/everbright-sher-solar-lawsuit-arbitration">Gill and Sher v. EverBright</Link> · Compare the two California rulings and <Link href="/research/everbright-sher-solar-lawsuit-arbitration#docket-status">read about the appeal in Sher</Link>.</p>
+        <p><Link href="/research/everbright-sher-solar-lawsuit-arbitration">EverBright arbitration rulings</Link> · Compare the Gill and Sher cases and <Link href="/research/everbright-sher-solar-lawsuit-arbitration#docket-status">read about the appeal in Sher</Link>.</p>
         <p><Link href="/companies/sunrun">Sunrun lawsuits and settlements</Link> · Check the <Link href="/cases/connecticut-attorney-general-sunrun-lawsuit">Connecticut settlement terms</Link> or <Link href="/cases/sunrun-court-records">search court filings by case or state</Link>.</p>
       </section>
       <section className="info-section" aria-labelledby="latest-reporting-title">
