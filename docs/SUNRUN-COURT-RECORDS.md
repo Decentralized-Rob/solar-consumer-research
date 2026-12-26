@@ -8,9 +8,21 @@ The default order is newest cited activity first. Both chronological orders use 
 
 “Recently added” orders entries by the first release that included each ID. Within a release, the newest cited activity comes first. The initial batches in `lib/sunrun-court-additions.json` use UTC merge times from the history of both data files on main, starting at a351e72. Dates display in Eastern time. Add new IDs once under their release timestamp. Keep the original timestamp when updating an existing record.
 
+## Reviewing missing dates
+
+For federal dockets, record the federal filing date separately from the date of the specific entry summarized. Use the date an order, minute entry or notice appeared on the docket. A future hearing date, a scheduled deadline or the retrieval date of a mirror cannot establish later activity. A termination date alone does not establish the outcome. Identify the source and retain the original publication batch.
+
+For Illinois Shines topics, identify the notice or warning and distinguish it from later responses and findings. Use the date of the notice itself when the folder name differs. A topic covering several notices should show the individual dates. Exclude consumer details and private file links.
+
+The December 26 date review covered 27 previously undated federal listings. The original Sklar listing (4:17-cv-03743, N.D. Cal. case 313640) now points to the grouped Sklar/Olsen record under 3:17-cv-03743. The original division number remains searchable and the old bookmark still works. The 26 resulting entries include federal filing dates, with the Sklar date labeled separately. The judgment lists both actions on page 1.
+
+The activity date can identify a docket entry for which only metadata is available. The summary distinguishes earlier orders from later docket entries whose contents are unknown. For example, the Ashfaq hearing took place in 2024 and the docket lists entry 14 in December 2026. The later date does not date the arbitration ruling.
+
+The eleven Illinois Shines topics use the dates of agency letters in the November 2026 public records release. Late disclosures group the February 22, amended May 16 and June 7 notices from 2024, sorted by June 7. The public program violations report on page 71 supports the September 26 warning. The topic count differs from the number of notices. The archive does not include a standalone copy of every notice.
+
 ## Coverage
 
-The December 26, 2026 reconciliation includes **160 indexed entries across 18 jurisdictions**, with 145 court entries and 15 regulatory and investigative topics. One court entry is a provisional provider reference without a verified official docket number. California and Illinois contribute regulatory topics. Counts are derived from the published records in `courtRecordStats` and displayed separately on the page.
+The December 26, 2026 reconciliation includes **159 indexed entries across 18 jurisdictions**, with 144 court entries and 15 regulatory and investigative topics. One court entry is a provisional provider reference without a verified official docket number. California and Illinois contribute regulatory topics. Counts are derived from the published records in `courtRecordStats` and displayed separately on the page.
 
 The court entries include cases in which Sunrun is a plaintiff, commercial and employment disputes, enforcement cases, and consumer cases. They are not a count of consumer lawsuits against Sunrun. Related and companion dockets are grouped where established. Regulatory and investigative topics summarize Illinois Shines, California CSLB, and the separate FBI investigation records; they are not a count of individual complaints or citations. Evidence categories and cited dates describe the source reviewed, not necessarily the latest case activity.
 

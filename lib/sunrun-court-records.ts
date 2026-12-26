@@ -10,7 +10,7 @@ const diazFootnote = "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-1
 const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-lawsuits";
 
 type SourceExcerpt = { text: string; label: string; url: string };
-type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary" | "Tentative ruling"; eventDate: string | null; summary: string; sources: [string,string][]; related: string | null; attachments?: string[]; sourceExcerpt?: SourceExcerpt; caseReference?: string };
+type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary" | "Tentative ruling"; eventDate: string | null; filedDate?: string; filingLabel?: string; eventLabel?: string; priorNoticeDates?: string[]; legacyId?: string; summary: string; sources: [string,string][]; related: string | null; attachments?: string[]; sourceExcerpt?: SourceExcerpt; caseReference?: string };
 const reviewed: Case[] = [
   {
     "id": "gol-v-sunrun",
@@ -359,17 +359,23 @@ const reviewed: Case[] = [
     "dockets": [
       "1:24-cv-11112"
     ],
-    "topic": "Docket reference",
+    "topic": "Employment",
     "evidence": "Docket only",
-    "eventDate": null,
-    "summary": "The public docket names Sunrun as a defendant. This entry does not establish the substance of the allegations, current status, or outcome.",
+    "eventDate": "2024-12-10",
+    "summary": "Sunrun moved to compel arbitration and stay the wage case on May 17, 2024. The docket lists a July 1 termination date and later entries in December. The available entries do not establish the outcome of the motion.",
     "sources": [
       [
         "Federal docket (mirror)",
         "https://dockets.justia.com/docket/massachusetts/madce/1%3A2024cv11112/269822"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/68472090/"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2024-04-25",
+    "eventLabel": "Docket entry"
   }
 ];
 
@@ -1344,7 +1350,7 @@ const fold = (value: string) => value.toLowerCase().normalize("NFKD").replace(/\
 export function filterCourtRecords({q="",state="",topic="",evidence="",sort="newest"}: {q?:string;state?:string;topic?:string;evidence?:string;sort?:string}) {
   const terms = q.trim().slice(0,120).split(/\s+/).map(fold).filter(Boolean);
   const matches = courtRecords.filter(r => {
-    const haystack = fold(["Sunrun",r.name,r.state,r.court,r.topic,r.evidence,r.summary,r.caseReference,r.sourceExcerpt?.text,...(r.attachments ?? []),...r.sources.map(([label]) => label),...r.dockets].join(" "));
+    const haystack = fold(["Sunrun",r.name,r.state,r.court,r.topic,r.evidence,r.summary,r.filedDate,r.eventDate,r.eventLabel,...(r.priorNoticeDates ?? []),r.caseReference,r.sourceExcerpt?.text,...(r.attachments ?? []),...r.sources.map(([label]) => label),...r.dockets].join(" "));
     return (!state || state === r.state) && (!topic || topic === r.topic) && (!evidence || evidence === r.evidence) && terms.every(t => haystack.includes(t));
   });
   // Stable sorting keeps each publication batch in newest activity order.

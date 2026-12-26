@@ -21,9 +21,13 @@ test("court data only contains stable unique records and public HTTPS evidence",
   assert.equal(new Set(courtRecords.map(r=>r.id)).size,courtRecords.length);
   const seen = new Set();
   for (const r of courtRecords) {
-    if (r.evidence === "Regulatory archive summary") { assert.equal(r.dockets.length, 0); assert.equal(r.sources.length, 0); continue; }
-    assert.ok(r.sources.length);
-    assert.ok(r.dockets.length || r.caseReference || r.evidence === "Official agency record");
+    if (r.evidence === "Regulatory archive summary") {
+      assert.equal(r.dockets.length, 0);
+      assert.ok(r.eventDate);
+    } else {
+      assert.ok(r.sources.length);
+      assert.ok(r.dockets.length || r.caseReference || r.evidence === "Official agency record");
+    }
     if (r.caseReference) {
       assert.equal(r.dockets.length,0);
       assert.equal(r.evidence,"Court filing");
@@ -35,7 +39,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
       seen.add(key);
     }
     for (const [,url] of r.sources) {
-      assert.ok(["storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal","www.courtlistener.com","gryphon.ai","www.docketbird.com","www.cslb.ca.gov","investors.sunrun.com","www.plainsite.org"].includes(new URL(url).hostname),url);
+      assert.ok(["illinoisshines.com","storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal","www.courtlistener.com","gryphon.ai","www.docketbird.com","www.cslb.ca.gov","investors.sunrun.com","www.plainsite.org"].includes(new URL(url).hostname),url);
       assert.equal(new URL(url).protocol,"https:");
     }
   }
@@ -67,7 +71,7 @@ test("production search handles no-result and filtered requests", async () => {
 });
 
 test("search finds the signature cases and links the Diaz excerpt to the opinion page", async () => {
-  const relatedCases = ["valerio-v-sunrun", "pereira-v-sunrun", "diaz-v-sunrun", "sf-c27", "sf-c28"];
+  const relatedCases = ["valerio-v-sunrun", "pereira-v-sunrun", "diaz-v-sunrun", "sf-c28", "sf-c27"];
   const matches = filterCourtRecords({q:"forged signature"});
   assert.deepEqual(matches.filter(r => r.state === "New Jersey").map(r => r.id), relatedCases);
   assert.ok(matches.some(r => r.id === "connecticut-v-sunrun"));
@@ -247,8 +251,8 @@ test("Lopez docket source resolves to the verified case and preserves dismissal 
 
 
 test("reconciliation counts distinguish court references and agency records", async () => {
-  assert.equal(courtRecordStats.indexedRecords,160);
-  assert.equal(courtRecordStats.courtCaseEntries,145);
+  assert.equal(courtRecordStats.indexedRecords,159);
+  assert.equal(courtRecordStats.courtCaseEntries,144);
   assert.equal(courtRecordStats.regulatoryTopics,15);
   const [hernandez] = filterCourtRecords({q:"TCN-964622"});
   assert.equal(hernandez.id,"hernandez-amalia-v-sunrun");
@@ -356,4 +360,61 @@ test("a filtered search keeps its sort, including when the filters are cleared",
   assert.ok(ids(html).length > 1);
   assert.match(html, /<option[^>]*value="az"[^>]*selected/);
   assert.match(html, /href="\/cases\/sunrun-court-records\?sort=az"[^>]*>Clear search and filters/);
+});
+
+test("federal dates and agency notices stay distinct from publication dates", async () => {
+  const reviewed = courtRecords.filter(r => r.filedDate);
+  assert.ok(reviewed.length >= 26);
+  for (const r of courtRecords) {
+    assert.ok(r.eventDate, r.id);
+    assert.equal(new Date(r.eventDate).toISOString().slice(0,10), r.eventDate);
+    if (r.filedDate) {
+      assert.equal(new Date(r.filedDate).toISOString().slice(0,10), r.filedDate);
+      assert.ok(r.filedDate <= r.eventDate, r.id);
+      assert.ok(r.court.startsWith("U.S. District Court, "), r.id);
+    }
+  }
+  const [karam] = filterCourtRecords({q:"1:24-cv-11112"});
+  assert.equal(karam.filedDate, "2024-04-25");
+  assert.equal(karam.eventDate, "2024-12-10");
+  assert.equal(karam.addedAt.slice(0,10), "2026-12-02");
+  const render = async q => (await worker.fetch(new Request("http://localhost"+path+"?sort=added&q="+q),env,ctx)).text();
+  const html = (await render("1:24-cv-11112")).replaceAll("<!-- -->", "");
+  assert.match(html, /Federal case filed:[^<]*<\/strong> <time dateTime="2024-04-25"/i);
+  assert.match(html, /Docket entry:[^<]*<\/strong> <time dateTime="2024-12-10"/i);
+  assert.match(html, /Added to index:/);
+  const notices = filterCourtRecords({evidence:"Regulatory archive summary"});
+  assert.equal(notices.length,11);
+  assert.ok(notices.every(r => r.eventLabel && !r.filedDate && !r.dockets.length));
+  assert.equal(notices[0].id, "il-warning");
+  assert.equal(notices[0].eventDate, "2024-09-26");
+  assert.match(notices[0].sources[0][1], /illinoisshines[.]com.*#page=71/);
+  const late = await render("2024-05-16");
+  assert.ok(ids(late).includes("il-late-disclosures"));
+  for (const date of ["2024-02-22","2024-05-16","2024-06-07"]) assert.ok(late.includes(date));
+});
+
+test("the old Sklar division and bookmark point to the grouped court record", async () => {
+  for (const q of ["4:17-cv-03743","3:17-cv-03743","3:19-cv-02109"]) {
+    assert.deepEqual(filterCourtRecords({q}).map(r => r.id), ["sf-n55"]);
+  }
+  const response = await worker.fetch(new Request("http://localhost"+path+"?page=2"),env,ctx);
+  const html = await response.text();
+  assert.equal(html.split('id="sf-n26"').length, 2);
+  assert.ok(!ids(html).includes("sf-n26"));
+  assert.doesNotMatch(html, /Record cited:<\/strong> Undated/);
+});
+
+test("orders and notices preserve the scope of the documented outcomes", () => {
+  const byId = id => courtRecords.find(r => r.id === id);
+  assert.match(byId("sf-n22").summary, /4,000 judgment for LoPresti individually/);
+  assert.equal(byId("sf-n22").eventDate, "2025-11-18");
+  assert.match(byId("sf-n08").summary, /individual claims with prejudice.*class claims without prejudice/);
+  assert.match(byId("sf-c34").summary, /administratively/);
+  assert.match(byId("sf-c33").summary, /dismissed/);
+  assert.match(byId("sf-n82").summary, /without prejudice/);
+  assert.match(byId("sf-c43").summary, /with prejudice/);
+  assert.equal(byId("sf-c31").eventDate, "2023-03-31");
+  assert.equal(byId("sf-c41").eventDate, "2026-12-10");
+  assert.equal(byId("sf-c41").eventLabel, "Docket entry 14");
 });

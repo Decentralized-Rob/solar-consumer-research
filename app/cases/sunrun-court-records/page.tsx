@@ -53,7 +53,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
   return (
     <InfoPage eyebrow="Court and enforcement records" title="Sunrun Legal Record" showLegalNotice={false} className={styles.page} lede={["Search Sunrun lawsuits, court filings, and regulatory records across the United States. Find source links to complaints, motions, rulings, and enforcement actions.","Read what the parties alleged, what they argued, and what a court or regulator decided."]}>
       {(showMore || more) && <LegacyRecordAnchor
-        ids={(more ? results.slice(0, firstPageCount) : results.slice(firstPageCount)).map(r=>r.id)}
+        ids={(more ? results.slice(0, firstPageCount) : results.slice(firstPageCount)).flatMap(r => r.legacyId ? [r.id, r.legacyId] : [r.id])}
         nextPage={more ? firstPage : secondPage}
       />}
       <p className={styles.meta}>{courtRecordStats.indexedRecords} indexed records · {courtRecordStats.jurisdictions} states and territories · Updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
@@ -69,7 +69,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           </select>
           <button type="submit">Apply sort</button>
         </div>
-        <p id="court-sort-tip" className={styles.tip}>Court activity uses the date of the cited record. Undated records appear last in both date orders.</p>
+        <p id="court-sort-tip" className={styles.tip}>Date order uses the cited docket entry, document or agency notice. The filing date shows when the federal case began.</p>
         <details className={styles.filterDetails} open={filtersActive || undefined}>
           <summary>Filters</summary>
           <fieldset className={styles.facets} aria-label="Filter court records">
@@ -87,13 +87,17 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
       <section aria-labelledby="court-results">
         <h2 id="court-results">{searching ? `${results.length} ${results.length === 1 ? "result" : "results"}` : more ? `Records ${firstPageCount + 1}–${results.length} of ${results.length}` : `First ${visible.length} of ${results.length} records`}</h2>
         {visible.length ? <div className={styles.list}>{visible.map(r=><article className={styles.card} id={r.id} key={r.id} aria-labelledby={r.id+"-name"}>
-          <p className={styles.meta}>{r.state} · {r.topic} · {r.evidence}</p>
+          <p id={r.legacyId} className={styles.meta}>{r.state} · {r.topic} · {r.evidence}</p>
           <h3 id={r.id+"-name"}><Link href={(courtRecords.indexOf(r) < firstPageCount ? courtRecordsPath : reviewPagePath)+"#"+r.id}>{r.name}</Link></h3>
           <p>{r.court}{r.dockets.length ? <><br/><strong>Docket {r.dockets.length===1?"number":"numbers"}:</strong> {r.dockets.join(" · ")}</> : null}
           {r.caseReference ? <><br/><strong>Provider case reference:</strong> {r.caseReference}</> : null}
-          <br/><strong>Record cited:</strong> {r.eventDate ? <time dateTime={r.eventDate}>{formatDate(r.eventDate)}</time> : "Undated"}
+          {r.filedDate && <><br/><strong>{r.filingLabel ?? "Federal case filed"}:</strong> <time dateTime={r.filedDate}>{formatDate(r.filedDate)}</time></>}
+          {r.priorNoticeDates && <><br/><strong>Earlier notices:</strong> {r.priorNoticeDates.map((date, index) =>
+            <span key={date}>{index > 0 && " · "}<time dateTime={date}>{formatDate(date)}</time></span>)}</>}
+          <br/><strong>{r.eventLabel ?? "Record cited"}:</strong> {r.eventDate ? <time dateTime={r.eventDate}>{formatDate(r.eventDate)}</time> : "Undated"}
           {sort === "added" && <><br/><strong>Added to index:</strong> <time dateTime={r.addedAt}>{formatDate(r.addedAt, "America/New_York")}</time></>}</p>
           <p>{r.summary}</p>
+          {r.evidence === "Regulatory archive summary" && <p className={styles.tip}>Source: Illinois Shines records obtained through a public records request. The underlying correspondence is unpublished.</p>}
           {r.sourceExcerpt ? <figure>
             <blockquote cite={r.sourceExcerpt.url}><p>{r.sourceExcerpt.text}</p></blockquote>
             <figcaption><a href={r.sourceExcerpt.url}>{r.sourceExcerpt.label}</a></figcaption>
@@ -119,9 +123,9 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
             <dt>Court order</dt><dd>A filed decision, order, or court-approved agreement.</dd>
             <dt>Court filing</dt><dd>A document filed in the case, not a ruling.</dd>
             <dt>Tentative ruling</dt><dd>A proposed decision, not a verified final order.</dd>
-            <dt>Docket only or docket reference</dt><dd>A case listing or reference, not a verified outcome.</dd>
+            <dt>Docket only or docket reference</dt><dd>A docket can list a filing date or a court action even when the full document is unavailable. A closure date alone does not explain how a dispute ended.</dd>
             <dt>Official agency record</dt><dd>A government record or announcement.</dd>
-            <dt>Regulatory archive summary</dt><dd>A summary of a topic, not an individual complaint or a finding.</dd>
+            <dt>Regulatory archive summary</dt><dd>An Illinois Shines topic may cover several notices. A notice raises a potential violation. A formal warning records a separate agency action.</dd>
           </dl>
           <p>A settlement is not a court ruling on liability.</p>
         </details>
