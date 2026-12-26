@@ -34,7 +34,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
       seen.add(key);
     }
     for (const [,url] of r.sources) {
-      assert.ok(["storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal","www.courtlistener.com","gryphon.ai","www.docketbird.com","www.cslb.ca.gov"].includes(new URL(url).hostname),url);
+      assert.ok(["storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal","www.courtlistener.com","gryphon.ai","www.docketbird.com","www.cslb.ca.gov","investors.sunrun.com"].includes(new URL(url).hostname),url);
       assert.equal(new URL(url).protocol,"https:");
     }
   }
@@ -96,7 +96,7 @@ test("expanded index searches regulatory matters and keeps them separate from do
   assert.ok(courtRecords.length > 50);
   assert.equal(courtRecordStats.courtCaseEntries + courtRecordStats.regulatoryTopics, courtRecordStats.indexedRecords);
   assert.equal(courtRecordStats.regulatoryTopics, 14);
-  assert.equal(filterCourtRecords({state:"Puerto Rico"}).length, 1);
+  assert.equal(filterCourtRecords({state:"Puerto Rico"}).length, 6);
   assert.equal(filterCourtRecords({q:"signature", state:"Illinois"})[0]?.id, "il-signatures");
   assert.equal(filterCourtRecords({q:"C-24-CV-25-002165"})[0]?.id, "taylor-v-sunrun");
   assert.equal(filterCourtRecords({state:"Illinois", evidence:"Court order"}).length, 0);
@@ -242,8 +242,8 @@ test("Lopez docket source resolves to the verified case and preserves dismissal 
 
 
 test("reconciliation counts distinguish court references and agency records", async () => {
-  assert.equal(courtRecordStats.indexedRecords,106);
-  assert.equal(courtRecordStats.courtCaseEntries,92);
+  assert.equal(courtRecordStats.indexedRecords,153);
+  assert.equal(courtRecordStats.courtCaseEntries,139);
   assert.equal(courtRecordStats.regulatoryTopics,14);
   const [hernandez] = filterCourtRecords({q:"TCN-964622"});
   assert.equal(hernandez.id,"hernandez-amalia-v-sunrun");
@@ -271,5 +271,30 @@ test("Murphy transfer aliases identify the same case without claiming original-o
     assert.equal(record.evidence,"Docket reference");
     assert.equal(record.eventDate,"2025-09-02");
     assert.match(record.summary,/staying the case/);
+  }
+});
+
+test("court search groups coordinated proceedings and keeps disputed signatures in context", async () => {
+  for (const [id, numbers] of [
+    ["alvarado-rosario-v-sunrun", ["TA2025RA00150","TA2025RA00156"]],
+    ["sunrun-securities-fink-hall-sanogo", ["3:17-cv-02537","3:17-cv-02571","3:17-cv-02865"]],
+    ["pytel-v-sunrun-related-actions", ["3:16-cv-02566","3:16-cv-02568","3:16-cv-02569","3:16-cv-02570","3:16-cv-02572","3:16-cv-02573"]],
+    ["saunders-v-sunrun-cand-2019", ["4:19-cv-04548","1:19-cv-03127"]],
+    ["sf-n39", ["3:16-cv-02480","17-15449"]],
+  ]) {
+    for (const q of numbers) assert.deepEqual(filterCourtRecords({q}).map(r=>r.id),[id],q);
+  }
+  const [caraballo] = filterCourtRecords({state:"Puerto Rico",q:"forged signature"});
+  assert.equal(caraballo.id,"caraballo-v-sunrun");
+  assert.match(caraballo.summary,/rejected the signature challenge/);
+  assert.match(filterCourtRecords({q:"Rodriguez de Jesus"})[0].summary,/initials/);
+  assert.match(filterCourtRecords({q:"3:24-cv-06441",evidence:"Court order"})[0].summary,/without deciding responsibility/);
+  for (const q of ["TA2025RA00156","TA2025RA00052","TA2025RA00256","TA2025RA00419","TA2026RA00052"]) {
+    const response = await worker.fetch(new Request("http://localhost"+path+"?q="+q),env,ctx);
+    const html = await response.text();
+    assert.equal(response.status,200);
+    assert.equal(ids(html).length,1);
+    assert.ok(html.includes("https://dts.poderjudicial.pr/ta/"));
+    assert.ok(html.includes("https://storage.courtlistener.com/pdf/"));
   }
 });

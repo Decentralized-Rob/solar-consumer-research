@@ -337,11 +337,15 @@ const reviewed: Case[] = [
     "topic": "Telemarketing",
     "evidence": "Court order",
     "eventDate": "2019-07-19",
-    "summary": "The judge entered an amended final approval order and judgment in the telemarketing class settlement. This is a historical record, not notice of an open claim process.",
+    "summary": "The court approved a $5.5 million telemarketing settlement fund. Section 12 set four years of requirements for Sunrun and Clean Energy Experts, including complaint investigation, recordkeeping and quarterly random vendor audits. The agreement disclaims liability and limits using compliance to prove vendor control. The historical order does not establish a current obligation.",
     "sources": [
       [
-        "Amended final approval and judgment (court document)",
-        "https://law.justia.com/cases/federal/district-courts/california/candce/4%3A2015cv05340/293131/213/"
+        "Amended final approval and settlement fund, page 21 (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-cand-4_15-cv-05340/pdf/USCOURTS-cand-4_15-cv-05340-11.pdf#page=21"
+      ],
+      [
+        "Vendor requirements and limitations, pages 37–40 (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-cand-4_15-cv-05340/pdf/USCOURTS-cand-4_15-cv-05340-11.pdf#page=37"
       ]
     ],
     "related": "/companies/sunrun"

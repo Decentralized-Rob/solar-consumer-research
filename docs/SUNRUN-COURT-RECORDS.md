@@ -4,11 +4,19 @@ Canonical route: `/cases/sunrun-court-records`. Default HTML exposes source link
 
 ## Coverage
 
-The December 26, 2026 reconciliation includes **106 indexed entries: 92 court case entries and 14 regulatory topics**. One court entry is a provisional provider reference without a verified official docket number. California and Illinois contribute regulatory topics. Counts are derived from the published records in `courtRecordStats` and displayed separately on the page.
+The December 26, 2026 reconciliation includes **153 indexed entries across 18 jurisdictions**, with 139 court entries and 14 regulatory topics. One court entry is a provisional provider reference without a verified official docket number. California and Illinois contribute regulatory topics. Counts are derived from the published records in `courtRecordStats` and displayed separately on the page.
 
 The court entries include cases in which Sunrun is a plaintiff, commercial and employment disputes, enforcement cases, and consumer cases. They are not a count of consumer lawsuits against Sunrun. Related and companion dockets are grouped where established. Regulatory topics summarize collections of Illinois Shines and California CSLB records; they are not a count of individual complaints or citations. Evidence categories and cited dates describe the source reviewed, not necessarily the latest case activity.
 
 The public projection combines individually reviewed entries with the reconciled corpus. The research archive has a broader intake queue, including uncertain venues and historical comparators. Those rows and archived PDF totals are not public case counts. Private consumer documents, analysis, ZIPs and source storage links are not redistributed here.
+
+## Supplemental docket review, December 26
+
+The review adds 47 court entries and updates seven existing entries. Five Puerto Rico opinions cover six appeal numbers. Alvarado and Rosario García share one ruling on the two appeals. Caraballo and Rodríguez de Jesús each describe a disputed signature and the evidence the court considered. The New York Brouillard opinion concerns employment.
+
+The federal review identified 52 additional numbers across 41 new entries and three existing ones. The index groups the Fink litigation, the six cases in the Pytel remand order, and the two Saunders proceedings. Greenberg includes the Ninth Circuit appeal. Stewart and Arredondo each have a separately identified same-day reference. Their relationship to the civil proceedings remains unconfirmed. Neither reference increases the entry count. The Utah Taylor entry uses only docket metadata because a document under that number names different parties.
+
+New Jersey Manufacturers, Yanez, Barker, Greenberg and Slovin now link directly to federal rulings. Source dates refer to the event described. A docket closure alone does not establish a disposition on the merits.
 
 ## December 26 reconciliation
 
