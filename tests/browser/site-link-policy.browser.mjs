@@ -174,9 +174,14 @@ test("search results, reused state links, runtime document and native download l
     assert.equal(context.pages().length, 1);
 
     await open(page, "/cases/sunrun-court-records");
+    assert.equal(await page.locator("#court-sort").inputValue(), "newest");
+    await page.locator("#court-sort").selectOption("az");
+    await page.getByRole("button", { name: "Apply sort" }).click();
+    await page.waitForURL(url => url.searchParams.get("sort") === "az");
     await page.locator("#court-query").fill("forged signature");
     await page.getByRole("button", { name: "Search", exact: true }).click();
     await page.waitForURL((url) => url.pathname === "/cases/sunrun-court-records" && url.searchParams.get("q") === "forged signature");
+    assert.equal(await page.locator("#court-sort").inputValue(), "az");
     const source = page.locator('main a[href^="https://portal.ct.gov/"][data-opens-new-tab]').first();
     await source.waitFor({ state: "visible" });
     await assertNewTab(source);
@@ -231,6 +236,25 @@ test("search results, reused state links, runtime document and native download l
   });
 });
 
+
+
+test("reconciled agency and provisional court records expose accessible source links", async () => {
+  await withPage({ width: 390, height: 844 }, async (page) => {
+    for (const [query,id] of [["TCN-964622","hernandez-amalia-v-sunrun"],["2-2017-2803","ca-cslb-historical-citations"]]) {
+      await open(page, "/cases/sunrun-court-records?q="+encodeURIComponent(query));
+      const card=page.locator("#"+id);
+      await card.waitFor();
+      assert.equal(await card.locator("h3 a").getAttribute("target"),null);
+      const sources=card.locator('a[href^="https://"]');
+      assert.ok(await sources.count()>0);
+      for (const link of await sources.all()) {
+        await link.waitFor({state:"attached"});
+        await assertNewTab(link);
+        assert.notEqual(await link.evaluate(a=>getComputedStyle(a,"::after").maskImage),"none");
+      }
+    }
+  });
+});
 
 test("EverBright report keeps the appeal anchor, source links and comparison usable", async () => {
   const report = "/research/everbright-sher-solar-lawsuit-arbitration";

@@ -17,7 +17,7 @@ async function render(path) {
 test("sales controls article keeps the distinct securities settlements and partner oversight records", async () => {
   const path = "/research/sunrun-sales-controls-investor-reporting";
   const html = await render(path);
-  assert.match(html, /Sunrun.s Sales Controls Faced Lawsuits for a Decade/i);
+  assert.match(html, /Sunrun.s Decade of Sales Scrutiny/i);
   assert.match(html, /\$32 million/);
   assert.match(html, /\$2\.5 million/);
   assert.match(html, /\$5\.5 million/);

@@ -144,7 +144,7 @@ export default function SunrunCompanyPage() {
           <span aria-current="page">Sunrun</span>
         </nav>
 
-        <p><small>Updated <time dateTime={sunrunHub.dateModified}>November 15, 2026</time></small></p>
+        <p><small>Updated <time dateTime={sunrunHub.dateModified}>December 26, 2026</time></small></p>
         <nav className="editorial-shortcuts sunrun-topic-nav" aria-label="Browse Sunrun reporting">
           <a href="#sunrun-settlements-title">Settlements</a>
           <Link href="/cases/sunrun-court-records">Search court records</Link>
@@ -158,6 +158,12 @@ export default function SunrunCompanyPage() {
           <p className="editorial-meta">Connecticut · Attorney general settlement · October 2026</p>
           <h2><Link href="/cases/connecticut-attorney-general-sunrun-lawsuit">Connecticut Sunrun Settlement: Disputed Signature, Verification Call and Consumer Relief</Link></h2>
           <p>Read the original investigation, settlement records and how homeowners can request relief.</p>
+        </section>
+
+        <section className="info-section" aria-labelledby="sunrun-historical-research">
+          <h2 id="sunrun-historical-research">Sunrun’s sales and board oversight in the public record</h2>
+          <p>Newly recovered FBI records and a 2019 derivative judgment document historical cancellation-reporting scrutiny and a five-year customer-experience oversight agreement. SEC proxies show how executive incentive metrics changed. <Link href="/research/sunrun-sales-controls-investor-reporting">Read the investigation, original records and executive bonus comparison</Link>.</p>
+          <p><Link href="/cases/sunrun-court-records?q=318A-SF-2174348">FBI investigative file</Link> · <Link href="/cases/sunrun-court-records?q=Sklar">Sklar and Olsen settlement documents</Link> · <Link href="/research/sunrun-38-billion-contract-validity">The $38.9 billion contract question</Link></p>
         </section>
 
         <section className="state-source-section" aria-labelledby="sunrun-settlements-title">
@@ -182,7 +188,7 @@ export default function SunrunCompanyPage() {
         <section className="info-section" aria-labelledby="sunrun-class-actions">
           <h2 id="sunrun-class-actions">Is there a Sunrun class action I can join?</h2>
           <p>
-            A federal judge entered a final settlement judgment in the earlier Sunrun telemarketing case, <em>Slovin v. Sunrun</em>, in July 2019. In California, <em>Strickland v. Sunrun</em> was filed as a proposed class action over telemarketing calls. We could verify the court’s October 2025 opinions, but could not verify a later class certification order or an open claim process for this case.
+            A federal judge entered a final settlement judgment in the earlier Sunrun telemarketing case, <em>Slovin v. Sunrun</em>, in July 2019. In California, <em>Strickland v. Sunrun</em> was filed as a proposed class action over telemarketing calls. The December 23, 2026 filing withdraws earlier denials and seeks dismissal of the plaintiff’s individual claims. A motion is not a ruling; we have not verified an open claim process. <Link href="/cases/sunrun-court-records?q=Strickland">Read the latest filed motion and docket sources</Link>.
           </p>
           <p><a href={slovinDocket}>Slovin docket and final judgment entry</a> · <a href={stricklandOpinion}>Published Strickland court opinions</a></p>
         </section>
@@ -232,7 +238,7 @@ export default function SunrunCompanyPage() {
               <article key={story.id}>
                 <h3><Link href={story.href}>{story.title}</Link></h3>
                 <p>{story.deck}</p>
-                <small>Published {story.publishedAt}</small>
+                <small>Published <time dateTime={story.datePublished}>{story.publishedAt}</time>{story.dateModified > story.datePublished && <> · Updated <time dateTime={story.dateModified}>{story.dateModified}</time></>}</small>
               </article>
             ))}
           </div>

@@ -1,20 +1,1067 @@
 [
   {
+    "id": "armwood-v-sunrun-ilnd-2026",
+    "name": "Armwood v. Sunrun",
+    "state": "Illinois",
+    "court": "U.S. District Court, Northern District of Illinois",
+    "dockets": [
+      "1:26-cv-12481"
+    ],
+    "topic": "Employment",
+    "evidence": "Court filing",
+    "eventDate": "2026-10-12",
+    "summary": "Armwood alleges disability discrimination, failure to accommodate and retaliation in a federal employment complaint. These are the employee’s allegations.",
+    "sources": [
+      [
+        "Complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.509418/gov.uscourts.ilnd.509418.1.0.pdf"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/74949839/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "johnson-v-sunrun-ilnd-2026",
+    "name": "Johnson v. Sunrun",
+    "state": "Illinois",
+    "court": "U.S. District Court, Northern District of Illinois",
+    "dockets": [
+      "1:26-cv-11423"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2026-09-18",
+    "summary": "The court index identifies the parties and filing date. The underlying claims and any later disposition have not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/74811921/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "yliniemi-v-sunrun-hid-2026",
+    "name": "Yliniemi v. Sunrun",
+    "state": "Hawaii",
+    "court": "U.S. District Court, District of Hawaii",
+    "dockets": [
+      "1:26-cv-00464"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2026-09-03",
+    "summary": "The court index identifies the parties and filing date. The underlying claims and any later disposition have not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/74748382/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "jedynak-v-sunrun-hid-2026",
+    "name": "Jedynak v. Sunrun",
+    "state": "Hawaii",
+    "court": "U.S. District Court, District of Hawaii",
+    "dockets": [
+      "1:26-cv-00212"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2026-04-28",
+    "summary": "The court index identifies the parties and filing date. The underlying claims and any later disposition have not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/73258888/jedynak-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "nazario-lopez-v-sunrun",
+    "name": "Nazario López v. Sunrun PR Operations",
+    "state": "Puerto Rico",
+    "court": "Puerto Rico Court of Appeals",
+    "dockets": [
+      "TA2026RA00052"
+    ],
+    "topic": "Consumer protection",
+    "evidence": "Court order",
+    "eventDate": "2026-04-07",
+    "summary": "Sunrun challenged the handling of its appearance before the consumer agency. The appeals court reversed the agency ruling, lifted the default against Sunrun and returned the case for further proceedings. The prior agency decision cannot be read as a final award on system performance.",
+    "sources": [
+      [
+        "Appellate decision in Spanish (official PDF)",
+        "https://dts.poderjudicial.pr/ta/2026/TA2026RA00052-07042026.PDF"
+      ],
+      [
+        "Court copy in Spanish, page 16 (CourtListener PDF)",
+        "https://storage.courtlistener.com/pdf/2026/04/07/loida_n._nazario_l%C3%B3pez_v._sunrun_pr_operations_llc.pdf#page=16"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "wardwell-v-sunrun-ctd-2026",
+    "name": "Wardwell v. Sunrun",
+    "state": "Connecticut",
+    "court": "U.S. District Court, District of Connecticut",
+    "dockets": [
+      "3:26-cv-00474"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2026-03-30",
+    "summary": "The court index identifies the parties and filing date. The underlying claims and any later disposition have not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/73113204/wardwell-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "machado-martinez-v-sunrun",
+    "name": "Machado Martínez v. Sunrun PR Operations and Freedom Forever",
+    "state": "Puerto Rico",
+    "court": "Puerto Rico Court of Appeals",
+    "dockets": [
+      "TA2025RA00419"
+    ],
+    "topic": "Consumer protection",
+    "evidence": "Court order",
+    "eventDate": "2026-02-13",
+    "summary": "The homeowner sought to substitute Sunrun Inc. for Sunrun PR Operations LLC in her complaint. The appeals court reversed the consumer agency’s summary dismissal and sent the case back for consideration of her motions. It left the underlying claims unresolved.",
+    "sources": [
+      [
+        "Appellate decision in Spanish (official PDF)",
+        "https://dts.poderjudicial.pr/ta/2026/TA2025RA00419-13022026.PDF"
+      ],
+      [
+        "Court copy in Spanish, page 9 (CourtListener PDF)",
+        "https://storage.courtlistener.com/pdf/2026/02/13/hilda_irene_machado_mart%C3%ADnez_v._sunrun_pr_operations_llc_freedom_forever.pdf#page=9"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "sterling-v-sunrun-txsd-2025",
+    "name": "Sterling v. Sunrun",
+    "state": "Texas",
+    "court": "U.S. District Court, Southern District of Texas",
+    "dockets": [
+      "4:25-cv-06289"
+    ],
+    "topic": "Employment",
+    "evidence": "Docket reference",
+    "eventDate": "2025-12-26",
+    "summary": "The docket classifies this as a disability-related employment case. The underlying claims and any later disposition have not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/72080838/sterling-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "caraballo-v-sunrun",
+    "name": "Caraballo v. Sunrun PR Operations",
+    "state": "Puerto Rico",
+    "court": "Puerto Rico Court of Appeals",
+    "dockets": [
+      "TA2025RA00052"
+    ],
+    "topic": "Signatures and arbitration",
+    "evidence": "Court order",
+    "eventDate": "2025-12-02",
+    "summary": "Caraballo alleged that the salesperson forged his electronic signature. The appeals court cited a verification call in which he confirmed signing, his testimony about the explanation of terms and delivery by email. It rejected the signature challenge, reversed the agency ruling and held that further pursuit of the dispute required arbitration.",
+    "sources": [
+      [
+        "Appellate decision in Spanish (official PDF)",
+        "https://dts.poderjudicial.pr/ta/2025/TA2025RA00052-02122025.PDF"
+      ],
+      [
+        "Court copy in Spanish, page 18 (CourtListener PDF)",
+        "https://storage.courtlistener.com/pdf/2025/12/02/elvin_caraballo_v._sunrun_pr_operations_llc_y_otros.pdf#page=18"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "rodriguez-de-jesus-v-sunrun",
+    "name": "Rodríguez de Jesús v. Sunrun",
+    "state": "Puerto Rico",
+    "court": "Puerto Rico Court of Appeals",
+    "dockets": [
+      "TA2025RA00256"
+    ],
+    "topic": "Signatures and arbitration",
+    "evidence": "Court order",
+    "eventDate": "2025-10-14",
+    "summary": "The homeowner said he neither saw nor signed the solar lease and received it a year later. The consumer agency cited both parties’ signatures and his initials on each page. The appeals court upheld the agency’s decision requiring arbitration first and expressly left the merits unresolved.",
+    "sources": [
+      [
+        "Appellate decision in Spanish (official PDF)",
+        "https://dts.poderjudicial.pr/ta/2025/TA2025RA00256-14102025.PDF"
+      ],
+      [
+        "Court copy in Spanish, page 4 (CourtListener PDF)",
+        "https://storage.courtlistener.com/pdf/2025/10/14/oscar_rodr%C3%ADguez_de_jes%C3%BAs_v._sunrun_inc..pdf#page=4"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "alvarado-rosario-v-sunrun",
+    "name": "Alvarado Astacio and Rosario García v. Freedom Forever and Sunrun",
+    "state": "Puerto Rico",
+    "court": "Puerto Rico Court of Appeals",
+    "dockets": [
+      "TA2025RA00150",
+      "TA2025RA00156"
+    ],
+    "topic": "Signatures and arbitration",
+    "evidence": "Court order",
+    "eventDate": "2025-09-30",
+    "summary": "The appeals court upheld the consumer agency’s order canceling the contract and requiring removal of the solar system. The court credited testimony that the salesperson rushed the homeowners through tablet signatures without showing the full contract or explaining arbitration. They signed in March 2024, installation followed in June and they received the contract in August. Sunrun and Freedom Forever appealed the same order.",
+    "sources": [
+      [
+        "Appellate decision in Spanish (official PDF)",
+        "https://dts.poderjudicial.pr/ta/2025/TA2025RA00150-30092025.PDF"
+      ],
+      [
+        "Court copy in Spanish, page 22 (CourtListener PDF)",
+        "https://storage.courtlistener.com/pdf/2025/09/30/ana_hilda_alvarado_astacio_rafael_rosario_garc%C3%ADa_v._freedom_forever_puerto_1.pdf#page=22"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "allen-v-sunrun-utd-2025",
+    "name": "Allen v. Sunrun",
+    "state": "Utah",
+    "court": "U.S. District Court, District of Utah",
+    "dockets": [
+      "2:25-cv-00861"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2025-09-29",
+    "summary": "The court index identifies the parties and filing date. The underlying claims and any later disposition have not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/71488279/allen-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "abdullah-v-sunrun-txsd-2025",
+    "name": "Abdullah v. Sunrun",
+    "state": "Texas",
+    "court": "U.S. District Court, Southern District of Texas",
+    "dockets": [
+      "4:25-cv-02215"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2025-05-15",
+    "summary": "The court index identifies the parties and filing date. The underlying claims and any later disposition have not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/70274011/abdullah-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "fulkerson-v-sunrun-installation-services-txsd-2025",
+    "name": "Fulkerson v. Sunrun Installation Services",
+    "state": "Texas",
+    "court": "U.S. District Court, Southern District of Texas",
+    "dockets": [
+      "4:25-cv-00455"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2025-02-03",
+    "summary": "The docket names Sunrun Installation Services as a defendant. The underlying claims and any later disposition have not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/69607415/fulkerson-v-sunrun-installation-services-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "shutler-v-sunrun-flsd-2024",
+    "name": "Shutler v. Sunrun",
+    "state": "Florida",
+    "court": "U.S. District Court, Southern District of Florida",
+    "dockets": [
+      "2:24-cv-14382"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2024-11-22",
+    "summary": "The court index identifies the parties and filing date. It records closure on March 31, 2025. The reason for closure has not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/69408641/shutler-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "watt-v-sunrun-flsd-2024",
+    "name": "Watt v. Sunrun",
+    "state": "Florida",
+    "court": "U.S. District Court, Southern District of Florida",
+    "dockets": [
+      "0:24-cv-61968"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2024-10-21",
+    "summary": "The court index identifies the parties and filing date. It records closure on November 20, 2024. The reason for closure has not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/69283958/watt-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "compton-v-sunrun-installation-services-nvd-2024",
+    "name": "Compton v. Sunrun Installation Services",
+    "state": "Nevada",
+    "court": "U.S. District Court, District of Nevada",
+    "dockets": [
+      "2:24-cv-00911"
+    ],
+    "topic": "Employment and arbitration",
+    "evidence": "Court order",
+    "eventDate": "2024-08-13",
+    "summary": "The parties agreed to arbitrate before the American Arbitration Association. The court dismissed the employment case without prejudice to resolution in arbitration.",
+    "sources": [
+      [
+        "Stipulation and signed dismissal order (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.nvd.168598/gov.uscourts.nvd.168598.19.0.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "hutchinson-v-sunrun-txnd-2024",
+    "name": "Hutchinson v. Sunrun",
+    "state": "Texas",
+    "court": "U.S. District Court, Northern District of Texas",
+    "dockets": [
+      "3:24-cv-01716"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2024-07-05",
+    "summary": "The court index identifies the parties and filing date. It records closure on September 24, 2024. The reason for closure has not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/69026042/hutchinson-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "sacca-v-sunrun-nyed-2023",
+    "name": "Sacca v. Sunrun",
+    "state": "New York",
+    "court": "U.S. District Court, Eastern District of New York",
+    "dockets": [
+      "2:23-cv-07961"
+    ],
+    "topic": "Employment",
+    "evidence": "Court filing",
+    "eventDate": "2023-10-25",
+    "summary": "Sacca alleges that Sunrun paid wages late in violation of New York labor law. The complaint seeks relief on behalf of a proposed class.",
+    "sources": [
+      [
+        "Complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.nyed.504955/gov.uscourts.nyed.504955.1.0.pdf"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/67914759/sacca-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "taylor-v-sunrun-utd-2023",
+    "name": "Taylor v. Sunrun",
+    "state": "Utah",
+    "court": "U.S. District Court, District of Utah",
+    "dockets": [
+      "2:23-cv-00611"
+    ],
+    "topic": "Employment",
+    "evidence": "Docket reference",
+    "eventDate": "2023-09-05",
+    "summary": "The docket classifies this as a disability-related employment case. It records closure on January 16, 2024. The reason for closure has not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/67771555/taylor-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "brouillard-v-sunrun",
+    "name": "Brouillard v. Sunrun",
+    "state": "New York",
+    "court": "New York Supreme Court, Appellate Division, Second Department",
+    "dockets": [
+      "2020-03610",
+      "518516/19"
+    ],
+    "topic": "Employment",
+    "evidence": "Court order",
+    "eventDate": "2023-08-09",
+    "summary": "A job applicant alleged disability discrimination after Sunrun withdrew a sales job offer. The appellate court affirmed dismissal of the state human rights claim and allowed the city law claims to proceed past the dismissal motion.",
+    "sources": [
+      [
+        "Appellate decision (New York courts PDF)",
+        "https://www.nycourts.gov/courts/AD2/Handdowns/2023/Decisions/D71810.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "johnson-v-sunrun-casd-2023",
+    "name": "Johnson v. Sunrun",
+    "state": "California",
+    "court": "U.S. District Court, Southern District of California",
+    "dockets": [
+      "3:23-cv-01433"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2023-08-04",
+    "summary": "The court index identifies the parties and filing date. It records closure on March 6, 2024. The reason for closure has not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/67671267/johnson-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "pitts-v-sunrun-installation-services-ilnd-2023",
+    "name": "Pitts v. Sunrun Installation Services",
+    "state": "Illinois",
+    "court": "U.S. District Court, Northern District of Illinois",
+    "dockets": [
+      "1:23-cv-04044"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2023-06-26",
+    "summary": "The docket names Sunrun Installation Services as a defendant. It records closure on August 9, 2024. The reason for closure has not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/67527766/pitts-v-sunrun-installation-services-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "cantu-v-sunrun-casd-2023",
+    "name": "Cantu v. Sunrun",
+    "state": "California",
+    "court": "U.S. District Court, Southern District of California",
+    "dockets": [
+      "3:23-cv-00974"
+    ],
+    "topic": "Website privacy",
+    "evidence": "Court filing",
+    "eventDate": "2023-05-26",
+    "summary": "Cantu alleges that Sunrun’s website disclosed identifying information and video viewing details to Google without permission. The proposed class complaint invokes the Video Privacy Protection Act.",
+    "sources": [
+      [
+        "Complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.casd.759964/gov.uscourts.casd.759964.1.0.pdf"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/67431190/cantu-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "bivins-v-sunrun-mdd-2023",
+    "name": "Bivins v. Sunrun",
+    "state": "Maryland",
+    "court": "U.S. District Court, District of Maryland",
+    "dockets": [
+      "8:23-cv-00488"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2023-02-22",
+    "summary": "The court index identifies the parties and filing date. It records closure on June 16, 2023. The reason for closure has not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/70550570/bivins-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "rojas-v-sunrun-ilnd-2023",
+    "name": "Rojas v. Sunrun",
+    "state": "Illinois",
+    "court": "U.S. District Court, Northern District of Illinois",
+    "dockets": [
+      "1:23-cv-00050"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2023-01-03",
+    "summary": "The court index identifies the parties and filing date. It records closure on March 2, 2023. The reason for closure has not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/66707385/rojas-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "green-v-sunrun-scd-2022",
+    "name": "Green v. Sunrun",
+    "state": "South Carolina",
+    "court": "U.S. District Court, District of South Carolina",
+    "dockets": [
+      "4:22-cv-03205"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2022-09-21",
+    "summary": "The court index identifies the parties and filing date. It records closure on April 3, 2023. The reason for closure has not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/65367275/green-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "shostack-v-sunrun-nysd-2022",
+    "name": "Shostack v. Sunrun",
+    "state": "New York",
+    "court": "U.S. District Court, Southern District of New York",
+    "dockets": [
+      "1:22-cv-01340"
+    ],
+    "topic": "Telemarketing",
+    "evidence": "Court filing",
+    "eventDate": "2022-02-23",
+    "summary": "In a letter to the judge, counsel for Sunrun and Clean Energy Experts described a Telephone Consumer Protection Act claim removed from New York state court. Counsel asked the court to set a deadline for Shostack to file his complaint.",
+    "sources": [
+      [
+        "Defense letter requesting a deadline (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575135/gov.uscourts.nysd.575135.6.0.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "tavarez-v-sunrun-nysd-2021",
+    "name": "Tavarez v. Sunrun",
+    "state": "New York",
+    "court": "U.S. District Court, Southern District of New York",
+    "dockets": [
+      "1:21-cv-09781"
+    ],
+    "topic": "Civil rights",
+    "evidence": "Docket reference",
+    "eventDate": "2021-11-23",
+    "summary": "The court lists this as a civil rights case under the Americans with Disabilities Act. It records closure on June 9, 2022. The reason for closure has not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/61572010/tavarez-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "arcieri-v-sunrun-cand-2021",
+    "name": "Arcieri v. Sunrun",
+    "state": "California",
+    "court": "U.S. District Court, Northern District of California",
+    "dockets": [
+      "4:21-cv-04549"
+    ],
+    "topic": "Telemarketing",
+    "evidence": "Court filing",
+    "eventDate": "2021-06-14",
+    "summary": "Arcieri alleges that Sunrun and Clean Energy Experts, doing business as Solar America, made prerecorded marketing calls without consent, including calls to numbers on the National Do Not Call Registry.",
+    "sources": [
+      [
+        "Complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.380245/gov.uscourts.cand.380245.1.0.pdf"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/59982909/arcieri-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "moreno-v-sunrun-cand-2021",
+    "name": "Moreno v. Sunrun",
+    "state": "California",
+    "court": "U.S. District Court, Northern District of California",
+    "dockets": [
+      "4:21-cv-03306"
+    ],
+    "topic": "Telemarketing",
+    "evidence": "Court filing",
+    "eventDate": "2021-05-04",
+    "summary": "Moreno’s proposed class complaint alleges that Sunrun used prerecorded telemarketing calls without proper consent. The filing invokes the Telephone Consumer Protection Act.",
+    "sources": [
+      [
+        "Complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.378017/gov.uscourts.cand.378017.1.0.pdf"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/59880500/moreno-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "worsham-v-sunrun-txnd-2021",
+    "name": "Worsham v. Sunrun",
+    "state": "Texas",
+    "court": "U.S. District Court, Northern District of Texas",
+    "dockets": [
+      "3:21-cv-00604"
+    ],
+    "topic": "Employment and arbitration",
+    "evidence": "Court filing",
+    "eventDate": "2021-04-22",
+    "summary": "Worsham alleged workplace discrimination, retaliation and interference with leave rights. Sunrun filed an unopposed motion to pause the lawsuit for arbitration. The motion records the request, without establishing how the court ruled.",
+    "sources": [
+      [
+        "Complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.txnd.345601/gov.uscourts.txnd.345601.1.0_1.pdf"
+      ],
+      [
+        "Unopposed motion to stay proceedings (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.txnd.345601/gov.uscourts.txnd.345601.8.0.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "patino-v-sunrun-cand-2020",
+    "name": "Patino v. Sunrun",
+    "state": "California",
+    "court": "U.S. District Court, Northern District of California",
+    "dockets": [
+      "3:20-cv-06357"
+    ],
+    "topic": "Securities litigation",
+    "evidence": "Court filing",
+    "eventDate": "2020-09-09",
+    "summary": "Patino challenged the disclosures for Sunrun’s proposed acquisition of Vivint Solar. The complaint alleges that the registration statement omitted material information about financial forecasts used by the board.",
+    "sources": [
+      [
+        "Complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.365654/gov.uscourts.cand.365654.1.0.pdf"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/18422785/patino-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "saunders-v-sunrun-cand-2019",
+    "name": "Saunders v. Sunrun",
+    "state": "California",
+    "court": "U.S. District Court, Northern District of California",
+    "dockets": [
+      "4:19-cv-04548",
+      "1:19-cv-03127"
+    ],
+    "topic": "Telemarketing and consent",
+    "evidence": "Court order",
+    "eventDate": "2020-08-11",
+    "summary": "Saunders alleged unwanted marketing texts and sales calls recorded without advance consent. The judge denied dismissal and paused the California privacy claim. The order traces the earlier Illinois suit that Saunders voluntarily dismissed before refiling in California.",
+    "sources": [
+      [
+        "Order and Illinois case history, pages 1–3 (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-cand-4_19-cv-04548/pdf/USCOURTS-cand-4_19-cv-04548-5.pdf"
+      ],
+      [
+        "Earlier Illinois docket (CourtListener)",
+        "https://www.courtlistener.com/docket/15083548/saunders-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "kuhnast-v-sunrun-flmd-2020",
+    "name": "Kuhnast v. Sunrun",
+    "state": "Florida",
+    "court": "U.S. District Court, Middle District of Florida",
+    "dockets": [
+      "8:20-cv-01193"
+    ],
+    "topic": "Telemarketing",
+    "evidence": "Court filing",
+    "eventDate": "2020-05-26",
+    "summary": "Kuhnast filed a proposed class action alleging that Sunrun made unwanted marketing calls to cellphones in violation of the Telephone Consumer Protection Act.",
+    "sources": [
+      [
+        "Complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.377511/gov.uscourts.flmd.377511.1.0.pdf"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/17191100/kuhnast-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "doria-v-sunrun-azd-2019",
+    "name": "Doria v. Sunrun",
+    "state": "Arizona",
+    "court": "U.S. District Court, District of Arizona",
+    "dockets": [
+      "2:19-cv-05643"
+    ],
+    "topic": "Employment",
+    "evidence": "Court order",
+    "eventDate": "2019-12-13",
+    "summary": "Doria sought temporary protection in an employment dispute. The court denied the request for a temporary restraining order and later denied reconsideration. Those orders addressed interim relief.",
+    "sources": [
+      [
+        "November 19 order (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-azd-2_19-cv-05643/pdf/USCOURTS-azd-2_19-cv-05643-0.pdf"
+      ],
+      [
+        "December 13 reconsideration order (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-azd-2_19-cv-05643/pdf/USCOURTS-azd-2_19-cv-05643-1.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "loftus-v-sunrun-cand-2019",
+    "name": "Loftus v. Sunrun",
+    "state": "California",
+    "court": "U.S. District Court, Northern District of California",
+    "dockets": [
+      "3:19-cv-01608"
+    ],
+    "topic": "Telemarketing",
+    "evidence": "Court order",
+    "eventDate": "2019-10-16",
+    "summary": "The plaintiffs alleged that Media Mix 365 made illegal calls on Sunrun’s behalf. The judge ordered Media Mix to answer discovery requests because its records could help determine who was responsible for the calls. The order did not decide Sunrun’s liability.",
+    "sources": [
+      [
+        "Discovery order concerning Media Mix 365 (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_19-cv-01608/pdf/USCOURTS-cand-3_19-cv-01608-2.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "javitch-v-sunrun-cand-2019",
+    "name": "Javitch v. Sunrun",
+    "state": "California",
+    "court": "U.S. District Court, Northern District of California",
+    "dockets": [
+      "3:19-cv-02995"
+    ],
+    "topic": "Telemarketing",
+    "evidence": "Court order",
+    "eventDate": "2019-09-25",
+    "summary": "Javitch alleged prerecorded calls without consent. After receiving notice of a settlement, the judge vacated the trial dates and directed the parties to file a dismissal stipulation. The order does not specify settlement terms.",
+    "sources": [
+      [
+        "Complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.342858/gov.uscourts.cand.342858.1.0.pdf"
+      ],
+      [
+        "Standby order of dismissal (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_19-cv-02995/pdf/USCOURTS-cand-3_19-cv-02995-0.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "varner-v-sunrun-installation-services-hid-2018",
+    "name": "Varner v. Sunrun Installation Services",
+    "state": "Hawaii",
+    "court": "U.S. District Court, District of Hawaii",
+    "dockets": [
+      "1:18-cv-00328"
+    ],
+    "topic": "Employment and arbitration",
+    "evidence": "Court order",
+    "eventDate": "2019-03-06",
+    "summary": "Varner did not oppose arbitration of his employment discrimination claim. The court compelled arbitration and dismissed the complaint without prejudice.",
+    "sources": [
+      [
+        "Order compelling arbitration and dismissing complaint (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-hid-1_18-cv-00328/pdf/USCOURTS-hid-1_18-cv-00328-0.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "sunrun-securities-fink-hall-sanogo",
+    "name": "In re Sunrun Inc. Securities Litigation (Fink, Hall and Sanogo)",
+    "state": "California",
+    "court": "U.S. District Court, Northern District of California",
+    "dockets": [
+      "3:17-cv-02537",
+      "3:17-cv-02571",
+      "3:17-cv-02865"
+    ],
+    "topic": "Securities litigation",
+    "evidence": "Court order",
+    "eventDate": "2019-03-04",
+    "summary": "The consolidated shareholder actions alleged that cancellations were not promptly reflected in investor booking disclosures. Judge Chhabria twice dismissed without prejudice. Sunrun reported final approval of a $2.5 million insurer-funded settlement on March 4, 2019 without admitting liability. It compensated eligible investors, not solar customers.",
+    "sources": [
+      [
+        "July 19, 2018 dismissal order (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_17-cv-02537/pdf/USCOURTS-cand-3_17-cv-02537-1.pdf"
+      ],
+      [
+        "Sunrun first-quarter 2019 Form 10-Q, page 31 (company PDF)",
+        "https://investors.sunrun.com/filings-financials/sec-filings/content/0001469367-19-000094/0001469367-19-000094.pdf#page=31"
+      ],
+      [
+        "Second amended complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.311169/gov.uscourts.cand.311169.68.0_1.pdf"
+      ],
+      [
+        "September 25, 2017 consolidated complaint, paragraphs 24–33 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.311169/gov.uscourts.cand.311169.45.0_1.pdf#page=8"
+      ]
+    ],
+    "related": "/research/sunrun-sales-controls-investor-reporting"
+  },
+  {
+    "id": "va-v-sunrun-nmd-2018",
+    "name": "Va v. Sunrun",
+    "state": "New Mexico",
+    "court": "U.S. District Court, District of New Mexico",
+    "dockets": [
+      "1:18-cv-00856"
+    ],
+    "topic": "Docket reference",
+    "evidence": "Docket reference",
+    "eventDate": "2018-09-12",
+    "summary": "The docket records removal from state court under 28 U.S.C. § 1441. It records closure on October 2, 2018. The reason for closure has not been verified.",
+    "sources": [
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/13564698/va-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "knapp-v-sunrun-caed-2018",
+    "name": "Knapp v. Sunrun",
+    "state": "California",
+    "court": "U.S. District Court, Eastern District of California",
+    "dockets": [
+      "2:18-cv-00509"
+    ],
+    "topic": "Telemarketing",
+    "evidence": "Court order",
+    "eventDate": "2018-06-15",
+    "summary": "The court approved a joint request extending Sunrun’s deadline to respond to the complaint. The order addresses scheduling only.",
+    "sources": [
+      [
+        "Order on response deadline (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-caed-2_18-cv-00509/pdf/USCOURTS-caed-2_18-cv-00509-1.pdf"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/6741605/knapp-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "jessica-taylor-v-sunrun-cacd-2018",
+    "name": "Jessica Taylor v. Sunrun",
+    "state": "California",
+    "court": "U.S. District Court, Central District of California",
+    "dockets": [
+      "5:18-cv-01207"
+    ],
+    "topic": "Telemarketing",
+    "evidence": "Court filing",
+    "eventDate": "2018-06-05",
+    "summary": "Jessica Taylor’s proposed class complaint alleges that Sunrun used sales leads to call cellphones without permission. It invokes the Telephone Consumer Protection Act.",
+    "sources": [
+      [
+        "Complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cacd.713057/gov.uscourts.cacd.713057.1.0.pdf"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/7055030/jessica-taylor-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "sion-v-sunrun-cand-2016",
+    "name": "Sion v. Sunrun",
+    "state": "California",
+    "court": "U.S. District Court, Northern District of California",
+    "dockets": [
+      "4:16-cv-05834"
+    ],
+    "topic": "Consumer credit",
+    "evidence": "Court filing",
+    "eventDate": "2016-10-10",
+    "summary": "Sion alleges that Sunrun obtained a consumer credit report without authorization or a permissible purpose. The proposed class complaint invokes the Fair Credit Reporting Act.",
+    "sources": [
+      [
+        "Complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.303952.1.0.pdf"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/4495936/sharti-sion-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "pytel-v-sunrun-related-actions",
+    "name": "Pytel v. Sunrun and five related cases",
+    "state": "California",
+    "court": "U.S. District Court, Northern District of California",
+    "dockets": [
+      "3:16-cv-02566",
+      "3:16-cv-02568",
+      "3:16-cv-02569",
+      "3:16-cv-02570",
+      "3:16-cv-02572",
+      "3:16-cv-02573"
+    ],
+    "topic": "Securities litigation",
+    "evidence": "Court order",
+    "eventDate": "2016-07-12",
+    "summary": "One order returned six related securities actions to state court. The order covers Pytel, Baker, Brown, Cohen, Mancy and Nunez. It determined where the cases would proceed without deciding the securities claims.",
+    "sources": [
+      [
+        "Joint remand order listing all six cases (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_16-cv-02568/pdf/USCOURTS-cand-3_16-cv-02568-1.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "bozarth-v-sunrun-cand-2016",
+    "name": "Bozarth v. Sunrun",
+    "state": "California",
+    "court": "U.S. District Court, Northern District of California",
+    "dockets": [
+      "4:16-cv-03550"
+    ],
+    "topic": "Telemarketing",
+    "evidence": "Court filing",
+    "eventDate": "2016-06-24",
+    "summary": "Bozarth alleges automated solar sales calls to a cellphone listed on the National Do Not Call Registry. The complaint describes a computer voice that allegedly imitated a live caller.",
+    "sources": [
+      [
+        "Complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.300233/gov.uscourts.cand.300233.1.0.pdf"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/4182912/bozarth-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "browning-v-sunrun-cand-2011",
+    "name": "Browning v. Sunrun",
+    "state": "California",
+    "court": "U.S. District Court, Northern District of California",
+    "dockets": [
+      "5:11-cv-00174"
+    ],
+    "topic": "Employment",
+    "evidence": "Court order",
+    "eventDate": "2011-05-17",
+    "summary": "The court signed a stipulated dismissal with prejudice as to SunRun Inc. Each side was to bear its own fees and costs. The case also named Solmentum.",
+    "sources": [
+      [
+        "Stipulated dismissal as to SunRun, document 22 (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.235987/gov.uscourts.cand.235987.22.0.pdf"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/5903209/browning-v-sunrun/"
+      ]
+    ],
+    "related": null
+  },
+  {
     "id": "sf-c02",
     "name": "Harle v. Sunrun",
     "state": "New Jersey",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of New Jersey",
     "dockets": [
-      "3:25-cv-00030"
+      "3:25-cv-00030",
+      "MER-L-2347-24"
     ],
-    "topic": "Consumer and property",
+    "topic": "Arbitration",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2025-02-05",
+    "summary": "Sunrun Inc. and Vivint Solar Developer removed the Mercer County case on January 2, 2025. The February 5 docketed text order (ECF 7) granted the defendants’ unopposed motion to compel arbitration. It did not resolve the underlying claims.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/new-jersey/njdce/3%3A2025cv00030/560873"
+        "February 5 text order and removal entry (docket mirror)",
+        "https://dockets.justia.com/docket/new-jersey/njdce/3:2025cv00030/560659"
       ]
     ],
     "related": null
@@ -23,38 +1070,51 @@
     "id": "sf-c03",
     "name": "Watson v. Sunrun",
     "state": "New Jersey",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of New Jersey",
     "dockets": [
-      "1:25-cv-15328"
+      "1:25-cv-15328",
+      "CAM-L-002633-25"
     ],
-    "topic": "Consumer and property",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "topic": "Arbitration and settlement",
+    "evidence": "Court filing",
+    "eventDate": "2026-02-11",
+    "summary": "Sunrun Inc. and Sunrun Installation Services removed the Camden County case on September 8, 2025. The removal notice identifies Truth in Lending Act, New Jersey consumer fraud, home improvement and contract claims. The court administratively terminated the motion to compel arbitration during settlement discussions in November. The February 11, 2026 docket lists administrative termination of the action pending settlement. Final terms, scope and dismissal were not verified.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/new-jersey/njdce/1%3A2025cv15328/582655"
+        "ECF 1 · Notice of removal, claims on pp. 2–3 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.582655/gov.uscourts.njd.582655.1.0.pdf#page=2"
+      ],
+      [
+        "February 11 order listing, ECF 18 (docket mirror)",
+        "https://dockets.justia.com/docket/new-jersey/njdce/1:2025cv15328/582655"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2025-09-08",
+    "eventLabel": "Administrative termination",
+    "listedFilings": [
+      "ECF 1-3 · State complaint",
+      "ECF 6-1 through 6-3 · Arbitration exhibits",
+      "ECF 7-2 · Affidavit"
+    ]
   },
   {
     "id": "sf-c04",
     "name": "Lopez v. Pacific Specialty Insurance / Sunrun",
     "state": "New Jersey",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of New Jersey",
     "dockets": [
-      "3:25-cv-00012"
+      "3:25-cv-00012",
+      "OCN-L-3071-24"
     ],
-    "topic": "Consumer and property",
+    "topic": "Arbitration and dismissal",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2025-02-04",
+    "summary": "Pacific Specialty Insurance removed the Ocean County case on January 2, 2025. The docket lists Lopez and Sunrun's January 29 stipulation to arbitrate and the January 30 order dismissing Sunrun with prejudice (ECF 10–11). On February 4, the court denied Sunrun's motion to compel arbitration as moot because of that agreement and dismissal (ECF 12). The court did not decide arbitrability or the underlying claims.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/new-jersey/njdce/3%3A2025cv00012/560863"
+        "January 30 dismissal and February 4 text order (docket mirror)",
+        "https://dockets.justia.com/docket/new-jersey/njdce/3:2025cv00012/560636"
       ]
     ],
     "related": null
@@ -63,35 +1123,45 @@
     "id": "sf-c07",
     "name": "Steins v. Sunrun",
     "state": "Connecticut",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of Connecticut",
     "dockets": [
       "3:24-cv-01423"
     ],
     "topic": "Civil rights",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2025-12-05",
+    "summary": "On December 9, 2024, the judge extended the defendants’ deadline to respond to the complaint. CourtListener lists a later entry, number 55, without a description.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/connecticut/ctdce/3%3A2024cv01423/161127"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/69129845/"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2024-09-04",
+    "eventLabel": "Docket entry 55"
   },
   {
     "id": "sf-c10",
     "name": "Canion v. Sunrun",
     "state": "Texas",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Southern District of Texas",
     "dockets": [
       "4:25-cv-01633"
     ],
-    "topic": "Consumer and property",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "topic": "Arbitration",
+    "evidence": "Court order",
+    "eventDate": "2025-07-10",
+    "summary": "The July 10, 2025 order (ECF 8) grants an agreed stay pending arbitration. It did not decide the underlying claims.",
     "sources": [
+      [
+        "July 10 signed stay order, ECF 8 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.txsd.2000840/gov.uscourts.txsd.2000840.8.0.pdf"
+      ],
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/texas/txsdce/4%3A2025cv01633/2000840"
@@ -103,41 +1173,48 @@
     "id": "sf-c11",
     "name": "Mondragon v. Sunrun",
     "state": "Texas",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Southern District of Texas",
     "dockets": [
       "4:25-cv-02692"
     ],
     "topic": "Consumer and property",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2025-12-22",
+    "summary": "On June 30, 2025, the court granted the agreed motion to compel arbitration under the April 2019 agreement and stayed the case. CourtListener lists a later entry, number 8, without a description.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/texas/txsdce/4%3A2025cv02692/2012779"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/70501008/"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2025-06-10",
+    "eventLabel": "Docket entry 8"
   },
   {
     "id": "sf-c12",
     "name": "Rose v. Sunrun",
     "state": "Texas",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Southern District of Texas",
     "dockets": [
       "3:25-cv-00286"
     ],
     "topic": "Consumer and property",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2026-01-08",
+    "summary": "The parties stipulated to a stay pending arbitration. The judge granted the stipulation and marked the motions to compel arbitration and to hold a hearing moot.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/texas/txsdce/3%3A2025cv00286/2028925"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2025-09-10"
   },
   {
     "id": "sf-c13",
@@ -145,16 +1222,21 @@
     "state": "Texas",
     "court": "Federal district court",
     "dockets": [
-      "4:26-cv-00065"
+      "4:26-cv-00065",
+      "202572712"
     ],
     "topic": "Consumer and property",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2025-12-31",
+    "summary": "Sunrun Installation Services filed a notice of removal in the Southern District of Texas on December 31, 2025. A separate same-day docket under the same party names appears under 4:25-mc-02587. Its relationship to the civil case is unconfirmed. It is included here for lookup only.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/texas/txsdce/4%3A2026cv00065/2052105"
+      ],
+      [
+        "Same-day docket 4:25-mc-02587 (CourtListener)",
+        "https://www.courtlistener.com/docket/72096538/arredondo-v-sunrun-installation-services-inc/"
       ]
     ],
     "related": null
@@ -163,38 +1245,39 @@
     "id": "sf-c14",
     "name": "Kopycienski v. Longi Solar / Sunrun",
     "state": "Pennsylvania",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Eastern District of Pennsylvania",
     "dockets": [
       "2:25-cv-06476"
     ],
     "topic": "Consumer and property",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2025-12-22",
+    "summary": "Sunrun Installation Services moved to compel arbitration in November 2025. The court dismissed the case with prejudice under Local Rule 41.1(b) on December 22. The dismissal entry does not say the judge granted arbitration.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/pennsylvania/paedce/2%3A2025cv06476/646243"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2025-11-14"
   },
   {
     "id": "sf-c15",
     "name": "Milbank Insurance v. Freedom Forever / Sunrun",
     "state": "Pennsylvania",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Western District of Pennsylvania",
     "dockets": [
       "2:25-cv-01900"
     ],
-    "topic": "Consumer and property",
+    "topic": "Property claims and crossclaim",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2026-04-28",
+    "summary": "Milbank Insurance sued Sunrun Inc., Sunrun Installation Services and two Freedom Forever entities on December 9, 2025. Both Sunrun defendants filed a crossclaim against the Freedom Forever defendants on April 28, 2026 (ECF 29). Bankruptcy notices followed on April 29 and May 4. The crossclaim’s allegations and any disposition were not verified from original filings.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/pennsylvania/pawdce/2%3A2025cv01900/325609"
+        "April 28 crossclaim listing and bankruptcy notices (docket mirror)",
+        "https://dockets.justia.com/docket/pennsylvania/pawdce/2:2025cv01900/325609"
       ]
     ],
     "related": null
@@ -203,38 +1286,54 @@
     "id": "sf-c16",
     "name": "Melanson v. Sunrun Installation Services",
     "state": "Florida",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Middle District of Florida",
     "dockets": [
-      "5:25-cv-00583"
+      "5:25-cv-00583",
+      "25-CA-001876"
     ],
-    "topic": "Consumer and property",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status. The private archive catalog has 2 associated court documents.",
+    "topic": "Roofing and arbitration",
+    "evidence": "Court order",
+    "eventDate": "2026-03-02",
+    "summary": "Sunrun Installation Services removed this Lake County solar dispute on September 18, 2025. On March 2, 2026, Judge Kathryn Kimball Mizelle ordered supplemental briefing on whether the agreement delegated enforceability disputes to the arbitrator, distinguishing scope from enforceability. The docket also lists Sunrun’s January 8 third-party complaint against Freedom Forever. The order did not resolve arbitration or the underlying claims.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/florida/flmdce/5%3A2025cv00583/447595"
+        "March 2 signed order, ECF 37 (official PDF)",
+        "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2025-00583-37-5-cv="
+      ],
+      [
+        "Removal and third-party complaint entries (docket mirror)",
+        "https://dockets.justia.com/docket/florida/flmdce/5:2025cv00583/447595"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2025-09-18",
+    "listedFilings": [
+      "ECF 1-1 · State complaint",
+      "ECF 19, 22 and 27 · Arbitration motion, opposition and reply"
+    ]
   },
   {
     "id": "sf-c19",
     "name": "Citation Insurance v. Sunrun",
     "state": "Massachusetts",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of Massachusetts",
     "dockets": [
-      "4:26-cv-14283 (formerly 1:26-cv-14283)"
+      "4:26-cv-14283",
+      "1:26-cv-14283",
+      "2685CV00925"
     ],
-    "topic": "Consumer and property",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "topic": "Insurance and property claims",
+    "evidence": "Court filing",
+    "eventDate": "2026-10-06",
+    "summary": "Citation Insurance sued Sunrun Inc. in Worcester Superior Court on June 17, 2026. The six-page state complaint alleges the homeowner warned of squirrels and requested a guard, Sunrun declined, and a March 12, 2025 fire followed. The insurer alleges it paid $215,551.42. Sunrun removed the same case on September 18, 2026 and it transferred from Boston to Worcester on September 21. The two federal docket numbers identify the same dispute; the October 6 federal docket lists a state-court record. The complaint is available as text through a mirror. No merits finding or final disposition has been verified.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/massachusetts/madce/4%3A2026cv14283/306507"
+        "June 17 state complaint, paragraphs 5–18 (court-document mirror)",
+        "https://trellis.law/doc/285460330/complaint-electronically-filed"
+      ],
+      [
+        "Removal, transfer and October 6 state-court record listings (docket mirror)",
+        "https://dockets.justia.com/docket/massachusetts/madce/4:2026cv14283/306507"
       ]
     ],
     "related": null
@@ -243,100 +1342,211 @@
     "id": "sf-c27",
     "name": "Baldassano/Rafael v. Sunrun",
     "state": "New Jersey",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of New Jersey",
     "dockets": [
       "3:22-cv-02072 (also preliminary 2:22-cv-02072 listing)"
     ],
     "topic": "Signature disputes",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "Judge Bumb cited Baldassano in Diaz as a case involving similar allegations of forged customer signatures. The dispute concerned signatures and acknowledgments on a solar agreement.",
+    "evidence": "Court filing",
+    "eventDate": "2023-03-29",
+    "summary": "Baldassano and her daughter Rafael alleged that Vivint forged both signatures on a 20-year power purchase agreement (PPA), used an incorrect email address and recorded arbitration consent neither had given. The suit names Sunrun over a 2018 Vivint transaction. Judge Bumb later cited it in Diaz. The docket lists a March 29, 2023 dismissal order. Its terms remain unverified.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/new-jersey/njdce/3%3A2022cv02072/494151"
       ],
-      ["Citation in the Diaz opinion (PDF)", "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4"]
+      [
+        "Citation in the Diaz opinion (PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4"
+      ],
+      [
+        "ECF 1 · Complaint ¶¶41–49, signatures and delivery email, pp. 7–8 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.494151/gov.uscourts.njd.494151.1.0_1.pdf#page=7"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/63226466/"
+      ],
+      [
+        "Komolafe docket cited in ¶45",
+        "https://www.courtlistener.com/docket/18505860/"
+      ]
     ],
-    "related": "/research/sunrun-new-jersey-complaints-lawsuits"
+    "related": "/research/sunrun-new-jersey-complaints-lawsuits",
+    "filedDate": "2022-04-11",
+    "eventLabel": "Dismissal order listed at ECF 38",
+    "evidenceNotes": [
+      "Exhibit A contains older Vivint Solar and Mosaic records. On January 9, 2017, Mosaic raised concerns about representatives using personal email addresses for borrowers during credit checks. Vivint counsel described a policy requiring customers to control their own email.",
+      "On January 27, Vivint Solar counsel reported about 152 incidents, including 48 set aside as false positives or insufficiently documented. Counsel identified 87 for further investigation and reported verbal warnings to 41 representatives. The figures cover multiple compliance issues. They cannot be used as a count of forged contracts.",
+      "An April email describes a spreadsheet covering 89 alerts. Pages 91–92 show 14 readable rows, including a repeated ticket. In July, Mosaic corrected six reports about one representative to two instances of personal email use.",
+      "In August, counsel described required training and a tracked quiz. The training prohibited signing or checking acknowledgment boxes for a customer. These 2017 records predate Sunrun’s acquisition of Vivint Solar and do not establish who signed this agreement.",
+      "Exhibit B contains deposition excerpts from Reilly. Exhibit C reproduces a New York securities complaint. Its list of lawsuits describes allegations. A reference to Komolafe in paragraph 45 of the main complaint also requires independent verification."
+    ],
+    "filings": [
+      [
+        "ECF 1 · Exhibit A, Mosaic compliance correspondence (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.494151/gov.uscourts.njd.494151.1.0_1.pdf#page=18"
+      ],
+      [
+        "ECF 1 · Borrower email addresses, pp. 36–37 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.494151/gov.uscourts.njd.494151.1.0_1.pdf#page=36"
+      ],
+      [
+        "ECF 1 · Discipline and retraining policy, p. 67 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.494151/gov.uscourts.njd.494151.1.0_1.pdf#page=67"
+      ],
+      [
+        "ECF 1 · January 27 compliance report, p. 74 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.494151/gov.uscourts.njd.494151.1.0_1.pdf#page=74"
+      ],
+      [
+        "ECF 1 · April action tracker, pp. 90–92 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.494151/gov.uscourts.njd.494151.1.0_1.pdf#page=90"
+      ],
+      [
+        "ECF 1 · Duplicate flags and corrected counts, pp. 111–112 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.494151/gov.uscourts.njd.494151.1.0_1.pdf#page=111"
+      ],
+      [
+        "ECF 1 · Required ethics training, p. 113 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.494151/gov.uscourts.njd.494151.1.0_1.pdf#page=113"
+      ],
+      [
+        "ECF 1 · Forgery and checkbox training, pp. 128–130 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.494151/gov.uscourts.njd.494151.1.0_1.pdf#page=128"
+      ],
+      [
+        "ECF 1 · Exhibit B, Baumgarten deposition excerpts (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.494151/gov.uscourts.njd.494151.1.0_1.pdf#page=166"
+      ],
+      [
+        "ECF 1 · Exhibit C, consolidated securities complaint (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.494151/gov.uscourts.njd.494151.1.0_1.pdf#page=185"
+      ],
+      [
+        "ECF 1 · Lawsuit appendix, pp. 247–252 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.494151/gov.uscourts.njd.494151.1.0_1.pdf#page=247"
+      ]
+    ]
   },
   {
     "id": "sf-c28",
     "name": "Tighe v. Sunrun",
     "state": "New Jersey",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of New Jersey",
     "dockets": [
       "2:22-cv-06955"
     ],
     "topic": "Signature disputes",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "Judge Bumb cited Tighe in Diaz as a case involving similar allegations of forged customer signatures. The docket lists Sunrun, Bright Planet Solar and Green State Energy Solutions.",
+    "eventDate": "2024-02-26",
+    "summary": "Judge Bumb cited Tighe in Diaz as a case involving similar allegations of forged customer signatures. The complaint names Sunrun, Bright Planet Solar and Green State Energy Solutions. The docket lists 60-day administrative termination on December 29, 2023, a stipulation of dismissal on February 23, 2024 (ECF 51), and an order on February 26 (ECF 52). The order’s terms remain unverified.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/new-jersey/njdce/2%3A2022cv06955/505238"
       ],
-      ["Citation in the Diaz opinion (PDF)", "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4"]
+      [
+        "Citation in the Diaz opinion (PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/66582347/"
+      ]
     ],
-    "related": "/research/sunrun-new-jersey-complaints-lawsuits"
+    "related": "/research/sunrun-new-jersey-complaints-lawsuits",
+    "filedDate": "2022-12-01",
+    "eventLabel": "Order listed at ECF 52",
+    "listedFilings": [
+      "ECF 1 · Complaint",
+      "ECF 51 and 52 · Stipulation of dismissal and subsequent order"
+    ]
   },
   {
     "id": "sf-c30",
     "name": "Hausler v. Vivint Solar Developer/Sunrun",
     "state": "New Mexico",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of New Mexico",
     "dockets": [
       "1:22-cv-00623; origin D-202-CV-2022-03962"
     ],
     "topic": "Consumer and property",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "evidence": "Court order",
+    "eventDate": "2023-04-03",
+    "summary": "The judge granted a 45-day stay in September 2022. On the parties’ joint motion, the court later dismissed all claims with prejudice.",
     "sources": [
+      [
+        "Dismissal with prejudice (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.nmd.477983/gov.uscourts.nmd.477983.25.0.pdf"
+      ],
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/new-mexico/nmdce/1%3A2022cv00623/477983"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2022-08-19"
   },
   {
     "id": "sf-c31",
     "name": "Purnell v. GoodLeap, Sunrun/Vivint",
     "state": "Pennsylvania",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Eastern District of Pennsylvania",
     "dockets": [
       "2:22-cv-02773"
     ],
-    "topic": "Consumer and property",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "topic": "Signature disputes",
+    "evidence": "Court order",
+    "eventDate": "2023-03-31",
+    "summary": "Purnell said she signed a tablet to authorize installation in 2018. She denied signing either the $18,900 purchase agreement or the 20-year loan that she said she first saw in 2020. The transaction preceded Sunrun’s acquisition of Vivint Solar. The court remanded the case to Philadelphia County and denied the arbitration motions as moot without deciding what she authorized.",
     "sources": [
+      [
+        "March 31, 2023 memorandum (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-paed-2_22-cv-02773/pdf/USCOURTS-paed-2_22-cv-02773-0.pdf"
+      ],
+      [
+        "Remand order (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-paed-2_22-cv-02773/pdf/USCOURTS-paed-2_22-cv-02773-1.pdf"
+      ],
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/pennsylvania/paedce/2%3A2022cv02773/598803"
+      ],
+      [
+        "ECF 17 · Account of the tablet signature, p. 2 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.paed.598803/gov.uscourts.paed.598803.17.0_1.pdf#page=2"
+      ],
+      [
+        "ECF 18 · Remand order, RECAP copy (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.paed.598803/gov.uscourts.paed.598803.18.0_1.pdf"
       ]
     ],
-    "related": null
+    "related": "/research/sunrun-38-billion-contract-validity",
+    "filedDate": "2022-07-18",
+    "eventLabel": "Remand order",
+    "listedFilings": [
+      "ECF 1-1 · State filings, including the complaint at Exhibit B",
+      "ECF 5-2 through 5-4 and 6-2 through 6-3 · Declaration and arbitration exhibits"
+    ]
   },
   {
     "id": "sf-c32",
-    "name": "N.J. Manufacturers Ins. v. Sunrun",
+    "name": "New Jersey Manufacturers Insurance Company v. Sunrun",
     "state": "New Jersey",
     "court": "Federal district court",
     "dockets": [
-      "3:24-cv-06441; origin MER-L-002278-23"
+      "3:24-cv-06441",
+      "MER-L-002278-23"
     ],
-    "topic": "Consumer and property",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status. The private archive catalog has 1 associated court document.",
+    "topic": "Roofing and arbitration",
+    "evidence": "Court order",
+    "eventDate": "2024-12-06",
+    "summary": "New Jersey Manufacturers Insurance Company alleged that solar installation caused roof water damage and rot totaling $100,373.66. The court compelled arbitration under the power purchase agreement and stayed the case. The opinion describes the insurer’s claim without deciding responsibility for the damage or awarding that amount.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://law.justia.com/cases/federal/district-courts/new-jersey/njdce/3%3A2024cv06441/549061/12/"
+        "Opinion, claim and power purchase agreement, pages 1–2 (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-njd-3_24-cv-06441/pdf/USCOURTS-njd-3_24-cv-06441-0.pdf"
       ]
     ],
     "related": null
@@ -345,121 +1555,150 @@
     "id": "sf-c33",
     "name": "Groshardt v. Sunrun/Costco",
     "state": "Texas",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Northern District of Texas",
     "dockets": [
       "3:24-cv-00386"
     ],
     "topic": "Consumer and property",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2024-04-01",
+    "summary": "The court granted the agreed motion to compel arbitration and dismissed the federal action in favor of arbitration. The order directed the plaintiff to initiate the arbitration.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/texas/txndce/3%3A2024cv00386/386661"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2024-02-16",
+    "listedFilings": [
+      "ECF 10-1 · 2021 Sunrun Solar Installation Agreement",
+      "ECF 10-2 · 2023 Sunrun BrightSave Power Purchase Agreement",
+      "ECF 10-3 · JAMS Streamlined Arbitration Rules and Procedures"
+    ]
   },
   {
     "id": "sf-c34",
     "name": "Arnold v. Sunrun Installation Services",
     "state": "Texas",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Northern District of Texas",
     "dockets": [
       "4:24-cv-00400"
     ],
     "topic": "Consumer and property",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2024-06-11",
+    "summary": "The court granted Sunrun Installation Services’ unopposed motion to compel arbitration and directed the clerk to close the case administratively.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/texas/txndce/4%3A2024cv00400/389479"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2024-05-07"
   },
   {
     "id": "sf-c40",
     "name": "Iqbal v. Sunrun",
     "state": "Texas",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Southern District of Texas",
     "dockets": [
       "4:24-cv-03893"
     ],
     "topic": "Employment",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2024-12-02",
+    "summary": "The court ordered arbitration, granted a stay and closed the employment case administratively. The docket does not establish an arbitration award.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/texas/txsdce/4%3A2024cv03893/1976538"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2024-10-11"
   },
   {
     "id": "sf-c41",
     "name": "Ashfaq v. Sunrun",
     "state": "Texas",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Southern District of Texas",
     "dockets": [
       "4:24-cv-03899"
     ],
     "topic": "Employment",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2026-12-10",
+    "summary": "At a November 19, 2024 hearing, the court stayed the employment case pending arbitration. CourtListener lists a later entry, number 14, without a description.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/texas/txsdce/4%3A2024cv03899/1976551"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/69255820/"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2024-10-11",
+    "eventLabel": "Docket entry 14"
   },
   {
     "id": "sf-c43",
     "name": "Chapman v. Sunrun Inc.",
     "state": "California",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Northern District of California",
     "dockets": [
       "3:22-cv-02770 (4:22 alias)"
     ],
-    "topic": "Docket reference",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "topic": "Telemarketing",
+    "evidence": "Court order",
+    "eventDate": "2023-03-08",
+    "summary": "The court approved the parties’ stipulation to dismiss this telephone marketing case with prejudice. Each side agreed to pay its own attorney fees and costs.",
     "sources": [
+      [
+        "Stipulated dismissal and order (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.395385/gov.uscourts.cand.395385.40.0.pdf"
+      ],
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/california/candce/3%3A2022cv02770/395385"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2022-05-10"
   },
   {
     "id": "sf-c44",
     "name": "Weaver v. Sunrun, Inc.",
     "state": "California",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Northern District of California",
     "dockets": [
       "4:24-cv-00012"
     ],
     "topic": "Employment",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2024-12-20",
+    "summary": "Weaver sought unpaid overtime. On March 7, 2024, the court granted his unopposed request for a stay pending arbitration. CourtListener lists a December 20 termination date without reporting the outcome of arbitration.",
     "sources": [
+      [
+        "Stay pending arbitration, March 7, 2024 (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-cand-4_24-cv-00012/pdf/USCOURTS-cand-4_24-cv-00012-3.pdf"
+      ],
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/california/candce/4%3A2024cv00012/422932"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/68130831/"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2024-01-02",
+    "eventLabel": "Docket entry"
   },
   {
     "id": "sf-n02",
@@ -471,12 +1710,16 @@
     ],
     "topic": "Docket reference",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2025-03-03",
+    "summary": "Sunrun Installation Services filed a notice of removal in the Northern District of Texas on March 3, 2025. A separate same-day docket under the same party names appears under 4:25-xc-00204. Its relationship to the civil case is unconfirmed. It is included here for lookup only.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/texas/txndce/4%3A2025cv00205/400776"
+      ],
+      [
+        "Same-day docket 4:25-xc-00204 (CourtListener)",
+        "https://www.courtlistener.com/docket/70755677/stewart-v-sunrun-installation-services-inc/"
       ]
     ],
     "related": null
@@ -485,95 +1728,120 @@
     "id": "sf-n03",
     "name": "Jackson v. Sunrun Installation Services",
     "state": "Texas",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Northern District of Texas",
     "dockets": [
       "4:24-cv-01145"
     ],
-    "topic": "Docket reference",
+    "topic": "Consumer and property",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2024-12-10",
+    "summary": "The federal court sent the case back to the 96th Judicial District Court in Tarrant County on December 9, 2024. The next day it denied Sunrun Installation Services’ request for reconsideration.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/texas/txndce/4%3A2024cv01145/397217"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2024-11-21"
   },
   {
     "id": "sf-n07",
     "name": "Stone v. Sunrun Inc.",
     "state": "California",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Northern District of California",
     "dockets": [
       "3:26-cv-05708"
     ],
     "topic": "Telemarketing",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2026-07-16",
+    "summary": "Stone filed a notice of voluntary dismissal without prejudice on July 15, 2026. The docket records termination the following day.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/california/candce/3%3A2026cv05708/472100"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2026-06-12"
   },
   {
     "id": "sf-n08",
     "name": "AC Antonio Chavez Moses III v. Sunrun",
     "state": "California",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Central District of California",
     "dockets": [
       "5:26-cv-00048"
     ],
     "topic": "Telemarketing",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "evidence": "Court filing",
+    "eventDate": "2026-07-17",
+    "summary": "Moses voluntarily dismissed his individual claims with prejudice and the proposed class claims without prejudice.",
     "sources": [
+      [
+        "Voluntary dismissal notice (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cacd.1001654/gov.uscourts.cacd.1001654.17.0.pdf"
+      ],
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/california/cacdce/5%3A2026cv00048/1001654"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2026-01-06"
   },
   {
     "id": "sf-n09",
     "name": "Du and Liu v. Sunrun Inc.",
     "state": "California",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Central District of California",
     "dockets": [
       "5:26-cv-03637"
     ],
-    "topic": "Docket reference",
+    "topic": "Consumer and property",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2026-07-13",
+    "summary": "On July 9, 2026, the judge dismissed the two federal claims without leave to amend and dismissed the state claims for lack of federal jurisdiction. CourtListener lists a July 13 entry without a description.",
     "sources": [
+      [
+        "Dismissal order, July 9, 2026 (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cacd.1027909/gov.uscourts.cacd.1027909.10.0.pdf"
+      ],
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/california/cacdce/5%3A2026cv03637/1027909"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/73580553/"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2026-06-30",
+    "eventLabel": "Docket entry 11"
   },
   {
     "id": "sf-n21",
     "name": "Luckau v. Sunrun Inc. and Clean Energy Experts LLC",
     "state": "California",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Northern District of California",
     "dockets": [
       "4:25-cv-01661"
     ],
     "topic": "Telemarketing",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "evidence": "Court order",
+    "eventDate": "2025-09-30",
+    "summary": "The September 30, 2025 order (ECF 55) dismissed Luckau’s caller-identification claim without leave to amend for lack of standing. Other do-not-call allegations were not resolved by that order.",
     "sources": [
+      [
+        "September 30 order, ECF 55 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.444702/gov.uscourts.cand.444702.55.0.pdf"
+      ],
+      [
+        "Filed complaint, ECF 1 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.444702/gov.uscourts.cand.444702.1.0.pdf"
+      ],
       [
         "Public court record (mirror)",
         "https://docs.justia.com/cases/federal/district-courts/california/candce/4%3A2025cv01661/444702/55"
@@ -585,41 +1853,30 @@
     "id": "sf-n22",
     "name": "LoPresti v. Sunrun Inc.",
     "state": "California",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Northern District of California",
     "dockets": [
       "4:25-cv-00517"
     ],
     "topic": "Telemarketing",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "evidence": "Court order",
+    "eventDate": "2025-11-18",
+    "summary": "The court entered a $4,000 judgment for LoPresti individually under Sunrun’s offer of judgment. The offer disclaimed liability. The judgment did not award damages to a class.",
     "sources": [
+      [
+        "Individual judgment and offer (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.442809/gov.uscourts.cand.442809.28.0.pdf"
+      ],
       [
         "Public court record (mirror)",
         "https://docs.justia.com/cases/federal/district-courts/california/candce/4%3A2025cv00517/442809/8"
-      ]
-    ],
-    "related": null
-  },
-  {
-    "id": "sf-n26",
-    "name": "Sunrun-related docket 4:17-cv-03743",
-    "state": "California",
-    "court": "Federal district court",
-    "dockets": [
-      "4:17-cv-03743"
-    ],
-    "topic": "Docket reference",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
-    "sources": [
+      ],
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/california/candce/4%3A2017cv03743/313640"
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/69547940/"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2025-01-15"
   },
   {
     "id": "sf-n27",
@@ -629,14 +1886,18 @@
     "dockets": [
       "1:18-cv-00855"
     ],
-    "topic": "Docket reference",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "topic": "Telemarketing",
+    "evidence": "Court order",
+    "eventDate": "2019-06-11",
+    "summary": "Barker alleged that telemarketers called his cellphone about solar and identified Sunrun as a source of the sales lead. The court dismissed the complaint without prejudice in April and granted leave to amend in June. The June order allowed further pleading without deciding liability.",
     "sources": [
       [
-        "Court or docket source",
-        "https://www.govinfo.gov/app/details/USCOURTS-nmd-1_18-cv-00855"
+        "April 29 amended dismissal order (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-nmd-1_18-cv-00855/pdf/USCOURTS-nmd-1_18-cv-00855-1.pdf"
+      ],
+      [
+        "June 11 order allowing amendment (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-nmd-1_18-cv-00855/pdf/USCOURTS-nmd-1_18-cv-00855-2.pdf"
       ]
     ],
     "related": null
@@ -645,21 +1906,26 @@
     "id": "sf-n33",
     "name": "Ewing v. Encor Solar et al. (Sunrun named)",
     "state": "California",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Southern District of California",
     "dockets": [
       "3:18-cv-02247"
     ],
     "topic": "Docket reference",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "evidence": "Court order",
+    "eventDate": "2019-09-04",
+    "summary": "Sunrun was one of several defendants. The amended judgment denied default judgment and dismissed the claims against Bargain Electricity, Smith and Berges for failure to state a claim. That ruling concerned those three defendants.",
     "sources": [
+      [
+        "Amended judgment (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.casd.595029/gov.uscourts.casd.595029.76.0_1.pdf"
+      ],
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/california/casdce/3:2018cv02247/595029"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2018-09-27"
   },
   {
     "id": "sf-n39",
@@ -667,16 +1933,25 @@
     "state": "California",
     "court": "Federal district court",
     "dockets": [
-      "3:16-cv-02480"
+      "3:16-cv-02480",
+      "17-15449"
     ],
-    "topic": "Docket reference",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "topic": "Securities litigation",
+    "evidence": "Court order",
+    "eventDate": "2017-05-01",
+    "summary": "The district court dismissed the securities complaint with prejudice and entered judgment for the defendants on February 9, 2017. Sunrun Investor Group appealed. In May the district court denied Sunrun’s request to halt discovery in parallel state litigation.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://docs.justia.com/cases/federal/district-courts/california/candce/3%3A2016cv02480/298529/79"
+        "February 9 judgment (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_16-cv-02480/pdf/USCOURTS-cand-3_16-cv-02480-4.pdf"
+      ],
+      [
+        "May 1 discovery decision (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_16-cv-02480/pdf/USCOURTS-cand-3_16-cv-02480-5.pdf"
+      ],
+      [
+        "Sunrun Investor Group appeal, Ninth Circuit (CourtListener)",
+        "https://www.courtlistener.com/docket/14730/sunrun-investor-group-v-sunrun-inc/"
       ]
     ],
     "related": null
@@ -685,115 +1960,173 @@
     "id": "sf-n41",
     "name": "Hanover Insurance Co. v. ABB Inc. et al. (Sunrun third-party defendant)",
     "state": "Connecticut",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of Connecticut",
     "dockets": [
       "3:25-cv-01050"
     ],
-    "topic": "Docket reference",
+    "topic": "Commercial litigation",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2026-09-29",
+    "summary": "ABB and Fimer filed a third-party complaint against Sunrun on September 22, 2025. Sunrun answered. CourtListener lists later activity in September 2026 without descriptions. The entries do not establish a settlement.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/connecticut/ctdce/3%3A2025cv01050/165732"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/70686003/"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2025-07-01",
+    "eventLabel": "Docket entry"
   },
   {
     "id": "sf-n46",
     "name": "Kennedy-Howe v. Sunrun",
     "state": "Florida",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Middle District of Florida",
     "dockets": [
       "8:22-cv-00266"
     ],
-    "topic": "Docket reference",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "topic": "Signature disputes",
+    "evidence": "Court filing",
+    "eventDate": "2022-04-08",
+    "summary": "Kennedy-Howe said her husband signed and the salesperson never returned for her signature. She alleged someone forged her name on the contract and described disputing the debt in writing. After notice of settlement, the court issued a 60-day dismissal order on February 25, 2022. The April 8 dismissal with prejudice (ECF 14) did not decide the forgery allegation.",
     "sources": [
+      [
+        "ECF 1 · Complaint ¶11 and debt collection allegations, pp. 3–5 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.398227/gov.uscourts.flmd.398227.1.0_1.pdf#page=3"
+      ],
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/florida/flmdce/8%3A2022cv00266/398227"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/62644514/"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2022-02-01",
+    "eventLabel": "Dismissal with prejudice",
+    "sourceExcerpt": {
+      "text": "Plaintiff did not sign the contract and the signature is not even close to how Plaintiff signs her name.",
+      "label": "Kennedy-Howe complaint, paragraph 11 (PDF)",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.flmd.398227/gov.uscourts.flmd.398227.1.0_1.pdf#page=3"
+    }
   },
   {
     "id": "sf-n53",
     "name": "Murphy v. Sunrun",
     "state": "Massachusetts",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of Massachusetts",
     "dockets": [
-      "4:25-cv-11708"
+      "4:25-cv-11708",
+      "1:25-cv-11708"
     ],
-    "topic": "Docket reference",
+    "topic": "Arbitration",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2025-09-02",
+    "summary": "The public docket mirror records a June 12, 2025 transfer from 1:25-cv-11708 (ECF 6), an August 29 consent response (ECF 18), and September 2 entries granting the motion to compel arbitration and staying the case (ECF 19–20). The original orders and supporting exhibits have not been independently reviewed. No merits determination is established.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/massachusetts/madce/4%3A2025cv11708/285869"
+        "Public docket mirror (transfer and arbitration entries)",
+        "https://dockets.justia.com/docket/massachusetts/madce/4:2025cv11708/285869"
       ]
     ],
-    "related": null
+    "related": null,
+    "listedFilings": [
+      "ECF 1-1 · Summons and complaint",
+      "ECF 19–20 · Arbitration and stay entries"
+    ]
   },
   {
     "id": "sf-n55",
-    "name": "Olsen v. Jurich et al. (Sunrun named)",
+    "name": "Sklar and Olsen derivative actions v. Fenster, Jurich et al.",
     "state": "California",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Northern District of California",
     "dockets": [
-      "3:19-cv-02109"
+      "3:17-cv-03743",
+      "3:19-cv-02109",
+      "1:18-cv-00516 (Delaware; transferred)",
+      "4:17-cv-03743 (Sklar, original division)"
     ],
-    "topic": "Docket reference",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "topic": "Securities litigation",
+    "evidence": "Court order",
+    "eventDate": "2019-11-29",
+    "summary": "The shareholder derivative actions challenged cancellation reporting and alleged breach of fiduciary duties. Final judgment approved a separate settlement requiring periodic executive reporting on customer experience to the board and other governance measures for at least five years, subject to limited exceptions. No admission of liability. The Delaware Olsen action was transferred to California and consolidated with Sklar.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/california/candce/3:2019cv02109/341010"
+        "August 29 court order with amended settlement terms, pages 11–12 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.37.0.pdf#page=11"
+      ],
+      [
+        "Final approval motion, pages 13–15 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.42.0.pdf#page=13"
+      ],
+      [
+        "November 29, 2019 final judgment (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.46.0_1.pdf#page=2"
+      ],
+      [
+        "June 7 order denying initial approval (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.34.0.pdf"
+      ],
+      [
+        "Sklar filing under the original division number (Justia)",
+        "https://dockets.justia.com/docket/california/candce/4%3A2017cv03743/313640"
       ]
     ],
-    "related": null
+    "related": "/research/sunrun-sales-controls-investor-reporting",
+    "filedDate": "2017-06-29",
+    "filingLabel": "Sklar filed in federal court",
+    "legacyId": "sf-n26"
   },
   {
     "id": "sf-n61",
     "name": "Sharp v. Stephane et al. (Sunrun named)",
     "state": "Arizona",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of Arizona",
     "dockets": [
       "4:25-cv-00156"
     ],
-    "topic": "Docket reference",
+    "topic": "Motor vehicle",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2026-03-11",
+    "summary": "The motor vehicle case names Sunrun Incorporated and Sunrun South LLC. The court extended discovery and other deadlines on September 26, 2025. CourtListener lists a later entry, number 21, without a description.",
     "sources": [
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/arizona/azdce/4%3A2025cv00156/1434349"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/69854548/"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2025-04-04",
+    "eventLabel": "Docket entry 21"
   },
   {
     "id": "sf-n65",
     "name": "Storick v. Sunrun",
     "state": "South Carolina",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of South Carolina",
     "dockets": [
       "2:25-cv-13260"
     ],
-    "topic": "Docket reference",
+    "topic": "Arbitration",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2026-08-12",
+    "summary": "The August 12, 2026 docket entry (ECF 23) reports denial of the motion to compel arbitration; the August 13 entry reports a stay request was deemed moot. The December 16 ECF 29 entry concerns scheduling. The underlying orders have not been retrieved, and no merits finding is established.",
     "sources": [
+      [
+        "August 12–13 and December 16 docket entries (mirror)",
+        "https://www.docketbird.com/court-cases/Storick-v-SunRun-Inc-et-al/scd-2:2025-cv-13260"
+      ],
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/south-carolina/scdce/2%3A2025cv13260/315944"
@@ -809,14 +2142,18 @@
     "dockets": [
       "1:25-cv-01786"
     ],
-    "topic": "Docket reference",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "topic": "Filing fees and dismissal",
+    "evidence": "Court order",
+    "eventDate": "2026-04-02",
+    "summary": "After denying a fee waiver, the court ordered the plaintiffs to pay the $405 filing fee. The court dismissed the action without prejudice for failing to comply with that order. It did not decide the underlying claims.",
     "sources": [
       [
-        "Court or docket source",
-        "https://www.govinfo.gov/app/details/USCOURTS-caed-1_25-cv-01786"
+        "February 26 filing fee order (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-caed-1_25-cv-01786/pdf/USCOURTS-caed-1_25-cv-01786-3.pdf"
+      ],
+      [
+        "April 2 dismissal order (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-caed-1_25-cv-01786/pdf/USCOURTS-caed-1_25-cv-01786-4.pdf"
       ]
     ],
     "related": null
@@ -825,21 +2162,26 @@
     "id": "sf-n82",
     "name": "Sunrun Inc. v. Axis Surplus Insurance Co.",
     "state": "California",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Northern District of California",
     "dockets": [
       "3:21-cv-07529"
     ],
-    "topic": "Docket reference",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "topic": "Insurance",
+    "evidence": "Court order",
+    "eventDate": "2022-01-21",
+    "summary": "Sunrun brought this insurance action against Axis Surplus Insurance Company. The court approved the parties’ stipulation dismissing the entire case without prejudice. Each side agreed to bear its own costs and fees.",
     "sources": [
+      [
+        "Stipulated dismissal and order (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.385665/gov.uscourts.cand.385665.20.0.pdf"
+      ],
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/california/candce/3%3A2021cv07529/385665"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2021-09-27"
   },
   {
     "id": "il-activation",
@@ -849,10 +2191,11 @@
     "dockets": [],
     "topic": "Consumer complaints and oversight",
     "evidence": "Regulatory archive summary",
-    "eventDate": null,
-    "summary": "Subject indexed in the Illinois Shines records obtained through FOIA. This entry summarizes the topic, not a court finding. The underlying files are not published here.",
+    "eventDate": "2023-07-10",
+    "summary": "The program administrator requested a response to a customer’s activation complaint after several missed deadlines.",
     "sources": [],
-    "related": null
+    "related": null,
+    "eventLabel": "Notice of potential violation"
   },
   {
     "id": "il-combined",
@@ -862,10 +2205,11 @@
     "dockets": [],
     "topic": "Consumer complaints and oversight",
     "evidence": "Regulatory archive summary",
-    "eventDate": null,
-    "summary": "Subject indexed in the Illinois Shines records obtained through FOIA. This entry summarizes the topic, not a court finding. The underlying files are not published here.",
+    "eventDate": "2023-07-13",
+    "summary": "Illinois Shines and Illinois Solar for All issued a joint notice about sales representations, funding, roof work and complaint handling.",
     "sources": [],
-    "related": null
+    "related": null,
+    "eventLabel": "Notice of potential violation"
   },
   {
     "id": "il-billing",
@@ -875,10 +2219,11 @@
     "dockets": [],
     "topic": "Consumer complaints and oversight",
     "evidence": "Regulatory archive summary",
-    "eventDate": null,
-    "summary": "Subject indexed in the Illinois Shines records obtained through FOIA. This entry summarizes the topic, not a court finding. The underlying files are not published here.",
+    "eventDate": "2023-10-19",
+    "summary": "The notice concerned missed response deadlines after a customer reported bills higher than the salesperson had described.",
     "sources": [],
-    "related": null
+    "related": null,
+    "eventLabel": "Notice of potential violation"
   },
   {
     "id": "il-lead-generation",
@@ -888,10 +2233,11 @@
     "dockets": [],
     "topic": "Consumer complaints and oversight",
     "evidence": "Regulatory archive summary",
-    "eventDate": null,
-    "summary": "Subject indexed in the Illinois Shines records obtained through FOIA. This entry summarizes the topic, not a court finding. The underlying files are not published here.",
+    "eventDate": "2023-10-19",
+    "summary": "The program administrator questioned the registration of a company that supplied a lead from an advertisement for free solar.",
     "sources": [],
-    "related": null
+    "related": null,
+    "eventLabel": "Notice of potential violation"
   },
   {
     "id": "il-disclosure-edits",
@@ -901,10 +2247,11 @@
     "dockets": [],
     "topic": "Consumer complaints and oversight",
     "evidence": "Regulatory archive summary",
-    "eventDate": null,
-    "summary": "Subject indexed in the Illinois Shines records obtained through FOIA. This entry summarizes the topic, not a court finding. The underlying files are not published here.",
+    "eventDate": "2023-12-14",
+    "summary": "The notice concerned changes to system size and inverter information on a disclosure form outside the program portal.",
     "sources": [],
-    "related": null
+    "related": null,
+    "eventLabel": "Notice of potential violation"
   },
   {
     "id": "il-late-disclosures",
@@ -914,10 +2261,15 @@
     "dockets": [],
     "topic": "Consumer complaints and oversight",
     "evidence": "Regulatory archive summary",
-    "eventDate": null,
-    "summary": "Subject indexed in the Illinois Shines records obtained through FOIA. This entry summarizes the topic, not a court finding. The underlying files are not published here.",
+    "eventDate": "2024-06-07",
+    "summary": "The program administrator questioned whether customers signed disclosure forms after signing installation contracts. The May 16 notice amended a May 1 notice.",
     "sources": [],
-    "related": null
+    "related": null,
+    "eventLabel": "Latest notice of potential violation",
+    "priorNoticeDates": [
+      "2024-02-22",
+      "2024-05-16"
+    ]
   },
   {
     "id": "il-signatures",
@@ -927,10 +2279,11 @@
     "dockets": [],
     "topic": "Consumer complaints and oversight",
     "evidence": "Regulatory archive summary",
-    "eventDate": null,
-    "summary": "Subject indexed in the Illinois Shines records obtained through FOIA. This entry summarizes the topic, not a court finding. The underlying files are not published here.",
+    "eventDate": "2024-02-23",
+    "summary": "The program administrator questioned the use of a sales agent’s email address on customer disclosures and whether the agent had signed for customers.",
     "sources": [],
-    "related": null
+    "related": null,
+    "eventLabel": "Notice of potential violation"
   },
   {
     "id": "il-designee-oversight",
@@ -940,10 +2293,11 @@
     "dockets": [],
     "topic": "Consumer complaints and oversight",
     "evidence": "Regulatory archive summary",
-    "eventDate": null,
-    "summary": "Subject indexed in the Illinois Shines records obtained through FOIA. This entry summarizes the topic, not a court finding. The underlying files are not published here.",
+    "eventDate": "2024-04-18",
+    "summary": "The program administrator requested registration and oversight information for ten lead generation companies.",
     "sources": [],
-    "related": null
+    "related": null,
+    "eventLabel": "Notice of potential violation"
   },
   {
     "id": "il-marketing",
@@ -953,10 +2307,11 @@
     "dockets": [],
     "topic": "Consumer complaints and oversight",
     "evidence": "Regulatory archive summary",
-    "eventDate": null,
-    "summary": "Subject indexed in the Illinois Shines records obtained through FOIA. This entry summarizes the topic, not a court finding. The underlying files are not published here.",
+    "eventDate": "2024-06-13",
+    "summary": "The notice concerned a social media advertisement promoting solar at no cost and suggesting limited funding.",
     "sources": [],
-    "related": null
+    "related": null,
+    "eventLabel": "Notice of potential violation"
   },
   {
     "id": "il-nonresponse",
@@ -966,10 +2321,11 @@
     "dockets": [],
     "topic": "Consumer complaints and oversight",
     "evidence": "Regulatory archive summary",
-    "eventDate": null,
-    "summary": "Subject indexed in the Illinois Shines records obtained through FOIA. This entry summarizes the topic, not a court finding. The underlying files are not published here.",
+    "eventDate": "2024-06-19",
+    "summary": "The notice concerned a stalled application and unanswered requests for additional information.",
     "sources": [],
-    "related": null
+    "related": null,
+    "eventLabel": "Notice of potential violation"
   },
   {
     "id": "il-warning",
@@ -979,9 +2335,671 @@
     "dockets": [],
     "topic": "Consumer complaints and oversight",
     "evidence": "Regulatory archive summary",
-    "eventDate": null,
-    "summary": "Subject indexed in the Illinois Shines records obtained through FOIA. This entry summarizes the topic, not a court finding. The underlying files are not published here.",
-    "sources": [],
+    "eventDate": "2024-09-26",
+    "summary": "Illinois Shines issued a formal warning after 13 notices of potential violation. Its public report identifies violations involving response times, cost and savings representations, disclosure forms, registration and professional conduct.",
+    "sources": [
+      [
+        "Illinois Shines program violations report, page 71 (PDF)",
+        "https://illinoisshines.com/wp-content/uploads/2025/08/2025.8.13-Program-Violations-Report.pdf#page=71"
+      ]
+    ],
+    "related": null,
+    "eventLabel": "Formal warning"
+  },
+  {
+    "id": "sunrun-fbi-investigation-2017",
+    "name": "FBI corporate fraud investigation: Sunrun and SolarCity",
+    "state": "California",
+    "court": "Federal Bureau of Investigation, San Francisco",
+    "dockets": [],
+    "topic": "Federal investigation",
+    "evidence": "Official agency record",
+    "eventDate": "2021-04-14",
+    "summary": "FBI case 318A-SF-2174348 opened June 5, 2017 concerning customer totals and cancelled contracts. A December 28, 2018 closing memorandum says federal prosecutors declined further pursuit due to resource limitations and notes no outstanding leads or evidence. An April 2021 import records a December 14, 2018 consumer tip alleging disputed signature and underproduction in an inactive case. The FOIA release is not proof of the allegations or a disposition of the separate SEC inquiry.",
+    "sources": [
+      [
+        "June 5 opening memorandum (FOIA PDF)",
+        "https://www.plainsite.org/documents/download.html?id=3dd607#page=7"
+      ],
+      [
+        "December 28 closing memorandum (FOIA PDF)",
+        "https://www.plainsite.org/documents/download.html?id=3dd607#page=15"
+      ],
+      [
+        "December 2018 tip, imported April 2021 (FOIA PDF)",
+        "https://www.plainsite.org/documents/download.html?id=3dd607#page=11"
+      ]
+    ],
+    "related": "/research/sunrun-sales-controls-investor-reporting"
+  },
+  {
+    "id": "morales-v-sunrun-nj",
+    "name": "Morales v. Sunrun Inc.",
+    "state": "New Jersey",
+    "court": "Superior Court of New Jersey, Burlington County",
+    "dockets": [
+      "BUR-L-000722-23"
+    ],
+    "topic": "Signature disputes",
+    "evidence": "Court filing",
+    "eventDate": "2023-04-10",
+    "summary": "The complaint alleges a salesperson signed a solar agreement for Morales without authorization. Paragraphs 33–39 describe a DocuSign certificate showing the 42-page agreement sent at 3:27 p.m., opened at 3:28 and signed at 3:39; the named host signed at 3:40 but allegedly was not present. Morales says she first learned of the contract when billed in March 2023. No merits ruling has been verified.",
+    "sources": [
+      [
+        "April 10, 2023 state complaint, paragraphs 25–43 (Trellis court filing)",
+        "https://trellis.law/doc/175099951/complaint-with-jury-demand-for-bur-l-000722-23-submitted-by-rivers-noel-rivers-law-firm-llc-on-behalf-virginia-morales-against-sunrun-inc-sun-access-global-inc-xyz-corporation-1-10-john-doe-1-10"
+      ]
+    ],
+    "related": "/research/sunrun-new-jersey-complaints-lawsuits"
+  },
+  {
+    "id": "alves-v-sunrun-ma",
+    "name": "Alves v. Sunrun Inc.",
+    "state": "Massachusetts",
+    "court": "Bristol County Superior Court",
+    "dockets": [
+      "2373CV00493"
+    ],
+    "topic": "Consumer and property",
+    "evidence": "Court filing",
+    "eventDate": "2023-08-08",
+    "summary": "The complaint alleges Sunrun sought $6,542.53 on an inherited Vivint agreement from a person who never signed it and that the current owner never signed a transfer agreement. It describes deactivation, roof damage and a Chapter 93A demand; no merits ruling has been verified. The alleged original agreement predated Sunrun’s acquisition of Vivint.",
+    "sources": [
+      [
+        "August 8, 2023 complaint (Trellis court filing)",
+        "https://trellis.law/doc/173937129/complaint-electronically-filed"
+      ]
+    ],
+    "related": "/research/sunrun-25-year-solar-contracts"
+  },
+  {
+    "id": "amador-v-sunrun-ca",
+    "name": "Amador v. Sunrun Inc.",
+    "state": "California",
+    "court": "Riverside County Superior Court",
+    "dockets": [
+      "CVRI2305051"
+    ],
+    "topic": "Consumer and property",
+    "evidence": "Court filing",
+    "eventDate": "2023-09-25",
+    "summary": "A 2023 breach-of-contract complaint disputes energy output under a 2017 Sunrun BrightSave PPA. The complaint attaches contractual production and warranty terms. No merits ruling has been verified.",
+    "sources": [
+      [
+        "September 25, 2023 complaint and agreement exhibit (Trellis court filing)",
+        "https://trellis.law/doc/201641102/complaint"
+      ]
+    ],
+    "related": "/research/sunrun-25-year-solar-contracts"
+  },
+  {
+    "id": "martino-v-sunrun-ca",
+    "name": "Martino v. Sunrun and Vivint Solar",
+    "state": "California",
+    "court": "Santa Barbara County Superior Court",
+    "dockets": [
+      "21CV01556"
+    ],
+    "topic": "Signature disputes",
+    "evidence": "Court filing",
+    "eventDate": "2021-04-14",
+    "summary": "Martino alleged he signed a tablet to check eligibility in March 2019, did not receive the PPA and disputed the signature later shown on it. The complaint alleges continued billing and refusal to void the PPA after the customer sought cancellation. The alleged original Vivint sale predated Sunrun’s acquisition. No merits ruling has been verified.",
+    "sources": [
+      [
+        "April 14, 2021 complaint (Trellis court filing)",
+        "https://trellis.law/doc/251016191/complaint-for-damages-filed"
+      ]
+    ],
+    "related": "/research/sunrun-38-billion-contract-validity"
+  },
+  {
+    "id": "robb-v-sunrun-ca",
+    "name": "Robb v. Sunrun Inc.",
+    "state": "California",
+    "court": "Santa Clara County Superior Court",
+    "dockets": [
+      "23CV414587"
+    ],
+    "topic": "Consumer and property",
+    "evidence": "Court filing",
+    "eventDate": "2023-04-12",
+    "summary": "The purchasers alleged they had to execute a transfer agreement for an existing Vivint PPA to complete a 2017 home purchase. They sought declaratory relief and quiet title from Sunrun after the acquisition. No merits ruling has been verified.",
+    "sources": [
+      [
+        "April 12, 2023 complaint (Trellis court filing)",
+        "https://trellis.law/doc/159146050/complaint-unlimited-fee-applies-complaint"
+      ]
+    ],
+    "related": "/research/sunrun-25-year-solar-contracts"
+  },
+  {
+    "id": "kevorkian-v-sunrun-ca",
+    "name": "Kevorkian v. Sunrun Inc.",
+    "state": "California",
+    "court": "Fresno County Superior Court",
+    "dockets": [
+      "22CECG01709"
+    ],
+    "topic": "Consumer and property",
+    "evidence": "Court filing",
+    "eventDate": "2022-06-06",
+    "summary": "The complaint alleges ongoing overcharging, failure to close an account after repeated notification and installation damage. It includes billing records and solar agreement material. No merits ruling has been verified.",
+    "sources": [
+      [
+        "June 6, 2022 complaint (Trellis court filing)",
+        "https://trellis.law/doc/114844410/6-6-22-complaint-2021-sunrun-cmplt-civil-complaint-filed"
+      ]
+    ],
+    "related": "/research/sunrun-complaints-what-to-check"
+  },
+  {
+    "id": "mayhew-v-vivint-sunrun",
+    "name": "Mayhew v. Vivint Solar Developer and Sunrun",
+    "state": "Maryland",
+    "court": "U.S. District Court, District of Maryland",
+    "dockets": [
+      "1:24-cv-01668",
+      "C-16-CV-24-002166"
+    ],
+    "topic": "Consumer and property",
+    "evidence": "Court filing",
+    "filedDate": "2024-06-07",
+    "eventDate": "2025-01-28",
+    "eventLabel": "Docket termination date",
+    "summary": "Mayhew alleged that her husband signed power purchase agreements in 2013 and 2021 but that she alone owned the home. She said she signed neither agreement and did not authorize being listed as sole debtor in 2017 and co-debtor in 2021. She challenged the UCC financing statements. The termination date does not establish how the parties resolved the case.",
+    "sources": [
+      [
+        "ECF 1-1 · Removed complaint ¶¶7–21, pp. 7–9 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.mdd.561553/gov.uscourts.mdd.561553.1.1.pdf#page=7"
+      ],
+      [
+        "Maryland removal docket and parties",
+        "https://dockets.justia.com/docket/maryland/mddce/1%3A2024cv01668/561553"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/68851947/"
+      ]
+    ],
+    "related": null,
+    "listedFilings": [
+      "ECF 13 · Amended answer by Sunrun and Vivint Solar Developer"
+    ],
+    "filings": [
+      [
+        "ECF 1-1 · First agreement scans and deed, pp. 38–41 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.mdd.561553/gov.uscourts.mdd.561553.1.1.pdf#page=38"
+      ],
+      [
+        "ECF 1-1 · 2017 UCC financing record, pp. 42–45 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.mdd.561553/gov.uscourts.mdd.561553.1.1.pdf#page=42"
+      ],
+      [
+        "ECF 1-1 · Second agreement, signature page and cancellation forms, pp. 46–66 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.mdd.561553/gov.uscourts.mdd.561553.1.1.pdf#page=46"
+      ],
+      [
+        "ECF 1-1 · Completion certificate and electronic signature disclosure, pp. 67–71 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.mdd.561553/gov.uscourts.mdd.561553.1.1.pdf#page=67"
+      ],
+      [
+        "ECF 1-1 · 2021 UCC financing statement, pp. 72–73 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.mdd.561553/gov.uscourts.mdd.561553.1.1.pdf#page=72"
+      ],
+      [
+        "ECF 1-1 · Roofing records and supporting photographs (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.mdd.561553/gov.uscourts.mdd.561553.1.1.pdf#page=78"
+      ]
+    ]
+  },
+  {
+    "id": "griffin-v-vivint-sunrun-nmd",
+    "name": "Griffin v. Vivint Solar and Sunrun",
+    "state": "New Mexico",
+    "court": "U.S. District Court, District of New Mexico",
+    "dockets": [
+      "1:21-cv-00138"
+    ],
+    "topic": "Signatures and arbitration",
+    "evidence": "Court order",
+    "filedDate": "2021-02-18",
+    "eventDate": "2021-12-10",
+    "eventLabel": "Stipulation of dismissal",
+    "summary": "The court found that Mr. Griffin electronically signed the agreement and checked the arbitration box. It compelled arbitration and stayed the case. The December docket lists a stipulation of dismissal at ECF 23.",
+    "sources": [
+      [
+        "ECF 21 · Electronic signature and arbitration checkbox, p. 10 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.nmd.457632/gov.uscourts.nmd.457632.21.0.pdf#page=10"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/59304806/"
+      ]
+    ],
     "related": null
+  },
+  {
+    "id": "hunter-green-v-costco-sunrun",
+    "name": "Hunter Green v. Costco and Sunrun",
+    "state": "California",
+    "court": "U.S. District Court, Northern District of California",
+    "dockets": [
+      "3:21-cv-02387",
+      "5:21-cv-02387"
+    ],
+    "topic": "Employment and arbitration",
+    "evidence": "Court order",
+    "filedDate": "2021-04-01",
+    "eventDate": "2025-07-11",
+    "eventLabel": "Clerk’s notice",
+    "summary": "A Sunrun employee disputed whether she consented to using an electronic checkbox as her signature during onboarding. The court relied on the agreement’s checkbox language and compelled arbitration in 2022. The docket lists a July 10, 2025 stipulation and a clerk’s notice the next day. This case concerns employment at a retail kiosk.",
+    "sources": [
+      [
+        "ECF 49 · Ruling compelling arbitration (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.376183/gov.uscourts.cand.376183.49.0.pdf"
+      ],
+      [
+        "ECF 24 · O’Quin declaration on electronic onboarding, pp. 3–4 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.376183/gov.uscourts.cand.376183.24.0.pdf#page=3"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/59788306/"
+      ]
+    ],
+    "related": null,
+    "filings": [
+      [
+        "ECF 22 · Sunrun motion to compel arbitration (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.376183/gov.uscourts.cand.376183.22.0.pdf"
+      ],
+      [
+        "ECF 23 · Correspondence on arbitration, pp. 84–93 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.376183/gov.uscourts.cand.376183.23.0.pdf#page=84"
+      ]
+    ]
+  },
+  {
+    "id": "reilly-v-vivint-solar",
+    "name": "Reilly v. Vivint Solar",
+    "state": "New Jersey",
+    "court": "U.S. District Court, District of New Jersey",
+    "dockets": [
+      "1:18-cv-12356"
+    ],
+    "topic": "Signature disputes",
+    "evidence": "Court order",
+    "filedDate": "2018-08-02",
+    "eventDate": "2021-06-23",
+    "eventLabel": "Docket closure",
+    "summary": "Reilly alleged a forged signature on a solar agreement and unauthorized access to his credit. The amended opinion distinguishes a credit consent form, a UCC filing and a renewable energy credit registration. The judge left authorship of the credit form for a jury. A dismissal stipulation preceded closure.",
+    "sources": [
+      [
+        "ECF 49 · Amended complaint, pp. 3–4 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.381038/gov.uscourts.njd.381038.49.0.pdf#page=3"
+      ],
+      [
+        "ECF 108 · Amended opinion, jury questions, p. 24 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.381038/gov.uscourts.njd.381038.108.0.pdf#page=24"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/7578834/"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The judge corrected earlier wording about an admission. The representative acknowledged that either of two people “could have” forged a document. The court did not determine who signed.",
+      "On January 25, 2019 the court ordered a spreadsheet of complaints alleging unauthorized credit checks or forged signatures in California, Massachusetts and Maryland from 2014 through 2016, excluding protected material. The linked order appears as an exhibit in Brown. The spreadsheet itself is unavailable here.",
+      "The court struck supplemental material because the January 2017 emails did not establish knowledge before the 2016 transaction. See the amended opinion, page 9."
+    ],
+    "historicalVivint": true,
+    "filings": [
+      [
+        "ECF 108 · Credit consent and registration records, p. 4 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.381038/gov.uscourts.njd.381038.108.0.pdf#page=4"
+      ],
+      [
+        "Littlejohn ECF 108 · Correction, p. 10 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.343063/gov.uscourts.njd.343063.108.0.pdf#page=10"
+      ],
+      [
+        "Brown ECF 21-3 · Reilly discovery order, p. 3 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.21.3.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "id": "littlejohn-v-vivint-solar",
+    "name": "Littlejohn v. Vivint Solar",
+    "state": "New Jersey",
+    "court": "U.S. District Court, District of New Jersey",
+    "dockets": [
+      "1:16-cv-09446"
+    ],
+    "topic": "Consumer credit",
+    "evidence": "Court order",
+    "filedDate": "2016-12-22",
+    "eventDate": "2021-06-23",
+    "eventLabel": "Docket closure",
+    "summary": "Littlejohn alleged that Vivint Solar accessed his credit history without permission. A joint opinion in this case and Reilly corrected the court’s description of testimony in Reilly and addressed sealing. The correction concerned Reilly’s transaction. The docket lists a June 22 dismissal stipulation before closure.",
+    "sources": [
+      [
+        "ECF 108 · Joint opinion, allegations on p. 2 and correction on pp. 9–10 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.343063/gov.uscourts.njd.343063.108.0.pdf#page=2"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/6692621/"
+      ]
+    ],
+    "related": null,
+    "historicalVivint": true
+  },
+  {
+    "id": "droney-v-vivint-solar",
+    "name": "Droney v. Vivint Solar",
+    "state": "New Jersey",
+    "court": "U.S. District Court, District of New Jersey",
+    "dockets": [
+      "1:18-cv-00849"
+    ],
+    "topic": "Signatures and arbitration",
+    "evidence": "Court order",
+    "filedDate": "2018-01-20",
+    "eventDate": "2021-06-23",
+    "eventLabel": "Docket closure",
+    "summary": "Mrs. Droney said she saw a signature box for a roof survey and never agreed to a PPA. Her husband denied signing. Vivint said its salesperson displayed both a credit consent form and a power purchase agreement. The judge found a factual dispute and denied arbitration. A dismissal stipulation preceded closure.",
+    "sources": [
+      [
+        "ECF 21 · Arbitration opinion, sworn accounts and ruling, pp. 11–15 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.364866/gov.uscourts.njd.364866.21.0.pdf#page=11"
+      ],
+      [
+        "ECF 111 · Amended opinion, competing accounts on p. 2 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.364866/gov.uscourts.njd.364866.111.0.pdf#page=2"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/6459022/"
+      ]
+    ],
+    "related": null,
+    "listedFilings": [
+      "ECF 12-3 · Fields declaration",
+      "ECF 14-1 and 14-6 · Droney affidavits quoted in the arbitration opinion"
+    ],
+    "evidenceNotes": [
+      "The court struck the supplemental material drawn from Brown. Records from 2017 could not show what Vivint knew before the January 2016 visit. The court separately declined to seal the Mosaic emails."
+    ],
+    "historicalVivint": true,
+    "filings": [
+      [
+        "ECF 111 · Mosaic records and timing ruling, pp. 6–8 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.364866/gov.uscourts.njd.364866.111.0.pdf#page=6"
+      ],
+      [
+        "ECF 112 · Reconsideration and sealing opinion, p. 7 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.364866/gov.uscourts.njd.364866.112.0.pdf#page=7"
+      ]
+    ]
+  },
+  {
+    "id": "brown-cardona-v-vivint-solar-mosaic",
+    "name": "Brown and Cardona v. Vivint Solar and Solar Mosaic",
+    "state": "Florida",
+    "court": "U.S. District Court, Middle District of Florida",
+    "dockets": [
+      "8:18-cv-02838"
+    ],
+    "topic": "Consumer credit",
+    "evidence": "Court order",
+    "filedDate": "2018-11-19",
+    "eventDate": "2021-06-25",
+    "eventLabel": "Dismissal with prejudice",
+    "summary": "Brown and Cardona denied authorizing applications to check their credit. Defendants contested liability. The judge denied summary judgment on the federal credit claims and dismissed the declaratory claims without prejudice. After a stipulation, the court dismissed the case with prejudice (ECF 220).",
+    "sources": [
+      [
+        "ECF 1-2 · Removed complaint (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.1.2.pdf"
+      ],
+      [
+        "ECF 6 · Defendants’ answer and defenses (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.6.0.pdf"
+      ],
+      [
+        "ECF 145 · Summary judgment order, p. 20 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.145.0.pdf#page=20"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/15799463/"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The June 2019 discovery motions include the same Reilly letter order as Exhibits 20-3 and 21-3. The order addresses the production of complaint records. The same allegations can appear across multiple dockets.",
+      "The Baldassano complaint later reproduced material marked Solar Mosaic Cardona-Brown. Its filing date in 2022 differs from the dates on the underlying emails."
+    ],
+    "historicalVivint": true,
+    "filings": [
+      [
+        "ECF 20 · Plaintiffs’ discovery motion directed to Mosaic (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.20.0.pdf"
+      ],
+      [
+        "ECF 20-1 · Discovery motion exhibit A (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.20.1_1.pdf"
+      ],
+      [
+        "ECF 20-2 · Discovery motion exhibit B (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.20.2_1.pdf"
+      ],
+      [
+        "ECF 20-3 · Discovery motion exhibit C (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.20.3_1.pdf"
+      ],
+      [
+        "ECF 21 · Plaintiffs’ discovery motion directed to Vivint (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.21.0.pdf"
+      ],
+      [
+        "ECF 21-1 · Discovery motion exhibit A (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.21.1_1.pdf"
+      ],
+      [
+        "ECF 21-2 · Discovery motion exhibit B (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.21.2.pdf"
+      ],
+      [
+        "ECF 21-3 · Discovery motion exhibit C (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.21.3.pdf"
+      ],
+      [
+        "ECF 34 · Order on discovery motions (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.34.0.pdf"
+      ],
+      [
+        "ECF 70 · Mosaic summary judgment motion (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.70.0.pdf"
+      ],
+      [
+        "ECF 70-1 · Groom declaration (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.70.1.pdf"
+      ],
+      [
+        "ECF 70-2 · Grabe declaration identifying exhibits (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.70.2.pdf"
+      ],
+      [
+        "ECF 96 · Order reopening discovery in part (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.96.0.pdf"
+      ],
+      [
+        "ECF 140 · Plaintiffs’ opposition to Vivint (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.140.0.pdf"
+      ],
+      [
+        "ECF 141 · Plaintiffs’ opposition to Mosaic (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.141.0.pdf"
+      ],
+      [
+        "ECF 174 · Pretrial order on Mosaic motion (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.174.0.pdf"
+      ],
+      [
+        "ECF 177 · Pretrial order on Vivint motion (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.flmd.357362/gov.uscourts.flmd.357362.177.0.pdf"
+      ],
+      [
+        "Baldassano ECF 1 · Exhibit A, Mosaic compliance report, p. 74 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.494151/gov.uscourts.njd.494151.1.0_1.pdf#page=74"
+      ]
+    ]
+  },
+  {
+    "id": "del-llano-v-vivint-solar",
+    "name": "Del Llano v. Vivint Solar and Solar Mosaic",
+    "state": "California",
+    "court": "U.S. District Court, Southern District of California",
+    "dockets": [
+      "3:17-cv-01429",
+      "18-55189"
+    ],
+    "topic": "Consumer credit",
+    "evidence": "Court order",
+    "filedDate": "2017-07-14",
+    "eventDate": "2018-04-09",
+    "eventLabel": "Appeal dismissal entered",
+    "summary": "Del Llano alleged a forged or altered signature on a credit consent form. The judge rejected his alteration theory after considering testimony about the electronic record and version history. The court dismissed with prejudice for lack of standing and denied the arbitration motions as moot. ECF 31 records voluntary dismissal of the appeal.",
+    "sources": [
+      [
+        "ECF 25 · Signature dispute, pp. 3–4 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.casd.539037/gov.uscourts.casd.539037.25.0_1.pdf#page=3"
+      ],
+      [
+        "ECF 25 · Software declaration and ruling, pp. 14–16 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.casd.539037/gov.uscourts.casd.539037.25.0_1.pdf#page=14"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/6290846/"
+      ]
+    ],
+    "related": null,
+    "historicalVivint": true,
+    "filings": [
+      [
+        "ECF 1 · Complaint (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.casd.539037/gov.uscourts.casd.539037.1.0_3.pdf"
+      ],
+      [
+        "ECF 29 · Notice of appeal schedule (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.casd.539037/gov.uscourts.casd.539037.29.0_2.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "shackleford-v-vivint-solar",
+    "name": "Shackleford v. Vivint Solar Developer",
+    "state": "Maryland",
+    "court": "U.S. District Court, District of Maryland",
+    "dockets": [
+      "1:19-cv-00954"
+    ],
+    "topic": "Consumer credit",
+    "evidence": "Court order",
+    "filedDate": "2019-03-29",
+    "eventDate": "2021-08-27",
+    "eventLabel": "Docket termination date",
+    "summary": "Shackleford acknowledged signing a tablet but denied consenting to credit inquiries. She described hard checks. Vivint said her signature authorized a soft inquiry. The August 4 opinion reports settlement of the credit claim and addresses a separate dispute over sealing.",
+    "sources": [
+      [
+        "ECF 87 · Settlement and competing accounts, pp. 1–3 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.mdd.449691/gov.uscourts.mdd.449691.87.0_1.pdf#page=3"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/16300902/"
+      ]
+    ],
+    "related": null,
+    "historicalVivint": true
+  },
+  {
+    "id": "dekker-v-vivint-solar",
+    "name": "Dekker v. Vivint Solar",
+    "state": "California",
+    "court": "U.S. District Court, Northern District of California",
+    "dockets": [
+      "3:19-cv-07918",
+      "20-16584"
+    ],
+    "topic": "Arbitration",
+    "evidence": "Court order",
+    "filedDate": "2019-12-03",
+    "eventDate": "2021-10-26",
+    "eventLabel": "Ninth Circuit decision",
+    "summary": "The district court addressed different customers separately. Bautista described a sale in Spanish with an English document. The Ninth Circuit later directed the court to reinstate arbitration for the Bryson estate and Hilliard. The appellate ruling concerned those two parties.",
+    "sources": [
+      [
+        "ECF 47 · Arbitration ruling, pp. 9–12 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.352321/gov.uscourts.cand.352321.47.0.pdf#page=9"
+      ],
+      [
+        "ECF 63 · Leave to amend, p. 12 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.352321/gov.uscourts.cand.352321.63.0.pdf#page=12"
+      ],
+      [
+        "Ninth Circuit memorandum, 20-16584",
+        "https://law.justia.com/cases/federal/appellate-courts/ca9/20-16584/20-16584-2021-10-26.html"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/16542406/"
+      ]
+    ],
+    "related": null,
+    "historicalVivint": true
+  },
+  {
+    "id": "crumrine-v-vivint-solar",
+    "name": "In re Vivint Solar securities litigation (Crumrine)",
+    "state": "New York",
+    "court": "U.S. District Court, Eastern District of New York",
+    "dockets": [
+      "1:19-cv-05777",
+      "2:20-cv-00919"
+    ],
+    "topic": "Securities litigation",
+    "evidence": "Court filing",
+    "filedDate": "2019-10-11",
+    "eventDate": "2022-05-09",
+    "eventLabel": "Settlement approval reported by Stanford",
+    "summary": "Investors alleged that disputed customer agreements affected Vivint Solar’s reported sales. The consolidated complaint lists earlier lawsuits on pages 62–67. Baldassano Exhibit C reproduces this pleading. The New York court transferred the case to Utah in December 2020. Stanford’s clearinghouse reports final settlement approval in May 2022. The settlement did not decide individual signature disputes.",
+    "sources": [
+      [
+        "ECF 26 · Consolidated complaint and lawsuit appendix, pp. 62–67 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.nyed.439912/gov.uscourts.nyed.439912.26.0_1.pdf#page=62"
+      ],
+      [
+        "Utah ECF 93 · Settlement declaration (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.utd.123418/gov.uscourts.utd.123418.93.0.pdf"
+      ],
+      [
+        "Utah transfer docket",
+        "https://www.courtlistener.com/docket/27014184/"
+      ],
+      [
+        "Settlement chronology, Stanford Securities Class Action Clearinghouse",
+        "https://securities.stanford.edu/filings-case.html?id=107195"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/16327295/"
+      ]
+    ],
+    "related": null,
+    "historicalVivint": true
   }
 ]

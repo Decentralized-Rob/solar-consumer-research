@@ -2,7 +2,7 @@ import { researchStories } from "./research-stories";
 
 export type EditorialStory = {
   id: string; href: string; title: string; summary: string;
-  date: string; section: string; companies: string[]; stateCodes: string[];
+  date: string; modifiedDate?: string; section: string; companies: string[]; stateCodes: string[];
   topics: string[]; dateLabel: "Published" | "Updated";
 };
 
@@ -23,7 +23,7 @@ const standalone: EditorialStory[] = [
     href: "/companies/sunrun/ethics-compliance",
     title: "Sunrun Ethics & Compliance: Reporting, Policies and Public Record",
     summary: "Sunrun ethics policies, internal compliance reporting routes and related public records.",
-    date: "2026-09-28", dateLabel: "Updated", section: "Company research",
+    date: "2026-09-06", modifiedDate: "2026-12-26", dateLabel: "Published", section: "Company research",
     companies: ["Sunrun"], stateCodes: [], topics: ["Sunrun", "ethics", "compliance"],
   },
 ];
@@ -31,7 +31,7 @@ const standalone: EditorialStory[] = [
 export const editorialStories: EditorialStory[] = [
   ...researchStories.map((story) => ({
     id: story.id, href: story.href, title: story.title,
-    summary: story.deck || story.summary, date: story.datePublished,
+    summary: story.deck || story.summary, date: story.datePublished, modifiedDate: story.dateModified,
     dateLabel: "Published" as const, section: story.section || "Research",
     companies: story.companies, stateCodes: story.stateCodes, topics: story.topics,
   })),

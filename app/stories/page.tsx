@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { TrackedLink, TrackedImpression } from "../../components/tracked-link";
 import { InfoPage } from "../../components/info-page";
+import { RecentlyUpdatedResearch } from "../../components/recently-updated-research";
 import { editorialStories } from "../../lib/editorial-directory";
 
 export const metadata: Metadata = {
@@ -17,12 +18,13 @@ export default function StoriesPage() {
         <Link href="/lawsuits-settlements">Lawsuits & settlements</Link>
         <Link href="/search">Search reporting</Link>
       </nav>
+      <RecentlyUpdatedResearch />
       <div className="editorial-story-list">
         <TrackedImpression placement="story_archive" />
         {editorialStories.map(story => (
           <article key={story.href} className="editorial-archive-card">
             <div>
-              <p className="editorial-meta">{story.section} · {story.dateLabel} <time dateTime={story.date}>{story.date}</time></p>
+              <p className="editorial-meta">{story.section} · {story.dateLabel} <time dateTime={story.date}>{story.date}</time>{story.modifiedDate && story.modifiedDate > story.date && <> · Updated <time dateTime={story.modifiedDate}>{story.modifiedDate}</time></>}</p>
               <h2><TrackedLink placement="story_archive" href={story.href}>{story.title}</TrackedLink></h2>
               <p>{story.summary}</p>
             </div>
