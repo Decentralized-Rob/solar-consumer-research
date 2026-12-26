@@ -8,44 +8,11 @@ The product does not automatically evaluate individual claims, interpret contrac
 
 ## Current system
 
-```text
-Browser
-  |
-  v
-Cloudflare Worker
-  - Vinext application runtime
-  - GET /api/search edge rate limit: 45 requests / 60 seconds / client IP
-  |
-  v
-React 19 application with Next-compatible routing through Vinext
-  - public state and federal research pages
-  - documented case and company research
-  - guides and resource directories
-  - private research-help form
-  - public source-submission form
-  |
-  +-----------------------------+
-  |                             |
-  v                             v
-Read APIs                    Submission APIs
-/api/resources              /api/contact
-/api/guides                 /api/source-submissions
-/api/updates                   |
-/api/search                    +-> input validation
-  |                            +-> honeypot field check
-  |                            +-> server-side Turnstile verification
-  |                            +-> server-only Supabase admin client
-  |                                      |
-  +-----------------------------+--------+
-                                v
-                         Supabase Postgres
-                         - published research content
-                         - private contact requests
-                         - private source submissions
-                         - administrative and audit data
-```
+The Cloudflare Worker runs the Vinext/React application. Public read APIs use Supabase, with local snapshots available in the interface when those APIs fail. Current private intake uses a server-selected provider: Supabase by default, or a private Google Sheet via a signed Apps Script receiver when `INTAKE_STORAGE=google_sheets`. Editorial pages and `/search` use local publishing metadata.
 
-The contact route records a valid research-help request before making a best-effort notification request through FormSubmit using the submitted email, state, city, and question. A notification failure does not discard a request that was already saved. The public privacy page identifies Supabase, FormSubmit, and Cloudflare as service providers involved in this flow.
+Google setup and cutover are documented in [Google Sheets intake](google-sheets-intake.md). The two Sheet tabs are `Contact requests` and `Source submissions`. Public visitors cannot read them through the website.
+
+The contact route records a valid research-help request before making a best-effort notification request through FormSubmit using the submitted email, state, city, and question. A notification failure does not discard a request that was already saved. The public privacy page identifies the active intake provider, FormSubmit, and Cloudflare as service providers involved in this flow.
 
 The Cloudflare Worker applies the native `SEARCH_RATE_LIMITER` binding before application routing for `GET /api/search`. The current binding allows 45 requests per 60 seconds per client IP. When the limit is exceeded, the Worker returns HTTP 429 with `Retry-After: 60` and does not forward that request to the application or Supabase.
 
@@ -68,11 +35,11 @@ For `/api/contact` and `/api/source-submissions`:
 
 - Input is parsed and validated on the server.
 - A populated honeypot field is rejected before normal processing.
-- Cloudflare Turnstile is verified server-side before a database write.
+- Cloudflare Turnstile is verified server-side before a storage write.
 - Missing Turnstile server configuration fails closed rather than accepting an unverified submission.
-- Database writes use a Supabase service-role credential available only to the server route.
+- Google Sheets writes use an HMAC-signed server request; the receiver validates the signature, timestamp and fields before writing. Supabase mode uses a server-only service-role credential.
 - Direct browser access to the private intake tables is revoked.
-- The service-role key and Turnstile secret are read from server environment variables.
+- Storage credentials and the Turnstile secret remain server-only. Google credentials are never returned to the browser.
 - Submitted research-help text is not automatically converted into a public claim, finding, or legal analysis.
 
 The Supabase URL, publishable key, and Turnstile site key are public client configuration. They are distinct from the server-only service-role and Turnstile secret values.
@@ -84,6 +51,8 @@ The Supabase URL, publishable key, and Turnstile site key are public client conf
 - `lib/content.ts`: reviewed fallback content and the state directory.
 - `lib/state-research.ts` and related research modules: structured state and research data used by public pages.
 - `lib/supabase/`: browser and server Supabase configuration and clients.
+- `lib/intake-storage.ts` and `lib/google-sheets-intake.ts`: private intake storage and signed Google requests.
+- `integrations/google-sheets/`: Apps Script receiver and manifest.
 - `supabase/migrations/`: reproducible database schema and access-control history.
 - `worker/`: Cloudflare Worker entry point for the Vinext application and edge request controls.
 - `docs/`: architecture and operating documentation.
