@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import additions from "../lib/sunrun-court-additions.json" with { type: "json" };
 import { courtRecords, courtRecordStats, filterCourtRecords } from "../lib/sunrun-court-records.ts";
 import { default as worker } from "../dist/server/index.js";
 
@@ -66,7 +67,7 @@ test("production search handles no-result and filtered requests", async () => {
 });
 
 test("search finds the signature cases and links the Diaz excerpt to the opinion page", async () => {
-  const relatedCases = ["diaz-v-sunrun", "valerio-v-sunrun", "pereira-v-sunrun", "sf-c27", "sf-c28"];
+  const relatedCases = ["valerio-v-sunrun", "pereira-v-sunrun", "diaz-v-sunrun", "sf-c27", "sf-c28"];
   const matches = filterCourtRecords({q:"forged signature"});
   assert.deepEqual(matches.filter(r => r.state === "New Jersey").map(r => r.id), relatedCases);
   assert.ok(matches.some(r => r.id === "connecticut-v-sunrun"));
@@ -297,4 +298,58 @@ test("court search groups coordinated proceedings and keeps disputed signatures 
     assert.ok(html.includes("https://dts.poderjudicial.pr/ta/"));
     assert.ok(html.includes("https://storage.courtlistener.com/pdf/"));
   }
+});
+
+test("court activity sorts dated records first and leaves the default order intact", () => {
+  const original = courtRecords.map(r => r.id);
+  const dates = courtRecords.map(r => r.eventDate).filter(Boolean).sort();
+  const undated = Array(courtRecords.length - dates.length).fill(null);
+  assert.deepEqual(filterCourtRecords({sort:"oldest"}).map(r => r.eventDate), dates.concat(undated));
+  assert.deepEqual(filterCourtRecords({}).map(r => r.eventDate), dates.reverse().concat(undated));
+  const names = filterCourtRecords({sort:"az"}).map(r => r.name);
+  assert.deepEqual(names, courtRecords.map(r => r.name).sort(new Intl.Collator("en", {sensitivity:"base", numeric:true}).compare));
+  assert.deepEqual(filterCourtRecords({sort:"unknown"}).map(r => r.id), original);
+  assert.deepEqual(courtRecords.map(r => r.id), original);
+});
+
+test("each record belongs to one publication batch and updates keep the original date", () => {
+  assert.deepEqual(Object.values(additions).flat().sort(), courtRecords.map(r => r.id).sort());
+  for (const timestamp of Object.keys(additions)) {
+    assert.equal(new Date(timestamp).toISOString(), timestamp.replace("Z", ".000Z"));
+  }
+  const recent = filterCourtRecords({sort:"added"});
+  assert.deepEqual(recent.map(r => r.addedAt), courtRecords.map(r => r.addedAt).sort().reverse());
+  assert.equal(recent.find(r => r.id === "banks-v-sunrun").addedAt.slice(0,10), "2026-12-12");
+  for (const [timestamp, batch] of Object.entries(additions)) {
+    assert.deepEqual(recent.filter(r => r.addedAt === timestamp), courtRecords.filter(r => batch.includes(r.id)));
+  }
+});
+
+test("both pages keep the selected order and link to each record's default location", async () => {
+  for (const sort of ["oldest","added","az"]) {
+    const expected = filterCourtRecords({sort}).map(r => r.id);
+    const render = async query => (await worker.fetch(new Request("http://localhost"+path+query),env,ctx)).text();
+    const first = await render("?sort="+sort);
+    const second = await render("?page=2&sort="+sort);
+    assert.deepEqual(ids(first), expected.slice(0,5));
+    assert.deepEqual(ids(second), expected.slice(5));
+    assert.ok(first.includes('href="'+path+'?page=2&amp;sort='+sort+'"'));
+    assert.ok(second.includes('href="'+path+'?sort='+sort+'"'));
+    for (const [index, record] of courtRecords.entries()) {
+      const page = expected.indexOf(record.id) < 5 ? first : second;
+      const canonical = path + (index < 5 ? "" : "?page=2") + "#" + record.id;
+      assert.ok(page.includes('href="'+canonical+'"'), canonical);
+    }
+    assert.equal(first.includes("Added to index:"), sort === "added");
+  }
+});
+
+test("a filtered search keeps its sort, including when the filters are cleared", async () => {
+  const params = {q:"signature",state:"New Jersey",sort:"az"};
+  const response = await worker.fetch(new Request("http://localhost"+path+"?"+new URLSearchParams(params)),env,ctx);
+  const html = await response.text();
+  assert.deepEqual(ids(html), filterCourtRecords(params).map(r => r.id));
+  assert.ok(ids(html).length > 1);
+  assert.match(html, /<option[^>]*value="az"[^>]*selected/);
+  assert.match(html, /href="\/cases\/sunrun-court-records\?sort=az"[^>]*>Clear search and filters/);
 });

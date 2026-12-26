@@ -4,7 +4,7 @@ import { useEffect } from "react";
 
 export function LegacyRecordAnchor({ ids, nextPage }: { ids: string[]; nextPage: string }) {
   useEffect(() => {
-    // Old links put every record on page one. Keep those bookmarks working.
+    // New entries and changes in order can move a bookmarked record to either page.
     const follow = () => {
       const fragment = window.location.hash;
       if (ids.includes(fragment.slice(1))) window.location.replace(nextPage + fragment);

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { InfoPage } from "../../../components/info-page";
-import { courtRecords, courtRecordStats, courtRecordsDescription, courtRecordsPath, courtRecordsTitle, courtRecordsUpdated, filterCourtRecords } from "../../../lib/sunrun-court-records";
+import { courtRecords, courtRecordStats, courtRecordsDescription, courtRecordsPath, courtRecordsTitle, courtRecordsUpdated, courtSortOptions, filterCourtRecords } from "../../../lib/sunrun-court-records";
 import { caseGuides, guidePath } from "../../../lib/sunrun-case-guides";
 import styles from "./records.module.css";
 import { LegacyRecordAnchor } from "./legacy-record-anchor";
@@ -17,7 +17,7 @@ const metadata: Metadata = {
 };
 
 const fields = [["state","State or territory"],["topic","Issue"],["evidence","Evidence type"]] as const;
-type Filters = { q?:string|string[]; state?:string|string[]; topic?:string|string[]; evidence?:string|string[]; page?:string|string[] };
+type Filters = { sort?:string|string[]; q?:string|string[]; state?:string|string[]; topic?:string|string[]; evidence?:string|string[]; page?:string|string[] };
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<Filters> }): Promise<Metadata> {
   const params = await searchParams;
@@ -34,14 +34,17 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
 function readText(value: string|string[]|undefined) {
   return typeof value === "string" ? value.trim().slice(0,120) : "";
 }
-const formatDate = (date: string) => new Intl.DateTimeFormat("en-US",{dateStyle:"long", timeZone:"UTC"}).format(new Date(date));
+const formatDate = (date: string, timeZone = "UTC") => new Intl.DateTimeFormat("en-US",{dateStyle:"long", timeZone}).format(new Date(date));
 
 export default async function SunrunCourtRecordsPage({ searchParams }: { searchParams: Promise<Filters> }) {
   const params = await searchParams;
   const q = readText(params.q);
   const options = fields.map(([field,label]) => ({ field,label,choices:[...new Set(courtRecords.map(r=>r[field]))].sort() }));
   const selected = Object.fromEntries(options.map(({field,choices})=>{const v=readText(params[field]);return [field,choices.some(choice=>choice===v)?v:""];}));
-  const results = filterCourtRecords({q,...selected});
+  const sort = courtSortOptions.find(option => option.value === readText(params.sort))?.value ?? "newest";
+  const firstPage = sort === "newest" ? courtRecordsPath : courtRecordsPath + "?sort=" + sort;
+  const secondPage = sort === "newest" ? reviewPagePath : reviewPagePath + "&sort=" + sort;
+  const results = filterCourtRecords({q,...selected,sort});
   const searching = Boolean(q || Object.values(selected).some(Boolean));
   const more = !searching && params.page === "2" && results.length > firstPageCount;
   const showMore = !searching && !more && results.length > firstPageCount;
@@ -49,13 +52,24 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
   const filtersActive = Object.values(selected).some(Boolean);
   return (
     <InfoPage eyebrow="Court and enforcement records" title="Sunrun Legal Record" showLegalNotice={false} className={styles.page} lede={["Search Sunrun lawsuits, court filings, and regulatory records across the United States. Find source links to complaints, motions, rulings, and enforcement actions.","Read what the parties alleged, what they argued, and what a court or regulator decided."]}>
-      {showMore && <LegacyRecordAnchor ids={results.slice(firstPageCount).map(r=>r.id)} nextPage={reviewPagePath} />}
+      {(showMore || more) && <LegacyRecordAnchor
+        ids={(more ? results.slice(0, firstPageCount) : results.slice(firstPageCount)).map(r=>r.id)}
+        nextPage={more ? firstPage : secondPage}
+      />}
       <p className={styles.meta}>{courtRecordStats.indexedRecords} indexed records · {courtRecordStats.jurisdictions} states and territories · Updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
       <p className={styles.meta}>{courtRecordStats.courtCaseEntries} court case entries · {courtRecordStats.regulatoryTopics} regulatory topics</p>
       <form action={courtRecordsPath} method="get" role="search" aria-label="Search Sunrun court and complaint records" className={styles.form}>
         <label htmlFor="court-query">Search court records</label>
         <p id="court-search-tip" className={styles.tip}>Try similar words separately. “Forged” and “forgery” can return different results.</p>
         <div className={styles.search}><input type="search" id="court-query" name="q" defaultValue={q} maxLength={120} placeholder="Name, docket number, or keyword" aria-describedby="court-search-tip" /><button type="submit">Search</button></div>
+        <div className={styles.sort}>
+          <label htmlFor="court-sort">Sort by</label>
+          <select id="court-sort" name="sort" defaultValue={sort} aria-describedby="court-sort-tip">
+            {courtSortOptions.map(({value,label}) => <option key={value} value={value}>{label}</option>)}
+          </select>
+          <button type="submit">Apply sort</button>
+        </div>
+        <p id="court-sort-tip" className={styles.tip}>Court activity uses the date of the cited record. Undated records appear last in both date orders.</p>
         <details className={styles.filterDetails} open={filtersActive || undefined}>
           <summary>Filters</summary>
           <fieldset className={styles.facets} aria-label="Filter court records">
@@ -63,7 +77,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           </fieldset>
           <button type="submit">Apply filters</button>
         </details>
-        {searching && <Link className={styles.clear} href={courtRecordsPath}>Clear search and filters</Link>}
+        {searching && <Link className={styles.clear} href={firstPage}>Clear search and filters</Link>}
       </form>
       {!searching && (
         <nav className={styles.indexLinks} aria-label="Browse Sunrun lawsuits">
@@ -77,7 +91,8 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           <h3 id={r.id+"-name"}><Link href={(courtRecords.indexOf(r) < firstPageCount ? courtRecordsPath : reviewPagePath)+"#"+r.id}>{r.name}</Link></h3>
           <p>{r.court}{r.dockets.length ? <><br/><strong>Docket {r.dockets.length===1?"number":"numbers"}:</strong> {r.dockets.join(" · ")}</> : null}
           {r.caseReference ? <><br/><strong>Provider case reference:</strong> {r.caseReference}</> : null}
-          {r.eventDate ? <><br/><strong>Record cited:</strong> <time dateTime={r.eventDate}>{formatDate(r.eventDate)}</time></> : null}</p>
+          <br/><strong>Record cited:</strong> {r.eventDate ? <time dateTime={r.eventDate}>{formatDate(r.eventDate)}</time> : "Undated"}
+          {sort === "added" && <><br/><strong>Added to index:</strong> <time dateTime={r.addedAt}>{formatDate(r.addedAt, "America/New_York")}</time></>}</p>
           <p>{r.summary}</p>
           {r.sourceExcerpt ? <figure>
             <blockquote cite={r.sourceExcerpt.url}><p>{r.sourceExcerpt.text}</p></blockquote>
@@ -91,7 +106,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           </details> : null}
         </article>)}</div> : <p>No matching records. Try a shorter term or clear one of the filters.</p>}
         {(showMore || more) && <nav className={styles.pageBreak} aria-label="Court record pages">
-          {showMore ? <Link className={styles.continue} href={reviewPagePath}>See all {results.length - firstPageCount} remaining records</Link> : <Link className={styles.continue} href={courtRecordsPath}>Back to the first {firstPageCount} records</Link>}
+          {showMore ? <Link className={styles.continue} href={secondPage}>See all {results.length - firstPageCount} remaining records</Link> : <Link className={styles.continue} href={firstPage}>Back to the first {firstPageCount} records</Link>}
           <Link href="/companies/sunrun">Sunrun Research</Link>
         </nav>}
       </section>
@@ -99,7 +114,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
         <p>These are selected records, not a complete list. Allegations are not court findings.</p>
         <details className={styles.recordGuide}>
           <summary>How to read this index</summary>
-          <p>One dispute can have several docket numbers. Some cases name Sunrun as plaintiff. The date shown is for the cited record, not necessarily the latest activity. A provider case reference is not an official court docket number.</p>
+          <p>One dispute can have several docket numbers. Some cases name Sunrun as plaintiff. A docket may have newer activity than the record cited here. “Recently added” uses the date each entry first appeared in this index. Later edits keep the original date. A provider case reference is not an official court docket number.</p>
           <dl>
             <dt>Court order</dt><dd>A filed decision, order, or court-approved agreement.</dd>
             <dt>Court filing</dt><dd>A document filed in the case, not a ruling.</dd>
