@@ -4,7 +4,7 @@ import { InfoPage } from "../../components/info-page";
 import { RecentlyUpdatedResearch } from "../../components/recently-updated-research";
 import { SunrunEthicsSpotlight } from "../../components/sunrun-ethics-spotlight";
 import { getTrackerDiscoveryItems } from "../../lib/published-destinations";
-import { researchStories } from "../../lib/research-stories";
+import { getResearchStory, researchStories } from "../../lib/research-stories";
 
 const canonicalUrl = "https://solarcomplaint.com/research";
 
@@ -30,6 +30,8 @@ export const metadata: Metadata = {
 
 export default function ResearchPage() {
   const trackerItems = getTrackerDiscoveryItems();
+  const spotlight = getResearchStory("everbright-sher-solar-lawsuit-arbitration");
+  const otherStories = researchStories.filter(story => story !== spotlight);
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
@@ -101,10 +103,12 @@ export default function ResearchPage() {
           <h2><Link href="/cases/connecticut-attorney-general-sunrun-lawsuit">Connecticut Sunrun Settlement: Verification Call, Disputed Lease and Consumer Relief</Link></h2>
           <p><Link href="/stories">Browse the latest reporting</Link></p>
         </section>
-        <section className="info-section" aria-labelledby="everbright-case-title">
-          <h2 id="everbright-case-title"><Link href="/research/everbright-sher-solar-lawsuit-arbitration">EverBright solar lawsuit: Sher v. EverBright</Link></h2>
-          <p>Read the arbitration rulings on a disputed solar agreement and follow the appeal in the public docket.</p>
-        </section>
+        {spotlight && (
+          <section className="info-section" aria-labelledby="everbright-case-title">
+            <h2 id="everbright-case-title"><Link href={spotlight.href}>{spotlight.title}</Link></h2>
+            <p>{spotlight.deck}</p>
+          </section>
+        )}
 
         <SunrunEthicsSpotlight variant="feature" context="New company research" />
 
@@ -120,11 +124,11 @@ export default function ResearchPage() {
 
         <section className="state-source-section" aria-labelledby="featured-research-title">
           <div className="state-source-section-heading">
-            <span>{String(researchStories.length).padStart(2, "0")} featured stor{researchStories.length === 1 ? "y" : "ies"}</span>
+            <span>{String(otherStories.length).padStart(2, "0")} featured stor{otherStories.length === 1 ? "y" : "ies"}</span>
             <h2 id="featured-research-title">Featured research</h2>
           </div>
           <div className="state-source-grid">
-            {researchStories.map((story) => (
+            {otherStories.map((story) => (
               <article key={story.id}>
                 <span>Source-backed analysis</span>
                 <h3><Link href={story.href}>{story.title}</Link></h3>

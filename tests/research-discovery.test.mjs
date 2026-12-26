@@ -29,7 +29,7 @@ test("the appeal link leads to the docket history before the case background", a
   assert.ok((await render("/updates")).includes('href="' + report + '#docket-status"'));
   const html = await render(report);
   const status = html.indexOf('id="docket-status"');
-  assert.ok(status > 0 && status < html.indexOf("A solar agreement her family says she never saw"));
+  assert.ok(status > 0 && status < html.indexOf("How Sher’s daughter found the agreement"));
   assert.match(html.slice(status).split("</section>")[0], /docket entries 35 and 36/);
 });
 
@@ -38,6 +38,9 @@ test("site search puts matching reports and case guides first", async () => {
     ["how to file a complaint against sunrun", guide],
     ["sunrun customer service complaints", guide],
     ["everbright solar lawsuit update", report],
+    ["gill everbright", report],
+    ["sher v everbright", report],
+    ["everbright solar lawsuit california", report],
     ["sunrun lawsuit 2026", "/cases/sunrun/2026"],
     ["vivint sunrun lawsuit", "/cases/sunrun/vivint"],
     ["sunrun diaz valerio pereira", "/cases/sunrun/new-jersey"],

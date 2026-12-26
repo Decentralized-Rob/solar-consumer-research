@@ -442,6 +442,24 @@
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
 }
+.research-story-page #docket-status { scroll-margin-top: 4rem; }
+.everbright-comparison {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.everbright-comparison th, .everbright-comparison td {
+  padding: clamp(8px, 2vw, 16px);
+  vertical-align: top;
+  border: 1px solid var(--line);
+}
+.everbright-comparison thead th { background: var(--sage); text-align: left; }
+.everbright-comparison tbody th { background: var(--sun-soft); padding-block: 6px; text-align: left; }
+.everbright-comparison td { background: var(--white); }
 .case-notice { padding: 22px; border-left: 4px solid var(--sun); background: #f4ecd9; }
 .case-notice strong { font-size: 12px; }
 .case-notice p { margin-bottom: 0; }

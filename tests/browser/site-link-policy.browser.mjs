@@ -255,3 +255,40 @@ test("reconciled agency and provisional court records expose accessible source l
     }
   });
 });
+
+test("EverBright report keeps the appeal anchor, source links and comparison usable", async () => {
+  const report = "/research/everbright-sher-solar-lawsuit-arbitration";
+  await withPage({ width: 390, height: 844 }, async (page, context) => {
+    await open(page, "/updates");
+    const appeal = page.locator(`main a[href="${report}#docket-status"]`);
+    assert.equal(await appeal.getAttribute("target"), null);
+    await appeal.click();
+    await page.waitForURL(base + report + "#docket-status");
+    await page.locator("#docket-status a[data-opens-new-tab]").first().waitFor();
+    assert.equal(context.pages().length, 1);
+    assert.match(await page.locator("#docket-status").innerText(), /Ninth Circuit/);
+
+    const sources = page.locator('main a[href^="https://www.govinfo.gov/"], main a[href^="https://law.justia.com/"], main a[href^="https://ecf.caed.uscourts.gov/"]');
+    const links = await sources.evaluateAll(nodes => nodes.map(node => node.href));
+    assert.equal(new Set(links).size, 7, "four records and three PDF page references");
+    for (const link of await sources.all()) await assertNewTab(link);
+    for (const link of await page.locator('main a[href^="/"]').all()) {
+      assert.equal(await link.getAttribute("target"), null);
+    }
+
+    const table = page.getByRole("table", { name: "How the two EverBright cases compare" });
+    await table.waitFor();
+    assert.equal(await table.getByRole("columnheader").count(), 2);
+    for (const width of [320, 390, 768, 1280]) {
+      await page.setViewportSize({ width, height: 844 });
+      const section = page.locator("#docket-status");
+      await section.evaluate(el => el.scrollIntoView({ block: "start", behavior: "instant" }));
+      const heading = await section.locator("h2").boundingBox();
+      const header = await page.locator(".site-header").boundingBox();
+      assert.ok(heading && header && heading.y >= header.y + header.height && heading.y < 844, "appeal heading hidden at " + width);
+      const bounds = await table.boundingBox();
+      assert.ok(bounds && bounds.x >= 0 && bounds.x + bounds.width <= width + 1, "comparison clipped at " + width);
+      assert.ok(await table.evaluate(el => [...el.querySelectorAll("th,td")].every(cell => cell.scrollWidth <= cell.clientWidth + 1)));
+    }
+  });
+});
