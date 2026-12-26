@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { InfoPage } from "../../components/info-page";
+import { RecentlyUpdatedResearch } from "../../components/recently-updated-research";
 import { updates as fallbackUpdates } from "../../lib/content";
 import { getTrackerDiscoveryItems } from "../../lib/published-destinations";
 import { featuredResearchStory } from "../../lib/research-stories";
@@ -60,6 +61,7 @@ export default async function UpdatesPage() {
         <p><Link href="/research/everbright-sher-solar-lawsuit-arbitration">Sher v. EverBright</Link> · Read the California arbitration rulings and <Link href="/research/everbright-sher-solar-lawsuit-arbitration#docket-status">follow the November appeal</Link>.</p>
         <p><Link href="/companies/sunrun">Sunrun lawsuits and settlements</Link> · Check the <Link href="/cases/connecticut-attorney-general-sunrun-lawsuit">Connecticut settlement terms</Link> or <Link href="/cases/sunrun-court-records">search court filings by case or state</Link>.</p>
       </section>
+      <RecentlyUpdatedResearch />
       <section className="info-section" aria-labelledby="latest-reporting-title">
         <h2 id="latest-reporting-title">Latest SolarComplaint reporting</h2>
         <p>New investigations and case reporting appear here independently of the official-source updates below. <Link href="/stories">See all latest stories</Link>.</p>

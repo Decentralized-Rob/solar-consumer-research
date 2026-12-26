@@ -25,6 +25,8 @@ export const metadata: Metadata = {
     description: "Learn how to report a Sunrun ethics concern through AllVoices, what the Code of Conduct says, what records to keep and where to escalate consumer complaints.",
     url: "/companies/sunrun/ethics-compliance",
     type: "article",
+    publishedTime: "2026-09-06",
+    modifiedTime: "2026-12-26",
     images: [{ url: "https://solarcomplaint.com/og.png", width: 1200, height: 630, alt: "Solar Consumer Research" }],
   },
   twitter: {
@@ -71,11 +73,19 @@ const people = [
 const timeline = [
   {
     year: "2026",
-    date: "April 3",
-    title: "Texas announces residential-solar investigation involving Sunrun",
-    text: "The Texas Attorney General announced an investigation involving Sunrun and other residential-solar companies. An investigation is not a finding of wrongdoing.",
-    href: texasSource.url,
-    label: "Texas Attorney General source",
+    date: "November 3",
+    title: "Sunrun amends published corporate governance guidelines",
+    text: "The November 2026 guidelines describe board duties, access to management and committee responsibilities. They do not reveal the board’s historical customer-experience presentations.",
+    href: "https://d1io3yog0oux5.cloudfront.net/_0c343a8eaf66e9cbe9507482a63ea16d/sunrun/db/405/3800/file/Sunrun_-_Corporate_Governance_Guidelines_11.03.26.pdf",
+    label: "Corporate governance guidelines (PDF)",
+  },
+  {
+    year: "2026",
+    date: "October 23",
+    title: "Connecticut Sunrun settlement requires fraud review and verification safeguards",
+    text: "Sunrun settled without admitting liability. Connecticut announced relief for eligible contract-fraud claims, while Bright Planet remained in litigation.",
+    href: connecticutSettlementSource,
+    label: "Connecticut settlement announcement",
   },
   {
     year: "2026",
@@ -84,6 +94,14 @@ const timeline = [
     text: "Sunrun's governance library publishes an October 2025 Code of Business Conduct and Ethics and a 2026 Speak-Up Policy (Whistleblower Reporting). The Code identifies AllVoices as a reporting resource.",
     href: governanceUrl,
     label: "Sunrun governance documents",
+  },
+  {
+    year: "2026",
+    date: "April 3",
+    title: "Texas announces residential-solar investigation involving Sunrun",
+    text: "The Texas Attorney General announced an investigation involving Sunrun and other residential-solar companies. An investigation is not a finding of wrongdoing.",
+    href: texasSource.url,
+    label: "Texas Attorney General source",
   },
   {
     year: "2025",
@@ -102,20 +120,36 @@ const timeline = [
     label: "Arizona source",
   },
   {
-    year: "2026",
-    date: "October 23",
-    title: "Connecticut Sunrun settlement requires fraud review and verification safeguards",
-    text: "Sunrun settled without admitting liability. Connecticut announced relief for eligible contract-fraud claims, while Bright Planet remained in litigation.",
-    href: connecticutSettlementSource,
-    label: "Connecticut settlement announcement",
-  },
-  {
     year: "2024",
     date: "July 19",
     title: "Connecticut Attorney General sues Sunrun and other defendants",
     text: "Connecticut alleged unlawful residential-solar sales conduct involving contracts, signatures, permits and non-functioning systems. Lawsuit allegations are not court findings.",
     href: connecticutSource,
     label: "Connecticut Attorney General source",
+  },
+  {
+    year: "2019",
+    date: "November 29",
+    title: "Court approves Sklar and Olsen shareholder derivative settlement",
+    text: "The final judgment approved the September 2019 amended stipulation. The approval motion describes periodic board-level customer-experience reporting and a minimum five-year commitment, with limited exceptions. No breach or finding of liability is established. Read the associated sales-controls investigation for the separate securities settlement.",
+    href: "https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.46.0_1.pdf#page=2",
+    label: "Final judgment (PDF)",
+  },
+  {
+    year: "2018",
+    date: "December 28",
+    title: "FBI closing memorandum documents declination",
+    text: "The FBI recorded the U.S. Attorney’s September 2018 decision not to pursue the matter further due to resource limitations, with no outstanding leads or evidence recorded.",
+    href: "https://www.plainsite.org/documents/download.html?id=3dd607#page=15",
+    label: "FBI closing memorandum (FOIA PDF)",
+  },
+  {
+    year: "2017",
+    date: "June 5",
+    title: "FBI opens corporate-fraud investigation concerning Sunrun and SolarCity",
+    text: "The opening memorandum concerns customer reporting and cancelled contracts, as well as complaints about aggressive sales practices. This investigation was not a finding of wrongdoing.",
+    href: "https://www.plainsite.org/documents/download.html?id=3dd607#page=7",
+    label: "FBI opening memorandum (FOIA PDF)",
   },
 ];
 
@@ -129,7 +163,7 @@ const structuredData = {
       description: "An independent, source-first guide to Sunrun's current ethics and compliance resources.",
       url: canonicalUrl,
       datePublished: "2026-09-06",
-      dateModified: "2026-09-28",
+      dateModified: "2026-12-26",
       author: { "@id": "https://solarcomplaint.com/#publisher" },
       publisher: { "@id": "https://solarcomplaint.com/#publisher" },
       isPartOf: { "@id": "https://solarcomplaint.com/#website" },
@@ -174,7 +208,7 @@ export default function SunrunEthicsCompliancePage() {
         <div className={styles.publicationLine}>
           <strong>SolarComplaint.com Research Desk</strong>
           <span>Published September 6, 2026</span>
-          <span>Last reviewed September 28, 2026</span>
+          <span>Last reviewed <time dateTime="2026-12-26">December 26, 2026</time></span>
         </div>
         <p className={styles.independenceNote}>
           SolarComplaint.com is an independent consumer research and editorial publication. It is not affiliated with, endorsed by or sponsored by Sunrun.
@@ -218,7 +252,7 @@ export default function SunrunEthicsCompliancePage() {
         <section className="info-section" id="timeline">
           <div className={styles.sectionLabel}>Timeline</div>
           <h2>Sunrun policies and related public record</h2>
-          <p className={styles.sectionIntro}>This timeline keeps company policy updates, investigations, settlements and lawsuit allegations separate. Their legal and procedural status is not interchangeable.</p>
+          <p className={styles.sectionIntro}>This timeline separates company policy updates, investigations, settlements and lawsuit allegations. <Link href="/research/sunrun-sales-controls-investor-reporting">Read the original governance provisions and the related SEC executive incentive data</Link>.</p>
           <div className={styles.timeline}>
             {timeline.map((item) => (
               <article className={styles.timelineItem} key={`${item.year}-${item.date}-${item.title}`}>
@@ -322,7 +356,7 @@ export default function SunrunEthicsCompliancePage() {
           <div className={styles.sectionLabel}>Editorial note</div>
           <h2>Source and update standard</h2>
           <p>
-            Reviewed September 28, 2026. Sunrun can change reporting systems, policies and executive roles. Before filing, verify current information against Sunrun’s governance page and live AllVoices portal. Primary sources control if a SolarComplaint.com summary differs from the underlying record.
+            Reviewed December 26, 2026. Sunrun can change reporting systems, policies and executive roles. Before filing, verify current information against Sunrun’s governance page and live AllVoices portal. Primary sources control if a SolarComplaint.com summary differs from the underlying record.
           </p>
           <p>Read the <Link href="/methodology">research methodology</Link> and <Link href="/corrections">corrections policy</Link>.</p>
         </section>

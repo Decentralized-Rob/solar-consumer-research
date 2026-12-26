@@ -16,7 +16,9 @@ export const story = {
   twitterDescription: "Sunrun stock fell 55.8% in 2026. SCR compares the enforcement timeline, analyst coverage and $38.9B in contracted revenue.",
   publishedAt: "December 20, 2026",
   datePublished: "2026-12-20",
-  dateModified: "2026-12-20",
+  dateModified: "2026-12-26",
+  tldr: "Sunrun shares fell 55.8% from the end of 2025 through December 18, 2026, versus a 21.2% decline in TAN. Consumer-protection exposure is one potentially material risk alongside financing, rates and policy. SEC proxies also show changes in how executives are rewarded for customer satisfaction. Neither the lawsuits nor the incentive data establish the cause of the stock decline.",
+  updateSummary: "Added Sunrun’s 2019 board-oversight settlement and the SEC proxy evidence about reduced customer-experience weighting in executive bonuses. The share-price analysis remains dated December 18.",
   stateCodes: ["NM", "NJ", "NY", "CT", "IL", "AZ", "CA", "TX"],
   companies: ["Sunrun", "Vivint Solar"],
   topics: ["RUN stock", "Sunrun consumer protection", "state enforcement", "solar contracts", "solar financing", "contract cancellations"],
@@ -29,6 +31,12 @@ export const articleConfig = {
   breadcrumbLabel: "Sunrun stock and consumer protection",
   imageAlt: "Sunrun stock decline and consumer protection enforcement research",
   sources: [
+    { name: "Sklar/Olsen settlement motion", url: "https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.42.0.pdf#page=13" },
+    { name: "2019 derivative final judgment", url: "https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.46.0_1.pdf#page=2", datePublished: "2019-11-29" },
+    { name: "2023 proxy, 2022 bonus plan metrics", url: "https://www.sec.gov/Archives/edgar/data/1469367/000146936723000106/run-20230417.htm", datePublished: "2023-04-17" },
+    { name: "2025 proxy, 2024 bonus table", url: "https://www.sec.gov/Archives/edgar/data/1469367/000146936725000094/run-20250429_g51.jpg", datePublished: "2025-04-29" },
+    { name: "2026 proxy, 2025 performance", url: "https://www.sec.gov/Archives/edgar/data/1469367/000146936726000029/run-20260415.htm", datePublished: "2026-04-15" },
+
     { name: "RUN historical prices", url: "https://chartexchange.com/symbol/nasdaq-run/historical/" },
     { name: "TAN historical prices", url: "https://chartexchange.com/symbol/nyse-tan/historical/" },
     { name: "Base-date price cross-check.", url: "https://ca.finance.yahoo.com/quote/RUN/history/" },
@@ -118,6 +126,12 @@ export function SunrunStockConsumerProtectionBody() {
       <p>Sunrun&apos;s November 4, 2026 quarterly filing acknowledges that legal proceedings can adversely affect financial results and securities prices. Management nevertheless states that it does not currently expect existing claims to have a material adverse effect, either independently or collectively. SCR did not find the Connecticut AG settlement explicitly named in that filing; this observation does not establish that its omission was unlawful or that the company failed to account for the matter.</p>
       <p>Sunrun&apos;s Q3 earnings release also reports $301 million in operating cash flow, $6 million in company-defined Cash Generation ($56 million excluding $50 million of safe-harbor equipment investments), and lower full-year guidance of approximately $200 million excluding safe-harbor investments. Cash Generation is a non-GAAP measure and should not be confused with GAAP operating cash flow. See SCR’s <Link href="/research/sunrun-q3-2026-earnings">third-quarter earnings analysis</Link>.</p>
       <p>Sources: <a href="https://investors.sunrun.com/filings-financials/sec-filings/content/0001628280-26-070158/run-20260930.htm">Sunrun Q3 Form 10-Q, Note 14 and risk factors</a> · <a href="https://investors.sunrun.com/news-events/press-releases/detail/386/sunrun-reports-third-quarter-2026-financial-results">Q3 earnings release</a>.</p>
+    </section>
+
+    <section className="info-section">
+      <h2>Customer satisfaction in Sunrun’s executive incentive plan</h2>
+      <p>The <a href="https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.46.0_1.pdf#page=2">November 2019 derivative judgment</a> approved governance reforms, including board-level reporting on customer experience, described in the <a href="https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.42.0.pdf#page=13">filed final approval motion</a>. The company’s <a href="https://www.sec.gov/Archives/edgar/data/1469367/000146936723000106/run-20230417.htm">2023 proxy</a> shows that new and anniversary customer satisfaction metrics represented 30% of the 2022 annual cash bonus target. The <a href="https://www.sec.gov/Archives/edgar/data/1469367/000146936725000094/run-20250429_g51.jpg">2024 bonus table</a> shows only a 10% new-customer measure, with anniversary satisfaction removed; the <a href="https://www.sec.gov/Archives/edgar/data/1469367/000146936726000029/run-20260415.htm">2026 proxy</a> shows the same weighting in 2025. Adjusted net subscriber value represented 60% of target in 2024 and 2025.</p>
+      <p>These metrics are relevant to the balance of financial and customer-experience incentives, not proof that executives caused particular consumer problems or that the changes affected the share price. The <a href="https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.42.0.pdf#page=13">settlement materials</a> concern a separate shareholder lawsuit. For the full history and sources, read <Link href="/research/sunrun-sales-controls-investor-reporting">Sunrun’s sales controls and board oversight investigation</Link>.</p>
     </section>
 
     <section className="info-section">

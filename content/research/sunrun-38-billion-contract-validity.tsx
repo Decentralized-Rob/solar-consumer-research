@@ -17,7 +17,9 @@ export const story = {
   lede: "Sunrun's November 4 SEC filing reports $38.9 billion in contracted but unrecognized revenue. Five years of language about signed customer agreements now sit beside federal litigation over who actually signed them.",
   publishedAt: "November 5, 2026",
   datePublished: "2026-11-05",
-  dateModified: "2026-11-05",
+  dateModified: "2026-12-26",
+  tldr: "Sunrun disclosed $38.9 billion in contracted but unrecognized revenue in November 2026. In Diaz, the court ordered limited discovery into whether the parties formed an agreement. Connecticut’s fraud-review settlement and older federal cancellation-reporting records show why verification matters. Neither the revenue figure nor these individual disputes establishes a dollar amount at risk.",
+  updateSummary: "Added the 2017–2018 FBI investigation and intake record, the 2016 change in booking methodology, the 2019 board-oversight judgment and three Puerto Rico appellate comparisons.",
   stateCodes: [],
   companies: ["Sunrun"],
   topics: ["Sunrun SEC filings", "Sunrun investor reporting", "contract authentication", "disputed signatures", "solar PPAs", "securities disclosures"],
@@ -40,6 +42,16 @@ export const articleConfig = {
   breadcrumbLabel: "Sunrun $38.9 billion contract investigation",
   imageAlt: "SolarComplaint analysis of Sunrun signed agreements, court filings and $38.9 billion in contracted revenue",
   sources: [
+    { name: "FBI opening memorandum", url: "https://www.plainsite.org/documents/download.html?id=3dd607#page=7", datePublished: "2017-06-05" },
+    { name: "FBI consumer tip in case file", url: "https://www.plainsite.org/documents/download.html?id=3dd607#page=11", datePublished: "2021-04-14" },
+    { name: "FBI closing memorandum", url: "https://www.plainsite.org/documents/download.html?id=3dd607#page=15", datePublished: "2018-12-28" },
+    { name: "2015 Form 10-K booking metric", url: "https://www.sec.gov/Archives/edgar/data/1469367/000156459016014482/run-10k_20151231.htm" },
+    { name: "2016 Form 10-K revised booking definition", url: "https://www.sec.gov/Archives/edgar/data/1469367/000156459017003704/run-10k_20161231.htm", datePublished: "2017-03-08" },
+    { name: "Sklar/Olsen final judgment", url: "https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.46.0_1.pdf#page=2", datePublished: "2019-11-29" },
+    { name: "Alvarado Astacio and Rosario Garc\u00eda appellate ruling", url: "https://dts.poderjudicial.pr/ta/2025/TA2025RA00150-30092025.PDF", datePublished: "2025-09-30" },
+    { name: "Caraballo appellate decision", url: "https://dts.poderjudicial.pr/ta/2025/TA2025RA00052-02122025.PDF", datePublished: "2025-12-02" },
+    { name: "Rodr\u00edguez de Jes\u00fas appellate decision", url: "https://dts.poderjudicial.pr/ta/2025/TA2025RA00256-14102025.PDF", datePublished: "2025-10-14" },
+
     { name: "Sunrun Form 10-Q, quarter ended September 30, 2026 (filed November 4)", url: q3, datePublished: "2026-11-04" },
     { name: "Sunrun Form 10-Q, quarter ended September 30, 2021", url: q32021, datePublished: "2021-11-04" },
     { name: "Diaz v. Sunrun, Document 7, July 18, 2025", url: diaz, datePublished: "2025-07-18" },
@@ -54,10 +66,8 @@ export const articleConfig = {
 export function SunrunContractValidityBody() {
   return <>
     <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/research">Research</Link><Link href="/companies/sunrun">Sunrun</Link><span aria-current="page">Contract validity and revenue</span></nav>
-    <p className="page-updated">By <Link href="/authors/jules-young">Jules Young</Link></p>
 
     <section className="info-section">
-      <p><strong>TL;DR:</strong> Sunrun&apos;s November 4, 2026 filing puts contracted but unrecognized revenue at $38.9 billion. Its statement about signed customer agreements has survived five years of quarterly and annual reports. During that period, homeowners in New Jersey disputed signatures attributed to them. In Diaz, the court ordered limited discovery into whether the parties formed an agreement. Connecticut’s settlement created a separate review process that can lead to contract cancellations. Those proceedings raise a financial reporting question: what do the company&apos;s contract-authentication records show?</p>
       <p>Sunrun&apos;s <a href={q3} target="_blank" rel="noreferrer">third-quarter Form 10-Q</a> reported $38.9 billion in contracted revenue that it has yet to recognize. Most of it is expected over the remaining life of customer leases and power purchase agreements. The same filing lists $17.41 billion in net energy-system assets. These are separate accounting measures, both tied to a business built on customer contracts lasting decades.</p>
       <p>In Note 5, under energy-system assets, Sunrun states:</p>
       <blockquote><p>All energy systems, including construction-in-progress, have been leased to or are subject to signed Customer Agreements with customers.</p></blockquote>
@@ -75,6 +85,11 @@ export function SunrunContractValidityBody() {
     </section>
 
     <section className="info-section">
+      <h2>Puerto Rico courts reached different conclusions about contract consent</h2>
+      <p>In <a href="https://dts.poderjudicial.pr/ta/2025/TA2025RA00150-30092025.PDF">Alvarado Astacio and Rosario García</a>, the September 2025 appellate court upheld an agency order canceling the contract and requiring equipment removal. It credited testimony that homeowners were rushed through tablet signatures without seeing the full contract or being told about arbitration. In <a href="https://dts.poderjudicial.pr/ta/2025/TA2025RA00052-02122025.PDF">Caraballo</a>, the court rejected the signature challenge after reviewing a verification call and testimony; further proceedings required arbitration. In <a href="https://dts.poderjudicial.pr/ta/2025/TA2025RA00256-14102025.PDF">Rodríguez de Jesús</a>, the court upheld an arbitration requirement without resolving the merits of the disputed signature. These different outcomes underscore why verification evidence and individual case status matter.</p>
+    </section>
+
+    <section className="info-section">
       <h2>Connecticut adds a cost to failed verification</h2>
       <p>On October 23, 2026, the <a href={ct} target="_blank" rel="noreferrer">Connecticut Attorney General announced a settlement</a> after litigation alleging forged signatures, impersonation and deceptive solar sales. Sunrun agreed to pay $300,000 to the state, investigate covered fraud complaints and respond within 60 days. The remedies include credits, compensation, cancellation and equipment removal for qualifying consumers.</p>
       <p>The settlement addresses a basic recordkeeping problem. When a consumer says the contract was never provided, Sunrun must produce proof of delivery or permit cancellation under the agreement&apos;s terms. The records behind that process can show how many agreements need to be unwound and what the remedies cost.</p>
@@ -86,6 +101,13 @@ export function SunrunContractValidityBody() {
       <p>The Supreme Court&apos;s April 2024 ruling in <a href={macquarie} target="_blank" rel="noreferrer"><em>Macquarie Infrastructure Corp. v. Moab Partners</em></a> draws a distinction between remaining silent and giving investors a statement that becomes misleading because material information was omitted. The latter can support a Rule 10b-5(b) securities claim. Sunrun&apos;s affirmative description of signed agreements, its broader risk disclosures and its knowledge of contract disputes can be examined together under that framework.</p>
       <p>Sunrun&apos;s financing documents show why execution records matter. The <a href={luna} target="_blank" rel="noreferrer">Project Luna senior credit agreement</a> sets eligibility conditions tied to legally enforceable contracts and compliant origination. It also describes how defective, canceled or terminated assets affect collateral calculations. The contract records can therefore influence more than a customer billing dispute.</p>
       <p>Sunrun has faced investor scrutiny over cancellation reporting before. In a <a href={federalOrder} target="_blank" rel="noreferrer">July 2018 ruling</a>, a federal judge demanded a more specific connection between alleged delayed cancellation reporting, Sunrun&apos;s published metrics and executive knowledge. That case later settled for $2.5 million, as recorded in a <a href={investor2019} target="_blank" rel="noreferrer">2019 SEC filing</a>.</p>
+    </section>
+
+    <section className="info-section">
+      <h2>The historical record behind the contract question</h2>
+      <p>The <a href="https://www.plainsite.org/documents/download.html?id=3dd607#page=7">FBI opened a corporate-fraud investigation in June 2017</a> concerning customer totals and cancelled contracts at Sunrun and SolarCity. A <a href="https://www.plainsite.org/documents/download.html?id=3dd607#page=11">separate December 2018 consumer tip in the file</a> alleged a forged Sunrun contract signature and underproduction. The <a href="https://www.plainsite.org/documents/download.html?id=3dd607#page=15">closing memorandum</a> says prosecutors declined further action in September 2018. The tip is an allegation, not a finding.</p>
+      <p>Sunrun’s <a href="https://www.sec.gov/Archives/edgar/data/1469367/000156459016014482/run-10k_20151231.htm">2015 annual report</a> reported 273.8 MW booked; its <a href="https://www.sec.gov/Archives/edgar/data/1469367/000156459017003704/run-10k_20161231.htm">2016 annual report</a> recalculated 2015 bookings at 229 MW after changing the recognition methodology to confirmed notices to proceed. The difference is not a count of canceled contracts. It demonstrates the importance of knowing which contracts enter reported metrics and when.</p>
+      <p>A <a href="https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.46.0_1.pdf#page=2">separate November 2019 derivative judgment</a> approved governance reforms following alleged cancellation-reporting issues. Our <Link href="/research/sunrun-sales-controls-investor-reporting">investigation of Sunrun’s FBI file, board oversight and executive incentives</Link> follows the original court and SEC documents in detail.</p>
     </section>
 
     <section className="info-section">
