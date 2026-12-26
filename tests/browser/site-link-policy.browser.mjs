@@ -231,3 +231,22 @@ test("search results, reused state links, runtime document and native download l
   });
 });
 
+
+
+test("reconciled agency and provisional court records expose accessible source links", async () => {
+  await withPage({ width: 390, height: 844 }, async (page) => {
+    for (const [query,id] of [["TCN-964622","hernandez-amalia-v-sunrun"],["2-2017-2803","ca-cslb-historical-citations"]]) {
+      await open(page, "/cases/sunrun-court-records?q="+encodeURIComponent(query));
+      const card=page.locator("#"+id);
+      await card.waitFor();
+      assert.equal(await card.locator("h3 a").getAttribute("target"),null);
+      const sources=card.locator('a[href^="https://"]');
+      assert.ok(await sources.count()>0);
+      for (const link of await sources.all()) {
+        await link.waitFor({state:"attached"});
+        await assertNewTab(link);
+        assert.notEqual(await link.evaluate(a=>getComputedStyle(a,"::after").maskImage),"none");
+      }
+    }
+  });
+});

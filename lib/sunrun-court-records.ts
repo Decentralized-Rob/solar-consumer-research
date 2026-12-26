@@ -3,13 +3,13 @@ import corpus from "./sunrun-court-corpus.json" with { type: "json" };
 export const courtRecordsPath = "/cases/sunrun-court-records";
 export const courtRecordsTitle = "Search Sunrun Court Records by Case, State or Issue";
 export const courtRecordsDescription = "Search Sunrun lawsuits, court filings and regulatory records. Find complaints, motions, court orders and enforcement actions by case name, docket, state or issue.";
-export const courtRecordsUpdated = "2026-12-12";
+export const courtRecordsUpdated = "2026-12-26";
 
 const diazFootnote = "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4";
 const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-lawsuits";
 
 type SourceExcerpt = { text: string; label: string; url: string };
-type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary" | "Tentative ruling"; eventDate: string | null; summary: string; sources: [string,string][]; related: string | null; attachments?: string[]; sourceExcerpt?: SourceExcerpt };
+type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary" | "Tentative ruling"; eventDate: string | null; summary: string; sources: [string,string][]; related: string | null; attachments?: string[]; sourceExcerpt?: SourceExcerpt; caseReference?: string };
 const reviewed: Case[] = [
   {
     "id": "gol-v-sunrun",
@@ -42,16 +42,30 @@ const reviewed: Case[] = [
     ],
     "topic": "Telemarketing",
     "evidence": "Court filing",
-    "eventDate": "2026-11-19",
-    "summary": "Sunrun said Astoria Company supplied a lead from a QuoteWallet form. Sunrun attributed the calls to its former subsidiary Clean Energy Experts LLC (Solar America) and identified Zeus as Solar America’s dialing platform. Strickland denied submitting her information for a solar quote on or about July 8, 2023. The parties’ 2025 discovery responses were filed on November 19, 2026, in a dispute over substituting a plaintiff. These are competing accounts of consent.",
+    "eventDate": "2026-12-23",
+    "summary": "Sunrun said Astoria Company supplied a lead from a QuoteWallet form; its former subsidiary Clean Energy Experts LLC (Solar America) used the Zeus dialing platform. Earlier discovery filings reflected Strickland’s denial of submitting a solar quote request. In a December 23, 2026 motion (ECF 106), plaintiff’s counsel disclosed an audit log from a July 17, 2023 retainer matching the IP address on the June 24 and July 8 web forms. Counsel withdrew earlier denials and expert reliance. Strickland’s representative seeks leave to withdraw the substitution motion and dismissal of her individual claims with prejudice, without prejudice to absent putative class members. Counsel noted independent challenges to consent sufficiency, admissibility and revocation. The motion is not a ruling.",
     "attachments": [
       "101-1 • Declaration supporting the sealing request",
       "101-2 • Proposed sealing order",
       "101-3 • Deposition excerpts filed with the sealing request",
       "102-3 • Deposition excerpts filed with the opposition",
-      "102-5 • Plea agreement from a separate 2012 proceeding"
+      "102-5 • Plea agreement from a separate 2012 proceeding",
+      "106-1 • Declaration regarding newly discovered audit log",
+      "106-2 • Proposed order, not signed"
     ],
     "sources": [
+      [
+        "December 23 correction and motion, pages 3–8 (ECF 106 PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.418865/gov.uscourts.cand.418865.106.0.pdf"
+      ],
+      [
+        "Counsel’s declaration, pages 2–5 (ECF 106-1 PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.418865/gov.uscourts.cand.418865.106.1.pdf"
+      ],
+      [
+        "Proposed order (ECF 106-2 PDF; not court ruling)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.418865/gov.uscourts.cand.418865.106.2.pdf"
+      ],
       [
         "Sunrun’s answers on lead sources and consent, pages 3–6 (PDF)",
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.418865/gov.uscourts.cand.418865.102.2.pdf"
@@ -89,15 +103,23 @@ const reviewed: Case[] = [
       "4:24-cv-07877"
     ],
     "topic": "Telemarketing",
-    "evidence": "Court order",
-    "eventDate": "2026-12-07",
-    "summary": "Sunrun asked for records of settlements involving other telephone marketing claims. Banks objected on confidentiality and burden grounds. On December 7, 2026, Judge Peter H. Kang ordered Banks to search for and produce responsive documents. The order addressed discovery and did not decide whether Sunrun violated the Telephone Consumer Protection Act (TCPA).",
+    "evidence": "Court filing",
+    "eventDate": "2026-12-22",
+    "summary": "Sunrun asked for records of settlements involving other telephone marketing claims. Banks objected on confidentiality and burden grounds. On December 7, 2026, Judge Peter H. Kang ordered Banks to search for and produce responsive documents. The order addressed discovery and did not decide whether Sunrun violated the Telephone Consumer Protection Act (TCPA). In a December 22 notice (ECF 101), Banks reported producing the documents. The December 23 docket lists a stipulation and proposed order (ECF 102); its original text and any resulting order have not been verified.",
     "attachments": [
       "87-1 • Supplemental responses to document requests",
       "87-2 • Privilege log",
       "88-1 • Responses and objections to document requests"
     ],
     "sources": [
+      [
+        "December 22 plaintiff’s notice, ECF 101 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.439158/gov.uscourts.cand.439158.101.0.pdf"
+      ],
+      [
+        "December 23 stipulation and proposed order listing, ECF 102 (docket only)",
+        "https://www.courtlistener.com/docket/69364576/banks-v-sunrun-inc/102/"
+      ],
       [
         "December 7 discovery order, pages 6–7 (PDF)",
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.439158/gov.uscourts.cand.439158.90.0.pdf"
@@ -703,10 +725,14 @@ reviewed.push({
     "2673CV00415"
   ],
   "topic": "Consumer protection",
-  "evidence": "Docket reference",
+  "evidence": "Court filing",
   "eventDate": "2026-05-11",
-  "summary": "The public docket mirror identifies Sunrun and National Grid as defendants and lists a May 11, 2026 Chapter 93A claim, complaint and notice to the Massachusetts Attorney General. The source was last refreshed May 12, 2026. Later case activity and any ruling have not been verified.",
+  "summary": "The May 11, 2026 complaint names Sunrun and National Grid and asserts a Chapter 93A claim. Paragraphs 23–27 describe an April 6 voicemail and quote an April 13 email attributed to Sunrun stating, “This list applies specifically to Sunrun and does not extend to independent third-party vendors.” The original email has not been separately verified. The complaint is available as text through a mirror; any ruling remains unverified.",
   "sources": [
+    [
+      "May 11 original complaint, paragraphs 23–27 (court-document mirror)",
+      "https://trellis.law/doc/281835845/original-civil-complaint-filed"
+    ],
     [
       "Public docket and May 11, 2026 entries (mirror)",
       "https://trellis.law/case/25005/2673cv00415/griffin-brendan-vs-sunrun-inc-a-delaware-corporation-et-al"
@@ -715,12 +741,571 @@ reviewed.push({
   "related": null
 });
 
+reviewed.push(...([
+  {
+    "id": "teasley-v-sunrun",
+    "name": "Teasley v. Sunrun Inc.",
+    "state": "California",
+    "court": "U.S. District Court, Eastern District of California",
+    "dockets": [
+      "2:26-cv-02732",
+      "2:26-at-01340"
+    ],
+    "topic": "Debt collection and telemarketing",
+    "evidence": "Court filing",
+    "eventDate": "2026-08-09",
+    "summary": "In a proposed class-action complaint filed August 9, 2026, Teasley alleges Sunrun placed eight debt-collection calls from February 3 through February 12, 2026. The complaint asserts violations of the Fair Debt Collection Practices Act and California’s Rosenthal Act. The ancillary docket is not a separate underlying dispute. No class-certification or merits ruling has been verified.",
+    "sources": [
+      [
+        "Filed complaint and exhibit (PDF mirror)",
+        "https://gryphon.ai/wp-content/uploads/2026/09/26-cv-02732-Teasley-vs-Sunrun-Debt-Collection-7x7-challenge.pdf"
+      ],
+      [
+        "CourtListener federal docket",
+        "https://www.courtlistener.com/docket/73743803/teasley-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "gomez-v-sunrun",
+    "name": "Gomez v. Sunrun Inc.",
+    "state": "Massachusetts",
+    "court": "Massachusetts Superior Court, Middlesex County",
+    "dockets": [
+      "2681CV02690"
+    ],
+    "topic": "Consumer protection and contract promises",
+    "evidence": "Court filing",
+    "eventDate": "2026-10-08",
+    "summary": "A six-page complaint filed October 8, 2026 alleges that Sunrun’s salesperson promised the system would cover two units with one bill and no further National Grid bills. The complaint also alleges a $1-per-month first-year promotion ended after three months and asserts a Massachusetts Chapter 93A claim. The complaint text is available through the linked court-document mirror; no merits ruling has been verified.",
+    "sources": [
+      [
+        "October 8 filed complaint text (court-document mirror)",
+        "https://trellis.law/doc/292559430/complaint-electronically-filed"
+      ],
+      [
+        "Public state-court docket (mirror)",
+        "https://trellis.law/case/25017/2681cv02690/gomez-yaritza-vs-sunrun-inc"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "sutherland-v-sunrun",
+    "name": "Sutherland v. Sunrun and Greater Boston Roofing",
+    "state": "Massachusetts",
+    "court": "Massachusetts Superior Court, Suffolk County",
+    "dockets": [
+      "2684CV02778"
+    ],
+    "topic": "Roofing, financing and Chapter 93A",
+    "evidence": "Court filing",
+    "eventDate": "2026-09-15",
+    "summary": "The September 15, 2026 complaint alleges a free roof was promised alongside a solar agreement, a $14,472.32 financing demand, $100 monthly and $80,000 lifetime savings promises, an unactivated system, and violations of Chapter 93A. Exhibit 3 reproduces Sunrun’s July 16 response: Sunrun claims it paid the roofing contractor out-of-pocket and that the customer breached the standalone home-improvement contract and solar PPA by failing to fund a loan. Sunrun asserts a zero balance and waived contractual penalty but declined roof/system removal. That response is Sunrun’s position, not independent payment proof. The linked 77-page initial complaint is available as text through a mirror; no court findings have been verified.",
+    "sources": [
+      [
+        "September 15 initial complaint and Exhibit 3 response text (77-page filing mirror)",
+        "https://trellis.law/doc/290682815/complaint-electronically-filed"
+      ],
+      [
+        "Public state-court docket (mirror)",
+        "https://trellis.law/case/25025/2684cv02778/sutherland-mark-et-al-vs-sunrun-inc-et-al"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "cuzzi-v-sunrun",
+    "name": "Cuzzi v. Sunrun",
+    "state": "Massachusetts",
+    "court": "Massachusetts Superior Court, Essex County",
+    "dockets": [
+      "2677CV00744-B"
+    ],
+    "topic": "System production and Chapter 93A",
+    "evidence": "Court filing",
+    "eventDate": "2026-06-15",
+    "summary": "The June 15, 2026 complaint alleges a solar rental agreement in August 2022, zero system production beginning in July 2024, and no notice from system monitoring. It alleges Sunrun said the problem was resolved in November 2024, but the system was not fixed and repair outreach did not resume until October 2025. It cites an April 2025 Chapter 93A demand and seeks rescission and removal. The linked filing is available as text; the allegations have not been adjudicated.",
+    "sources": [
+      [
+        "June 15 filed complaint, paragraphs 12–31 and 68–69 (court-document mirror)",
+        "https://trellis.law/doc/285401024/complaint-electronically-filed"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "usaa-v-sunrun",
+    "name": "USAA v. Sunrun (subrogation)",
+    "state": "Massachusetts",
+    "court": "Massachusetts Superior Court, Worcester County",
+    "dockets": [
+      "2685CV00794"
+    ],
+    "topic": "Roof leakage and property claims",
+    "evidence": "Court filing",
+    "eventDate": "2026-05-20",
+    "summary": "An insurer’s May 20, 2026 subrogation complaint alleges a July 30, 2025 solar installation was followed the next day by a leak during rain. The insurer states it paid $61,939.45 on the property claim. The complaint is available as text through the linked mirror; those allegations and any resulting liability have not been decided.",
+    "sources": [
+      [
+        "May 20 original civil complaint, paragraphs 5–14 (court-document mirror)",
+        "https://trellis.law/doc/283511336/original-civil-complaint-filed"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "brazilian-worker-center-v-sunrun",
+    "name": "Brazilian Worker Center et al. v. Sunrun",
+    "state": "Massachusetts",
+    "court": "Massachusetts Superior Court, Suffolk County",
+    "dockets": [
+      "2684CV00256"
+    ],
+    "topic": "Employment and sales-representative oversight",
+    "evidence": "Court filing",
+    "eventDate": "2026-01-27",
+    "summary": "The January 27, 2026 complaint alleges that door-to-door sales representatives were classified as independent contractors despite required training, quotas and oversight. The plaintiffs seek workers’ compensation premiums and benefits under Massachusetts Chapter 152, §25C(11). This labor dispute concerns sales oversight, not a consumer-liability finding. The linked filing is a court-document text mirror; no merits ruling has been verified.",
+    "sources": [
+      [
+        "January 27 filed complaint, paragraphs 12–20 (court-document mirror)",
+        "https://trellis.law/doc/273556869/complaint-electronically-filed"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "wojciechowski-v-sunrun",
+    "name": "Wojciechowski v. Sunrun Inc. and Sunrun Installation Services",
+    "state": "New Jersey",
+    "court": "Superior Court of New Jersey, Burlington County, Law Division",
+    "dockets": [
+      "BUR-L-002649-26"
+    ],
+    "topic": "Roof damage, disputed signing and arbitration",
+    "evidence": "Court filing",
+    "eventDate": "2026-11-10",
+    "summary": "The November 10, 2026 complaint alleges that an original Vivint installation damaged roof decking. The plaintiff denies signing a 2017 power purchase agreement or placing preprinted checkmarks relating to arbitration, waivers, electronic records and cancellation. The court-document text mirror contains the 49-page complaint; there is no verified ruling on the allegations.",
+    "sources": [
+      [
+        "November 10 complaint, paragraphs 3–5 and 23–30 (court-document mirror)",
+        "https://trellis.law/doc/294668208/complaint-with-jury-demand-for-bur-l-002649-26-submitted-by-rivers-noel-rivers-law-firm-llc-on-behalf-leon-wojciechowski-against-sunrun-inc-sunrun-installation-services-inc-xyz-corporation-1-10-john-doe-1-10-1-complaint-with-jury-demand"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "hilliard-v-sunrun",
+    "name": "Hilliard v. Sunrun Installation Services and Bravo Zulu Solar",
+    "state": "Texas",
+    "court": "434th District Court, Fort Bend County",
+    "dockets": [
+      "26-DCV-340616"
+    ],
+    "topic": "Roof penetration, leaks and warranty",
+    "evidence": "Court filing",
+    "eventDate": "2026-02-19",
+    "summary": "The February 19, 2026 petition alleges a roof-penetration warranty, recurring leaks and decking damage. It cites alleged internal findings that flashings had been used as replacement tiles rather than properly installed components, and concerns about a possible void of an output guarantee. The plaintiff alleges release conditions on repairs and seeks remediation, removal and refund. The linked 158-page filing is available as text; no factual determination has been verified.",
+    "sources": [
+      [
+        "February 19 original petition, pages 2–4 (court-document mirror)",
+        "https://trellis.law/doc/275393171/plaintiff-s-original-complaint-petition-index-1"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "hernandez-amalia-v-sunrun",
+    "name": "Amalia Hernandez v. Sunrun Inc.",
+    "state": "California",
+    "court": "California Superior Court, San Diego County",
+    "dockets": [],
+    "caseReference": "Trellis record TCN-964622 (official court docket number not verified)",
+    "topic": "Disputed signatures and revised solar agreement",
+    "evidence": "Court filing",
+    "eventDate": "2026-09-14",
+    "summary": "The September 14, 2026 complaint alleges forgery of a December 2025 agreement and January 2026 revised agreement (CAP), and denies authorizing the signer email. Two attached audit trails reportedly use the same disputed email address and IP address. That match does not authenticate the signer. The 81-page complaint is available as text in the linked mirror; the provider’s provisional reference is not an official docket number, and no court finding has been verified.",
+    "sources": [
+      [
+        "September 14 complaint, paragraphs 17–23 and attached audit trails (court-document mirror)",
+        "https://trellis.law/doc/290591965/complaint-unlimited"
+      ],
+      [
+        "Public case record (Trellis provisional reference)",
+        "https://trellis.law/case/tcn-964622/amalia-hernandez-vs-sunrun-inc"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "correa-v-sunrun",
+    "name": "Correa v. Sunrun Inc.",
+    "state": "Texas",
+    "court": "U.S. District Court, Southern District of Texas",
+    "dockets": [
+      "4:25-cv-02848",
+      "25-DCV-329333"
+    ],
+    "topic": "UCC filing, resale and arbitration",
+    "evidence": "Court order",
+    "eventDate": "2025-07-08",
+    "summary": "The underlying May 6, 2025 Fort Bend County petition alleged a UCC filing after the buyer purchased the property prevented resale. The buyer alleged a demand for release on April 22 and sought quiet-title and declaratory relief and asserted slander of title. Sunrun’s June 16 answer sought arbitration. The case was removed June 18 and dismissed without prejudice on July 8 (ECF 5) following a notice; there was no merits determination.",
+    "sources": [
+      [
+        "July 8 dismissal order, ECF 5 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.txsd.2014682/gov.uscourts.txsd.2014682.5.0.pdf"
+      ],
+      [
+        "State-court petition, ECF 1-2 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.txsd.2014682/gov.uscourts.txsd.2014682.1.2_1.pdf"
+      ],
+      [
+        "Sunrun’s answer, ECF 1-3 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.txsd.2014682/gov.uscourts.txsd.2014682.1.3.pdf"
+      ],
+      [
+        "CourtListener federal docket",
+        "https://www.courtlistener.com/docket/70578462/correa-v-sunrun-inc/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "wilson-v-sunrun",
+    "name": "Wilson v. Sunrun Inc. d/b/a Solar America",
+    "state": "Texas",
+    "court": "U.S. District Court, Southern District of Texas",
+    "dockets": [
+      "4:24-cv-04796"
+    ],
+    "topic": "Telemarketing and consent",
+    "evidence": "Court filing",
+    "eventDate": "2026-09-29",
+    "summary": "The December 6, 2024 complaint alleges eleven prerecorded solicitation calls from April 11–16, denies requesting solar information, and asserts TCPA and Texas telephone-solicitation registration claims. It alleges the calls arrived despite do-not-call registration. The September 29, 2026 docket mirror reports that a dismissal motion was denied without prejudice to renewal after limited class discovery (ECF 44); the docket entry is not a merits determination.",
+    "sources": [
+      [
+        "Filed 17-page complaint, ECF 1 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.txsd.1983574/gov.uscourts.txsd.1983574.1.0.pdf"
+      ],
+      [
+        "September 29 ECF 44 docket listing (mirror)",
+        "https://www.docketbird.com/court-cases/Wilson-v-Sunrun-Inc-d-b-a-Solar-America/txsd-4:2024-cv-04796"
+      ],
+      [
+        "CourtListener federal docket",
+        "https://www.courtlistener.com/docket/69444192/wilson-v-sunrun-inc-dba-solar-america/"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ca-cslb-n2026-142",
+    "name": "CSLB legal referrals: Sunrun Installation Services",
+    "state": "California",
+    "court": "California Contractors State License Board",
+    "dockets": [],
+    "topic": "Consumer complaints and oversight",
+    "evidence": "Official agency record",
+    "eventDate": "2026-09-24",
+    "summary": "The CSLB public disclosure for license 750184 lists three complaints referred to legal action under one agency case, N 2026 142: SF 2025 513 on August 27 and SF 2025 8925 and NA 2025 4611 on September 24, 2026. Their official detail pages list alleged departures from trade standards, salesperson and contract violations, and other probable violations. NA 2025 4611 also lists a Penal Code §368 descriptor; no criminal charge or conviction has been verified. The dates are status dates. These linked disclosures record allegations and referral, not liability determinations, and do not establish any license revocation.",
+    "sources": [
+      [
+        "CSLB license 750184 complaint disclosures",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/ComplaintDisclosure.aspx?LicType=LIC&LicNum=750184"
+      ],
+      [
+        "SF 2025 513 official alleged violations and status",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/ComplaintViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Region=S&District=F&FiscalYear=2025&SeqNbr=513&ActionCde=CRRD&StatusDt=08/27/2026&Status=REFERRED%20TO%20LEGAL%20ACTION&LicName=SUNRUN&CaseRegion=N&CaseFiscalYear=2026&CaseSeqNbr=2026"
+      ],
+      [
+        "SF 2025 8925 official alleged violations and status",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/ComplaintViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Region=S&District=F&FiscalYear=2025&SeqNbr=8925&ActionCde=CRRD&StatusDt=09/24/2026&Status=REFERRED%20TO%20LEGAL%20ACTION&LicName=SUNRUN&CaseRegion=N&CaseFiscalYear=2026&CaseSeqNbr=2026"
+      ],
+      [
+        "NA 2025 4611 official alleged violations and status",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/ComplaintViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Region=N&District=A&FiscalYear=2025&SeqNbr=4611&ActionCde=CRRD&StatusDt=09/24/2026&Status=REFERRED%20TO%20LEGAL%20ACTION&LicName=SUNRUN&CaseRegion=N&CaseFiscalYear=2026&CaseSeqNbr=2026"
+      ]
+    ],
+    "attachments": [
+      "SF 2025 513 — 08/27/2026 — §7109(a) trade standards",
+      "SF 2025 8925 — 09/24/2026 — §§7109(a) trade standards, 7110 building laws, 7116 willful or fraudulent act, 7119 lack of reasonable diligence, 7159(d) no written contract before work began, 7113 exceeded contract amount",
+      "NA 2025 4611 — 09/24/2026 — Penal Code §368 elder abuse descriptor; B&P §§7155.5 salesperson responsibility, 7153 registration, 7114.2 misuse contractor license, 7109(a) trade standards, 7110 law, 7109(b) departure from plans or specifications"
+    ],
+    "related": null
+  },
+  {
+    "id": "ca-cslb-2026-admonishments",
+    "name": "CSLB letters of admonishment: Sunrun 2026",
+    "state": "California",
+    "court": "California Contractors State License Board",
+    "dockets": [],
+    "topic": "Consumer complaints and oversight",
+    "evidence": "Official agency record",
+    "eventDate": "2026-08-25",
+    "summary": "CSLB’s public disclosures show five complaints with the status “letter of admonishment issued” in 2026: four for Sunrun Installation Services license 750184 and one for Sunrun Inc. license 969975. Their linked official details list alleged violations involving misrepresentation, licensing and registration, work without a permit, contract language and payments beyond the work completed. The dates identify the CSLB status; the actual signed letters, underlying facts and merits have not been independently verified.",
+    "sources": [
+      [
+        "CSLB license 750184 complaint disclosures",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/ComplaintDisclosure.aspx?LicType=LIC&LicNum=750184"
+      ],
+      [
+        "CSLB license 969975 complaint disclosures",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/ComplaintDisclosure.aspx?LicType=LIC&LicNum=969975"
+      ],
+      [
+        "SF 2025 8709 official listed violations and status",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/ComplaintViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Region=S&District=F&FiscalYear=2025&SeqNbr=8709&ActionCde=CADI&StatusDt=03/30/2026&Status=LETTER%20OF%20ADMONISHMENT%20ISSUED&LicName=SUNRUN&CaseRegion=&CaseFiscalYear=0&CaseSeqNbr=0"
+      ],
+      [
+        "SF 2025 13892 official listed violations and status",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/ComplaintViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Region=S&District=F&FiscalYear=2025&SeqNbr=13892&ActionCde=CAD2&StatusDt=06/23/2026&Status=LETTER%20OF%20ADMONISHMENT%20ISSUED&LicName=SUNRUN&CaseRegion=&CaseFiscalYear=0&CaseSeqNbr=0"
+      ],
+      [
+        "NA 2025 13584 official listed violations and status",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/ComplaintViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Region=N&District=A&FiscalYear=2025&SeqNbr=13584&ActionCde=CADI&StatusDt=06/23/2026&Status=LETTER%20OF%20ADMONISHMENT%20ISSUED&LicName=SUNRUN&CaseRegion=&CaseFiscalYear=0&CaseSeqNbr=0"
+      ],
+      [
+        "NA 2025 11739 official listed violations and status",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/ComplaintViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Region=N&District=A&FiscalYear=2025&SeqNbr=11739&ActionCde=CADI&StatusDt=07/28/2026&Status=LETTER%20OF%20ADMONISHMENT%20ISSUED&LicName=SUNRUN&CaseRegion=&CaseFiscalYear=0&CaseSeqNbr=0"
+      ],
+      [
+        "NA 2025 15673 official listed violations and status",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/ComplaintViolationDisclosure.aspx?LicType=LIC&LicNum=969975&LmfPre=&Region=N&District=A&FiscalYear=2025&SeqNbr=15673&ActionCde=CADI&StatusDt=08/25/2026&Status=LETTER%20OF%20ADMONISHMENT%20ISSUED&LicName=SUNRUN+INC&CaseRegion=&CaseFiscalYear=0&CaseSeqNbr=0"
+      ]
+    ],
+    "attachments": [
+      "SF 2025 8709 — 03/30/2026 — 750184 §§7109(a) trade standards, 7153 no HIS registration, 7154(d) employed nonregistered salesperson, 7161(b) misrepresentation to obtain contract, 7114(a) aided nonlicensee",
+      "SF 2025 13892 — 06/23/2026 — 750184 §7169(d) contract different language than presentation",
+      "NA 2025 13584 — 06/23/2026 — 750184 §7159.5(a)(5) more money than work completed",
+      "NA 2025 11739 — 07/28/2026 — 750184 §7110 no permit",
+      "NA 2025 15673 — 08/25/2026 — 969975 §7161(b) misrepresentation to obtain contract"
+    ],
+    "related": null
+  },
+  {
+    "id": "ca-cslb-historical-citations",
+    "name": "CSLB citations: Sunrun contractor licenses",
+    "state": "California",
+    "court": "California Contractors State License Board",
+    "dockets": [],
+    "topic": "Consumer complaints and oversight",
+    "evidence": "Official agency record",
+    "eventDate": "2026-02-20",
+    "summary": "CSLB’s two license disclosures list 15 distinct historical citations in 18 license entries. The three shared citation identifiers, 2-2024-001659, 2-2023-001730 and 2-2022-001183, appear completed on license 750184 but pending on license 969975; they are counted once each, and the reason for the different statuses is not established here. Historical citation descriptions include contract-document fraud (2-2017-002803, also written 2-2017-2803), misrepresentation, unregistered salesperson activity, qualifier oversight, no permit and non-licensee work. The dates are portal status dates, not necessarily dates of issue. These official disclosures are not the underlying signed citation documents.",
+    "sources": [
+      [
+        "CSLB license 750184 citation disclosures",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/ComplaintDisclosure.aspx?LicType=LIC&LicNum=750184"
+      ],
+      [
+        "CSLB license 969975 citation disclosures",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/ComplaintDisclosure.aspx?LicType=LIC&LicNum=969975"
+      ],
+      [
+        "2-2024-001659 • 750184 • COMPLETED status 02/20/2026",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Class=2&FiscalYear=2024&SeqNbr=1659&ActionCde=C&Status=COMPLETED&LicName=SUNRUN&StatusDt=02/20/2026"
+      ],
+      [
+        "2-2024-001659 • 969975 • PENDING status 12/17/2024",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=969975&LmfPre=&Class=2&FiscalYear=2024&SeqNbr=1659&ActionCde=P&Status=PENDING&LicName=SUNRUN+INC&StatusDt=12/17/2024"
+      ],
+      [
+        "2-2023-001730 • 750184 • COMPLETED status 01/30/2024",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Class=2&FiscalYear=2023&SeqNbr=1730&ActionCde=C&Status=COMPLETED&LicName=SUNRUN&StatusDt=01/30/2024"
+      ],
+      [
+        "2-2023-001730 • 969975 • PENDING status 01/25/2024",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=969975&LmfPre=&Class=2&FiscalYear=2023&SeqNbr=1730&ActionCde=P&Status=PENDING&LicName=SUNRUN+INC&StatusDt=01/25/2024"
+      ],
+      [
+        "2-2022-001183 • 750184 • COMPLETED status 01/10/2023",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Class=2&FiscalYear=2022&SeqNbr=1183&ActionCde=C&Status=COMPLETED&LicName=SUNRUN&StatusDt=01/10/2023"
+      ],
+      [
+        "2-2022-001183 • 969975 • PENDING status 08/24/2022",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=969975&LmfPre=&Class=2&FiscalYear=2022&SeqNbr=1183&ActionCde=P&Status=PENDING&LicName=SUNRUN+INC&StatusDt=08/24/2022"
+      ],
+      [
+        "2-2021-001653 • 750184 • COMPLETED status 01/14/2022",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Class=2&FiscalYear=2021&SeqNbr=1653&ActionCde=C&Status=COMPLETED&LicName=SUNRUN&StatusDt=01/14/2022"
+      ],
+      [
+        "2-2021-001652 • 750184 • COMPLETED status 01/14/2022",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Class=2&FiscalYear=2021&SeqNbr=1652&ActionCde=C&Status=COMPLETED&LicName=SUNRUN&StatusDt=01/14/2022"
+      ],
+      [
+        "2-2021-001651 • 750184 • COMPLETED status 01/14/2022",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Class=2&FiscalYear=2021&SeqNbr=1651&ActionCde=C&Status=COMPLETED&LicName=SUNRUN&StatusDt=01/14/2022"
+      ],
+      [
+        "2-2021-001630 • 750184 • COMPLETED status 02/09/2022",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Class=2&FiscalYear=2021&SeqNbr=1630&ActionCde=C&Status=COMPLETED&LicName=SUNRUN&StatusDt=02/09/2022"
+      ],
+      [
+        "2-2019-002121 • 750184 • COMPLETED status 05/28/2020",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Class=2&FiscalYear=2019&SeqNbr=2121&ActionCde=C&Status=COMPLETED&LicName=SUNRUN&StatusDt=05/28/2020"
+      ],
+      [
+        "2-2019-001297 • 750184 • COMPLETED status 09/27/2019",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Class=2&FiscalYear=2019&SeqNbr=1297&ActionCde=C&Status=COMPLETED&LicName=SUNRUN&StatusDt=09/27/2019"
+      ],
+      [
+        "2-2017-003092 • 750184 • COMPLETED status 01/22/2019",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Class=2&FiscalYear=2017&SeqNbr=3092&ActionCde=C&Status=COMPLETED&LicName=SUNRUN&StatusDt=01/22/2019"
+      ],
+      [
+        "2-2013-001328 • 750184 • COMPLETED status 09/16/2013",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=750184&LmfPre=&Class=2&FiscalYear=2013&SeqNbr=1328&ActionCde=C&Status=COMPLETED&LicName=SUNRUN&StatusDt=09/16/2013"
+      ],
+      [
+        "2-2020-001395 • 969975 • COMPLETED status 11/10/2020",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=969975&LmfPre=&Class=2&FiscalYear=2020&SeqNbr=1395&ActionCde=C&Status=COMPLETED&LicName=SUNRUN+INC&StatusDt=11/10/2020"
+      ],
+      [
+        "2-2018-001890 • 969975 • COMPLETED status 11/25/2019",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=969975&LmfPre=&Class=2&FiscalYear=2018&SeqNbr=1890&ActionCde=C&Status=COMPLETED&LicName=SUNRUN+INC&StatusDt=11/25/2019"
+      ],
+      [
+        "2-2017-002814 • 969975 • COMPLETED status 10/18/2019",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=969975&LmfPre=&Class=2&FiscalYear=2017&SeqNbr=2814&ActionCde=C&Status=COMPLETED&LicName=SUNRUN+INC&StatusDt=10/18/2019"
+      ],
+      [
+        "2-2017-002803 • 969975 • COMPLETED status 11/25/2019",
+        "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CitationViolationDisclosure.aspx?LicType=LIC&LicNum=969975&LmfPre=&Class=2&FiscalYear=2017&SeqNbr=2803&ActionCde=C&Status=COMPLETED&LicName=SUNRUN+INC&StatusDt=11/25/2019"
+      ]
+    ],
+    "attachments": [
+      "2-2024-001659 — §7118 non-licensee — 750184 completed status 02/20/2026; 969975 pending status 12/17/2024",
+      "2-2023-001730 — §7029.6 vehicle display — 750184 completed status 01/30/2024; 969975 pending status 01/25/2024",
+      "2-2022-001183 — §7029.6 vehicle display — 750184 completed status 01/10/2023; 969975 pending status 08/24/2022",
+      "2-2021-001653 — §7083 license changes — 750184 completed status 01/14/2022",
+      "2-2021-001652 — §7154(c) salesperson reporting — 750184 completed status 01/14/2022",
+      "2-2021-001651 — §7110 no permit — 750184 completed status 01/14/2022",
+      "2-2021-001630 — §7068.1 qualifier oversight — 750184 completed status 02/09/2022",
+      "2-2019-002121 — §7029.6 vehicle display — 750184 completed status 05/28/2020",
+      "2-2019-001297 — §7154(c) salesperson reporting — 750184 completed status 09/27/2019",
+      "2-2017-003092 — §§7029.6, 7030.5 no license number on ads or contracts — 750184 completed status 01/22/2019",
+      "2-2013-001328 — §§7030.5, 7029.6 license number and vehicle display — 750184 completed status 09/16/2013",
+      "2-2020-001395 — §§7068.1 qualifier oversight, 7154(d) unregistered salesperson, 7159(d)(2), (3), (10)(C), (11)(B) contract requirements — 969975 completed status 11/10/2020",
+      "2-2018-001890 — §§7154(d) unregistered salesperson, 7157(a) kickback to enter contract, 7159(d)(3), (10)(B), (10)(C), (11)(B), (11)(A) — 969975 completed status 11/25/2019",
+      "2-2017-002814 — §§7029.1 unlicensed JV, 7083, 7154(d), 7159(d)(2), 7161(b) misrepresentation, 7159(d)(3), (8)(C), (10)(C), (11)(B) — 969975 completed status 10/18/2019",
+      "2-2017-002803 — §§7083, 7154(d), 7159, 7161(c) fraud involving contract document, 7159(d)(2), (3), (8)(C), (10)(C), (11)(B) — 969975 completed status 11/25/2019"
+    ],
+    "related": null
+  },
+  {
+    "id": "barton-v-bright-solar",
+    "name": "Barton v. Bright Solar Marketing LLC (Sunrun originally named)",
+    "state": "Washington",
+    "court": "U.S. District Court, Western District of Washington",
+    "dockets": [
+      "3:25-cv-05310"
+    ],
+    "topic": "Telemarketing and consent",
+    "evidence": "Court order",
+    "eventDate": "2026-03-17",
+    "summary": "This action was removed April 11, 2025 and originally named Sunrun and Clean Energy Experts. July 1 amended allegations concerned misleading consent through solar marketing. The October 9, 2025 order (ECF 32) records Sunrun and Clean Energy Experts’ voluntary dismissal on August 25 (ECF 24) and dismisses the Bright Solar Marketing complaint without prejudice for group pleading. The March 17, 2026 order concerns other defendants only. Neither order made a finding against Sunrun.",
+    "sources": [
+      [
+        "October 9 order, ECF 32, pages 2 and 4–8 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.wawd.346945/gov.uscourts.wawd.346945.32.0.pdf"
+      ],
+      [
+        "March 17 order concerning other defendants, ECF 40 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.wawd.346945/gov.uscourts.wawd.346945.40.0.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "hofvander-v-sunrun",
+    "name": "Hofvander v. Sunrun",
+    "state": "Illinois",
+    "court": "U.S. District Court, Northern District of Illinois",
+    "dockets": [
+      "1:24-cv-02798"
+    ],
+    "topic": "Telemarketing",
+    "eventDate": "2024-04-08",
+    "evidence": "Court filing",
+    "summary": "The complaint alleges more than 100 calls after Hofvander asked to pause a solar purchasing decision. The docket was closed August 8, 2024; no merits outcome has been verified.",
+    "sources": [
+      [
+        "Original complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.457358/gov.uscourts.ilnd.457358.1.0.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "bertram-v-sunrun",
+    "name": "Bertram v. Sunrun",
+    "state": "Illinois",
+    "court": "U.S. District Court, Central District of Illinois",
+    "dockets": [
+      "2:23-cv-02215"
+    ],
+    "topic": "Telemarketing",
+    "eventDate": "2023-09-30",
+    "evidence": "Court filing",
+    "summary": "The complaint alleges unwanted calls to a number on the Do Not Call registry despite rejection of the offer. The docket was closed April 24, 2024; no merits outcome has been verified.",
+    "sources": [
+      [
+        "Original complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.90820/gov.uscourts.ilcd.90820.1.0.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "auguston-v-sunrun",
+    "name": "Auguston v. Sunrun",
+    "state": "Texas",
+    "court": "U.S. District Court, Eastern District of Texas",
+    "dockets": [
+      "4:22-cv-00792"
+    ],
+    "topic": "Telemarketing",
+    "eventDate": "2022-09-13",
+    "evidence": "Court filing",
+    "summary": "The complaint alleges at least 26 unauthorized calls within 30 days. The docket was closed November 10, 2022; no merits outcome has been verified.",
+    "sources": [
+      [
+        "Original complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.txed.217286/gov.uscourts.txed.217286.1.0.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "aguilar-v-sunrun",
+    "name": "Aguilar v. Sunrun",
+    "state": "Texas",
+    "court": "U.S. District Court, Southern District of Texas",
+    "dockets": [
+      "4:22-cv-00694"
+    ],
+    "topic": "Telemarketing",
+    "eventDate": "2022-03-04",
+    "evidence": "Court filing",
+    "summary": "The complaint alleges at least 65 unwanted calls between February 2021 and February 2022. The docket was closed April 28, 2022; no merits outcome has been verified.",
+    "sources": [
+      [
+        "Original complaint (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.txsd.1862830/gov.uscourts.txsd.1862830.1.0_1.pdf"
+      ]
+    ],
+    "related": null
+  }
+] satisfies Case[]));
+
 export const courtRecords: Case[] = [...reviewed, ...corpus as Case[]];
 
 export const courtRecordStats = {
   indexedRecords: courtRecords.length,
-  courtCaseEntries: courtRecords.filter(record => record.dockets.length > 0).length,
-  regulatoryTopics: courtRecords.filter(record => record.evidence === "Regulatory archive summary").length,
+  courtCaseEntries: courtRecords.filter(record => record.dockets.length > 0 || Boolean(record.caseReference)).length,
+  regulatoryTopics: courtRecords.filter(record => !record.dockets.length && !record.caseReference && (record.evidence === "Official agency record" || record.evidence === "Regulatory archive summary")).length,
   jurisdictions: new Set(courtRecords.map(record => record.state)).size,
 };
 
@@ -728,7 +1313,7 @@ const fold = (value: string) => value.toLowerCase().normalize("NFKD").replace(/\
 export function filterCourtRecords({q="",state="",topic="",evidence=""}: {q?:string;state?:string;topic?:string;evidence?:string}) {
   const terms = q.trim().slice(0,120).split(/\s+/).map(fold).filter(Boolean);
   return courtRecords.filter(r => {
-    const haystack = fold(["Sunrun",r.name,r.state,r.court,r.topic,r.evidence,r.summary,r.sourceExcerpt?.text,...(r.attachments ?? []),...r.sources.map(([label]) => label),...r.dockets].join(" "));
+    const haystack = fold(["Sunrun",r.name,r.state,r.court,r.topic,r.evidence,r.summary,r.caseReference,r.sourceExcerpt?.text,...(r.attachments ?? []),...r.sources.map(([label]) => label),...r.dockets].join(" "));
     return (!state || state === r.state) && (!topic || topic === r.topic) && (!evidence || evidence === r.evidence) && terms.every(t => haystack.includes(t));
   });
 }
