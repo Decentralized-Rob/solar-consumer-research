@@ -22,11 +22,23 @@ The eleven Illinois Shines topics use the dates of agency letters in the Novembe
 
 ## Coverage
 
-The December 26, 2026 reconciliation includes **159 indexed entries across 18 jurisdictions**, with 144 court entries and 15 regulatory and investigative topics. One court entry is a provisional provider reference without a verified official docket number. California and Illinois contribute regulatory topics. Counts are derived from the published records in `courtRecordStats` and displayed separately on the page.
+The December 26, 2026 reconciliation includes **170 indexed entries across 18 jurisdictions**, with 155 court entries and 15 regulatory and investigative topics. One court entry is a provisional provider reference without a verified official docket number. California and Illinois contribute regulatory topics. Counts are derived from the published records in `courtRecordStats` and displayed separately on the page.
 
 The court entries include cases in which Sunrun is a plaintiff, commercial and employment disputes, enforcement cases, and consumer cases. They are not a count of consumer lawsuits against Sunrun. Related and companion dockets are grouped where established. Regulatory and investigative topics summarize Illinois Shines, California CSLB, and the separate FBI investigation records; they are not a count of individual complaints or citations. Evidence categories and cited dates describe the source reviewed, not necessarily the latest case activity.
 
 The public projection combines individually reviewed entries with the reconciled corpus. The research archive has a broader intake queue, including uncertain venues and historical comparators. Those rows and archived PDF totals are not public case counts. Private consumer documents, analysis, ZIPs and source storage links are not redistributed here.
+
+## Federal filings and signature review, December 26
+
+This release adds Mayhew, Griffin (New Mexico) and Hunter Green, plus eight historical Vivint Solar proceedings. The 155 court entries include these eight historical comparisons. The original cases in that group did not name Sunrun. A search for “historical Vivint Solar” isolates that group. The two Green division numbers, the Crumrine transfer to Utah and the Del Llano and Dekker appeals each stay with their originating dispute.
+
+The review matched 50 distinct public PDFs across 19 district dockets, including existing sources such as Dow and Melanson. Link to the public filing and use the PDF page number for excerpts. Keep individual contact details, signatures, IP addresses and private copies out of the repository.
+
+- Use `sources` for primary records and docket links, `filings` for additional public PDFs, `evidenceNotes` for context and `listedFilings` for documents identified by an entry or opinion when a separate copy was unavailable. Search covers the labels and notes. A docket listing cannot establish what an unavailable exhibit says.
+- The Diaz opinion, discovery schedule and later settlement order are available. The May 26 dismissal date comes from the label on entry 29. The court did not identify the signer. Tighe’s February entries follow its December administrative termination.
+- Baldassano Exhibit A reproduces historical correspondence from the Brown production. Exhibit B contains Reilly deposition excerpts. Exhibit C reproduces the New York securities complaint. Count each underlying proceeding once. The 2017 Mosaic reports cover mixed compliance issues and include duplicate alerts.
+- Read the amended Reilly opinion with the correction in Littlejohn. The order reproduced in Brown 21-3 requires a spreadsheet of complaints. It does not contain that spreadsheet. The court in Droney excluded later material from its analysis of the 2016 transaction.
+- Keep uncorroborated state leads in the securities complaint appendix out of case counts. The two Hurd bankruptcy docket identifiers and the Texas miscellaneous matter still need party and subject verification.
 
 ## Historical evidence update, December 26
 
