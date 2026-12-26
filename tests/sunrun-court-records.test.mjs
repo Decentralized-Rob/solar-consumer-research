@@ -21,7 +21,12 @@ test("court data only contains stable unique records and public HTTPS evidence",
   const seen = new Set();
   for (const r of courtRecords) {
     if (r.evidence === "Regulatory archive summary") { assert.equal(r.dockets.length, 0); assert.equal(r.sources.length, 0); continue; }
-    assert.ok(r.dockets.length && r.sources.length);
+    assert.ok(r.sources.length);
+    assert.ok(r.dockets.length || r.caseReference || r.evidence === "Official agency record");
+    if (r.caseReference) {
+      assert.equal(r.dockets.length,0);
+      assert.equal(r.evidence,"Court filing");
+    }
     if (r.eventDate) assert.ok(Number.isFinite(Date.parse(r.eventDate)));
     for (const docket of r.dockets) {
       const key = r.court+":"+docket;
@@ -29,7 +34,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
       seen.add(key);
     }
     for (const [,url] of r.sources) {
-      assert.ok(["storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal"].includes(new URL(url).hostname),url);
+      assert.ok(["storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal","www.courtlistener.com","gryphon.ai","www.docketbird.com","www.cslb.ca.gov"].includes(new URL(url).hostname),url);
       assert.equal(new URL(url).protocol,"https:");
     }
   }
@@ -90,7 +95,7 @@ test("discovery links and sitemap point to the canonical index", async () => {
 test("expanded index searches regulatory matters and keeps them separate from dockets", () => {
   assert.ok(courtRecords.length > 50);
   assert.equal(courtRecordStats.courtCaseEntries + courtRecordStats.regulatoryTopics, courtRecordStats.indexedRecords);
-  assert.equal(courtRecordStats.regulatoryTopics, 11);
+  assert.equal(courtRecordStats.regulatoryTopics, 14);
   assert.equal(filterCourtRecords({state:"Puerto Rico"}).length, 1);
   assert.equal(filterCourtRecords({q:"signature", state:"Illinois"})[0]?.id, "il-signatures");
   assert.equal(filterCourtRecords({q:"C-24-CV-25-002165"})[0]?.id, "taylor-v-sunrun");
@@ -196,7 +201,64 @@ test("federal filings distinguish allegations, disputed consent and discovery", 
     assert.deepEqual(filterCourtRecords({q}).map(r=>r.id),[id+"-v-sunrun"]);
   }
   const [record] = filterCourtRecords({q:"QuoteWallet"});
-  assert.match(record.summary,/Strickland denied/);
+  assert.match(record.summary,/Counsel withdrew earlier denials/);
+  assert.equal(record.eventDate,"2026-12-23");
   assert.match(record.sourceExcerpt.url,/102\.2\.pdf#page=4$/);
-  assert.equal(filterCourtRecords({q:"07877"})[0].eventDate,"2026-12-07");
+  assert.equal(filterCourtRecords({q:"07877"})[0].eventDate,"2026-12-22");
+});
+
+test("reviewed docket summaries retain one case per dispute and verified sources", async () => {
+  const [harle] = filterCourtRecords({q:"MER-L-2347-24"});
+  assert.equal(harle?.id,"sf-c02");
+  assert.equal(harle.sources[0][1],"https://dockets.justia.com/docket/new-jersey/njdce/3:2025cv00030/560659");
+  assert.match(harle.summary,/unopposed motion to compel arbitration/);
+  const [watson] = filterCourtRecords({q:"CAM-L-002633-25"});
+  assert.equal(watson?.id,"sf-c03");
+  assert.match(watson.summary,/pending settlement/);
+  const [melanson] = filterCourtRecords({q:"25-CA-001876",evidence:"Court order"});
+  assert.equal(melanson?.id,"sf-c16");
+  assert.equal(melanson.sources[0][1],"https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2025-00583-37-5-cv=");
+  const response = await worker.fetch(new Request("http://localhost"+path+"?q=MER-L-2347-24"),env,ctx);
+  assert.equal(response.status,200);
+  const html = await response.text();
+  assert.deepEqual(ids(html),["sf-c02"]);
+  assert.match(html,/560659/);
+  assert.doesNotMatch(html,/560873/);
+});
+
+test("Lopez docket source resolves to the verified case and preserves dismissal scope", async () => {
+  const [lopez] = filterCourtRecords({q:"OCN-L-3071-24"});
+  assert.equal(lopez?.id,"sf-c04");
+  assert.equal(lopez.sources[0][1],"https://dockets.justia.com/docket/new-jersey/njdce/3:2025cv00012/560636");
+  assert.match(lopez.summary,/dismissing Sunrun with prejudice/);
+  assert.match(lopez.summary,/denied Sunrun's motion to compel arbitration as moot/);
+  const response = await worker.fetch(new Request("http://localhost"+path+"?q=OCN-L-3071-24"),env,ctx);
+  assert.equal(response.status,200);
+  const html = await response.text();
+  assert.deepEqual(ids(html),["sf-c04"]);
+  assert.match(html,/560636/);
+  assert.doesNotMatch(html,/560863/);
+});
+
+
+test("reconciliation counts distinguish court references and agency records", async () => {
+  assert.equal(courtRecordStats.indexedRecords,106);
+  assert.equal(courtRecordStats.courtCaseEntries,92);
+  assert.equal(courtRecordStats.regulatoryTopics,14);
+  const [hernandez] = filterCourtRecords({q:"TCN-964622"});
+  assert.equal(hernandez.id,"hernandez-amalia-v-sunrun");
+  assert.deepEqual(hernandez.dockets,[]);
+  assert.match(hernandez.caseReference,/official court docket number not verified/);
+  const response = await worker.fetch(new Request("http://localhost"+path+"?q=TCN-964622"),env,ctx);
+  const html = await response.text();
+  assert.deepEqual(ids(html),[hernandez.id]);
+  assert.match(html,/Provider case reference:/);
+  assert.doesNotMatch(html,/<strong>Docket number/);
+  const referrals=filterCourtRecords({q:"N2026 142",evidence:"Official agency record"});
+  assert.ok(referrals.some(r=>r.id==="ca-cslb-n2026-142"));
+  const citations=courtRecords.find(r=>r.id==="ca-cslb-historical-citations");
+  assert.equal(citations.dockets.length,0);
+  assert.equal(citations.attachments.length,15);
+  assert.equal(citations.sources.filter(([,url])=>url.includes("CitationViolationDisclosure")).length,18);
+  assert.ok(filterCourtRecords({q:"2-2017-2803"}).some(r=>r.id===citations.id));
 });
