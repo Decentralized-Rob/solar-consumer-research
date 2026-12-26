@@ -757,18 +757,19 @@
     "id": "sf-n53",
     "name": "Murphy v. Sunrun",
     "state": "Massachusetts",
-    "court": "Federal district court",
+    "court": "U.S. District Court, District of Massachusetts",
     "dockets": [
-      "4:25-cv-11708"
+      "4:25-cv-11708",
+      "1:25-cv-11708"
     ],
-    "topic": "Docket reference",
+    "topic": "Arbitration",
     "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "eventDate": "2025-09-02",
+    "summary": "The public docket mirror records a June 12, 2025 transfer from 1:25-cv-11708 (ECF 6), an August 29 consent response (ECF 18), and September 2 entries granting the motion to compel arbitration and staying the case (ECF 19–20). The original orders and supporting exhibits have not been independently reviewed. No merits determination is established.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/massachusetts/madce/4%3A2025cv11708/285869"
+        "Public docket mirror (transfer and arbitration entries)",
+        "https://dockets.justia.com/docket/massachusetts/madce/4:2025cv11708/285869"
       ]
     ],
     "related": null
