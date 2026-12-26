@@ -57,7 +57,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
         nextPage={more ? firstPage : secondPage}
       />}
       <p className={styles.meta}>{courtRecordStats.indexedRecords} indexed records · {courtRecordStats.jurisdictions} states and territories · Updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
-      <p className={styles.meta}>{courtRecordStats.courtCaseEntries} court case entries · {courtRecordStats.regulatoryTopics} regulatory topics</p>
+      <p className={styles.meta}>{courtRecordStats.courtCaseEntries} court case entries · {courtRecordStats.regulatoryTopics} regulatory and investigative topics</p>
       <form action={courtRecordsPath} method="get" role="search" aria-label="Search Sunrun court and complaint records" className={styles.form}>
         <label htmlFor="court-query">Search court records</label>
         <p id="court-search-tip" className={styles.tip}>Try similar words separately. “Forged” and “forgery” can return different results.</p>

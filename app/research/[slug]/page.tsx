@@ -38,7 +38,7 @@ export default async function ResearchArticlePage({ params }: ResearchPageProps)
 
   const structuredData = buildResearchStructuredData({
     story,
-    seoDescription: config.schemaDescription,
+    seoDescription: config.schemaDescription ?? story.seoDescription,
     schemaHeadline: config.schemaHeadline ?? story.schemaHeadline,
     mentions: config.mentions,
     breadcrumbLabel: config.breadcrumbLabel,
@@ -48,7 +48,13 @@ export default async function ResearchArticlePage({ params }: ResearchPageProps)
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
     <InfoPage currentStoryHref={story.href} className="research-story-page" eyebrow={researchEyebrow(story)} title={story.displayTitle ?? story.title} lede={story.lede ?? story.deck}
-      byline={<p className="page-updated">{story.author ? <>By {story.authorSlug ? <Link href={`/authors/${story.authorSlug}`}>{story.author}</Link> : story.author} · </> : null}{story.publishedAt}</p>}>
+      byline={<p className="page-updated">{story.author ? <>By {story.authorSlug ? <Link href={`/authors/${story.authorSlug}`}>{story.author}</Link> : story.author} · </> : null}Published <time dateTime={story.datePublished}>{story.publishedAt}</time></p>}>
+      {story.tldr && <section className="info-section case-notice" aria-label="Article summary">
+        <p><strong>TL;DR:</strong> {story.tldr}</p>
+      </section>}
+      {story.updateSummary && story.dateModified > story.datePublished && <section className="info-section" aria-label="What’s new">
+        <p><strong>What’s new:</strong> {story.updateSummary}</p>
+      </section>}
       <Body />
     </InfoPage>
   </>;

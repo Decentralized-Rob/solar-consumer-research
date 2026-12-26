@@ -17,7 +17,9 @@ export const story = {
   lede: "Sunrun reported $1.10 billion in third-quarter revenue, but subscriber additions fell 24% from a year earlier. The results land amid a Connecticut settlement and fresh questions about the customer agreements behind solar financing.",
   publishedAt: "November 2, 2026",
   datePublished: "2026-11-02",
-  dateModified: "2026-11-07",
+  dateModified: "2026-12-26",
+  tldr: "Sunrun reported $1,099.5 million in Q3 2026 revenue, up 52%, and $0.56 in diluted earnings per share. Subscriber additions fell 24% to 22,957. Sunrun recorded $6 million in Cash Generation, or $56 million excluding $50 million of equipment safe-harbor investments; Cash Generation is a non-GAAP metric. Connecticut’s settlement and historical cancellation-reporting disclosures raise a question about how disputed agreements are handled in the financing behind those results.",
+  updateSummary: "Added primary FBI records, the 2015–2016 change in booking measurement and the separate 2019 governance judgment to the historical context; Q3 figures remain unchanged.",
   stateCodes: [],
   companies: ["Sunrun"],
   topics: ["Sunrun quarterly earnings", "RUN stock", "analyst estimates", "solar customer agreements", "Connecticut consumer settlement", "solar asset-backed securities"],
@@ -53,6 +55,12 @@ export const articleConfig = {
     { "@type": "Organization" as const, name: "KBRA" },
   ],
   sources: [
+    { name: "FBI opening memorandum", url: "https://www.plainsite.org/documents/download.html?id=3dd607#page=7", datePublished: "2017-06-05" },
+    { name: "FBI closing memorandum", url: "https://www.plainsite.org/documents/download.html?id=3dd607#page=15", datePublished: "2018-12-28" },
+    { name: "2015 Form 10-K", url: "https://www.sec.gov/Archives/edgar/data/1469367/000156459016014482/run-10k_20151231.htm" },
+    { name: "2016 Form 10-K", url: "https://www.sec.gov/Archives/edgar/data/1469367/000156459017003704/run-10k_20161231.htm", datePublished: "2017-03-08" },
+    { name: "2019 shareholder derivative final judgment", url: "https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.46.0_1.pdf#page=2", datePublished: "2019-11-29" },
+
     { name: "Sunrun official November 4 earnings schedule", url: sunrunEarningsDate, datePublished: "2026-10-07" },
     { name: "Sunrun third-quarter 2026 financial results, November 4", url: sunrunQ3Results, datePublished: "2026-11-04" },
     { name: "Zacks Q3 2026 earnings consensus, October 28", url: zacksForecast, datePublished: "2026-10-28" },
@@ -74,10 +82,8 @@ export const articleConfig = {
 export function SunrunQ3EarningsBody() {
   return <>
     <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/research">Research</Link><Link href="/companies/sunrun">Sunrun</Link><span aria-current="page">Q3 2026 earnings</span></nav>
-    <p className="page-updated">By <Link href="/authors/jules-young">Jules Young</Link></p>
 
     <section className="info-section">
-      <p><strong>TL;DR:</strong> <a href={sunrunQ3Results} target="_blank" rel="noreferrer">Sunrun reported</a> $1,099.5 million in third-quarter revenue, up 52% year over year, and $0.56 in diluted earnings per share. Subscriber additions fell 24% from a year earlier to 22,957. The company recorded $6 million in Cash Generation, or $56 million excluding $50 million of equipment safe-harbor investments. Cash Generation is Sunrun&apos;s non-GAAP measure.</p>
 
       <p>The October 23 <a href={ctSettlement} target="_blank" rel="noreferrer">Connecticut settlement</a> requires review of covered fraud claims and allows remedies including contract cancellations and restitution. <a href={kbra} target="_blank" rel="noreferrer">KBRA identifies 37,595 Sunrun solar contracts backing securities</a>. The question remains how canceled or disputed customer agreements are reflected in the company&apos;s financial and financing records.</p>
 
@@ -114,6 +120,8 @@ export function SunrunQ3EarningsBody() {
 
     <section id="history" className="info-section">
       <h2>Sunrun&rsquo;s older cancellation controversy has new relevance</h2>
+      <p>The <a href="https://www.plainsite.org/documents/download.html?id=3dd607#page=7">original June 2017 FBI opening memorandum</a> documents a separate corporate-fraud investigation concerning the accuracy of customer totals and whether cancellations were reflected. The <a href="https://www.plainsite.org/documents/download.html?id=3dd607#page=15">December 2018 closing memorandum</a> says prosecutors declined further action in September 2018. Sunrun’s <a href="https://www.sec.gov/Archives/edgar/data/1469367/000156459016014482/run-10k_20151231.htm">2015 Form 10-K</a> reported 273.8 MW booked; its <a href="https://www.sec.gov/Archives/edgar/data/1469367/000156459017003704/run-10k_20161231.htm">2016 annual report</a> recalculated the prior year at 229 MW under a revised notice-to-proceed methodology. That historical change was a measurement change, not a quantified cancellation count.</p>
+      <p>The separate <a href="https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.46.0_1.pdf#page=2">November 2019 derivative judgment</a> approved governance reforms; the settlement motion describes at least five years of executive reporting on customer experience to the board, subject to limited exceptions. See <Link href="/research/sunrun-sales-controls-investor-reporting">the court documents and executive incentive analysis</Link>.</p>
       <p>In 2017, <a href={bloomberg2017} target="_blank" rel="noreferrer">Bloomberg reported a sharp decline in Sunrun shares</a> following news of an SEC inquiry into the disclosure of canceled solar contracts. <a href={wsj2017} target="_blank" rel="noreferrer">The Wall Street Journal interviewed former Sunrun sales managers</a> who alleged that canceled deals had remained in internal reporting around the company&rsquo;s 2015 IPO. The <a href={sfBusinessTimes} target="_blank" rel="noreferrer">San Francisco Business Times</a> subsequently reported Sunrun&rsquo;s response. The controversy put the treatment of customer cancellations before investors years ahead of the current Connecticut settlement.</p>
 
       <p>The consumer record has continued to grow. In April 2025, <a href={gbh} target="_blank" rel="noreferrer">GBH News and Boston University researchers</a> identified more than 420 lawsuits filed by Sunrun against Massachusetts customers since 2023, along with at least two dozen lawsuits brought by homeowners. GBH also reported approximately 170 complaints to the state attorney general during its review period. Those figures show the scale of the conflict over Sunrun customer relationships in one state. They also offer a concrete starting point for examining whether complaint volumes and resolutions are visible in the financial accounts investors rely on.</p>
@@ -122,7 +130,7 @@ export function SunrunQ3EarningsBody() {
     </section>
 
     <section id="sources" className="info-section">
-      <p><strong>Reporting sources:</strong> <a href={sunrunQ3Results} target="_blank" rel="noreferrer">Sunrun&apos;s November 4 Q3 earnings release</a>, <a href={zacksForecast} target="_blank" rel="noreferrer">Zacks earnings forecast</a>, <a href={marketbeatForecast} target="_blank" rel="noreferrer">MarketBeat estimates</a>, <a href={ctSettlement} target="_blank" rel="noreferrer">Connecticut Attorney General</a>, <a href={kbra} target="_blank" rel="noreferrer">KBRA&rsquo;s securitization report</a>, <a href={gbh} target="_blank" rel="noreferrer">GBH&rsquo;s Massachusetts investigation</a>, <a href={wsj2017} target="_blank" rel="noreferrer">The Wall Street Journal</a> and <a href={simplyWallSt} target="_blank" rel="noreferrer">Simply Wall St</a>. Original pre-earnings research checked November 2, 2026; results and analysis updated November 7.</p>
+      <p><strong>Reporting sources:</strong> <a href={sunrunQ3Results} target="_blank" rel="noreferrer">Sunrun&apos;s November 4 Q3 earnings release</a>, <a href={zacksForecast} target="_blank" rel="noreferrer">Zacks earnings forecast</a>, <a href={marketbeatForecast} target="_blank" rel="noreferrer">MarketBeat estimates</a>, <a href={ctSettlement} target="_blank" rel="noreferrer">Connecticut Attorney General</a>, <a href={kbra} target="_blank" rel="noreferrer">KBRA&rsquo;s securitization report</a>, <a href={gbh} target="_blank" rel="noreferrer">GBH&rsquo;s Massachusetts investigation</a>, <a href={wsj2017} target="_blank" rel="noreferrer">The Wall Street Journal</a> and <a href={simplyWallSt} target="_blank" rel="noreferrer">Simply Wall St</a>. Original pre-earnings research checked November 2, 2026; results and analysis updated November 7; historical evidence added December 26, 2026.</p>
       <p>For the underlying contract data and municipal records, see <Link href="/research/sunrun-solar-design-changes-change-orders">Sunrun solar design changes and change orders</Link>.</p>
       <p>Related coverage: <Link href="/companies/sunrun">Sunrun lawsuits and settlements</Link>, <Link href="/cases/connecticut-attorney-general-sunrun-lawsuit">Connecticut&rsquo;s Sunrun case</Link> and <Link href="/research/sunrun-25-year-solar-contracts">Sunrun&rsquo;s 25-year solar agreements</Link>.</p>
     </section>

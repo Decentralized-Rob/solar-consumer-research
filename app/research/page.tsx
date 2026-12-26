@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { InfoPage } from "../../components/info-page";
+import { RecentlyUpdatedResearch } from "../../components/recently-updated-research";
 import { SunrunEthicsSpotlight } from "../../components/sunrun-ethics-spotlight";
 import { getTrackerDiscoveryItems } from "../../lib/published-destinations";
 import { researchStories } from "../../lib/research-stories";
@@ -79,6 +80,7 @@ export default function ResearchPage() {
           <span aria-current="page">Research</span>
         </nav>
 
+      <RecentlyUpdatedResearch />
         <section className="info-section" aria-labelledby="sunrun-contract-questions">
           <h2 id="sunrun-contract-questions">Questions about a Sunrun contract</h2>
           <p>If your panels produce less than expected, check <Link href="/research/sunrun-25-year-solar-contracts#guarantee">how the production guarantee works</Link> and <Link href="/research/sunrun-complaints-what-to-check">which bills and records to gather for a complaint</Link>.</p>
@@ -127,7 +129,7 @@ export default function ResearchPage() {
                 <span>Source-backed analysis</span>
                 <h3><Link href={story.href}>{story.title}</Link></h3>
                 <p>{story.deck}</p>
-                <small>Published {story.publishedAt}{story.companies.length ? ` · ${story.companies.join(" · ")}` : ""}</small>
+                <small>Published <time dateTime={story.datePublished}>{story.publishedAt}</time>{story.dateModified > story.datePublished && <> · Updated <time dateTime={story.dateModified}>{story.dateModified}</time></>}{story.companies.length ? ` · ${story.companies.join(" · ")}` : ""}</small>
                 <Link href={story.href}>Read the source-backed breakdown →</Link>
               </article>
             ))}
