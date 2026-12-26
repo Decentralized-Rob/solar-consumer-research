@@ -76,6 +76,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           <p className={styles.meta}>{r.state} · {r.topic} · {r.evidence}</p>
           <h3 id={r.id+"-name"}><Link href={(courtRecords.indexOf(r) < firstPageCount ? courtRecordsPath : reviewPagePath)+"#"+r.id}>{r.name}</Link></h3>
           <p>{r.court}{r.dockets.length ? <><br/><strong>Docket {r.dockets.length===1?"number":"numbers"}:</strong> {r.dockets.join(" · ")}</> : null}
+          {r.caseReference ? <><br/><strong>Provider case reference:</strong> {r.caseReference}</> : null}
           {r.eventDate ? <><br/><strong>Record cited:</strong> <time dateTime={r.eventDate}>{formatDate(r.eventDate)}</time></> : null}</p>
           <p>{r.summary}</p>
           {r.sourceExcerpt ? <figure>
@@ -85,7 +86,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           {r.sources.length || r.related ? <ul className={styles.sources}>{r.sources.map(([label,url])=><li key={url}><a href={url}>{label}</a></li>)}
           {r.related ? <li><Link href={r.related}>Related SolarComplaint reporting</Link></li> : null}</ul> : null}
           {r.attachments?.length ? <details open={searching}>
-            <summary>Additional exhibits ({r.attachments.length})</summary>
+            <summary>{r.evidence === "Official agency record" ? "Additional records" : "Additional exhibits"} ({r.attachments.length})</summary>
             <ul>{r.attachments.map(item => <li key={item}>{item}</li>)}</ul>
           </details> : null}
         </article>)}</div> : <p>No matching records. Try a shorter term or clear one of the filters.</p>}
@@ -98,7 +99,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
         <p>These are selected records, not a complete list. Allegations are not court findings.</p>
         <details className={styles.recordGuide}>
           <summary>How to read this index</summary>
-          <p>One dispute can have several docket numbers. Some cases name Sunrun as plaintiff. The date shown is for the cited record, not necessarily the latest activity.</p>
+          <p>One dispute can have several docket numbers. Some cases name Sunrun as plaintiff. The date shown is for the cited record, not necessarily the latest activity. A provider case reference is not an official court docket number.</p>
           <dl>
             <dt>Court order</dt><dd>A filed decision, order, or court-approved agreement.</dd>
             <dt>Court filing</dt><dd>A document filed in the case, not a ruling.</dd>
