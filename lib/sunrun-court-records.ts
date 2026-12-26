@@ -10,7 +10,31 @@ const diazFootnote = "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-1
 const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-lawsuits";
 
 type SourceExcerpt = { text: string; label: string; url: string };
-type Case = { id: string; name: string; state: string; court: string; dockets: string[]; topic: string; evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary" | "Tentative ruling"; eventDate: string | null; filedDate?: string; filingLabel?: string; eventLabel?: string; priorNoticeDates?: string[]; legacyId?: string; summary: string; sources: [string,string][]; related: string | null; attachments?: string[]; sourceExcerpt?: SourceExcerpt; caseReference?: string };
+type Case = {
+  historicalVivint?: boolean;
+  filings?: [string, string][];
+  evidenceNotes?: string[];
+  listedFilings?: string[];
+  id: string;
+  name: string;
+  state: string;
+  court: string;
+  dockets: string[];
+  topic: string;
+  evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary" | "Tentative ruling";
+  eventDate: string | null;
+  filedDate?: string;
+  filingLabel?: string;
+  eventLabel?: string;
+  priorNoticeDates?: string[];
+  legacyId?: string;
+  summary: string;
+  sources: [string,string][];
+  related: string | null;
+  attachments?: string[];
+  sourceExcerpt?: SourceExcerpt;
+  caseReference?: string
+};
 const reviewed: Case[] = [
   {
     "id": "gol-v-sunrun",
@@ -237,7 +261,7 @@ const reviewed: Case[] = [
     "summary": "The first federal docket records an October 2025 remand on jurisdictional grounds, not a decision on the merits. On April 8, 2026, the judge in the related federal docket acknowledged a mediator’s settlement report. The cited entries do not disclose terms.",
     "sources": [
       [
-        "October 2025 federal remand order",
+        "October 2025 federal remand order (ECF 10 PDF)",
         "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2025-02459-10-8-cv="
       ],
       [
@@ -258,20 +282,36 @@ const reviewed: Case[] = [
     ],
     "topic": "Signatures and arbitration",
     "evidence": "Court order",
-    "eventDate": "2025-07-18",
-    "summary": "Diaz alleged that her signature on the solar agreement was forged. Chief Judge Renée Marie Bumb cited Valerio, Pereira, Tighe and Baldassano in her opinion. Bumb denied Sunrun’s first motion to compel arbitration without prejudice and ordered limited discovery into assent.",
+    "filedDate": "2024-12-26",
+    "eventDate": "2026-05-26",
+    "eventLabel": "Dismissal order listed at ECF 29",
+    "summary": "Diaz alleged that someone forged her signature and her husband’s on the solar agreement. Chief Judge Renée Marie Bumb cited Valerio, Pereira, Tighe and Baldassano. She denied the first arbitration motion without prejudice and ordered limited discovery into assent. The parties settled on February 2, 2026. The docket lists a May 26 dismissal order. These records do not resolve who signed.",
+    "evidenceNotes": [
+      "Page 4 describes a 2:27 p.m. email, an 11:30 a.m. signature timestamp and less than three minutes between sending, viewing and signing. The opinion gives these as background. The underlying audit trail and time zones were not independently verified.",
+      "On February 5 the judge discharged the order to show cause about defense counsel’s use of an expert. The judge found the settlement adequately addressed counsel’s conduct. The dismissal terms were not verified."
+    ],
+    "listedFilings": [
+      "ECF 1-2 · State complaint",
+      "ECF 5-4 and 5-11 · Diaz and Tacuri certifications",
+      "ECF 5-5 and 5-7 · Power purchase agreement and delivery email",
+      "ECF 23, 26, 27 and 29 · Show-cause order, settlement letters and dismissal order"
+    ],
     "sourceExcerpt": {
       "text": "In this District alone, Sunrun has been sued on numerous occasions based upon strikingly similar allegations of forged customer signatures.",
       "label": "Judge Bumb’s opinion, page 4, footnote 2 (PDF)",
       "url": diazFootnote
     },
     "sources": [
+      ["ECF 7 · July 2025 opinion, timeline and footnote 2, p. 4 (PDF)", "https://storage.courtlistener.com/recap/gov.uscourts.njd.560500/gov.uscourts.njd.560500.7.0.pdf#page=4"],
+      ["ECF 12 · Order setting discovery deadlines (PDF)", "https://storage.courtlistener.com/recap/gov.uscourts.njd.560500/gov.uscourts.njd.560500.12.0.pdf"],
+      ["ECF 28 · February 2026 settlement and show-cause ruling, p. 2 (PDF)", "https://storage.courtlistener.com/recap/gov.uscourts.njd.560500/gov.uscourts.njd.560500.28.0.pdf#page=2"],
+      ["Federal docket (CourtListener)", "https://www.courtlistener.com/docket/69498648/"],
       [
         "Federal opinion, GovInfo",
         "https://www.govinfo.gov/app/details/USCOURTS-njd-1_24-cv-11462"
       ],
       [
-        "Removal entry on federal docket (mirror)",
+        "Removal and opposition exhibit list (Justia)",
         "https://dockets.justia.com/docket/new-jersey/njdce/1%3A2024cv11462/560500"
       ]
     ],
@@ -284,10 +324,15 @@ const reviewed: Case[] = [
     court: "U.S. District Court, District of New Jersey",
     dockets: ["2:25-cv-03099"],
     topic: "Signatures and arbitration",
+    "filedDate": "2025-04-23",
+    "listedFilings": [
+      "ECF 1 · Complaint",
+      "ECF 24 and 25 · Stipulation and order of dismissal"
+    ],
     evidence: "Docket reference",
     eventDate: "2026-01-08",
     summary: "Judge Bumb cited Valerio in Diaz as a case involving similar allegations of forged customer signatures. The docket records limited discovery on arbitrability and a January 2026 stipulated dismissal with prejudice.",
-    sources: [["Federal docket (mirror)", "https://www.pacermonitor.com/public/case/57755177/VALERIO_et_al_v_SUNRUN_INC_et_al"], ["Citation in the Diaz opinion (PDF)", diazFootnote]],
+    sources: [["Docket entries 24 and 25", "https://www.courtlistener.com/docket/69931284/"], ["Federal docket (mirror)", "https://www.pacermonitor.com/public/case/57755177/VALERIO_et_al_v_SUNRUN_INC_et_al"], ["Citation in the Diaz opinion (PDF)", diazFootnote]],
     related: newJerseySignatureReporting,
   },
   {
@@ -297,10 +342,14 @@ const reviewed: Case[] = [
     court: "U.S. District Court, District of New Jersey",
     dockets: ["1:24-cv-06651"],
     topic: "Signature disputes",
-    evidence: "Docket reference",
+    "filedDate": "2024-06-03",
+    "listedFilings": [
+      "ECF 1 · Complaint"
+    ],
+    evidence: "Court order",
     eventDate: "2025-12-02",
-    summary: "Judge Bumb cited Pereira in Diaz as a case involving similar allegations of forged customer signatures. The Pereira docket shows discovery activity and a December 2025 dismissal with prejudice. The docket lists 1:24-cv-06651, while the Diaz opinion prints 06551.",
-    sources: [["Federal docket (mirror)", "https://www.pacermonitor.com/public/case/53772193/PEREIRA_v_SUNRUN,_INC_et_al"], ["Citation in the Diaz opinion (PDF)", diazFootnote]],
+    summary: "Judge Bumb cited Pereira in Diaz as a case involving similar allegations of forged customer signatures. On December 2, 2025 the court dismissed Pereira with prejudice after a 60-day administrative termination. The docket lists 1:24-cv-06651, while the Diaz opinion prints 06551.",
+    sources: [["ECF 39 · Dismissal order (PDF)", "https://storage.courtlistener.com/recap/gov.uscourts.njd.549447/gov.uscourts.njd.549447.39.0.pdf"], ["Federal docket (mirror)", "https://www.pacermonitor.com/public/case/53772193/PEREIRA_v_SUNRUN,_INC_et_al"], ["Citation in the Diaz opinion (PDF)", diazFootnote]],
     related: newJerseySignatureReporting,
   },
   {
@@ -362,6 +411,10 @@ const reviewed: Case[] = [
     "topic": "Employment",
     "evidence": "Docket only",
     "eventDate": "2024-12-10",
+    "listedFilings": [
+      "ECF 7-1 · Purported arbitration agreement attached to the employee’s response",
+      "ECF 9-2 · Exhibit to the proposed reply"
+    ],
     "summary": "Sunrun moved to compel arbitration and stay the wage case on May 17, 2024. The docket lists a July 1 termination date and later entries in December. The available entries do not establish the outcome of the motion.",
     "sources": [
       [
@@ -1342,6 +1395,7 @@ export const courtRecords = [...reviewed, ...corpus as Case[]].map(record => {
 export const courtRecordStats = {
   indexedRecords: courtRecords.length,
   courtCaseEntries: courtRecords.filter(record => record.dockets.length > 0 || Boolean(record.caseReference)).length,
+  historicalVivint: courtRecords.filter(record => record.historicalVivint).length,
   regulatoryTopics: courtRecords.filter(record => !record.dockets.length && !record.caseReference && (record.evidence === "Official agency record" || record.evidence === "Regulatory archive summary")).length,
   jurisdictions: new Set(courtRecords.map(record => record.state)).size,
 };
@@ -1350,7 +1404,15 @@ const fold = (value: string) => value.toLowerCase().normalize("NFKD").replace(/\
 export function filterCourtRecords({q="",state="",topic="",evidence="",sort="newest"}: {q?:string;state?:string;topic?:string;evidence?:string;sort?:string}) {
   const terms = q.trim().slice(0,120).split(/\s+/).map(fold).filter(Boolean);
   const matches = courtRecords.filter(r => {
-    const haystack = fold(["Sunrun",r.name,r.state,r.court,r.topic,r.evidence,r.summary,r.filedDate,r.eventDate,r.eventLabel,...(r.priorNoticeDates ?? []),r.caseReference,r.sourceExcerpt?.text,...(r.attachments ?? []),...r.sources.map(([label]) => label),...r.dockets].join(" "));
+    const haystack = fold([
+      r.historicalVivint ? "Historical Vivint Solar" : "Sunrun",
+      r.name, r.state, r.court, r.topic, r.evidence, r.summary,
+      r.filedDate, r.eventDate, r.eventLabel, ...(r.priorNoticeDates ?? []),
+      r.caseReference, r.sourceExcerpt?.text, ...(r.attachments ?? []),
+      ...(r.evidenceNotes ?? []), ...(r.listedFilings ?? []),
+      ...(r.filings ?? []).map(([label]) => label),
+      ...r.sources.map(([label]) => label), ...r.dockets,
+    ].join(" "));
     return (!state || state === r.state) && (!topic || topic === r.topic) && (!evidence || evidence === r.evidence) && terms.every(t => haystack.includes(t));
   });
   // Stable sorting keeps each publication batch in newest activity order.

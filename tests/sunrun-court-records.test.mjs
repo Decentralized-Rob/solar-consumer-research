@@ -38,8 +38,8 @@ test("court data only contains stable unique records and public HTTPS evidence",
       assert.ok(!seen.has(key),key);
       seen.add(key);
     }
-    for (const [,url] of r.sources) {
-      assert.ok(["illinoisshines.com","storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal","www.courtlistener.com","gryphon.ai","www.docketbird.com","www.cslb.ca.gov","investors.sunrun.com","www.plainsite.org"].includes(new URL(url).hostname),url);
+    for (const [,url] of [...r.sources, ...(r.filings ?? [])]) {
+      assert.ok(["securities.stanford.edu","illinoisshines.com","storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal","www.courtlistener.com","gryphon.ai","www.docketbird.com","www.cslb.ca.gov","investors.sunrun.com","www.plainsite.org"].includes(new URL(url).hostname),url);
       assert.equal(new URL(url).protocol,"https:");
     }
   }
@@ -71,7 +71,7 @@ test("production search handles no-result and filtered requests", async () => {
 });
 
 test("search finds the signature cases and links the Diaz excerpt to the opinion page", async () => {
-  const relatedCases = ["valerio-v-sunrun", "pereira-v-sunrun", "diaz-v-sunrun", "sf-c28", "sf-c27"];
+  const relatedCases = ["diaz-v-sunrun", "valerio-v-sunrun", "pereira-v-sunrun", "sf-c28", "sf-c27", "reilly-v-vivint-solar"];
   const matches = filterCourtRecords({q:"forged signature"});
   assert.deepEqual(matches.filter(r => r.state === "New Jersey").map(r => r.id), relatedCases);
   assert.ok(matches.some(r => r.id === "connecticut-v-sunrun"));
@@ -251,8 +251,8 @@ test("Lopez docket source resolves to the verified case and preserves dismissal 
 
 
 test("reconciliation counts distinguish court references and agency records", async () => {
-  assert.equal(courtRecordStats.indexedRecords,159);
-  assert.equal(courtRecordStats.courtCaseEntries,144);
+  assert.equal(courtRecordStats.indexedRecords,170);
+  assert.equal(courtRecordStats.courtCaseEntries,155);
   assert.equal(courtRecordStats.regulatoryTopics,15);
   const [hernandez] = filterCourtRecords({q:"TCN-964622"});
   assert.equal(hernandez.id,"hernandez-amalia-v-sunrun");
@@ -417,4 +417,44 @@ test("orders and notices preserve the scope of the documented outcomes", () => {
   assert.equal(byId("sf-c31").eventDate, "2023-03-31");
   assert.equal(byId("sf-c41").eventDate, "2026-12-10");
   assert.equal(byId("sf-c41").eventLabel, "Docket entry 14");
+});
+
+test("federal updates distinguish signatures, authorization, employment and historical cases", () => {
+  const byId = id => courtRecords.find(r => r.id === id);
+  assert.equal(courtRecordStats.historicalVivint, 8);
+  assert.deepEqual(filterCourtRecords({q:"historical Vivint Solar"}).map(r => r.id),
+    courtRecords.filter(r => r.historicalVivint).map(r => r.id));
+  assert.equal(filterCourtRecords({q:"Sunrun"}).some(r => r.historicalVivint), false);
+  assert.equal(byId("diaz-v-sunrun").eventDate, "2026-05-26");
+  assert.match(byId("diaz-v-sunrun").eventLabel, /ECF 29/);
+  assert.match(byId("sf-n46").sourceExcerpt.url, /398227\.1\.0_1\.pdf#page=3$/);
+  assert.equal(filterCourtRecords({state:"Florida",q:"Kennedy forged signature"})[0].id, "sf-n46");
+  assert.equal(filterCourtRecords({q:"C-16-CV-24-002166"})[0].id, "mayhew-v-vivint-sunrun");
+  assert.equal(filterCourtRecords({q:"3:21-cv-02387"})[0].id, filterCourtRecords({q:"5:21-cv-02387"})[0].id);
+  assert.equal(filterCourtRecords({q:"4:21-cv-02387"}).length, 0);
+  assert.equal(filterCourtRecords({q:"2:20-cv-00919"})[0].id, filterCourtRecords({q:"1:19-cv-05777"})[0].id);
+  assert.match(byId("griffin-v-vivint-sunrun-nmd").summary, /electronically signed/);
+  assert.match(byId("reilly-v-vivint-solar").evidenceNotes[0], /could have/);
+  for (const record of courtRecords.filter(r => r.filings)) {
+    const urls = [...record.sources, ...record.filings].map(([,url]) => url);
+    assert.equal(new Set(urls).size, urls.length, record.id);
+    for (const [,url] of record.filings) assert.match(url,/\.pdf(?:#page=[1-9]\d*)?$/);
+  }
+});
+
+test("search exposes exhibit links and keeps docket-only materials clearly labeled", async () => {
+  const render = async q => (await worker.fetch(new Request("http://localhost"+path+"?q="+encodeURIComponent(q)),env,ctx)).text();
+  const html = await render("checkbox training");
+  assert.deepEqual(ids(html), ["sf-c27"]);
+  assert.match(html, /<details[^>]*open[^>]*><summary>Filings and exhibits/);
+  for (const page of [36,74,90,111,128,166,185,247]) assert.ok(html.includes(".pdf#page="+page+'"'));
+  const listed = await render("5-11 Tacuri");
+  assert.deepEqual(ids(listed), ["diaz-v-sunrun"]);
+  assert.match(listed, /Separate copies were unavailable/);
+  assert.match(listed, /560500\.28\.0\.pdf#page=2/);
+  assert.doesNotMatch(listed, /560500\.5\.11\.pdf/);
+  assert.match(await render("Groshardt BrightSave"), /2021 Sunrun Solar Installation Agreement/);
+  const brown = await render("8:18-cv-02838");
+  assert.match(brown, /Historical Vivint Solar case/);
+  assert.match(brown, /357362\.21\.3\.pdf/);
 });

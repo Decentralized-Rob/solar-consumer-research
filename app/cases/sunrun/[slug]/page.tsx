@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { InfoPage } from "../../../../components/info-page";
 import { caseGuides, guidePath, guideRecords } from "../../../../lib/sunrun-case-guides";
 import { courtRecordsPath } from "../../../../lib/sunrun-court-records";
+import { FilingDetails } from "../../sunrun-court-records/filing-details";
 import styles from "../../sunrun-court-records/records.module.css";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -50,7 +51,7 @@ export default async function CaseGuide({ params }: Props) {
       <div className={styles.list}>
         {records.map(record => (
           <article className={styles.card} id={record.id} key={record.id}>
-            <p className={styles.meta}>{record.state} · {record.evidence}
+            <p className={styles.meta}>{record.historicalVivint && "Historical Vivint Solar case · "}{record.state} · {record.evidence}
               {record.eventDate && <> · <time dateTime={record.eventDate}>{record.eventDate}</time></>}
             </p>
             <h2>{record.name}</h2>
@@ -60,6 +61,7 @@ export default async function CaseGuide({ params }: Props) {
               {record.sources.map(([label, url]) => <li key={url}><a href={url}>{label}</a></li>)}
               {record.related && <li><Link href={record.related}>Read the reporting on {record.name}</Link></li>}
             </ul>
+            <FilingDetails record={record} />
           </article>
         ))}
       </div>

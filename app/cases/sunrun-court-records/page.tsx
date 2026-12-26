@@ -4,6 +4,7 @@ import { InfoPage } from "../../../components/info-page";
 import { courtRecords, courtRecordStats, courtRecordsDescription, courtRecordsPath, courtRecordsTitle, courtRecordsUpdated, courtSortOptions, filterCourtRecords } from "../../../lib/sunrun-court-records";
 import { caseGuides, guidePath } from "../../../lib/sunrun-case-guides";
 import styles from "./records.module.css";
+import { FilingDetails } from "./filing-details";
 import { LegacyRecordAnchor } from "./legacy-record-anchor";
 
 const reviewPagePath = courtRecordsPath + "?page=2";
@@ -57,7 +58,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
         nextPage={more ? firstPage : secondPage}
       />}
       <p className={styles.meta}>{courtRecordStats.indexedRecords} indexed records · {courtRecordStats.jurisdictions} states and territories · Updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
-      <p className={styles.meta}>{courtRecordStats.courtCaseEntries} court case entries · {courtRecordStats.regulatoryTopics} regulatory and investigative topics</p>
+      <p className={styles.meta}>{courtRecordStats.courtCaseEntries} court case entries (including {courtRecordStats.historicalVivint} historical Vivint Solar cases) · {courtRecordStats.regulatoryTopics} regulatory and investigative topics</p>
       <form action={courtRecordsPath} method="get" role="search" aria-label="Search Sunrun court and complaint records" className={styles.form}>
         <label htmlFor="court-query">Search court records</label>
         <p id="court-search-tip" className={styles.tip}>Try similar words separately. “Forged” and “forgery” can return different results.</p>
@@ -87,7 +88,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
       <section aria-labelledby="court-results">
         <h2 id="court-results">{searching ? `${results.length} ${results.length === 1 ? "result" : "results"}` : more ? `Records ${firstPageCount + 1}–${results.length} of ${results.length}` : `First ${visible.length} of ${results.length} records`}</h2>
         {visible.length ? <div className={styles.list}>{visible.map(r=><article className={styles.card} id={r.id} key={r.id} aria-labelledby={r.id+"-name"}>
-          <p id={r.legacyId} className={styles.meta}>{r.state} · {r.topic} · {r.evidence}</p>
+          <p id={r.legacyId} className={styles.meta}>{r.historicalVivint && "Historical Vivint Solar case · "}{r.state} · {r.topic} · {r.evidence}</p>
           <h3 id={r.id+"-name"}><Link href={(courtRecords.indexOf(r) < firstPageCount ? courtRecordsPath : reviewPagePath)+"#"+r.id}>{r.name}</Link></h3>
           <p>{r.court}{r.dockets.length ? <><br/><strong>Docket {r.dockets.length===1?"number":"numbers"}:</strong> {r.dockets.join(" · ")}</> : null}
           {r.caseReference ? <><br/><strong>Provider case reference:</strong> {r.caseReference}</> : null}
@@ -104,6 +105,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           </figure> : null}
           {r.sources.length || r.related ? <ul className={styles.sources}>{r.sources.map(([label,url])=><li key={url}><a href={url}>{label}</a></li>)}
           {r.related ? <li><Link href={r.related}>Related SolarComplaint reporting</Link></li> : null}</ul> : null}
+          <FilingDetails record={r} expanded={Boolean(q)} />
           {r.attachments?.length ? <details open={searching}>
             <summary>{r.evidence === "Official agency record" ? "Additional records" : "Additional exhibits"} ({r.attachments.length})</summary>
             <ul>{r.attachments.map(item => <li key={item}>{item}</li>)}</ul>
@@ -122,6 +124,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           <dl>
             <dt>Court order</dt><dd>A filed decision, order, or court-approved agreement.</dd>
             <dt>Court filing</dt><dd>A document filed in the case, not a ruling.</dd>
+            <dt>Historical Vivint Solar case</dt><dd>These cases concern Vivint Solar before the acquisition. The original suits did not name Sunrun. They are included for context.</dd>
             <dt>Tentative ruling</dt><dd>A proposed decision, not a verified final order.</dd>
             <dt>Docket only or docket reference</dt><dd>A docket can list a filing date or a court action even when the full document is unavailable. A closure date alone does not explain how a dispute ended.</dd>
             <dt>Official agency record</dt><dd>A government record or announcement.</dd>
