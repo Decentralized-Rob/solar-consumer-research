@@ -10,11 +10,15 @@ The default order is newest cited activity first. Both chronological orders use 
 
 ## Coverage
 
-The December 26, 2026 reconciliation includes **153 indexed entries across 18 jurisdictions**, with 139 court entries and 14 regulatory topics. One court entry is a provisional provider reference without a verified official docket number. California and Illinois contribute regulatory topics. Counts are derived from the published records in `courtRecordStats` and displayed separately on the page.
+The December 26, 2026 reconciliation includes **160 indexed entries across 18 jurisdictions**, with 145 court entries and 15 regulatory and investigative topics. One court entry is a provisional provider reference without a verified official docket number. California and Illinois contribute regulatory topics. Counts are derived from the published records in `courtRecordStats` and displayed separately on the page.
 
-The court entries include cases in which Sunrun is a plaintiff, commercial and employment disputes, enforcement cases, and consumer cases. They are not a count of consumer lawsuits against Sunrun. Related and companion dockets are grouped where established. Regulatory topics summarize collections of Illinois Shines and California CSLB records; they are not a count of individual complaints or citations. Evidence categories and cited dates describe the source reviewed, not necessarily the latest case activity.
+The court entries include cases in which Sunrun is a plaintiff, commercial and employment disputes, enforcement cases, and consumer cases. They are not a count of consumer lawsuits against Sunrun. Related and companion dockets are grouped where established. Regulatory and investigative topics summarize Illinois Shines, California CSLB, and the separate FBI investigation records; they are not a count of individual complaints or citations. Evidence categories and cited dates describe the source reviewed, not necessarily the latest case activity.
 
 The public projection combines individually reviewed entries with the reconciled corpus. The research archive has a broader intake queue, including uncertain venues and historical comparators. Those rows and archived PDF totals are not public case counts. Private consumer documents, analysis, ZIPs and source storage links are not redistributed here.
+
+## Historical evidence update, December 26
+
+The archive adds six state complaint records and one separate FBI investigation file (not a lawsuit). The Sklar and Olsen derivative proceedings remain a single grouped court entry, with the transferred Delaware docket and final judgment. Fink receives its consolidated original complaint; Purnell is upgraded from a docket reference to the federal remand decision. The 2018 allegation in the FBI case file is an unadjudicated tip, not a new prosecution or finding.
 
 ## Supplemental docket review, December 26
 

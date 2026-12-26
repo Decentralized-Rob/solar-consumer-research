@@ -859,7 +859,7 @@
     "topic": "Securities litigation",
     "evidence": "Court order",
     "eventDate": "2019-03-04",
-    "summary": "The court consolidated Fink, Hall and Sanogo over investor disclosures about customer cancellations. The judge twice dismissed without prejudice. Sunrun reported final approval on March 4, 2019 of a $2.5 million settlement funded by insurers, with no admission of liability.",
+    "summary": "The consolidated shareholder actions alleged that cancellations were not promptly reflected in investor booking disclosures. Judge Chhabria twice dismissed without prejudice. Sunrun reported final approval of a $2.5 million insurer-funded settlement on March 4, 2019 without admitting liability. It compensated eligible investors, not solar customers.",
     "sources": [
       [
         "July 19, 2018 dismissal order (GovInfo PDF)",
@@ -872,9 +872,13 @@
       [
         "Second amended complaint (RECAP PDF)",
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.311169/gov.uscourts.cand.311169.68.0_1.pdf"
+      ],
+      [
+        "September 25, 2017 consolidated complaint, paragraphs 24–33 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.311169/gov.uscourts.cand.311169.45.0_1.pdf#page=8"
       ]
     ],
-    "related": null
+    "related": "/research/sunrun-sales-controls-investor-reporting"
   },
   {
     "id": "va-v-sunrun-nmd-2018",
@@ -1324,6 +1328,10 @@
       [
         "Citation in the Diaz opinion (PDF)",
         "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4"
+      ],
+      [
+        "Original complaint and filed exhibits (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.njd.494151/gov.uscourts.njd.494151.1.0.pdf"
       ]
     ],
     "related": "/research/sunrun-new-jersey-complaints-lawsuits"
@@ -1376,21 +1384,29 @@
     "id": "sf-c31",
     "name": "Purnell v. GoodLeap, Sunrun/Vivint",
     "state": "Pennsylvania",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Eastern District of Pennsylvania",
     "dockets": [
       "2:22-cv-02773"
     ],
     "topic": "Consumer and property",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "evidence": "Court order",
+    "eventDate": "2023-03-31",
+    "summary": "Purnell alleged that a 2018 Vivint salesperson promised savings and that she later received a $18,900 purchase and financing agreement she had not authorized. The March 31, 2023 federal court remanded the case to Philadelphia County and denied arbitration motions as moot, without deciding the merits. The underlying alleged sale preceded Sunrun’s acquisition of Vivint.",
     "sources": [
+      [
+        "March 31, 2023 memorandum (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-paed-2_22-cv-02773/pdf/USCOURTS-paed-2_22-cv-02773-0.pdf"
+      ],
+      [
+        "Remand order (GovInfo PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-paed-2_22-cv-02773/pdf/USCOURTS-paed-2_22-cv-02773-1.pdf"
+      ],
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/pennsylvania/paedce/2%3A2022cv02773/598803"
       ]
     ],
-    "related": null
+    "related": "/research/sunrun-38-billion-contract-validity"
   },
   {
     "id": "sf-c32",
@@ -1841,23 +1857,37 @@
   },
   {
     "id": "sf-n55",
-    "name": "Olsen v. Jurich et al. (Sunrun named)",
+    "name": "Sklar and Olsen derivative actions v. Fenster, Jurich et al.",
     "state": "California",
-    "court": "Federal district court",
+    "court": "U.S. District Court, Northern District of California",
     "dockets": [
-      "3:19-cv-02109"
+      "3:17-cv-03743",
+      "3:19-cv-02109",
+      "1:18-cv-00516 (Delaware; transferred)"
     ],
-    "topic": "Docket reference",
-    "evidence": "Docket reference",
-    "eventDate": null,
-    "summary": "The research index lists this docket. See the linked record for parties, filings and status.",
+    "topic": "Securities litigation",
+    "evidence": "Court order",
+    "eventDate": "2019-11-29",
+    "summary": "The shareholder derivative actions challenged cancellation reporting and alleged breach of fiduciary duties. Final judgment approved a separate settlement requiring periodic executive reporting on customer experience to the board and other governance measures for at least five years, subject to limited exceptions. No admission of liability. The Delaware Olsen action was transferred to California and consolidated with Sklar.",
     "sources": [
       [
-        "Public court record (mirror)",
-        "https://dockets.justia.com/docket/california/candce/3:2019cv02109/341010"
+        "August 29 court order with amended settlement terms, pages 11–12 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.37.0.pdf#page=11"
+      ],
+      [
+        "Final approval motion, pages 13–15 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.42.0.pdf#page=13"
+      ],
+      [
+        "November 29, 2019 final judgment (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.46.0_1.pdf#page=2"
+      ],
+      [
+        "June 7 order denying initial approval (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.34.0.pdf"
       ]
     ],
-    "related": null
+    "related": "/research/sunrun-sales-controls-investor-reporting"
   },
   {
     "id": "sf-n61",
@@ -2089,5 +2119,151 @@
     "summary": "Subject indexed in the Illinois Shines records obtained through FOIA. This entry summarizes the topic, not a court finding. The underlying files are not published here.",
     "sources": [],
     "related": null
+  },
+  {
+    "id": "sunrun-fbi-investigation-2017",
+    "name": "FBI corporate fraud investigation: Sunrun and SolarCity",
+    "state": "California",
+    "court": "Federal Bureau of Investigation, San Francisco",
+    "dockets": [],
+    "topic": "Federal investigation",
+    "evidence": "Official agency record",
+    "eventDate": "2021-04-14",
+    "summary": "FBI case 318A-SF-2174348 opened June 5, 2017 concerning customer totals and cancelled contracts. A December 28, 2018 closing memorandum says federal prosecutors declined further pursuit due to resource limitations and notes no outstanding leads or evidence. An April 2021 import records a December 14, 2018 consumer tip alleging disputed signature and underproduction in an inactive case. The FOIA release is not proof of the allegations or a disposition of the separate SEC inquiry.",
+    "sources": [
+      [
+        "June 5 opening memorandum (FOIA PDF)",
+        "https://www.plainsite.org/documents/download.html?id=3dd607#page=7"
+      ],
+      [
+        "December 28 closing memorandum (FOIA PDF)",
+        "https://www.plainsite.org/documents/download.html?id=3dd607#page=15"
+      ],
+      [
+        "December 2018 tip, imported April 2021 (FOIA PDF)",
+        "https://www.plainsite.org/documents/download.html?id=3dd607#page=11"
+      ]
+    ],
+    "related": "/research/sunrun-sales-controls-investor-reporting"
+  },
+  {
+    "id": "morales-v-sunrun-nj",
+    "name": "Morales v. Sunrun Inc.",
+    "state": "New Jersey",
+    "court": "Superior Court of New Jersey, Burlington County",
+    "dockets": [
+      "BUR-L-000722-23"
+    ],
+    "topic": "Signature disputes",
+    "evidence": "Court filing",
+    "eventDate": "2023-04-10",
+    "summary": "The complaint alleges a salesperson signed a solar agreement for Morales without authorization. Paragraphs 33–39 describe a DocuSign certificate showing the 42-page agreement sent at 3:27 p.m., opened at 3:28 and signed at 3:39; the named host signed at 3:40 but allegedly was not present. Morales says she first learned of the contract when billed in March 2023. No merits ruling has been verified.",
+    "sources": [
+      [
+        "April 10, 2023 state complaint, paragraphs 25–43 (Trellis court filing)",
+        "https://trellis.law/doc/175099951/complaint-with-jury-demand-for-bur-l-000722-23-submitted-by-rivers-noel-rivers-law-firm-llc-on-behalf-virginia-morales-against-sunrun-inc-sun-access-global-inc-xyz-corporation-1-10-john-doe-1-10"
+      ]
+    ],
+    "related": "/research/sunrun-new-jersey-complaints-lawsuits"
+  },
+  {
+    "id": "alves-v-sunrun-ma",
+    "name": "Alves v. Sunrun Inc.",
+    "state": "Massachusetts",
+    "court": "Bristol County Superior Court",
+    "dockets": [
+      "2373CV00493"
+    ],
+    "topic": "Consumer and property",
+    "evidence": "Court filing",
+    "eventDate": "2023-08-08",
+    "summary": "The complaint alleges Sunrun sought $6,542.53 on an inherited Vivint agreement from a person who never signed it and that the current owner never signed a transfer agreement. It describes deactivation, roof damage and a Chapter 93A demand; no merits ruling has been verified. The alleged original agreement predated Sunrun’s acquisition of Vivint.",
+    "sources": [
+      [
+        "August 8, 2023 complaint (Trellis court filing)",
+        "https://trellis.law/doc/173937129/complaint-electronically-filed"
+      ]
+    ],
+    "related": "/research/sunrun-25-year-solar-contracts"
+  },
+  {
+    "id": "amador-v-sunrun-ca",
+    "name": "Amador v. Sunrun Inc.",
+    "state": "California",
+    "court": "Riverside County Superior Court",
+    "dockets": [
+      "CVRI2305051"
+    ],
+    "topic": "Consumer and property",
+    "evidence": "Court filing",
+    "eventDate": "2023-09-25",
+    "summary": "A 2023 breach-of-contract complaint disputes energy output under a 2017 Sunrun BrightSave PPA. The complaint attaches contractual production and warranty terms. No merits ruling has been verified.",
+    "sources": [
+      [
+        "September 25, 2023 complaint and agreement exhibit (Trellis court filing)",
+        "https://trellis.law/doc/201641102/complaint"
+      ]
+    ],
+    "related": "/research/sunrun-25-year-solar-contracts"
+  },
+  {
+    "id": "martino-v-sunrun-ca",
+    "name": "Martino v. Sunrun and Vivint Solar",
+    "state": "California",
+    "court": "Santa Barbara County Superior Court",
+    "dockets": [
+      "21CV01556"
+    ],
+    "topic": "Signature disputes",
+    "evidence": "Court filing",
+    "eventDate": "2021-04-14",
+    "summary": "Martino alleged he signed a tablet to check eligibility in March 2019, did not receive the PPA and disputed the signature later shown on it. The complaint alleges continued billing and refusal to void the PPA after the customer sought cancellation. The alleged original Vivint sale predated Sunrun’s acquisition. No merits ruling has been verified.",
+    "sources": [
+      [
+        "April 14, 2021 complaint (Trellis court filing)",
+        "https://trellis.law/doc/251016191/complaint-for-damages-filed"
+      ]
+    ],
+    "related": "/research/sunrun-38-billion-contract-validity"
+  },
+  {
+    "id": "robb-v-sunrun-ca",
+    "name": "Robb v. Sunrun Inc.",
+    "state": "California",
+    "court": "Santa Clara County Superior Court",
+    "dockets": [
+      "23CV414587"
+    ],
+    "topic": "Consumer and property",
+    "evidence": "Court filing",
+    "eventDate": "2023-04-12",
+    "summary": "The purchasers alleged they had to execute a transfer agreement for an existing Vivint PPA to complete a 2017 home purchase. They sought declaratory relief and quiet title from Sunrun after the acquisition. No merits ruling has been verified.",
+    "sources": [
+      [
+        "April 12, 2023 complaint (Trellis court filing)",
+        "https://trellis.law/doc/159146050/complaint-unlimited-fee-applies-complaint"
+      ]
+    ],
+    "related": "/research/sunrun-25-year-solar-contracts"
+  },
+  {
+    "id": "kevorkian-v-sunrun-ca",
+    "name": "Kevorkian v. Sunrun Inc.",
+    "state": "California",
+    "court": "Fresno County Superior Court",
+    "dockets": [
+      "22CECG01709"
+    ],
+    "topic": "Consumer and property",
+    "evidence": "Court filing",
+    "eventDate": "2022-06-06",
+    "summary": "The complaint alleges ongoing overcharging, failure to close an account after repeated notification and installation damage. It includes billing records and solar agreement material. No merits ruling has been verified.",
+    "sources": [
+      [
+        "June 6, 2022 complaint (Trellis court filing)",
+        "https://trellis.law/doc/114844410/6-6-22-complaint-2021-sunrun-cmplt-civil-complaint-filed"
+      ]
+    ],
+    "related": "/research/sunrun-complaints-what-to-check"
   }
 ]

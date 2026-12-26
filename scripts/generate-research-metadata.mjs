@@ -73,6 +73,12 @@ export function getResearchStoriesForAuthor(authorSlug: string) {
 export function getLatestResearchStories(limit = 3) {
   return researchStories.slice(0, limit);
 }
+export function getRecentlyUpdatedResearchStories(limit = 5) {
+  return researchStories
+    .filter(story => story.dateModified > story.datePublished && Boolean(story.updateSummary))
+    .sort((a, b) => b.dateModified.localeCompare(a.dateModified) || b.datePublished.localeCompare(a.datePublished) || a.title.localeCompare(b.title))
+    .slice(0, limit);
+}
 export function getLatestResearchModifiedDate() {
   return researchStories.reduce(
     (latest, story) => story.dateModified > latest ? story.dateModified : latest,

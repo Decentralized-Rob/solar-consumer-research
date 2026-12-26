@@ -29,6 +29,10 @@ export default function MethodologyPage() {
         <p>Content moves through draft, review, and published states. Public-source material should include the original URL, publisher, source type, relevant jurisdiction or state coverage, and last verification date before publication.</p>
       </section>
       <section className="info-section">
+        <h2>Article updates</h2>
+        <p>Substantive new evidence is incorporated into the relevant existing article rather than republishing it at a different URL. The publication date is preserved; the updated date and a short summary identify the change. A TL;DR summarizes the complete revised story. Original record dates remain separate from the publication and review dates.</p>
+      </section>
+      <section className="info-section">
         <h2>How AI is used</h2>
         <p>AI may help locate and organize public records or prepare a draft. Before anything is published, the editor reviews the underlying sources, checks factual claims against them, and decides whether the work meets the site’s standards. AI output is never used as evidence.</p>
       </section>

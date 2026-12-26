@@ -34,7 +34,7 @@ if (!solarSalesFinancingStory) {
 export const sunrunHub = {
   href: "/companies/sunrun",
   title: "Sunrun Lawsuits, Class Actions and Settlements",
-  dateModified: "2026-11-15",
+  dateModified: "2026-12-26",
 };
 
 const latestSunrunResearchDate = researchStories
@@ -83,7 +83,7 @@ export const publishedDestinations: PublishedDestination[] = [
     trackerLabel: "Sunrun ethics & compliance: AllVoices, policies, leadership and reporting guide",
     showInTrackerDiscovery: true,
     sitemap: {
-      lastModified: "2026-09-28",
+      lastModified: "2026-12-26",
       changeFrequency: "weekly",
       priority: 0.95,
     },

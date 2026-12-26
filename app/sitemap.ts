@@ -34,7 +34,7 @@ const goodLeapPages = [
 export default function sitemap(): MetadataRoute.Sitemap {
   // Both feeds display stories in publication order, independent of court data edits.
   const latestPublication = getLatestEditorialStories(1)[0].date;
-  const updatesPageEdited = "2026-12-22";
+  const updatesPageEdited = getLatestResearchModifiedDate() > "2026-12-26" ? getLatestResearchModifiedDate() : "2026-12-26";
   const statePages = states.filter((state) => state.available).map((state) => {
     const reviewedDate = stateLastModifiedByCode[state.code] ?? "2026-08-21";
     const newestRelatedStoryDate = getResearchStoriesForState(state.code).reduce(
@@ -64,7 +64,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   return [
-    ...caseGuides.map(({ slug }) => ({ url: baseUrl + guidePath(slug) })),
+    ...caseGuides.map(({ slug }) => ({ url: baseUrl + guidePath(slug), ...(slug === "new-jersey" || slug === "2026" ? { lastModified: new Date("2026-12-26") } : {}) })),
     { url: baseUrl, lastModified: new Date(latestPublication), changeFrequency: "weekly", priority: 1 },
     { url: `${baseUrl}/research`, lastModified: new Date(getLatestResearchModifiedDate()), changeFrequency: "weekly", priority: 0.95 },
     { url: `${baseUrl}/stories`, lastModified: new Date(getLatestResearchModifiedDate()), changeFrequency: "daily", priority: 0.95 },
@@ -84,7 +84,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/updates`, lastModified: new Date(latestPublication > updatesPageEdited ? latestPublication : updatesPageEdited), changeFrequency: "weekly", priority: 0.7 },
     { url: `${baseUrl}/about`, lastModified: new Date("2026-08-21"), changeFrequency: "yearly", priority: 0.4 },
     { url: `${baseUrl}/authors/jules-young`, lastModified: new Date(getLatestResearchModifiedDate()), changeFrequency: "monthly", priority: 0.5 },
-    { url: `${baseUrl}/methodology`, lastModified: new Date("2026-08-21"), changeFrequency: "yearly", priority: 0.5 },
+    { url: `${baseUrl}/methodology`, lastModified: new Date("2026-12-26"), changeFrequency: "yearly", priority: 0.5 },
     { url: `${baseUrl}/technology`, lastModified: new Date("2026-08-23"), changeFrequency: "monthly", priority: 0.4 },
     { url: `${baseUrl}/corrections`, lastModified: new Date("2026-08-16"), changeFrequency: "yearly", priority: 0.3 },
     { url: `${baseUrl}/privacy`, lastModified: new Date("2026-08-16"), changeFrequency: "yearly", priority: 0.2 },

@@ -14,10 +14,12 @@ export const story = {
   lede: "A New Jersey judge identified five Sunrun cases involving disputed customer signatures. The court record shows a recurring question about what customers saw and approved when sales documents were signed electronically.",
   publishedAt: "November 5, 2026",
   datePublished: "2026-11-05",
-  dateModified: "2026-12-02",
+  dateModified: "2026-12-26",
+  tldr: "In Diaz, a New Jersey federal judge linked five Sunrun signature disputes. The court ordered discovery into consent, not a final finding of forgery. A separate 2023 Morales complaint describes disputed DocuSign timestamps, control of a salesperson’s tablet and delayed contract delivery.",
+  updateSummary: "Added the original Morales state complaint, its DocuSign chronology and a link to the expanded New Jersey case guide.",
   stateCodes: ["NJ"],
   companies: ["Sunrun"],
-  topics: ["New Jersey Sunrun lawsuits", "electronic signatures", "solar power purchase agreements", "consumer consent", "Diaz v Sunrun"],
+  topics: ["New Jersey Sunrun lawsuits", "electronic signatures", "solar power purchase agreements", "consumer consent", "Diaz v Sunrun", "Morales v Sunrun", "DocuSign"],
   articleSection: "Investigation",
   section: "Research",
   featured: false,
@@ -44,6 +46,8 @@ export const articleConfig = {
     { "@type": "AdministrativeArea" as const, name: "New Jersey" },
   ],
   sources: [
+    { name: "Morales v. Sunrun original state court complaint, paragraphs 25\u201343", url: "https://trellis.law/doc/175099951/complaint-with-jury-demand-for-bur-l-000722-23-submitted-by-rivers-noel-rivers-law-firm-llc-on-behalf-virginia-morales-against-sunrun-inc-sun-access-global-inc-xyz-corporation-1-10-john-doe-1-10", datePublished: "2023-04-10" },
+
     { name: "Diaz v. Sunrun, July 18, 2025 opinion", url: diazOpinion, publisher: "U.S. District Court for the District of New Jersey", datePublished: "2025-07-18" },
     { name: "Diaz v. Sunrun case docket and disposition", url: diazDocket },
     { name: "Baldassano v. Sunrun, complaint and filed exhibits", url: baldassanoComplaint, datePublished: "2022-04-11" },
@@ -62,7 +66,6 @@ export function SunrunNewJerseyBody() {
     <section className="info-section">
       <p>Magda Diaz said she signed one page on a salesperson&apos;s tablet at her Clementon home. The document Sunrun later relied on was a 25-year power purchase agreement bearing electronic signatures attributed to her and her husband. In a <a href={diazOpinion} target="_blank" rel="noreferrer">July 2025 opinion</a>, Chief U.S. District Judge Renée Marie Bumb declined to send the dispute to arbitration before the parties investigated whether the homeowners had agreed to it.</p>
       <p>Bumb named four other New Jersey cases involving what she called “strikingly similar allegations of forged customer signatures.” Together with Diaz, they form a five-case court record. Her footnote turns a single dispute into a documented New Jersey case trail.</p>
-      <p className="page-updated">Last reviewed November 5, 2026.</p>
     </section>
 
     <section className="info-section">
@@ -81,6 +84,12 @@ export function SunrunNewJerseyBody() {
         <tr><th scope="row">Tighe v. Sunrun</th><td>Bumb also named Tighe. The <a href={tigheDocket} target="_blank" rel="noreferrer">accessible docket</a> names Bright Planet Solar and Green State Energy Solutions alongside Sunrun and records Sunrun&apos;s crossclaim against those companies.</td></tr>
       </tbody></table></div>
       <p>In Diaz, Baldassano and Valerio, judges ordered further examination of disputed assent. The Pereira and Tighe dockets complete the set Bumb identified.</p>
+    </section>
+
+    <section className="info-section" id="morales">
+      <h2>Another New Jersey signature dispute: Morales v. Sunrun</h2>
+      <p>The <a href="https://trellis.law/doc/175099951/complaint-with-jury-demand-for-bur-l-000722-23-submitted-by-rivers-noel-rivers-law-firm-llc-on-behalf-virginia-morales-against-sunrun-inc-sun-access-global-inc-xyz-corporation-1-10-john-doe-1-10">April 10, 2023 complaint in Morales v. Sunrun, BUR-L-000722-23, paragraphs 25–43</a> describes a 42-page agreement and its electronic signing certificate: sent 3:27 p.m., viewed 3:28 p.m. and signed 3:39 p.m. The listed signing host completed his signature at 3:40 p.m. Morales alleged the host was not present and that the salesperson had sole control of the tablet; she said she first learned of the agreement when billed in March 2023. These are the plaintiff’s allegations and description of the certificate; no final ruling on them has been verified here.</p>
+      <p>Morales is an additional state-court filing, not one of the five cases identified by Judge Bumb. See the <Link href="/cases/sunrun/new-jersey">New Jersey court-record guide</Link> for the five federal case references and the separate Morales complaint.</p>
     </section>
 
     <section className="info-section">

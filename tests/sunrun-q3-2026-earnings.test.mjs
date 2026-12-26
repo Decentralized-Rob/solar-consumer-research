@@ -27,7 +27,7 @@ test("Sunrun Q3 earnings results have indexable finance-search metadata and attr
   assert.match(html, /0\.56 in diluted earnings per share/);
   assert.match(html, /Subscriber additions fell 24%/);
   assert.match(html, /\$6 million in Cash Generation/);
-  assert.match(html, /2026-11-07/);
+  assert.match(html, /2026-12-26/);
   assert.match(html, /37,595 Sunrun solar contracts backing securities/);
   assert.match(html, /rel="canonical"[^>]*sunrun-q3-2026-earnings|sunrun-q3-2026-earnings[^>]*rel="canonical"/i);
   assert.match(html, /"@type":"Article"/);

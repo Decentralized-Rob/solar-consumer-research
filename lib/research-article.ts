@@ -24,6 +24,8 @@ export type ResearchStory = {
   publishedAt: string;
   datePublished: string;
   dateModified: string;
+  tldr?: string;
+  updateSummary?: string;
   stateCodes: string[];
   companies: string[];
   topics: string[];

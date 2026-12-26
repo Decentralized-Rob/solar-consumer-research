@@ -19,7 +19,7 @@ test("Sunrun guides expose source links without submitting a search", async () =
   const titles = new Set();
   for (const html of [index, archive]) titles.add(html.match(/<title>(.*?)<\/title>/)[1]);
   for (const [slug, ids] of Object.entries({
-    "new-jersey": ["diaz-v-sunrun", "valerio-v-sunrun", "pereira-v-sunrun"],
+    "new-jersey": ["diaz-v-sunrun", "valerio-v-sunrun", "pereira-v-sunrun", "sf-c27", "sf-c28", "morales-v-sunrun-nj"],
     vivint: ["arizona-v-sunrun", "vivint-v-sunrun"],
     2026: ["gol-v-sunrun", "banks-v-sunrun", "strickland-v-sunrun", "mishler-v-sunrun", "dow-v-sunrun"],
   })) {
