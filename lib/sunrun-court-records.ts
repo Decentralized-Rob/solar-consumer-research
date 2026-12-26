@@ -1,3 +1,4 @@
+import additions from "./sunrun-court-additions.json" with { type: "json" };
 import corpus from "./sunrun-court-corpus.json" with { type: "json" };
 
 export const courtRecordsPath = "/cases/sunrun-court-records";
@@ -1304,7 +1305,33 @@ reviewed.push(...([
   }
 ] satisfies Case[]));
 
-export const courtRecords: Case[] = [...reviewed, ...corpus as Case[]];
+export const courtSortOptions = [
+  { value: "newest", label: "Newest court activity" },
+  { value: "oldest", label: "Oldest court activity" },
+  { value: "added", label: "Recently added" },
+  { value: "az", label: "Case name (A–Z)" },
+] as const;
+
+const addedById = new Map(Object.entries(additions).flatMap(([timestamp, ids]) =>
+  ids.map(id => [id, timestamp] as const)
+));
+const collator = new Intl.Collator("en", { sensitivity: "base", numeric: true });
+function byName(a: Case, b: Case) {
+  return collator.compare(a.name, b.name) || a.id.localeCompare(b.id);
+}
+
+function byActivity(a: Case, b: Case, oldest = false) {
+  if (!a.eventDate || !b.eventDate) {
+    return Number(!a.eventDate) - Number(!b.eventDate) || byName(a, b);
+  }
+  return (oldest ? 1 : -1) * a.eventDate.localeCompare(b.eventDate) || byName(a, b);
+}
+
+export const courtRecords = [...reviewed, ...corpus as Case[]].map(record => {
+  const addedAt = addedById.get(record.id);
+  if (!addedAt) throw new Error("Missing index publication date for " + record.id);
+  return { ...record, addedAt };
+}).sort(byActivity);
 
 export const courtRecordStats = {
   indexedRecords: courtRecords.length,
@@ -1314,10 +1341,15 @@ export const courtRecordStats = {
 };
 
 const fold = (value: string) => value.toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "").replace(/[^a-z0-9]/g, "");
-export function filterCourtRecords({q="",state="",topic="",evidence=""}: {q?:string;state?:string;topic?:string;evidence?:string}) {
+export function filterCourtRecords({q="",state="",topic="",evidence="",sort="newest"}: {q?:string;state?:string;topic?:string;evidence?:string;sort?:string}) {
   const terms = q.trim().slice(0,120).split(/\s+/).map(fold).filter(Boolean);
-  return courtRecords.filter(r => {
+  const matches = courtRecords.filter(r => {
     const haystack = fold(["Sunrun",r.name,r.state,r.court,r.topic,r.evidence,r.summary,r.caseReference,r.sourceExcerpt?.text,...(r.attachments ?? []),...r.sources.map(([label]) => label),...r.dockets].join(" "));
     return (!state || state === r.state) && (!topic || topic === r.topic) && (!evidence || evidence === r.evidence) && terms.every(t => haystack.includes(t));
   });
+  // Stable sorting keeps each publication batch in newest activity order.
+  if (sort === "added") return matches.sort((a, b) => b.addedAt.localeCompare(a.addedAt));
+  if (sort === "oldest") return matches.sort((a, b) => byActivity(a, b, true));
+  if (sort === "az") return matches.sort(byName);
+  return matches;
 }

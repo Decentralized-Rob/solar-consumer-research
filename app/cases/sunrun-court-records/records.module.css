@@ -39,3 +39,8 @@
 .recordGuide > p{margin:.45rem 0 .8rem}
 .indexLinks{display:flex;flex-wrap:wrap;gap:.15rem 1.1rem}
 .indexLinks a{display:inline-flex;align-items:center;min-height:2.5rem;color:#0c606c;text-decoration:underline;text-underline-offset:.2em}
+
+.sort{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.6rem}
+.sort + .tip{margin-bottom:.6rem}
+@media(max-width:36rem){.sort{grid-template-columns:minmax(0,1fr) auto}.sort label{grid-column:1/-1}}
+@media(max-width:26rem){.sort{grid-template-columns:minmax(0,1fr)}}
