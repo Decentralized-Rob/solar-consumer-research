@@ -262,3 +262,14 @@ test("reconciliation counts distinguish court references and agency records", as
   assert.equal(citations.sources.filter(([,url])=>url.includes("CitationViolationDisclosure")).length,18);
   assert.ok(filterCourtRecords({q:"2-2017-2803"}).some(r=>r.id===citations.id));
 });
+
+
+test("Murphy transfer aliases identify the same case without claiming original-order review", () => {
+  for (const q of ["1:25-cv-11708","4:25-cv-11708"]) {
+    const [record]=filterCourtRecords({q});
+    assert.equal(record.id,"sf-n53");
+    assert.equal(record.evidence,"Docket reference");
+    assert.equal(record.eventDate,"2025-09-02");
+    assert.match(record.summary,/staying the case/);
+  }
+});
