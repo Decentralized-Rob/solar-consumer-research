@@ -8,6 +8,12 @@ The default order is newest cited activity first. Both chronological orders use 
 
 “Recently added” orders entries by the first release that included each ID. Within a release, the newest cited activity comes first. The initial batches in `lib/sunrun-court-additions.json` use UTC merge times from the history of both data files on main, starting at a351e72. Dates display in Eastern time. Add new IDs once under their release timestamp. Keep the original timestamp when updating an existing record.
 
+## Reviewing missing dates
+
+For federal dockets, record the federal filing date separately from the date of the specific entry summarized. Use the date an order, minute entry or notice appeared on the docket. A future hearing date, a scheduled deadline or the retrieval date of a mirror cannot establish later activity. A termination date alone does not establish the outcome. Identify the source and retain the original publication batch.
+
+For Illinois Shines topics, identify the notice or warning and distinguish it from later responses and findings. Use the date of the notice itself when the folder name differs. A topic covering several notices should show the individual dates. Exclude consumer details and private file links.
+
 ## Coverage
 
 The December 26, 2026 reconciliation includes **153 indexed entries across 18 jurisdictions**, with 139 court entries and 14 regulatory topics. One court entry is a provisional provider reference without a verified official docket number. California and Illinois contribute regulatory topics. Counts are derived from the published records in `courtRecordStats` and displayed separately on the page.
