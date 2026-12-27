@@ -24,6 +24,33 @@ export const researchStories: ResearchStory[] = [
   featured: false,
 },
   {
+  id: "massachusetts-solar-bill-section-113",
+  slug: "massachusetts-solar-bill-section-113",
+  href: "/research/massachusetts-solar-bill-section-113",
+  title:
+    "What Massachusetts’ proposed solar investigation could mean for Sunrun and other solar companies",
+  deck: "Sunrun’s share of matched Massachusetts solar complaints rose from 11.7% to 34.1% in three years. We looked at the records lawmakers could request under Section 113.",
+  lede: "In 2022, 63 of the 537 Massachusetts solar complaints we found in both Attorney General data files named Sunrun. In 2025, that number rose to 162, even as the total fell to 475. Sunrun’s share went from 11.7% to 34.1%.",
+  summary:
+    "Sunrun appeared in 162 of 475 Massachusetts solar complaints we matched for 2025. Section 113 would let a state working group ask companies for records.",
+  seoTitle: "Sunrun and Massachusetts’ proposed solar review | Section 113",
+  articleSection: "Massachusetts solar research",
+  publishedAt: "December 27, 2026",
+  datePublished: "2026-12-27",
+  dateModified: "2026-12-27",
+  stateCodes: ["MA"],
+  companies: ["Sunrun"],
+  topics: [
+    "Section 113",
+    "S.3166",
+    "solar complaints",
+    "production guarantees",
+    "solar contracts",
+    "Chapter 93A",
+  ],
+  section: "Research",
+},
+  {
   id: "massachusetts-solar-cost-2026",
   slug: "massachusetts-solar-cost-2026",
   href: "/research/massachusetts-solar-cost-2026",
