@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { stateUtility } from "../../../lib/state-utility";
 import Link from "next/link";
 import { InfoPage } from "../../../components/info-page";
 import { AccountPanel } from "../../../components/account-panel";
@@ -8,7 +9,7 @@ const sources = {
   agComplaint: "https://www.maine.gov/ag/online-services/complaint-form",
   agAds: "https://www.maine.gov/ag/consumer-protection/consumer-issues-scam/solar-advertisements-advisory-thu-01292026-0751",
   opaSolar: "https://www.maine.gov/meopa/solar",
-  pucComplaint: "https://www.maine.gov/mpuc/consumer-assistance/file-complaint",
+  pucComplaint: stateUtility.ME.url,
   pucReport: "https://www.maine.gov/mpuc/sites/maine.gov.mpuc/files/inline-files/2025%20Annual%20Report%20Final.pdf",
   solarDisclosure: "https://www.maine.gov/energy/initiatives/renewable-energy/solar",
   warrantyLaw: "https://legislature.maine.gov/statutes/10/title10sec1491.html",
@@ -43,7 +44,7 @@ export default function MaineHubPage() {
         "@id": canonicalUrl,
         name: "Maine Solar Consumer Research & Complaint Routes",
         description: "Maine reporting, consumer guides, and official complaint and public-source links for solar customers.",
-        dateModified: "2026-08-29",
+        dateModified: "2026-12-27",
         inLanguage: "en-US",
         spatialCoverage: { "@type": "AdministrativeArea", name: "Maine" },
         isPartOf: { "@id": "https://solarcomplaint.com/#website" },
@@ -72,7 +73,7 @@ export default function MaineHubPage() {
         className="maine-hub-page"
         eyebrow="Maine consumer research"
         title="Maine solar: records, guides, and official sources."
-        lede="A Maine-focused front door to documented reporting, practical consumer information, and the agencies that handle different parts of a solar problem. This is public-source research, not legal advice."
+        lede="For missing community solar credits, match the subscription invoice to the utility bill. For unfinished installation work, start with the signed agreement and the permit record."
       >
         <nav className="case-question-links" aria-label="Maine hub navigation">
           <a href="#maine-record">Maine record</a>
@@ -156,7 +157,7 @@ export default function MaineHubPage() {
             <a href={sources.pucComplaint} target="_blank" rel="noreferrer">
               <span>Maine Public Utilities Commission</span>
               <strong>Utility billing, service, or regulated issue</strong>
-              <p>Consumer Assistance explains the PUC complaint process and its scope.</p>
+              <p>{stateUtility.ME.guidance}</p>
               <b>Open PUC complaint route</b>
             </a>
             <a href={sources.opaSolar} target="_blank" rel="noreferrer">

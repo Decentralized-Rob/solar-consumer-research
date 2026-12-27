@@ -1,3 +1,5 @@
+import { UtilityHelp } from "./utility-help";
+import { stateUtility } from "../lib/state-utility";
 import { statePageDate } from "../lib/state-page-date";
 import { courtRecords, courtRecordsPath, courtRecordsUpdated } from "../lib/sunrun-court-records";
 import Link from "next/link";
@@ -9,6 +11,10 @@ import { consumerProtectionByState, getStateSolarCase } from "../lib/state-resea
 import { getTitanStateBankruptcy, titanBankruptcyCourtUrl } from "../lib/titan-state-research";
 
 const featuredConsumerRecord: Partial<Record<string, string>> = {
+  MA: "gomez-v-sunrun",
+  CT: "mishler-v-sunrun",
+  TX: "hilliard-v-sunrun",
+  NM: "griffin-v-vivint-sunrun-nmd",
   CA: "ca-cslb-n2026-142",
   IL: "il-warning",
   MD: "taylor-v-sunrun",
@@ -17,6 +23,7 @@ const featuredConsumerRecord: Partial<Record<string, string>> = {
 };
 
 export function StateResourcePage({ state }: { state: { code: string; name: string; available: boolean } }) {
+  const utility = stateUtility[state.code];
   const consumerProtection = consumerProtectionByState[state.code];
   const solarCase = getStateSolarCase(state.code);
   const relatedResearch = getResearchStoriesForState(state.code);
@@ -54,6 +61,8 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
       titanBankruptcy && { "@type": "Thing", name: `Titan Solar Power ${state.name}` },
     ].filter(Boolean),
     relatedLink: [
+      utility.url,
+      ...(utility.resource ? [utility.resource.url] : []),
       ...(localRecords.length ? [`https://solarcomplaint.com${recordsUrl}`] : []),
       ...(state.code === "CT" ? [
         "https://solarcomplaint.com/cases/connecticut-attorney-general-sunrun-lawsuit",
@@ -137,11 +146,15 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
         {state.code === "MN" && <p><Link href="/goodleap/states/minnesota">Minnesota’s solar financing lawsuit and lender records</Link></p>}
         {state.code === "VA" && <p><Link href="/goodleap/states/virginia">Virginia’s solar financing lawsuit and court records</Link></p>}
         {state.code === "IL" && <p>For a project in Illinois Shines, you can also <a href="https://illinoisshines.com/consumer-complaint-center/" target="_blank" rel="noreferrer">report a problem to the program</a> or review its complaint reports.</p>}
+        {state.code === "MT" && <p><a href="https://dojmt.gov/wp-content/uploads/100-Consumer-Complaint-Form-1.pdf" target="_blank" rel="noreferrer">Download Montana’s consumer complaint form (PDF)</a> for mail or fax.</p>}
         <p className="state-source-note">Name the seller, installer and finance company. Give the date of each disputed charge or missed appointment and say what would resolve the problem. Attach the relevant contract pages, bills or messages. Keep a copy of your submission and its confirmation number.</p>
+        <p><a href="#utility-bill">Problem with the electric bill or a missing credit?</a></p>
         <p><Link href="/guides/solar-complaint-record-checklist">Which records should I include?</Link></p>
         {sunrunHubState && <p><Link href="/research/sunrun-complaints-what-to-check">Sunrun complaints: common problems and how to file</Link></p>}
         {state.code === "MA" && <p><Link href="/guides/massachusetts-sunrun-complaint">Massachusetts Sunrun complaint center: filing routes and records to gather →</Link></p>}
       </section>
+
+      <UtilityHelp code={state.code} />
 
       {currentEnforcementSources.length > 0 && (
         <section id="current-enforcement-sources" className="state-source-section" aria-labelledby="current-enforcement-sources-title">
@@ -212,7 +225,8 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
             <small>{localExample.court} · {localExample.evidence}</small>
             <a href={localExample.sources[0][1]} target="_blank" rel="noreferrer">{localExample.sources[0][0]}</a>
           </>}
-          <p>The database also covers matters outside residential sales. Each entry represents a case or agency topic and may contain several filings.</p>
+          {state.code === "MA" && <p><Link href="/research/massachusetts-solar-bill-section-113">Compare complaints naming Sunrun with the Massachusetts solar complaint data</Link></p>}
+          <p>{localExample ? "The index also includes other types of disputes." : "The state filter includes all indexed matters, even those unrelated to residential solar sales."} A case can have several filings.</p>
           <Link href={recordsUrl}>View {localRecords.length} {state.name} {localRecords.length === 1 ? "record" : "records"} and available sources →</Link>
         </section>
       )}

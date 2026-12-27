@@ -104,6 +104,8 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
             <figcaption><a href={r.sourceExcerpt.url}>{r.sourceExcerpt.label}</a></figcaption>
           </figure> : null}
           {r.sources.length || r.related ? <ul className={styles.sources}>{r.sources.map(([label,url])=><li key={url}><a href={url}>{label}</a></li>)}
+          {r.id === "griffin-v-sunrun-national-grid" && <li><a href="https://www.mass.gov/info-details/how-to-search-court-dockets">Massachusetts court search instructions</a></li>}
+          {(r.id === "wojciechowski-v-sunrun" || r.id === "morales-v-sunrun-nj") && <li><a href="https://www.njcourts.gov/public/find-a-case/civil-and-foreclosure-public-access">New Jersey civil case search (account required)</a></li>}
           {r.related ? <li><Link href={r.related}>Related SolarComplaint reporting</Link></li> : null}</ul> : null}
           <FilingDetails record={r} expanded={Boolean(q)} />
           {r.attachments?.length ? <details open={searching}>

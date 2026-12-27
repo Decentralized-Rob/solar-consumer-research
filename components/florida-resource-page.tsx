@@ -1,3 +1,4 @@
+import { UtilityHelp } from "./utility-help";
 import Link from "next/link";
 import { getStateSolarCase } from "../lib/state-research";
 import { getTitanStateBankruptcy, titanBankruptcyCourtUrl } from "../lib/titan-state-research";
@@ -149,7 +150,7 @@ export function FloridaResourcePage() {
   return (
     <InfoPage
       className="state-resource-page florida-resource-page"
-      eyebrow="Florida solar consumer resources · reviewed September 6, 2026"
+      eyebrow="Florida solar consumer resources · utility resources updated December 27, 2026"
       title="Sunrun Roof Dispute in Florida: Homeowner Alleged $8,000 Removal Cost and $35,000 Buyout"
       lede="A Florida homeowner alleged that Sunrun would not remove its solar panels so she could replace a leaking roof unless she signed a new agreement and paid more than $8,000. When she sought cancellation instead, she alleged Sunrun demanded about $35,000 to buy out the contract."
     >
@@ -158,6 +159,7 @@ export function FloridaResourcePage() {
       <nav className="florida-hero-action" aria-label="Featured Florida case">
         <a href="#sunrun-roof-case">Read the Florida case →</a>
       </nav>
+      <UtilityHelp code="FL" />
 
       <section className="florida-help-strip" aria-labelledby="florida-help-title">
         <div>

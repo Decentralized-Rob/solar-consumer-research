@@ -14,7 +14,7 @@ export const story = {
   openGraphTitle: "Sunrun Solar Design Changes: SEC Records and Change Orders",
   socialDescription: "Sunrun described final-plan reviews in 2015. A 2026 SEC-filed KPMG report records discrepancies in system capacity, payments and escalators.",
   twitterDescription: "What Sunrun’s 2015 design-change process and 2026 KPMG asset-data report show about solar contracts and approvals.",
-  lede: "Sunrun told investors it checked final solar designs against signed contracts and processed change orders when needed. Eleven years later, an SEC-filed KPMG report documented discrepancies in the system sizes and payment terms of sampled solar assets. The records show why a homeowner’s approved design and final contract details matter.",
+  lede: "When a solar design changes, which version did the homeowner sign? A KPMG review filed with the SEC shows why the original proposal alone may leave that question open.",
   publishedAt: "October 16, 2026",
   datePublished: "2026-10-16",
   tldr: "KPMG found two sizes for the same system, 1.84 kW and 2.28 kW. Another file listed a monthly payment of $95.72 where the comparison record showed $102.41. The discrepancies alone do not tell us what the customers approved or paid.",

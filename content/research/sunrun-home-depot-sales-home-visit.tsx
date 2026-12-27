@@ -49,9 +49,7 @@ export function SunrunHomeDepotBody() {
 
 
       <section className="info-section">
-        <p>A Home Depot shopper says he was in the plumbing section when a Sunrun salesperson approached him about solar. He said he gave his real address but made up the phone number and email.</p>
-        <p>The shopper later wrote on Reddit that someone showed up at his house while he was sleeping. The story was picked up September 16 by The Cool Down, where it turned into a debate over an increasingly familiar part of shopping at big-box stores: getting pitched on home services when you came in for something else.</p>
-        <p><a href={coolDownSource} target="_blank" rel="noreferrer">Read The Cool Down’s September 16 report</a></p>
+        <p>In a Reddit post quoted by <a href={coolDownSource} target="_blank" rel="noreferrer">The Cool Down on September 16</a>, the shopper said the conversation started in the plumbing aisle. He identified the salesperson as a Sunrun representative.</p>
       </section>
 
       <section className="info-section">

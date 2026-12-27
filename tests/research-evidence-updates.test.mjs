@@ -57,3 +57,19 @@ test("primary records and different legal postures are linked in the revised art
   assert.match(nj,/not one of the five cases identified by Judge Bumb/);
   assert.ok(nj.includes("trellis.law/doc/175099951"));
 });
+
+test("each research page uses a single introduction and puts revision notes after the reporting", async () => {
+  for (const story of researchStories) {
+    const html = (await render(story.href)).split("<main")[1].split("</main>")[0];
+    const lead = story.lede || story.deck;
+    assert.ok(lead.trim().length, story.href);
+    assert.equal((html.match(/aria-label="Article summary"/g) || []).length, story.tldr ? 1 : 0, story.href);
+    if (story.tldr) {
+      assert.notEqual(story.tldr, lead, story.href);
+      assert.ok(html.indexOf('aria-label="Article summary"') < html.indexOf("<h2"), story.href);
+    }
+    if (story.updateSummary && story.dateModified > story.datePublished) {
+      assert.ok(html.indexOf('aria-label="What’s new"') > html.indexOf("<h2"), story.href);
+    }
+  }
+});

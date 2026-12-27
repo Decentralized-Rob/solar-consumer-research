@@ -3,6 +3,7 @@ import test from "node:test";
 import worker from "../dist/server/index.js";
 import { states, stateSlug } from "../lib/content.ts";
 import { consumerProtectionByState, getStateSolarCase } from "../lib/state-research.ts";
+import { stateUtility } from "../lib/state-utility.ts";
 import { courtRecords } from "../lib/sunrun-court-records.ts";
 
 async function render(path) {
@@ -25,6 +26,15 @@ test("all state pages show local filing resources and consistent modification da
     const entry = sitemap.split("</url>").find(s => s.includes("<loc>https://solarcomplaint.com" + path + "</loc>"));
     const date = entry?.match(/<lastmod>([\d-]+)/)?.[1];
     assert.ok(date && html.includes('"dateModified":"' + date + '"'), path);
+    const utility = stateUtility[state.code];
+    assert.ok(utility?.url.startsWith("https://"), path);
+    assert.ok(body.includes('href="' + utility.url.replaceAll("&", "&amp;") + '"'), path);
+    assert.ok(body.includes(utility.guidance.slice(0, 18)), path);
+    if (utility.resource) assert.ok(body.includes(utility.resource.url), path);
+    if (!["AZ", "ME"].includes(state.code)) {
+      assert.equal(body.split('id="utility-bill"').length, 2, path);
+      assert.ok(body.includes("What to ask the utility"), path);
+    }
     const solarCase = getStateSolarCase(state.code);
     if (solarCase) assert.equal(solarCase.location, state.name, path);
     if (courtRecords.some(record => record.state === state.name)) {

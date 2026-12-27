@@ -14,7 +14,7 @@ export const story = {
   openGraphTitle: "Sunrun's $38.9 Billion Contract Question",
   socialDescription: "Sunrun’s SEC filings describe signed customer agreements. In New Jersey, homeowners disputed signatures and courts ordered limited discovery into whether agreements were formed.",
   twitterDescription: "Sunrun Q3 2026: $38.9B in future contracted revenue, repeated signed-agreement language, and court disputes over signatures.",
-  lede: "Sunrun's November 4 SEC filing reports $38.9 billion in contracted but unrecognized revenue. Five years of language about signed customer agreements now sit beside federal litigation over who actually signed them.",
+  lede: "Sunrun counts on payments over the life of its customer agreements. What happens when homeowners say they never signed?",
   publishedAt: "November 5, 2026",
   datePublished: "2026-11-05",
   dateModified: "2026-12-27",

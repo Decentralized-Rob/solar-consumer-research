@@ -22,7 +22,7 @@ export const story = {
   openGraphTitle: "Still Paying a Titan Solar Power Loan? The FTC Holder Rule May Matter",
   socialDescription: "Titan is gone, but the loan may still be tied to the original sale in a way many homeowners do not realize.",
   twitterDescription: "Still paying a Titan Solar Power loan? One paragraph in the financing agreement may matter.",
-  lede: "Titan Solar Power is gone. The loan may not be as separate from the original sale as it looks.",
+  lede: "Still paying a Titan Solar Power loan? Check the financing agreement for the FTC Holder Rule notice. In a covered transaction, it may preserve claims or defenses against the holder of the loan. Titan’s bankruptcy alone does not cancel the debt.",
   articleSection: "Consumer Research",
   publishedAt: "October 4, 2026",
   datePublished: "2026-10-04",

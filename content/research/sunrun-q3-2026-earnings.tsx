@@ -14,7 +14,7 @@ export const story = {
   openGraphTitle: "Sunrun Q3 Earnings: Consumer Complaints and Wall Street\'s Solar Contracts",
   socialDescription: "Sunrun reported $1.10B in Q3 revenue as subscriber additions fell 24% year over year. Connecticut disputes and securities financing put customer contracts in focus.",
   twitterDescription: "Sunrun Q3 2026: $1.10B revenue, $0.56 diluted EPS, $6M Cash Generation, and the consumer contracts behind long-term solar financing.",
-  lede: "Sunrun reported $1.10 billion in third-quarter revenue, but subscriber additions fell 24% from a year earlier. The results land amid a Connecticut settlement and fresh questions about the customer agreements behind solar financing.",
+  lede: "How much cash did Sunrun generate as revenue grew and subscriber additions fell? Sunrun’s November filing gives two figures, separated by $50 million in equipment investments.",
   publishedAt: "November 2, 2026",
   datePublished: "2026-11-02",
   dateModified: "2026-12-27",
@@ -87,6 +87,7 @@ export function SunrunQ3EarningsBody() {
 
     <section className="info-section">
 
+      <p><a href={sunrunQ3Results} target="_blank" rel="noreferrer">Sunrun reported</a> $6 million in Cash Generation, a non-GAAP measure. Excluding $50 million in net equipment safe-harbor investments brought that figure to $56 million.</p>
       <p>The October 23 <a href={ctSettlement} target="_blank" rel="noreferrer">Connecticut settlement</a> requires review of covered fraud claims and allows remedies including contract cancellations and restitution. <a href={kbra} target="_blank" rel="noreferrer">KBRA identifies 37,595 Sunrun solar contracts backing securities</a>. The question remains how canceled or disputed customer agreements are reflected in the company&apos;s financial and financing records.</p>
 
       <h2>The customer contracts behind Sunrun’s earnings</h2>
@@ -98,7 +99,6 @@ export function SunrunQ3EarningsBody() {
     <section id="estimates" className="info-section">
       <h2>Sunrun Q3 2026 earnings: results versus earlier forecasts</h2>
       <p>Sunrun&apos;s <a href={sunrunQ3Results} target="_blank" rel="noreferrer">November 4 earnings release</a> reported $1,099.5 million in revenue, $153.2 million in net income attributable to common stockholders and $0.56 in diluted earnings per share. Revenue was 52% higher than a year earlier. The company added 22,957 subscribers, 24% fewer than in Q3 2025, and revised its full-year Cash Generation outlook to approximately $200 million excluding equipment safe-harbor investments, down from a prior range of $200 million to $375 million on that basis.</p>
-      <p>Sunrun reported $6 million in Cash Generation, a non-GAAP measure. Excluding $50 million in net equipment safe-harbor investments brought that figure to $56 million.</p>
       <p>Before the release, <a href={zacksForecast} target="_blank" rel="noreferrer">Zacks Equity Research reported on October 28</a> a forecast of $0.26 per share on $804.1 million in third-quarter revenue. Zacks said the earnings-per-share consensus had risen nearly 50% over the preceding month. <a href={novemberPreview} target="_blank" rel="noreferrer">Daily Political’s November 3 preview</a> put the forecast at $0.2009 per share on $757.53 million in revenue. <a href={marketbeatForecast} target="_blank" rel="noreferrer">MarketBeat’s results page</a> lists the same revenue estimate and a lower earnings estimate of $0.1616 per share.</p>
 
       <p>Price targets tell another part of the story. <a href={tipranksTargets} target="_blank" rel="noreferrer">TipRanks</a> and <a href={marketbeatTargets} target="_blank" rel="noreferrer">MarketBeat</a> report October reductions from Morgan Stanley ($15 to $10), JPMorgan ($14 to $12), Goldman Sachs ($13 to $11), BMO Capital Markets ($10.50 to $7.75) and Mizuho ($18 to $15). Most of those revisions preceded Connecticut&rsquo;s October 23 announcement. They show analysts had already been reassessing Sunrun ahead of the next results, even as some maintained positive ratings.</p>
