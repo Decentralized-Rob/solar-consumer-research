@@ -101,7 +101,7 @@ export function FloridaResourcePage() {
         name: "Sunrun Roof Dispute in Florida: Homeowner Alleged $8,000 Removal Cost and $35,000 Buyout",
         description:
           "Florida solar consumer research centered on a Sunrun roof-removal lawsuit, Florida solar disclosure requirements, official complaint routes, contractor-license checks, and free public-source research assistance.",
-        dateModified: "2026-09-06",
+        dateModified: "2026-12-27",
         inLanguage: "en-US",
         spatialCoverage: { "@type": "AdministrativeArea", name: "Florida" },
         isPartOf: { "@id": "https://solarcomplaint.com/#website" },
@@ -308,7 +308,7 @@ export function FloridaResourcePage() {
           <a href={sources.dbprLicense.url} target="_blank" rel="noreferrer">
             <span>Contractor check</span>
             <strong>Verify a Florida license</strong>
-            <p>Check the contractor or business name, license type, current status, and public license record.</p>
+            <p>Check the contractor’s license type and current status.</p>
             <b>Search DBPR records</b>
           </a>
           <a href={sources.dbprComplaint.url} target="_blank" rel="noreferrer">
@@ -355,7 +355,9 @@ export function FloridaResourcePage() {
         </div>
         <div>
           <Link href="/cases/titan-solar-power">Titan Solar Power closure and bankruptcy tracker →</Link>
+          <Link href="/cases/sunrun-court-records?state=Florida">Florida court and agency records in the Sunrun database →</Link>
           <Link href="/federal-resources">Federal solar consumer resources →</Link>
+          <a href="https://www2.myfloridalicense.com/online-services/" target="_blank" rel="noreferrer">Florida DBPR online services, including Verify a License →</a>
           <Link href="/guides">Solar consumer guides →</Link>
           <Link href="/resources">Choose another state →</Link>
         </div>
@@ -365,7 +367,7 @@ export function FloridaResourcePage() {
         <p className="florida-kicker">Free Research Assistance</p>
         <h2 id="research-help-title">Need help finding the Florida record that fits your situation?</h2>
         <p>In your email, include your Florida city or town, the company involved, and a brief description. We can help identify relevant public records and official sources. Do not send account numbers, passwords, government ID, or unredacted contracts.</p>
-        <AccountPanel defaultStateCode="FL" />
+        <AccountPanel />
       </section>
     </InfoPage>
   );

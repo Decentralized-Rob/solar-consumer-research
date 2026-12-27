@@ -36,8 +36,8 @@ test("Titan tracker answers bankruptcy and takeover search intent", async () => 
   assert.match(html, /What happened to Titan Solar Power\?/i);
   assert.match(html, /Titan Solar Power bankruptcy status/i);
   assert.match(html, /What can former Titan customers do now\?/i);
-  assert.match(html, /did not take over Titan or assume its warranties, debts or legal obligations/i);
-  assert.match(html, /EnergyAid says it acquired selected Titan assets/i);
+  assert.match(html, /Otovo service offer for Titan customers/i);
+  assert.doesNotMatch(html, /energyaid\.net|titansolarpower\.com|in your inbox/i);
   assert.match(html, /Chapter 7/i);
   assert.match(html, /href=["']\/cases\/titan-solar-power\/customer-help["']/i);
   assert.match(html, /href=["']\/cases\/titan-solar-power\/warranty-after-bankruptcy["']/i);

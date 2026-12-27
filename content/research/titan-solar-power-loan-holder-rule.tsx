@@ -26,7 +26,7 @@ export const story = {
   articleSection: "Consumer Research",
   publishedAt: "October 4, 2026",
   datePublished: "2026-10-04",
-  dateModified: "2026-10-04",
+  dateModified: "2026-12-27",
   stateCodes: [],
   companies: ["Titan Solar Power"],
   topics: ["Titan Solar Power bankruptcy", "solar loans", "FTC Holder Rule", "solar financing", "consumer credit"],
@@ -80,20 +80,6 @@ export function TitanHolderRuleBody() {
       <a href="#sources">Sources</a>
     </nav>
 
-    <section className="info-section">
-      <p>
-        Titan Solar Power shut down in June 2024 and entered Chapter 7 bankruptcy on June 20. The{" "}
-        <a href={titanBankruptcy} target="_blank" rel="noreferrer">U.S. Bankruptcy Court for the District of Arizona keeps the official case records here</a>.
-      </p>
-      <p>
-        For customers with financed systems, that did not make the monthly loan disappear. It also does not mean the
-        lender is automatically outside the dispute.
-      </p>
-      <p>
-        The place to start is the financing agreement itself.
-      </p>
-    </section>
-
     <section id="loan" className="info-section">
       <h2>Look for this paragraph in the loan</h2>
       <p>
@@ -118,6 +104,17 @@ export function TitanHolderRuleBody() {
         The same opinion says the rule is not limited to cases where the product or service was completely worthless or
         where rescission would otherwise be available. The FTC reviewed the rule again in 2019 and{" "}
         <a href={ftcHolderReview} target="_blank" rel="noreferrer">kept it in place</a>.
+      </p>
+    </section>
+
+    <section className="info-section">
+      <p>
+        Titan Solar Power shut down in June 2024 and entered Chapter 7 bankruptcy on June 20. The{" "}
+        <a href={titanBankruptcy} target="_blank" rel="noreferrer">U.S. Bankruptcy Court for the District of Arizona keeps the official case records here</a>.
+      </p>
+      <p>
+        For customers with financed systems, that did not make the monthly loan disappear. It also does not mean the
+        lender is automatically outside the dispute.
       </p>
     </section>
 

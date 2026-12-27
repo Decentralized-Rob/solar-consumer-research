@@ -207,7 +207,7 @@ export default function MaineHubPage() {
           <p className="eyebrow">Public-source research help</p>
           <h2 id="research-title">Still need help locating the record?</h2>
           <p>In your email, include your Maine town, the company involved, and a brief description. We can help identify relevant public records and official sources. Do not send account numbers, passwords, government ID, or unredacted contracts.</p>
-          <AccountPanel defaultStateCode="ME" />
+          <AccountPanel />
         </section>
       </InfoPage>
     </>

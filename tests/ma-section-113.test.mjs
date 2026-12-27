@@ -8,15 +8,15 @@ const path = "/research/massachusetts-solar-bill-section-113";
 const files = new Map([
   [
     "MA-Solar-Executive-Summary.pdf",
-    "740a967337861cd2b5abcf4a4ba64fda19d14e04739e18471d40531f1f0f0e57",
+    "b1f2f8e45fc95b3076ba3ecedf3d61063b3743c7f3cfe868cea99ab90bdd13cc",
   ],
   [
     "MA-Solar-Consumer-Protection-Research.pdf",
-    "9f833643bb910a2b1f1bf4b25d3ac24534e43e8b7e490a104bb1d9c5c87f4662",
+    "0af4c12f387da78a21ed803a80da5e00ec346abef4264015de4675fee0f46c02",
   ],
   [
     "MA-Solar-Supporting-Research-Data.xlsx",
-    "68427522fa8d3b3d7cf31800cf289684ad146e23a23000681fbfc3576ac50ae4",
+    "a6eda16ab83ea4bdc3525159644f7a2d7cf0da8f0831907353630aa8290663de",
   ],
 ]);
 async function render(route) {

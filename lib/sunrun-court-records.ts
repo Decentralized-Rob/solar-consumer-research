@@ -4,7 +4,7 @@ import corpus from "./sunrun-court-corpus.json" with { type: "json" };
 export const courtRecordsPath = "/cases/sunrun-court-records";
 export const courtRecordsTitle = "Search Sunrun Court Records by Case, State or Issue";
 export const courtRecordsDescription = "Search Sunrun lawsuits, court filings and regulatory records. Find complaints, motions, court orders and enforcement actions by case name, docket, state or issue.";
-export const courtRecordsUpdated = "2026-12-26";
+export const courtRecordsUpdated = "2026-12-27";
 
 const diazFootnote = "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4";
 const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-lawsuits";
@@ -143,7 +143,7 @@ const reviewed: Case[] = [
       ],
       [
         "December 23 stipulation and proposed order listing, ECF 102 (docket only)",
-        "https://www.courtlistener.com/docket/69364576/banks-v-sunrun-inc/102/"
+        "https://www.courtlistener.com/docket/69364576/102/banks-v-sunrun-inc/"
       ],
       [
         "December 7 discovery order, pages 6–7 (PDF)",

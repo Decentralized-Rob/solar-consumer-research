@@ -15,9 +15,9 @@ export const story = {
   openGraphTitle: "Sunrun 25-Year Solar Contract: Lease, PPA & Buyout Terms",
   socialDescription: "Current SEC records explain the term, performance guarantees, transfers and financial value behind Sunrun leases and PPAs.",
   twitterDescription: "Current 2026 records on what a long-term Sunrun agreement means for homeowners.",
-  lede: "A Sunrun lease or power purchase agreement can last longer than many homeowners stay in the same house. New 2026 SEC records add unusually specific details about what those agreements contain and how Sunrun values them.",
+  lede: "Selling before your solar agreement ends? Ask Sunrun for the transfer requirements, the prepayment amount and the buyout price. Paying the remaining bills early can still leave Sunrun owning the panels.",
   displayTitle: "Sunrun 25-Year Solar Contract: Lease, PPA & Buyout Terms",
-  publishedAt: "September 7, 2026", datePublished: "2026-09-07", dateModified: "2026-11-24",
+  publishedAt: "September 7, 2026", datePublished: "2026-09-07", dateModified: "2026-12-27",
   stateCodes: [], companies: ["Sunrun"],
   topics: ["Sunrun contracts", "solar leases", "power purchase agreements", "subscriber value", "contract transfers"],
   section: "Research", featured: true,
@@ -51,6 +51,7 @@ export const articleConfig = {
 export function SunrunContractsBody() {
   return <>
     <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/research">Research</Link><Link href="/companies/sunrun">Sunrun</Link><span aria-current="page">25-year contracts</span></nav>
+    <p><a href="#transfer">Compare transfer and buyout terms</a> or <Link href="/guides/selling-house-leased-solar-panels">see what to gather before listing your house</Link>.</p>
       <nav className="case-question-links" aria-label="Article navigation"><a href="#new">New in 2026</a><a href="#term">Contract length</a><a href="#guarantee">Performance guarantee</a><a href="#transfer">Selling the home</a><a href="#end">End of term</a><a href="#investor">Investor value</a><a href="#questions">Contract checklist</a><a href="#sources">Sources</a></nav>
 
       <section className="info-section case-notice">

@@ -1,3 +1,5 @@
+import { statePageDate } from "../lib/state-page-date";
+import { courtRecords, courtRecordsPath, courtRecordsUpdated } from "../lib/sunrun-court-records";
 import Link from "next/link";
 import { InfoPage } from "./info-page";
 import { resources, stateSlug } from "../lib/content";
@@ -5,6 +7,14 @@ import { featuredStateSources } from "../lib/featured-state-sources";
 import { getResearchStoriesForState } from "../lib/research-stories";
 import { consumerProtectionByState, getStateSolarCase } from "../lib/state-research";
 import { getTitanStateBankruptcy, titanBankruptcyCourtUrl } from "../lib/titan-state-research";
+
+const featuredConsumerRecord: Partial<Record<string, string>> = {
+  CA: "ca-cslb-n2026-142",
+  IL: "il-warning",
+  MD: "taylor-v-sunrun",
+  NJ: "diaz-v-sunrun",
+  PA: "sf-c31",
+};
 
 export function StateResourcePage({ state }: { state: { code: string; name: string; available: boolean } }) {
   const consumerProtection = consumerProtectionByState[state.code];
@@ -19,18 +29,22 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
   const currentEnforcementSources = (featuredStateSources[state.code] ?? []).filter(
     (item) => item.url !== solarCase?.url && !stateResources.some((resource) => resource.url === item.url),
   );
-  const displayedSolarCase = solarCase && (solarCase.location === state.name || currentEnforcementSources.length === 0)
-    ? solarCase
-    : undefined;
-  const hasExpandedSources = stateResources.length > 0 || currentEnforcementSources.length > 0 || Boolean(titanBankruptcy);
+  const displayedSolarCase = solarCase?.location === state.name ? solarCase : undefined;
+  const localRecords = courtRecords.filter(record => record.state === state.name);
+  const recordsUrl = `${courtRecordsPath}?state=${encodeURIComponent(state.name)}`;
+  // Use reviewed consumer records only. Other local records (including employment
+  // cases) remain available through the full database filter.
+  const localExample = localRecords.find(record =>
+    record.id === featuredConsumerRecord[state.code] && record.sources.length > 0
+  );
   const sunrunHubState = ["CT", "MA", "TX"].includes(state.code);
   const pageSchema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: consumerProtection.title,
-    description: `${consumerProtection.summary} ${hasExpandedSources ? "Additional source-reviewed state resources are included." : "This page is a starting directory with one documented solar reference, not a complete state research file."}`,
+    name: `How to file a solar complaint in ${state.name}`,
+    description: consumerProtection.summary,
     url: `https://solarcomplaint.com/states/${stateSlug(state.name)}`,
-    dateModified: state.code === "MA" ? "2026-09-18" : state.code === "CT" ? "2026-10-31" : sunrunHubState ? "2026-09-07" : titanBankruptcy ? "2026-08-28" : relatedResearch.length > 0 ? "2026-08-27" : "2026-08-21",
+    dateModified: statePageDate(state),
     publisher: { "@id": "https://solarcomplaint.com/#publisher" },
     isPartOf: { "@id": "https://solarcomplaint.com/#website" },
     spatialCoverage: { "@type": "AdministrativeArea", name: state.name },
@@ -40,6 +54,7 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
       titanBankruptcy && { "@type": "Thing", name: `Titan Solar Power ${state.name}` },
     ].filter(Boolean),
     relatedLink: [
+      ...(localRecords.length ? [`https://solarcomplaint.com${recordsUrl}`] : []),
       ...(state.code === "CT" ? [
         "https://solarcomplaint.com/cases/connecticut-attorney-general-sunrun-lawsuit",
       ] : []),
@@ -104,8 +119,8 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
   return (
     <InfoPage
       className="state-resource-page"
-      eyebrow={`${state.name} official complaint route`}
-      title={consumerProtection.title}
+      eyebrow={consumerProtection.publisher}
+      title={`How to file a solar complaint in ${state.name}`}
       lede={consumerProtection.summary}
     >
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@graph": [pageSchema, { "@type": "BreadcrumbList", itemListElement: [
@@ -115,20 +130,15 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
       ] }] }).replace(/</g, "\\u003c") }} />
       <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/resources">States</Link><span aria-current="page">{state.name}</span></nav>
 
-      <nav className="state-question-nav" aria-label={`${state.name} solar resource questions`}>
-        <a href="#consumer-protection">Official {state.name} complaint route</a>
-        {currentEnforcementSources.length > 0 && <a href="#current-enforcement-sources">Current enforcement sources</a>}
-        {relatedResearch.length > 0 && <a href="#related-research">Related research</a>}
-        {titanBankruptcy && <a href="#titan-solar-power">Titan Solar Power resources</a>}
-        {displayedSolarCase && <a href="#solar-case">Documented {displayedSolarCase.caseType} reference</a>}
-      </nav>
-
       <section id="consumer-protection" className="state-source-lead" aria-labelledby="consumer-protection-title">
-        <div className="state-source-meta"><span>Official complaint route</span><span>State government source</span></div>
-        <h2 id="consumer-protection-title">{consumerProtection.title}</h2>
-        <p>{consumerProtection.summary}</p>
-        <p className="state-source-note">For a residential-solar complaint, keep the sales proposal, signed or electronic contract, financing or lease documents, utility bills, production records, permits, inspection records, cancellation attempts, and company correspondence.</p>
-        <a href={consumerProtection.url} target="_blank" rel="noreferrer">Open the official {state.name} complaint page</a>
+        <h2 id="consumer-protection-title">Where to file</h2>
+        <a className="state-filing-link" href={consumerProtection.url} target="_blank" rel="noreferrer">{consumerProtection.title}</a>
+        {state.code === "CA" && <p>For installation or contractor disputes, check the <a href="https://www.cslb.ca.gov/Consumers/Filing_A_Complaint/" target="_blank" rel="noreferrer">Contractors State License Board’s complaint instructions</a>.</p>}
+        {state.code === "MN" && <p><Link href="/goodleap/states/minnesota">Minnesota’s solar financing lawsuit and lender records</Link></p>}
+        {state.code === "VA" && <p><Link href="/goodleap/states/virginia">Virginia’s solar financing lawsuit and court records</Link></p>}
+        {state.code === "IL" && <p>For a project in Illinois Shines, you can also <a href="https://illinoisshines.com/consumer-complaint-center/" target="_blank" rel="noreferrer">report a problem to the program</a> or review its complaint reports.</p>}
+        <p className="state-source-note">Name the seller, installer and finance company. Give the date of each disputed charge or missed appointment and say what would resolve the problem. Attach the relevant contract pages, bills or messages. Keep a copy of your submission and its confirmation number.</p>
+        <p><Link href="/guides/solar-complaint-record-checklist">Which records should I include?</Link></p>
         {sunrunHubState && <p><Link href="/research/sunrun-complaints-what-to-check">Sunrun complaints: common problems and how to file</Link></p>}
         {state.code === "MA" && <p><Link href="/guides/massachusetts-sunrun-complaint">Massachusetts Sunrun complaint center: filing routes and records to gather →</Link></p>}
       </section>
@@ -136,8 +146,8 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
       {currentEnforcementSources.length > 0 && (
         <section id="current-enforcement-sources" className="state-source-section" aria-labelledby="current-enforcement-sources-title">
           <div className="state-source-section-heading">
-            <span>{String(currentEnforcementSources.length).padStart(2, "0")} current source{currentEnforcementSources.length === 1 ? "" : "s"}</span>
-            <h2 id="current-enforcement-sources-title">Current enforcement sources</h2>
+            <span>{String(currentEnforcementSources.length).padStart(2, "0")} source{currentEnforcementSources.length === 1 ? "" : "s"}</span>
+            <h2 id="current-enforcement-sources-title">Enforcement records</h2>
           </div>
           <div className="state-source-grid">
             {currentEnforcementSources.map((item) => (
@@ -153,38 +163,6 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
               </article>
             ))}
           </div>
-        </section>
-      )}
-
-      {relatedResearch.length > 0 && (
-        <section id="related-research" className="state-source-section" aria-labelledby="related-research-title">
-          <div className="state-source-section-heading">
-            <span>{String(relatedResearch.length).padStart(2, "0")} related stor{relatedResearch.length === 1 ? "y" : "ies"}</span>
-            <h2 id="related-research-title">Related research</h2>
-          </div>
-          <div className="state-source-grid">
-            {relatedResearch.map((story) => (
-              <article key={story.id}>
-                <span>Solar Consumer Research</span>
-                <h3><Link href={story.href}>{story.title}</Link></h3>
-                <p>{story.deck}</p>
-                <small>Published {story.publishedAt}</small>
-                <Link href={story.href}>Read the source-backed breakdown →</Link>
-              </article>
-            ))}
-          </div>
-        </section>
-      )}
-
-      {titanBankruptcy && (
-        <section id="titan-solar-power" className="state-case-feature" aria-labelledby="titan-solar-power-title">
-          <div className="state-source-meta"><span>Official bankruptcy source</span><span>Chapter 7 · June 2024</span></div>
-          <h2 id="titan-solar-power-title">Titan Solar Power resources for {state.name}</h2>
-          <p>The U.S. Bankruptcy Court for the District of Arizona lists <strong>{titanBankruptcy.debtorName}</strong> as an associated Titan debtor under case <strong>{titanBankruptcy.caseNumber}</strong>. The listing identifies the state-named debtor; it does not determine the status of any individual customer&apos;s contract, loan, warranty, or bankruptcy claim.</p>
-          <small>U.S. Bankruptcy Court for the District of Arizona</small>
-          <a href={titanBankruptcyCourtUrl} target="_blank" rel="noreferrer">View the official Titan bankruptcy case hub</a>
-          <Link href="/cases/titan-solar-power/warranty-after-bankruptcy">Titan Solar Power warranty after bankruptcy →</Link>
-          <Link href="/cases/titan-solar-power">Titan Solar Power closure and bankruptcy tracker →</Link>
         </section>
       )}
 
@@ -224,10 +202,50 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
         </section>
       ) : null}
 
-      {!hasExpandedSources && (
-        <section className="info-section">
-          <h2>Current state-page coverage</h2>
-          <p>This page is a starting directory: one official complaint route and one documented solar reference. Additional state-specific sources are added only after individual review.</p>
+      {localRecords.length > 0 && (
+        <section className="state-case-feature" aria-labelledby="local-records">
+          <div className="state-source-meta"><span>Sunrun court and agency database</span><span>Updated {courtRecordsUpdated}</span></div>
+          <h2 id="local-records">{state.name} court and agency records</h2>
+          {localExample && <>
+            <h3>{localExample.name}</h3>
+            <p>{localExample.summary}</p>
+            <small>{localExample.court} · {localExample.evidence}</small>
+            <a href={localExample.sources[0][1]} target="_blank" rel="noreferrer">{localExample.sources[0][0]}</a>
+          </>}
+          <p>The database also covers matters outside residential sales. Each entry represents a case or agency topic and may contain several filings.</p>
+          <Link href={recordsUrl}>View {localRecords.length} {state.name} {localRecords.length === 1 ? "record" : "records"} and available sources →</Link>
+        </section>
+      )}
+
+      {relatedResearch.length > 0 && (
+        <section id="related-research" className="state-source-section" aria-labelledby="related-research-title">
+          <div className="state-source-section-heading">
+            <span>{String(relatedResearch.length).padStart(2, "0")} related stor{relatedResearch.length === 1 ? "y" : "ies"}</span>
+            <h2 id="related-research-title">Related research</h2>
+          </div>
+          <div className="state-source-grid">
+            {relatedResearch.map((story) => (
+              <article key={story.id}>
+                <span>Solar Consumer Research</span>
+                <h3><Link href={story.href}>{story.title}</Link></h3>
+                <p>{story.deck}</p>
+                <small>Published {story.publishedAt}</small>
+                <Link href={story.href}>Read the story →</Link>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {titanBankruptcy && (
+        <section id="titan-solar-power" className="state-case-feature" aria-labelledby="titan-solar-power-title">
+          <div className="state-source-meta"><span>Official bankruptcy source</span><span>Chapter 7 · June 2024</span></div>
+          <h2 id="titan-solar-power-title">Titan Solar Power resources for {state.name}</h2>
+          <p>The U.S. Bankruptcy Court for the District of Arizona lists <strong>{titanBankruptcy.debtorName}</strong> as an associated Titan debtor under case <strong>{titanBankruptcy.caseNumber}</strong>. The listing identifies the state-named debtor; it does not determine the status of any individual customer&apos;s contract, loan, warranty, or bankruptcy claim.</p>
+          <small>U.S. Bankruptcy Court for the District of Arizona</small>
+          <a href={titanBankruptcyCourtUrl} target="_blank" rel="noreferrer">View the official Titan bankruptcy case hub</a>
+          <Link href="/cases/titan-solar-power/warranty-after-bankruptcy">Titan Solar Power warranty after bankruptcy →</Link>
+          <Link href="/cases/titan-solar-power">Titan Solar Power closure and bankruptcy tracker →</Link>
         </section>
       )}
 

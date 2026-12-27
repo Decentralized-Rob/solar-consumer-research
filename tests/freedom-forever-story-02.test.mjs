@@ -26,7 +26,8 @@ test("Freedom Forever hub marks Story 02 published and featured", async () => {
   const hub = await readFile(hubPath, "utf8");
 
   assert.match(hub, /number: "02"[\s\S]*?published: "September 13, 2026"[\s\S]*?href: "\/cases\/freedom-forever\/warning-signs"/);
-  assert.match(hub, /2 of 6 stories published/);
+  assert.match(hub, /Published investigations/);
+  assert.doesNotMatch(hub, /Open the court notice|2 of 6 stories published/);
   assert.match(hub, /href="\/cases\/freedom-forever\/warning-signs">Read the latest investigation/);
 });
 

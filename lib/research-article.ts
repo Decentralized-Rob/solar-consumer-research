@@ -43,6 +43,7 @@ export type ResearchSource = {
 };
 
 export type ResearchArticleConfig = {
+  schemaDescription?: string;
   story: ResearchStory;
   seoTitle?: string;
   seoDescription?: string;

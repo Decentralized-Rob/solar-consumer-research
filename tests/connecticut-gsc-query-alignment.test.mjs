@@ -37,7 +37,7 @@ test("aligns the Connecticut case with observed Sunrun and Bright Planet search 
   assert.match(html, /Sunrun Inc\./i);
   assert.match(html, /DocumentNo=33860223/i);
   assert.match(html, /resolution period of 120 days/i);
-  assert.match(html, /case.*Bright Planet Solar is still pending/i);
+  assert.match(html, /On October 23, 2026, Connecticut reported that its case against Bright Planet Solar remained pending/i);
   assert.match(html, /CTSupport@sunrun\.com/i);
   assert.match(html, /property="og:image"[^>]+\/og\.png|\/og\.png[^>]+property="og:image"/i);
   assert.match(html, /property="og:title"/i);

@@ -1,22 +1,12 @@
 import type { MetadataRoute } from "next";
 import { stateSlug, states } from "../lib/content";
 import { getPublicationSitemapEntries } from "../lib/published-destinations";
-import { getLatestResearchModifiedDate, getResearchStoriesForState, researchStories } from "../lib/research-stories";
+import { getLatestResearchModifiedDate, researchStories } from "../lib/research-stories";
 import { caseGuides, guidePath } from "../lib/sunrun-case-guides";
 import { getLatestEditorialStories } from "../lib/editorial-directory";
-import { titanStateBankruptcyByCode } from "../lib/titan-state-research";
+import { statePageDate } from "../lib/state-page-date";
 
 const baseUrl = "https://solarcomplaint.com";
-const stateLastModifiedByCode: Record<string, string> = {
-  CT: "2026-10-12",
-  MI: "2026-09-05",
-  ME: "2026-08-29",
-  ...Object.fromEntries(Object.keys(titanStateBankruptcyByCode).map((code) => [code, "2026-08-28"])),
-  MA: "2026-09-18",
-  TX: "2026-09-07",
-  AZ: "2026-08-29",
-  FL: "2026-09-06",
-};
 
 const goodLeapPages = [
   { path: "/goodleap", changeFrequency: "weekly" as const, priority: 0.95 },
@@ -26,7 +16,7 @@ const goodLeapPages = [
   { path: "/goodleap/resources", changeFrequency: "monthly" as const, priority: 0.85 },
 ].map((item) => ({
   url: `${baseUrl}${item.path}`,
-  lastModified: new Date("2026-09-16"),
+  lastModified: new Date(item.path === "/goodleap/states/virginia" ? "2026-12-27" : "2026-09-16"),
   changeFrequency: item.changeFrequency,
   priority: item.priority,
 }));
@@ -36,14 +26,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const latestPublication = getLatestEditorialStories(1)[0].date;
   const updatesPageEdited = getLatestResearchModifiedDate() > "2026-12-26" ? getLatestResearchModifiedDate() : "2026-12-26";
   const statePages = states.filter((state) => state.available).map((state) => {
-    const reviewedDate = stateLastModifiedByCode[state.code] ?? "2026-08-21";
-    const newestRelatedStoryDate = getResearchStoriesForState(state.code).reduce(
-      (latest, story) => story.dateModified > latest ? story.dateModified : latest,
-      reviewedDate,
-    );
     return {
       url: `${baseUrl}/states/${stateSlug(state.name)}`,
-      lastModified: new Date(newestRelatedStoryDate),
+      lastModified: new Date(statePageDate(state)),
       changeFrequency: "monthly" as const,
       priority: 0.8,
     };
@@ -87,10 +72,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/methodology`, lastModified: new Date("2026-12-26"), changeFrequency: "yearly", priority: 0.5 },
     { url: `${baseUrl}/technology`, lastModified: new Date("2026-08-23"), changeFrequency: "monthly", priority: 0.4 },
     { url: `${baseUrl}/corrections`, lastModified: new Date("2026-08-16"), changeFrequency: "yearly", priority: 0.3 },
-    { url: `${baseUrl}/privacy`, lastModified: new Date("2026-08-16"), changeFrequency: "yearly", priority: 0.2 },
+    { url: `${baseUrl}/privacy`, lastModified: new Date("2026-12-27"), changeFrequency: "yearly", priority: 0.2 },
     { url: `${baseUrl}/disclaimer`, lastModified: new Date("2026-08-16"), changeFrequency: "yearly", priority: 0.2 },
-    { url: `${baseUrl}/cases/titan-solar-power/customer-help`, lastModified: new Date("2026-08-28"), changeFrequency: "monthly", priority: 0.8 },
-    { url: `${baseUrl}/cases/titan-solar-power/warranty-after-bankruptcy`, lastModified: new Date("2026-08-28"), changeFrequency: "monthly", priority: 0.85 },
+    { url: `${baseUrl}/cases/titan-solar-power/customer-help`, lastModified: new Date("2026-12-27"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/cases/titan-solar-power/warranty-after-bankruptcy`, lastModified: new Date("2026-12-27"), changeFrequency: "monthly", priority: 0.85 },
     { url: `${baseUrl}/cases/freedom-forever/what-happened`, lastModified: new Date("2026-09-09"), changeFrequency: "weekly", priority: 0.95 },
     { url: `${baseUrl}/cases/freedom-forever/warning-signs`, lastModified: new Date("2026-09-13"), changeFrequency: "weekly", priority: 0.95 },
     ...statePages,
