@@ -21,7 +21,7 @@ test("EverBright case gets a crawlable, source-backed search landing page", asyn
   assert.match(html, /rel="canonical"[^>]*href="https:\/\/solarcomplaint\.com\/research\/everbright-sher-solar-lawsuit-arbitration"/i);
   assert.match(html, /"@type":"Article"/);
   assert.match(html, /"@type":"BreadcrumbList"/);
-  assert.match(html, /"dateModified":"2026-12-25"/);
+  assert.match(html, /"dateModified":"2026-12-27"/);
   const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? "";
   const pdf = "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_26-cv-04545/pdf/USCOURTS-cand-3_26-cv-04545-3.pdf";
   assert.ok(main.includes(`href="${pdf}"`));
@@ -73,7 +73,7 @@ test("research index and sitemap discover the EverBright article", async () => {
   const sitemap = await render("/sitemap.xml");
   const entries = sitemap.split("</url>").filter(entry => entry.includes(`<loc>https://solarcomplaint.com${url}</loc>`));
   assert.equal(entries.length, 1);
-  assert.match(entries[0], /<lastmod>2026-12-25/);
+  assert.match(entries[0], /<lastmod>2026-12-27/);
 });
 
 test("EverBright report is discoverable from relevant hubs, search and contextual links", async () => {
@@ -105,7 +105,7 @@ test("EverBright metadata matches the visible report and its court links", async
   const [report] = reports;
   assert.equal(report.mainEntityOfPage["@id"], url);
   assert.equal(report.datePublished, "2026-12-02");
-  assert.equal(report.dateModified, "2026-12-25");
+  assert.equal(report.dateModified, "2026-12-27");
   assert.equal(report.headline, main.match(/<h1[^>]*>([^<]+)<\/h1>/)?.[1]);
   assert.equal(new Set(report.citation.map(item => item.url)).size, 4);
   for (const item of report.citation) assert.ok(main.includes(`href="${item.url}"`), item.name);
