@@ -213,7 +213,12 @@ test("federal filings distinguish allegations, disputed consent and discovery", 
   assert.match(record.summary,/Counsel withdrew earlier denials/);
   assert.equal(record.eventDate,"2026-12-23");
   assert.match(record.sourceExcerpt.url,/102\.2\.pdf#page=4$/);
-  assert.equal(filterCourtRecords({q:"07877"})[0].eventDate,"2026-12-22");
+  const [banks] = filterCourtRecords({q:"07877"});
+  assert.equal(banks.eventDate,"2026-12-22");
+  assert.ok(banks.sources.some(([label, url]) =>
+    label.includes("ECF 102 (docket only)") &&
+    url === "https://www.courtlistener.com/docket/69364576/102/banks-v-sunrun-inc/"
+  ));
 });
 
 test("reviewed docket summaries retain one case per dispute and verified sources", async () => {
