@@ -10,7 +10,7 @@ const californiaOrderUrl = "https://www2.cslb.ca.gov/CompletedPDF/Accusations/N2
 const reutersUrl = "https://www.reuters.com/sustainability/climate-energy/us-rooftop-solar-installers-cut-jobs-restructure-homeowner-subsidy-expires-2026-02-05/";
 const texasAgUrl = "https://oag.state.tx.us/news/releases/attorney-general-ken-paxton-launches-major-initiative-combat-widespread-fraud-companies-selling";
 const bouchyDocketUrl = "https://www.courtlistener.com/docket/73192534/52/freedom-forever-llc/";
-const bouchyDeclarationUrl = "https://documents.elevenflo.com/uuid_database_8_14_23/12b022c3-419b-40af-90e8-70c48c0d9c2d.pdf";
+const bouchyDeclarationUrl = "https://restructuring.ra.kroll.com/FreedomForever/Home-DownloadPDF?id1=NDAzMTMyNQ==&id2=0";
 
 export const metadata: Metadata = {
   title: "Freedom Forever Complaints & Warning Signs Before Bankruptcy",
@@ -54,6 +54,7 @@ const sources = [
   { name: "Reuters, Feb. 5, 2026", type: "Independent reporting", url: reutersUrl },
   { name: "Texas Attorney General, Apr. 3, 2026", type: "Attorney General record", url: texasAgUrl },
   { name: "Supplemental Declaration of Brett Bouchy, Docket No. 52, Apr. 23, 2026", type: "Bankruptcy court filing", url: bouchyDeclarationUrl },
+  { name: "First-day motions, entry 52", type: "Kroll case docket", url: "https://restructuring.ra.kroll.com/FreedomForever/Home-DocketInfo?DocAttribute=5274&DocAttrName=FIRSTDAYMOTIONS" },
   { name: "CourtListener docket entry 52 (filing details only)", type: "Bankruptcy docket", url: bouchyDocketUrl },
 ];
 
@@ -202,7 +203,7 @@ export default function FreedomForeverWarningSigns() {
 
           <h2>What Freedom Forever later told the bankruptcy court</h2>
           <p>
-            The bankruptcy case later added a detailed company account of the financial pressure building before the filing. In an <a href={bouchyDocketUrl} target="_blank" rel="noreferrer">April 23 declaration</a> filed under penalty of perjury, Freedom Forever CEO Brett Bouchy described payment problems with finance companies that he said began in 2024 and accelerated through 2025.
+            The bankruptcy case later added a detailed company account of the financial pressure building before the filing. In an <a href={bouchyDeclarationUrl} target="_blank" rel="noreferrer">April 23 declaration</a> filed under penalty of perjury, Freedom Forever CEO Brett Bouchy described payment problems with finance companies that he said began in 2024 and accelerated through 2025.
           </p>
           <p>
             The declaration says delayed or withheld finance-company payments led to delayed payments to Freedom Forever&apos;s Independent Authorized Dealers. Freedom Forever said dealer attrition then reduced new project originations and revenue, creating a feedback loop that further weakened the business.

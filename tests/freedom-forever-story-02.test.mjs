@@ -16,6 +16,8 @@ test("publishes Freedom Forever Story 02 with source-backed search structure", a
   assert.match(story, /California Contractors State License Board/);
   assert.match(story, /Texas Attorney General/);
   assert.match(story, /Supplemental Declaration of Brett Bouchy/);
+  assert.ok(story.includes("restructuring.ra.kroll.com/FreedomForever/Home-DownloadPDF?id1=NDAzMTMyNQ=="));
+  assert.ok(!story.includes("documents.elevenflo.com"));
   assert.match(story, /"@type": "NewsArticle"/);
   assert.match(story, /CreativeWorkSeries/);
   assert.match(story, /\/cases\/freedom-forever\/what-happened/);
