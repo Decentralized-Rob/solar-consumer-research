@@ -35,7 +35,8 @@ test("Sunrun guides expose source links without submitting a search", async () =
     for (const id of ids) {
       const record = courtRecords.find(r => r.id === id);
       assert.ok(html.includes('id="' + id + '"'), id);
-      assert.ok(html.includes(record.dockets[0]), id);
+      if (record.dockets.length) assert.ok(html.includes(record.dockets[0]), id);
+      else assert.ok(html.includes(record.court), id);
       assert.ok(record.sources.length > 0);
       for (const [, source] of record.sources) {
         assert.ok(html.includes('href="' + source.replaceAll("&", "&amp;") + '"'), source);

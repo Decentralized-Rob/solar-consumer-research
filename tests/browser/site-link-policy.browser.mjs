@@ -238,9 +238,9 @@ test("search results, reused state links, runtime document and native download l
 
 
 
-test("reconciled agency and provisional court records expose accessible source links", async () => {
+test("court, agency and advertising records expose accessible source links", async () => {
   await withPage({ width: 390, height: 844 }, async (page) => {
-    for (const [query,id] of [["TCN-964622","hernandez-amalia-v-sunrun"],["2-2017-2803","ca-cslb-historical-citations"]]) {
+    for (const [query,id] of [["TCN-964622","hernandez-amalia-v-sunrun"],["2-2017-2803","ca-cslb-historical-citations"],["NAD","sunrun-nad-savings-claims"],["25VECV02844","parra-v-tesla-sunrun"]]) {
       await open(page, "/cases/sunrun-court-records?q="+encodeURIComponent(query));
       const card=page.locator("#"+id);
       await card.waitFor();

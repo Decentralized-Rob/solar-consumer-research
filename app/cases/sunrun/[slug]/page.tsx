@@ -51,12 +51,12 @@ export default async function CaseGuide({ params }: Props) {
       <div className={styles.list}>
         {records.map(record => (
           <article className={styles.card} id={record.id} key={record.id}>
-            <p className={styles.meta}>{record.historicalVivint && "Historical Vivint Solar case · "}{record.state} · {record.evidence}
-              {record.eventDate && <> · <time dateTime={record.eventDate}>{record.eventDate}</time></>}
+            <p className={styles.meta}>{record.historicalVivint && (record.dockets.length ? "Historical Vivint Solar case · " : "Historical Vivint Solar agency record · ")}{record.state} · {record.evidence}
+              {record.eventDate && <> · {record.eventLabel && record.eventLabel + " "}<time dateTime={record.eventDate}>{record.eventDate}</time></>}
             </p>
             <h2>{record.name}</h2>
-            <p>{record.court}<br />{record.dockets.join(" · ")}</p>
-            <p>{record.summary}</p>
+            <p>{record.court}{record.dockets.length > 0 && <><br />{record.dockets.join(" · ")}</>}</p>
+            <p>{record.summary}{record.partyNote && " " + record.partyNote}</p>
             <ul className={styles.sources}>
               {record.sources.map(([label, url]) => <li key={url}><a href={url}>{label}</a></li>)}
               {record.related && <li><Link href={record.related}>Read the reporting on {record.name}</Link></li>}

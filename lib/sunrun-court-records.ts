@@ -4,7 +4,7 @@ import corpus from "./sunrun-court-corpus.json" with { type: "json" };
 export const courtRecordsPath = "/cases/sunrun-court-records";
 export const courtRecordsTitle = "Search Sunrun Court Records by Case, State or Issue";
 export const courtRecordsDescription = "Search Sunrun lawsuits, court filings and regulatory records. Find complaints, motions, court orders and enforcement actions by case name, docket, state or issue.";
-export const courtRecordsUpdated = "2026-12-26";
+export const courtRecordsUpdated = "2026-12-27";
 
 const diazFootnote = "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4";
 const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-lawsuits";
@@ -12,6 +12,7 @@ const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-laws
 type SourceExcerpt = { text: string; label: string; url: string };
 type Case = {
   historicalVivint?: boolean;
+  partyNote?: string;
   filings?: [string, string][];
   evidenceNotes?: string[];
   listedFilings?: string[];
@@ -21,7 +22,7 @@ type Case = {
   court: string;
   dockets: string[];
   topic: string;
-  evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary" | "Tentative ruling";
+  evidence: "Court order" | "Official agency record" | "Court filing" | "Docket only" | "Docket reference" | "Regulatory archive summary" | "Tentative ruling" | "Advertising self-regulation";
   eventDate: string | null;
   filedDate?: string;
   filingLabel?: string;
@@ -36,6 +37,112 @@ type Case = {
   caseReference?: string
 };
 const reviewed: Case[] = [
+  {
+    id: "texas-ag-sunrun-investigation",
+    name: "Texas Attorney General investigation of Sunrun",
+    state: "Texas",
+    court: "Office of the Texas Attorney General",
+    dockets: [],
+    topic: "Consumer protection",
+    evidence: "Official agency record",
+    eventDate: "2026-04-03",
+    eventLabel: "Investigation announced",
+    summary: "The Texas attorney general issued civil investigative demands (CIDs) to Sunrun and three other solar companies. The state requested records showing how the companies measure electric bill savings, along with marketing materials, contracts, warranties and service plans. The announcement reports a combined complaint count for the companies and makes no finding against Sunrun.",
+    sources: [["Texas attorney general’s announcement of the investigative demands", "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-launches-major-initiative-combat-widespread-fraud-companies-selling"]],
+    related: "/research/sunrun-stock-decline-consumer-protection-2026",
+  },
+  {
+    id: "parra-v-tesla-sunrun",
+    name: "Parra v. Tesla Inc. and Sunrun",
+    state: "California",
+    court: "Superior Court of California, County of Los Angeles",
+    dockets: ["25VECV02844"],
+    topic: "Roofing and arbitration",
+    evidence: "Tentative ruling",
+    eventDate: "2026-09-16",
+    eventLabel: "Tentative ruling",
+    summary: "Parra alleges separate roof leaks after Sunrun prepared his roof and Tesla later installed solar panels. The tentative ruling would send the claims against Tesla to arbitration and allow the claims against Sunrun to proceed in court. A final minute order has not been verified.",
+    sources: [["Los Angeles Superior Court tentative ruling (DecisionDepot reproduction)", "https://www.decisiondepot.legal/cases/308340"]],
+    related: "/research/sunrun-parra-roof-arbitration",
+  },
+  {
+    id: "new-mexico-v-vivint-solar",
+    historicalVivint: true,
+    name: "State of New Mexico v. Vivint Solar Developer, LLC and others",
+    state: "New Mexico",
+    court: "Second Judicial District Court, Bernalillo County",
+    dockets: ["D-202-CV-2018-01936"],
+    topic: "Consumer enforcement",
+    evidence: "Court order",
+    eventDate: "2020-10-01",
+    eventLabel: "Consent order filed",
+    summary: "The consent order required Vivint Solar to email agreements to customers for electronic signature on their own devices and provide the cancellation notice and form in a separate file. It also required a chart showing how a 2.9% annual increase affects the price per kilowatt-hour over the life of a power purchase agreement. Vivint Solar agreed to the order without admitting a violation.",
+    sources: [["Filed consent order, sections 5.1 and 6.4–6.5 (PDF, Treinen Law Office copy)", "https://treinenlawoffice.com/wp-content/uploads/2020/11/ConsentOrder.pdf"]],
+    related: "/research/sunrun-stock-decline-consumer-protection-2026",
+  },
+  {
+    id: "new-jersey-vivint-solar-consent-order",
+    historicalVivint: true,
+    name: "New Jersey consent order with Vivint Solar Developer, LLC",
+    state: "New Jersey",
+    court: "New Jersey Division of Consumer Affairs",
+    dockets: [],
+    topic: "Consumer enforcement",
+    evidence: "Official agency record",
+    eventDate: "2019-08-19",
+    eventLabel: "Administrative consent order filed",
+    summary: "The Division investigated complaints about door-to-door sales and promised savings. The order required clear contract terms, electronic signing and immediate delivery of the signed agreement to the customer’s email address. Vivint Solar agreed to the terms without admitting a violation.",
+    sources: [["Division of Consumer Affairs consent order, sections 3.21–3.23 (PDF)", "https://www.nj.gov/oag/newsreleases19/Vivint-Solar-Developer-LLC.pdf"]],
+    related: newJerseySignatureReporting,
+  },
+  {
+    id: "new-york-vivint-solar-assurance",
+    historicalVivint: true,
+    name: "New York assurance of discontinuance with Vivint Solar, No. 19-161",
+    state: "New York",
+    court: "New York Attorney General, Consumer Frauds and Protection Bureau",
+    dockets: [],
+    topic: "Consumer enforcement",
+    evidence: "Official agency record",
+    eventDate: "2020-01-06",
+    eventLabel: "Assurance effective",
+    summary: "Vivint Solar agreed to pay $1.95 million in penalties, costs and restitution. The agreement required the company to disclose that advertised savings cover one year and do not predict savings over the entire contract. Vivint Solar neither admitted nor denied the attorney general’s findings.",
+    sources: [["New York attorney general’s Assurance No. 19-161 (PDF)", "https://ag.ny.gov/sites/default/files/2023-03/vivint_solar_settlement_with_nyag_1-6-2020.pdf"]],
+    related: "/research/sunrun-stock-decline-consumer-protection-2026",
+  },
+  {
+    id: "california-vivint-solar-settlement",
+    historicalVivint: true,
+    name: "California’s $4.3 million Vivint Solar settlement",
+    partyNote: "The district attorneys confirmed that Sunrun was not a party to this case.",
+    state: "California",
+    court: "Superior Court of California, County of Riverside",
+    dockets: ["CVRI2506720"],
+    topic: "Consumer enforcement",
+    evidence: "Official agency record",
+    eventDate: "2026-02-19",
+    eventLabel: "Settlement announced",
+    summary: "Five district attorneys announced a stipulated judgment over alleged misrepresentations in Vivint Solar power purchase agreements from August 3, 2016 through October 8, 2020. The settlement set aside $3 million for consumer restitution and required $1.3 million in penalties and investigative costs. Vivint Solar admitted no liability.",
+    sources: [
+      ["Riverside County district attorney’s settlement announcement and case number", "https://rivcoda.org/vivint_solar_california_settlement"],
+      ["San Diego County district attorney’s release on restitution and the parties (PDF)", "https://www.sdcda.org/content/office/newsroom/tempDownloads/4f07d1f8-8329-4108-8f0d-65f7469fa00a_Vivint%20Solar%20Settlement%20News%20Release%20February%202026.pdf"],
+    ],
+    related: "/research/sunrun-stock-decline-consumer-protection-2026",
+  },
+  {
+    id: "sunrun-nad-savings-claims",
+    name: "NAD review of Sunrun’s national savings claims",
+    state: "Nationwide",
+    court: "BBB National Programs, National Advertising Division (NAD)",
+    dockets: [],
+    topic: "Advertised savings",
+    evidence: "Advertising self-regulation",
+    eventDate: "2020-01-29",
+    eventLabel: "NAD announcement dated",
+    summary: "The National Advertising Division recommended that Sunrun Installation Services discontinue its nationwide claim that customers could save up to 20% on electric bills. NAD found support for several general savings claims. Sunrun said it would comply with the decision.",
+    sources: [["BBB National Programs decision summary, dated January 29 and posted January 30, 2020", "https://bbbprograms.org/media/newsroom/decisions/nad-recommends-discontinuation-of-sunrun-s-national-save-up-to-20-on-your-electric-bill-over-the-ter"]],
+    related: null,
+  },
   {
     "id": "gol-v-sunrun",
     "name": "Gol v. Sunrun Inc.",
@@ -129,8 +236,10 @@ const reviewed: Case[] = [
     ],
     "topic": "Telemarketing",
     "evidence": "Court filing",
-    "eventDate": "2026-12-22",
-    "summary": "Sunrun asked for records of settlements involving other telephone marketing claims. Banks objected on confidentiality and burden grounds. On December 7, 2026, Judge Peter H. Kang ordered Banks to search for and produce responsive documents. The order addressed discovery and did not decide whether Sunrun violated the Telephone Consumer Protection Act (TCPA). In a December 22 notice (ECF 101), Banks reported producing the documents. The December 23 docket lists a stipulation and proposed order (ECF 102); its original text and any resulting order have not been verified.",
+    "filedDate": "2024-11-11",
+    "eventDate": "2026-12-23",
+    "eventLabel": "ECF 102 listed on docket",
+    "summary": "Sunrun asked for records of settlements involving other telephone marketing claims. Banks objected on confidentiality and burden grounds. On December 7, 2026, Judge Peter H. Kang ordered Banks to search for and produce responsive documents. The order addressed discovery and did not decide whether Sunrun violated the Telephone Consumer Protection Act (TCPA). In a December 22 notice (ECF 101), Banks reported producing the documents. The December 23 docket lists a stipulation and proposed order (ECF 102). The PDF was unavailable for review. No resulting order has been verified.",
     "attachments": [
       "87-1 • Supplemental responses to document requests",
       "87-2 • Privilege log",
@@ -143,7 +252,7 @@ const reviewed: Case[] = [
       ],
       [
         "December 23 stipulation and proposed order listing, ECF 102 (docket only)",
-        "https://www.courtlistener.com/docket/69364576/banks-v-sunrun-inc/102/"
+        "https://www.courtlistener.com/docket/69364576/102/banks-v-sunrun-inc/"
       ],
       [
         "December 7 discovery order, pages 6–7 (PDF)",
@@ -817,15 +926,21 @@ reviewed.push(...([
     ],
     "topic": "Debt collection and telemarketing",
     "evidence": "Court filing",
-    "eventDate": "2026-08-09",
-    "summary": "In a proposed class-action complaint filed August 9, 2026, Teasley alleges Sunrun placed eight debt-collection calls from February 3 through February 12, 2026. The complaint asserts violations of the Fair Debt Collection Practices Act and California’s Rosenthal Act. The ancillary docket is not a separate underlying dispute. No class-certification or merits ruling has been verified.",
+    "filedDate": "2026-08-09",
+    "eventDate": "2026-10-27",
+    "eventLabel": "Case termination listed on docket",
+    "summary": "In a proposed class action, Teasley alleged Sunrun placed eight debt-collection calls from February 3 through February 12, 2026. The complaint asserted violations of the Fair Debt Collection Practices Act and California’s Rosenthal Act. The docket lists a notice of voluntary dismissal on October 25, 2026 (ECF 6), followed by an October 27 minute order marking the case terminated. The listings do not establish the dismissal terms or a decision on the merits. The ancillary docket covers the same dispute.",
     "sources": [
       [
         "Filed complaint and exhibit (PDF mirror)",
         "https://gryphon.ai/wp-content/uploads/2026/09/26-cv-02732-Teasley-vs-Sunrun-Debt-Collection-7x7-challenge.pdf"
       ],
       [
-        "CourtListener federal docket",
+        "October 25 notice of voluntary dismissal, ECF 6 (docket only)",
+        "https://www.courtlistener.com/docket/73743803/6/teasley-v-sunrun-inc/"
+      ],
+      [
+        "CourtListener docket including the October 27 termination entry",
         "https://www.courtlistener.com/docket/73743803/teasley-v-sunrun-inc/"
       ]
     ],
@@ -1392,19 +1507,22 @@ export const courtRecords = [...reviewed, ...corpus as Case[]].map(record => {
   return { ...record, addedAt };
 }).sort(byActivity);
 
+const courtCases = courtRecords.filter(record => record.dockets.length > 0 || Boolean(record.caseReference));
 export const courtRecordStats = {
   indexedRecords: courtRecords.length,
-  courtCaseEntries: courtRecords.filter(record => record.dockets.length > 0 || Boolean(record.caseReference)).length,
-  historicalVivint: courtRecords.filter(record => record.historicalVivint).length,
+  courtCaseEntries: courtCases.length,
+  historicalVivint: courtCases.filter(record => record.historicalVivint).length,
   regulatoryTopics: courtRecords.filter(record => !record.dockets.length && !record.caseReference && (record.evidence === "Official agency record" || record.evidence === "Regulatory archive summary")).length,
-  jurisdictions: new Set(courtRecords.map(record => record.state)).size,
+  advertisingReviews: courtRecords.filter(record => record.evidence === "Advertising self-regulation").length,
+  jurisdictions: new Set(courtRecords.map(record => record.state).filter(state => state !== "Nationwide")).size,
 };
 
 const fold = (value: string) => value.toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "").replace(/[^a-z0-9]/g, "");
 export function filterCourtRecords({q="",state="",topic="",evidence="",sort="newest"}: {q?:string;state?:string;topic?:string;evidence?:string;sort?:string}) {
   const terms = q.trim().slice(0,120).split(/\s+/).map(fold).filter(Boolean);
   const matches = courtRecords.filter(r => {
-    const haystack = fold([
+    // Keep party clarifications outside the search text so a Sunrun query excludes historical cases.
+    const fields = [
       r.historicalVivint ? "Historical Vivint Solar" : "Sunrun",
       r.name, r.state, r.court, r.topic, r.evidence, r.summary,
       r.filedDate, r.eventDate, r.eventLabel, ...(r.priorNoticeDates ?? []),
@@ -1412,7 +1530,10 @@ export function filterCourtRecords({q="",state="",topic="",evidence="",sort="new
       ...(r.evidenceNotes ?? []), ...(r.listedFilings ?? []),
       ...(r.filings ?? []).map(([label]) => label),
       ...r.sources.map(([label]) => label), ...r.dockets,
-    ].join(" "));
+    ].join(" ");
+    // Match the acronym as a word, not across words like “an ad”.
+    if (terms.includes("nad") && !/\bNAD\b/i.test(fields)) return false;
+    const haystack = fold(fields);
     return (!state || state === r.state) && (!topic || topic === r.topic) && (!evidence || evidence === r.evidence) && terms.every(t => haystack.includes(t));
   });
   // Stable sorting keeps each publication batch in newest activity order.
