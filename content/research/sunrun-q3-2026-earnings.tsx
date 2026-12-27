@@ -32,6 +32,7 @@ export const story = {
 const sunrunEarningsDate = "https://investors.sunrun.com/news-events/press-releases/detail/383/sunrun-announces-date-for-third-quarter-2026-earnings-report";
 const sunrunQ3Results = "https://investors.sunrun.com/news-events/press-releases/detail/386/sunrun-reports-third-quarter-2026-financial-results";
 const zacksForecast = "https://www.zacks.com/stock/news/3017186/sunrun-run-earnings-expected-to-grow-should-you-buy";
+const novemberPreview = "https://www.dailypolitical.com/2026/11/03/sunrun-run-projected-to-announce-quarterly-earnings-on-wednesday.html";
 const marketbeatForecast = "https://www.marketbeat.com/earnings/reports/2026-11-4-sunrun-inc-stock/";
 const tipranksTargets = "https://www.tipranks.com/stocks/run/forecast";
 const marketbeatTargets = "https://www.marketbeat.com/stocks/NASDAQ/RUN/forecast/";
@@ -64,6 +65,7 @@ export const articleConfig = {
     { name: "Sunrun official November 4 earnings schedule", url: sunrunEarningsDate, datePublished: "2026-10-07" },
     { name: "Sunrun third-quarter 2026 financial results, November 4", url: sunrunQ3Results, datePublished: "2026-11-04" },
     { name: "Zacks Q3 2026 earnings consensus, October 28", url: zacksForecast, datePublished: "2026-10-28" },
+    { name: "Daily Political, November 3 earnings preview", url: novemberPreview },
     { name: "MarketBeat Q3 earnings estimates and prior-quarter comparison", url: marketbeatForecast },
     { name: "TipRanks analyst ratings and October 2026 target changes", url: tipranksTargets },
     { name: "MarketBeat analyst target-change history", url: marketbeatTargets },
@@ -97,7 +99,7 @@ export function SunrunQ3EarningsBody() {
       <h2>Sunrun Q3 2026 earnings: results versus earlier forecasts</h2>
       <p>Sunrun&apos;s <a href={sunrunQ3Results} target="_blank" rel="noreferrer">November 4 earnings release</a> reported $1,099.5 million in revenue, $153.2 million in net income attributable to common stockholders and $0.56 in diluted earnings per share. Revenue was 52% higher than a year earlier. The company added 22,957 subscribers, 24% fewer than in Q3 2025, and revised its full-year Cash Generation outlook to approximately $200 million excluding equipment safe-harbor investments, down from a prior range of $200 million to $375 million on that basis.</p>
       <p>Sunrun reported $6 million in Cash Generation, a non-GAAP measure. Excluding $50 million in net equipment safe-harbor investments brought that figure to $56 million.</p>
-      <p>Before the release, <a href={zacksForecast} target="_blank" rel="noreferrer">Zacks Equity Research reported on October 28</a> a forecast of $0.26 per share on $804.1 million in third-quarter revenue. Zacks said the earnings-per-share consensus had risen nearly 50% over the preceding month. <a href={marketbeatForecast} target="_blank" rel="noreferrer">MarketBeat displayed a different forecast</a> of about $0.20 per share on $757.53 million in revenue. These are the pre-release estimates, preserved here alongside the published results.</p>
+      <p>Before the release, <a href={zacksForecast} target="_blank" rel="noreferrer">Zacks Equity Research reported on October 28</a> a forecast of $0.26 per share on $804.1 million in third-quarter revenue. Zacks said the earnings-per-share consensus had risen nearly 50% over the preceding month. <a href={novemberPreview} target="_blank" rel="noreferrer">Daily Political’s November 3 preview</a> put the forecast at $0.2009 per share on $757.53 million in revenue. <a href={marketbeatForecast} target="_blank" rel="noreferrer">MarketBeat’s results page</a> lists the same revenue estimate and a lower earnings estimate of $0.1616 per share.</p>
 
       <p>Price targets tell another part of the story. <a href={tipranksTargets} target="_blank" rel="noreferrer">TipRanks</a> and <a href={marketbeatTargets} target="_blank" rel="noreferrer">MarketBeat</a> report October reductions from Morgan Stanley ($15 to $10), JPMorgan ($14 to $12), Goldman Sachs ($13 to $11), BMO Capital Markets ($10.50 to $7.75) and Mizuho ($18 to $15). Most of those revisions preceded Connecticut&rsquo;s October 23 announcement. They show analysts had already been reassessing Sunrun ahead of the next results, even as some maintained positive ratings.</p>
 

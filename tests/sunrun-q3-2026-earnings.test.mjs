@@ -38,6 +38,9 @@ test("Sunrun Q3 earnings results have indexable finance-search metadata and attr
   assert.match(html, /\$757\.53 million/);
   assert.match(html, /Zacks Equity Research/);
   assert.match(html, /MarketBeat/);
+  assert.ok(html.includes("dailypolitical.com/2026/11/03/"));
+  assert.ok(html.includes("$0.2009 per share"));
+  assert.ok(html.includes("$0.1616 per share"));
   assert.match(html, /Morgan Stanley/);
   assert.match(html, /JPMorgan/);
   assert.match(html, /KBRA/);

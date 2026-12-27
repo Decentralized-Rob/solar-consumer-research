@@ -34,5 +34,9 @@ test("Freedom Forever hub marks Story 02 published and featured", async () => {
 test("sitemap includes Freedom Forever Story 02", async () => {
   const sitemap = await readFile(sitemapPath, "utf8");
   assert.match(sitemap, /cases\/freedom-forever\/warning-signs/);
-  assert.match(sitemap, /2026-09-13/);
+  assert.ok(sitemap.includes('warning-signs`, lastModified: new Date("2026-12-27")'));
+  const story = await readFile(storyPath, "utf8");
+  assert.ok(story.includes('datePublished: "2026-09-13"'));
+  assert.ok(story.includes('dateModified: "2026-12-27"'));
+  assert.ok(story.includes("courtlistener.com/docket/73192534/52/"));
 });

@@ -33,7 +33,7 @@ const sources = {
   dbprLicense: {
     name: "Verify a Florida licensee",
     publisher: "Florida Department of Business and Professional Regulation",
-    url: "https://www.myfloridalicense.com/wl11.asp?mode=2",
+    url: "https://www.myfloridalicense.com/portalsearches/VerifyLicensee",
   },
   dbprComplaint: {
     name: "DBPR Division of Regulation complaints",

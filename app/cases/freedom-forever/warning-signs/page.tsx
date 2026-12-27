@@ -9,6 +9,7 @@ const californiaMinutesUrl = "https://cslb.ca.gov/Resources/BoardMinutes/2024/C1
 const californiaOrderUrl = "https://www2.cslb.ca.gov/CompletedPDF/Accusations/N2022-286/N2022-286-20240904-Order.pdf";
 const reutersUrl = "https://www.reuters.com/sustainability/climate-energy/us-rooftop-solar-installers-cut-jobs-restructure-homeowner-subsidy-expires-2026-02-05/";
 const texasAgUrl = "https://oag.state.tx.us/news/releases/attorney-general-ken-paxton-launches-major-initiative-combat-widespread-fraud-companies-selling";
+const bouchyDocketUrl = "https://www.courtlistener.com/docket/73192534/52/freedom-forever-llc/";
 const bouchyDeclarationUrl = "https://documents.elevenflo.com/uuid_database_8_14_23/12b022c3-419b-40af-90e8-70c48c0d9c2d.pdf";
 
 export const metadata: Metadata = {
@@ -33,7 +34,7 @@ export const metadata: Metadata = {
     url: "/cases/freedom-forever/warning-signs",
     type: "article",
     publishedTime: "2026-09-13",
-    modifiedTime: "2026-09-13",
+    modifiedTime: "2026-12-27",
     authors: ["https://solarcomplaint.com/about"],
     section: "Freedom Forever Research",
     images: [{ url: "https://solarcomplaint.com/og.png", width: 1200, height: 630, alt: "Solar Consumer Research" }],
@@ -53,6 +54,7 @@ const sources = [
   { name: "Reuters, Feb. 5, 2026", type: "Independent reporting", url: reutersUrl },
   { name: "Texas Attorney General, Apr. 3, 2026", type: "Attorney General record", url: texasAgUrl },
   { name: "Supplemental Declaration of Brett Bouchy, Docket No. 52, Apr. 23, 2026", type: "Bankruptcy court filing", url: bouchyDeclarationUrl },
+  { name: "CourtListener docket entry 52 (filing details only)", type: "Bankruptcy docket", url: bouchyDocketUrl },
 ];
 
 export default function FreedomForeverWarningSigns() {
@@ -67,7 +69,7 @@ export default function FreedomForeverWarningSigns() {
           "Government records, regulatory action, layoffs and market exits that were public before Freedom Forever filed Chapter 11 bankruptcy in April 2026.",
         image: ["https://solarcomplaint.com/og.png"],
         datePublished: "2026-09-13",
-        dateModified: "2026-09-13",
+        dateModified: "2026-12-27",
         inLanguage: "en-US",
         articleSection: "Freedom Forever Research",
         mainEntityOfPage: { "@type": "WebPage", "@id": canonicalUrl },
@@ -117,7 +119,7 @@ export default function FreedomForeverWarningSigns() {
         <div className="ff-article-meta">
           <strong>Solar Consumer Research</strong>
           <span>Published September 13, 2026</span>
-          <span>Last reviewed September 13, 2026</span>
+          <span>Source links updated December 27, 2026</span>
           <span>Sources linked inline</span>
         </div>
 
@@ -200,10 +202,10 @@ export default function FreedomForeverWarningSigns() {
 
           <h2>What Freedom Forever later told the bankruptcy court</h2>
           <p>
-            The bankruptcy case later added a detailed company account of the financial pressure building before the filing. In an April 23 declaration filed under penalty of perjury, Freedom Forever CEO Brett Bouchy described payment problems with finance companies that he said began in 2024 and accelerated through 2025.
+            The bankruptcy case later added a detailed company account of the financial pressure building before the filing. In an <a href={bouchyDocketUrl} target="_blank" rel="noreferrer">April 23 declaration</a> filed under penalty of perjury, Freedom Forever CEO Brett Bouchy described payment problems with finance companies that he said began in 2024 and accelerated through 2025.
           </p>
           <p>
-            <a href={bouchyDeclarationUrl} target="_blank" rel="noreferrer">The declaration says delayed or withheld finance-company payments led to delayed payments to Freedom Forever&apos;s Independent Authorized Dealers.</a> Freedom Forever said dealer attrition then reduced new project originations and revenue, creating a feedback loop that further weakened the business.
+            The declaration says delayed or withheld finance-company payments led to delayed payments to Freedom Forever&apos;s Independent Authorized Dealers. Freedom Forever said dealer attrition then reduced new project originations and revenue, creating a feedback loop that further weakened the business.
           </p>
           <p>
             The declaration identifies EnFin, GoodLeap and other finance partners in Freedom Forever&apos;s account of those payment problems. It also says third-party financing supported the substantial majority of new customer contracts originated through the dealer network.
