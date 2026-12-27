@@ -58,3 +58,13 @@ test("article openings distinguish estimates and tentative rulings", async () =>
   assert.match(price, /\$31,910 for 10.98 kW at \$2.91 per watt/);
   assert.doesNotMatch(price, /What Solar Costs in Massachusetts Right Now/);
 });
+
+test("New Jersey and Florida use the current state agency destinations", async () => {
+  const nj = await render("/states/new-jersey");
+  assert.ok(nj.includes('href="https://dca.njoag.gov/file-a-complaint/"'));
+  assert.ok(!nj.includes("/Pages/Consumer-Complaints.aspx"));
+  const fl = await render("/states/florida");
+  assert.ok(fl.includes('href="https://www.myfloridalicense.com/portalsearches/VerifyLicensee"'));
+  assert.ok(fl.includes('href="https://www2.myfloridalicense.com/online-services/"'));
+  assert.ok(!fl.includes("/wl11.asp"));
+});

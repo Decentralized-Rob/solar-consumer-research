@@ -6,6 +6,7 @@ import { SunrunEthicsSpotlight } from "../../../components/sunrun-ethics-spotlig
 
 const canonicalUrl = "https://solarcomplaint.com/cases/connecticut-attorney-general-sunrun-lawsuit";
 const settlementAnnouncement = "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-settlements-with-sunrun-solar-and-others-to-require-consumer-relief";
+const settlementDocket = "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV246188068S";
 const sunrunStipulation = "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33860223";
 const originalComplaint = "https://portal.ct.gov/-/media/ag/press_releases/2024/2024-07-01-sunrun-complaint.pdf";
 const connecticutPublic = "https://www.ctpublic.org/news/2024-07-19/ct-attorney-general-files-lawsuit-against-sunrun-alleging-deceptive-and-unlawful-sales-tactics";
@@ -59,7 +60,7 @@ export default function ConnecticutSunrunCasePage() {
       { "@type": "Organization", name: "Elevate Solar Solutions" },
       { "@type": "AdministrativeArea", name: "Connecticut" },
     ],
-    citation: [originalComplaint, sunrunStipulation, settlementAnnouncement],
+    citation: [originalComplaint, sunrunStipulation, settlementDocket, settlementAnnouncement],
     relatedLink: [
       "https://solarcomplaint.com/states/connecticut",
       "https://solarcomplaint.com/companies/sunrun",
@@ -125,7 +126,7 @@ export default function ConnecticutSunrunCasePage() {
         <section className="info-section">
           <h2>What Sunrun agreed to change</h2>
           <p>The October 2026 settlement addresses that sales process directly.</p>
-          <p>Under the <a href={sunrunStipulation} target="_blank" rel="noreferrer">Sunrun stipulated judgment filed in Hartford Superior Court</a>, the company must strengthen the procedures used to verify customers before installation work begins.</p>
+          <p>Under the <a href={sunrunStipulation} target="_blank" rel="noreferrer">stipulation filed in Hartford Superior Court on October 23</a>, the company must strengthen the procedures used to verify customers before installation work begins.</p>
           <p>Those requirements include identity checks using photographic or live-video evidence, or another method approved by the Attorney General. The agreement also calls for salesperson training, auditing and monitoring for suspicious patterns, including identifiers reused across transactions.</p>
           <p>Salespeople cannot obtain electronic signatures on their own devices unless customers have first received unsigned copies of their contracts and a reasonable opportunity to review them.</p>
           <p>The agreement establishes a consumer complaint process that requires Sunrun to investigate disputed contract authenticity using available records. Those records can include electronic signature histories, IP addresses, timestamps, recorded verification calls and sales documentation.</p>
@@ -170,7 +171,7 @@ export default function ConnecticutSunrunCasePage() {
 
         <section className="info-section">
           <h2>Primary documents</h2>
-          <p><a href={originalComplaint} target="_blank" rel="noreferrer">Connecticut&apos;s July 2024 complaint</a>; <a href={sunrunStipulation} target="_blank" rel="noreferrer">October 2026 Sunrun stipulated judgment</a>; <a href={settlementAnnouncement} target="_blank" rel="noreferrer">Connecticut Attorney General&apos;s settlement announcement, October 23, 2026</a>.</p>
+          <p><a href={originalComplaint} target="_blank" rel="noreferrer">Connecticut&apos;s July 2024 complaint</a>; <a href={sunrunStipulation} target="_blank" rel="noreferrer">October 23 motion and Sunrun stipulation</a>, <a href={settlementDocket} target="_blank" rel="noreferrer">October 26 judgment in part (docket entry 163.87)</a>, <a href={settlementAnnouncement} target="_blank" rel="noreferrer">Connecticut Attorney General&apos;s settlement announcement, October 23, 2026</a>.</p>
         </section>
 
         <section className="info-section">
