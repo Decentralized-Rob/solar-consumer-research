@@ -122,8 +122,8 @@ test("cross-links the Texas source directory to related research", async () => {
 
   assert.ok(complaintIndex >= 0);
   assert.ok(enforcementIndex > complaintIndex);
-  assert.ok(relatedResearchIndex > enforcementIndex);
-  assert.ok(lawsuitIndex > relatedResearchIndex);
+  assert.ok(lawsuitIndex > enforcementIndex);
+  assert.ok(relatedResearchIndex > lawsuitIndex);
   assert.doesNotMatch(html, /DSIRE/i);
   assert.match(html, /File a Texas consumer complaint/i);
   assert.match(html, /Texas Attorney General residential solar investigation involving Sunrun/i);

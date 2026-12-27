@@ -83,7 +83,7 @@ export function ArizonaResourcePage() {
         name: "Arizona Solar Complaints: Sunrun Settlement, State Rules and Where to File",
         description:
           "Arizona solar complaint routes, Sunrun and Vivint Solar settlement terms, contractor complaints, contract disclosures, warranties, interconnection and official state sources.",
-        dateModified: "2026-08-29",
+        dateModified: "2026-12-27",
         inLanguage: "en-US",
         spatialCoverage: { "@type": "AdministrativeArea", name: "Arizona" },
         isPartOf: { "@id": "https://solarcomplaint.com/#website" },
@@ -486,6 +486,7 @@ export function ArizonaResourcePage() {
       </section>
 
       <div className="state-page-links">
+        <Link href="/cases/sunrun-court-records?state=Arizona">Arizona court and agency records in the Sunrun database →</Link>
         <Link href="/companies/sunrun">Sunrun investigations and settlements →</Link>
         <Link href="/research/solar-sales-financing-after-complaint">Related research →</Link>
         <Link href="/cases/titan-solar-power">Titan Solar Power tracker →</Link>

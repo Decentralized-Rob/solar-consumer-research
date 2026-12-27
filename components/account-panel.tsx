@@ -7,7 +7,7 @@ import { TurnstileWidget } from "./turnstile-widget";
 
 type AccountPanelProps = { defaultStateCode?: string };
 
-export function AccountPanel(_: AccountPanelProps) {
+export function AccountPanel() {
   return (
     <div className="contact-confirmation">
       <h3>Email the research team</h3>

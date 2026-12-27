@@ -15,7 +15,7 @@ const reutersUrl = "https://www.reuters.com/sustainability/climate-energy/us-roo
 export const metadata: Metadata = {
   title: "Freedom Forever Bankruptcy & Customer Help | Chapter 7 Tracker",
   description:
-    "Freedom Forever bankruptcy status, Chapter 7 deadlines, stranded solar project paths, financing-partner developments, regulatory records, and source-backed customer research.",
+    "Freedom Forever bankruptcy status, Chapter 7 claims, stranded solar project paths, financing-partner developments, regulatory records, and source-backed customer research.",
   keywords: [
     "Freedom Forever bankruptcy",
     "Freedom Forever Chapter 7",
@@ -81,8 +81,8 @@ const stories = [
 ];
 
 const sources = [
-  { type: "Official court", title: "U.S. Bankruptcy Court, District of Delaware", copy: "Current court notice for Freedom Forever case 26-10522 and claims information.", href: courtUrl },
-  { type: "Current reporting", title: "Chapter 7 conversion and stranded-project orders", copy: "September 9 reporting on conversion, deadlines and financing-partner relief.", href: currentBankruptcyReport },
+  { type: "Official court", title: "U.S. Bankruptcy Court, District of Delaware", copy: "Court homepage. Search for Freedom Forever LLC, case 26-10522.", href: courtUrl },
+  { type: "September reporting", title: "Chapter 7 conversion and stranded-project orders", copy: "September 9 reporting on conversion, deadlines and financing-partner relief.", href: currentBankruptcyReport },
   { type: "State regulator", title: "California CSLB disciplinary order", copy: "Stipulated settlement and disciplinary order involving Freedom Forever's California contractor license.", href: californiaOrderUrl },
   { type: "Attorney General", title: "Texas solar investigation", copy: "Texas Attorney General announcement naming Freedom Forever among companies receiving civil investigative demands.", href: texasAgUrl },
   { type: "State program", title: "Massachusetts SMART compliance record", copy: "Massachusetts records showing prior warnings that were later remedied.", href: massSmartUrl },
@@ -110,7 +110,7 @@ export default function FreedomForeverHub() {
         description:
           "Source-backed consumer research covering Freedom Forever's Chapter 7 bankruptcy, unfinished solar projects, financing partners, regulatory records and customer-help paths.",
         inLanguage: "en-US",
-        dateModified: "2026-09-13",
+        dateModified: "2026-12-27",
         isPartOf: { "@id": "https://solarcomplaint.com/#website" },
         publisher: { "@id": "https://solarcomplaint.com/#publisher" },
         about: { "@type": "Organization", name: "Freedom Forever LLC" },
@@ -161,10 +161,10 @@ export default function FreedomForeverHub() {
           <div className="ffr-status" aria-label="Current Freedom Forever bankruptcy status">
             <strong>Chapter 7 liquidation</strong>
             <span>Case 26-10522</span>
-            <span>Claim deadline: Oct. 16, 2026</span>
+            <span>Reported Oct. 16, 2026 deadline has passed</span>
           </div>
-          <p className="ffr-reviewed">Last reviewed September 13, 2026</p>
-          <p className="ffr-reviewed">2 of 6 stories published in the Freedom Forever research series</p>
+          <p className="ffr-reviewed">Updated December 27, 2026</p>
+          <p className="ffr-reviewed">Published investigations</p>
           <p className="ffr-feature-cta"><Link href="/cases/freedom-forever/warning-signs">Read the latest investigation →</Link></p>
         </section>
 
@@ -172,7 +172,7 @@ export default function FreedomForeverHub() {
           <ExternalLink className="ffr-lead" href={currentBankruptcyReport}>
             <span className="ffr-story-label">Update</span>
             <h2>Freedom Forever is now in Chapter 7 liquidation</h2>
-            <p>The case was converted from Chapter 11 to Chapter 7. Current court information identifies claims deadlines and the Chapter 7 trustee.</p>
+            <p>The case was converted from Chapter 11 to Chapter 7. The September report identifies the trustee and explains the claims process.</p>
             <div><time dateTime="2026-09-09">Sep. 9, 2026</time><b>Read update</b></div>
           </ExternalLink>
 
@@ -217,7 +217,7 @@ export default function FreedomForeverHub() {
             <a href="#bankruptcy-record"><span>Bankruptcy &amp; court records</span><Chevron /></a>
             <a href="#finance-partners"><span>Financing partners</span><Chevron /></a>
             <a href="#regulatory-record"><span>Regulatory actions</span><Chevron /></a>
-            <a href="#research-series"><span>Full six-story research series</span><Chevron /></a>
+            <a href="#research-series"><span>Published and planned research</span><Chevron /></a>
             <a href="#source-desk"><span>Key documents &amp; sources</span><Chevron /></a>
           </div>
         </section>
@@ -240,9 +240,9 @@ export default function FreedomForeverHub() {
           <details id="bankruptcy-record">
             <summary><span>Bankruptcy &amp; court record</span><span>+</span></summary>
             <div className="ffr-detail-body">
-              <p><strong>Current status:</strong> Chapter 7 liquidation, U.S. Bankruptcy Court for the District of Delaware, case 26-10522.</p>
-              <p>Current reporting identifies October 16, 2026 as the proof-of-claim deadline for standard creditors, former employees and customers with certain unfulfilled deposits or warranty claims.</p>
-              <p><ExternalLink href={courtUrl}>Open the court notice</ExternalLink> <ExternalLink href={currentBankruptcyReport}>Read the current bankruptcy update</ExternalLink></p>
+              <p><strong>Case details:</strong> Chapter 7 liquidation, U.S. Bankruptcy Court for the District of Delaware, case 26-10522.</p>
+              <p>On September 9, pv magazine reported an October 16, 2026 proof-of-claim deadline for certain creditors, including customers with unfulfilled deposits or warranty claims. That date has passed. Check the notices in your case for any amendments.</p>
+              <p><ExternalLink href={courtUrl}>Delaware bankruptcy court</ExternalLink> <ExternalLink href={currentBankruptcyReport}>Read the September 9 report</ExternalLink></p>
             </div>
           </details>
 

@@ -52,10 +52,10 @@ export default async function ResearchArticlePage({ params }: ResearchPageProps)
       {story.tldr && <section className="info-section case-notice" aria-label="Article summary">
         <p><strong>TL;DR:</strong> {story.tldr}</p>
       </section>}
+      <Body />
       {story.updateSummary && story.dateModified > story.datePublished && <section className="info-section" aria-label="What’s new">
         <p><strong>What’s new:</strong> {story.updateSummary}</p>
       </section>}
-      <Body />
     </InfoPage>
   </>;
 }

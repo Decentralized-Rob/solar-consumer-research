@@ -6,7 +6,7 @@ export const story = {
   slug: "sunrun-freedom-forever-bankruptcy-cash-outlook",
   href: "/research/sunrun-freedom-forever-bankruptcy-cash-outlook",
   title: "Sunrun Called Its Freedom Forever Sales Exposure ‘Quite Small.’ Then It Cut Its Cash Outlook",
-  deck: "GLJ Research warned that Freedom Forever’s bankruptcy would hurt Sunrun’s sales. By August, Sunrun counted the bankruptcy among the reasons its outside sales channel had shrunk by more than 70% from a year earlier.",
+  deck: "In August, Sunrun cut its 2026 Cash Generation forecast to $200 million–$375 million. By November it expected about $200 million. Management cited lower partner sales, including the impact of Freedom Forever’s bankruptcy, slower growth in direct sales and higher capital costs.",
   summary: "Gordon Johnson of GLJ Research linked the Freedom Forever bankruptcy and Texas solar investigation to his Sunrun bear case. Sunrun later cited the bankruptcy as a factor in falling affiliate volume.",
   seoTitle: "Sunrun Cut Its Cash Outlook After Freedom Forever’s Bankruptcy",
   seoDescription: "GLJ warned Freedom Forever’s bankruptcy would hurt Sunrun’s sales. Sunrun later cited it as affiliate volume fell. Here’s what the earnings calls show.",
@@ -17,7 +17,7 @@ export const story = {
   topics: ["Freedom Forever bankruptcy", "Sunrun earnings", "GLJ Research", "Texas solar investigation", "Connecticut Sunrun settlement"],
   publishedAt: "November 15, 2026",
   datePublished: "2026-11-15",
-  dateModified: "2026-11-15",
+  dateModified: "2026-12-27",
   author: "Solar Consumer Research",
   section: "Research",
 } satisfies ResearchStory;
@@ -65,7 +65,6 @@ function SunrunFreedomForeverBody() {
     <nav className="case-question-links" aria-label="Breadcrumb">
       <Link href="/">Home</Link><Link href="/research">Research</Link><Link href="/companies/sunrun">Sunrun</Link><span aria-current="page">Freedom Forever and Sunrun</span>
     </nav>
-    <p className="page-updated">By <Link href="/about">Solar Consumer Research</Link></p>
 
     <section className="info-section">
       <p>Gordon Johnson was already telling investors to sell Sunrun when Freedom Forever filed for bankruptcy on April 15. The GLJ Research analyst said Sunrun was losing a “significant distribution channel.” He called the bankruptcy and a Texas consumer-protection investigation involving both companies “critical real-time validation of our bear thesis on Sunrun.” GLJ’s price target was $4.63. <a href={glj}>GLJ’s April 16 note</a> · <a href={fly}>Quotes reported by The Fly</a></p>

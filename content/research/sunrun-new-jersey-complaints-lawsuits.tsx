@@ -11,11 +11,11 @@ export const story = {
   seoTitle: "Sunrun New Jersey Complaints & Lawsuits: Signature Cases",
   seoDescription: "Read the New Jersey court records behind five Sunrun signature cases cited in Diaz, including what homeowners alleged and what judges ruled.",
   keywords: ["Sunrun New Jersey lawsuit", "Sunrun New Jersey complaints", "Sunrun forged signature lawsuit", "Diaz v Sunrun", "Baldassano v Sunrun", "Valerio v Sunrun"],
-  lede: "A New Jersey judge identified five Sunrun cases involving disputed customer signatures. The court record shows a recurring question about what customers saw and approved when sales documents were signed electronically.",
+  lede: "What records can show who signed a solar contract? In New Jersey, homeowners challenged the timing of electronic signatures and who controlled the device used to sign.",
   publishedAt: "November 5, 2026",
   datePublished: "2026-11-05",
-  dateModified: "2026-12-26",
-  tldr: "In Diaz, a New Jersey federal judge linked five Sunrun signature disputes. The court ordered discovery into consent, not a final finding of forgery. A separate 2023 Morales complaint describes disputed DocuSign timestamps, control of a salesperson’s tablet and delayed contract delivery.",
+  dateModified: "2026-12-27",
+  tldr: "A New Jersey federal judge identified five cases involving disputed Sunrun signatures. In Diaz, the judge allowed limited discovery into whether the homeowner agreed to the contract. The parties later settled.",
   updateSummary: "Added the original Morales state complaint, its DocuSign chronology and a link to the expanded New Jersey case guide.",
   stateCodes: ["NJ"],
   companies: ["Sunrun"],
@@ -64,6 +64,7 @@ export function SunrunNewJerseyBody() {
     <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/research">Research</Link><Link href="/companies/sunrun">Sunrun</Link><span aria-current="page">New Jersey signature cases</span></nav>
 
     <section className="info-section">
+      <p><a href="#five-cases">Compare the five cases and their outcomes</a></p>
       <p>Magda Diaz said she signed one page on a salesperson&apos;s tablet at her Clementon home. The document Sunrun later relied on was a 25-year power purchase agreement bearing electronic signatures attributed to her and her husband. In a <a href={diazOpinion} target="_blank" rel="noreferrer">July 2025 opinion</a>, Chief U.S. District Judge Renée Marie Bumb declined to send the dispute to arbitration before the parties investigated whether the homeowners had agreed to it.</p>
       <p>Bumb named four other New Jersey cases involving what she called “strikingly similar allegations of forged customer signatures.” Together with Diaz, they form a five-case court record. Her footnote turns a single dispute into a documented New Jersey case trail.</p>
     </section>
@@ -75,7 +76,7 @@ export function SunrunNewJerseyBody() {
     </section>
 
     <section className="info-section">
-      <h2>The cases the judge connected</h2>
+      <h2 id="five-cases">The cases the judge connected</h2>
       <div className="gl-table-wrap"><table><thead><tr><th scope="col">Case</th><th scope="col">Disputed record and latest verified action</th></tr></thead><tbody>
         <tr><th scope="row">Diaz v. Sunrun</th><td>Diaz and her husband disputed signatures on the PPA. The court ordered discovery into assent in July 2025. The case later settled and was dismissed. <a href={diazOpinion} target="_blank" rel="noreferrer">Opinion</a> · <a href={diazDocket} target="_blank" rel="noreferrer">Docket</a></td></tr>
         <tr><th scope="row">Baldassano v. Sunrun</th><td>A mother and daughter disputed signatures and acknowledgment of a 20-year agreement and said it had gone to an incorrect email address. The <a href={baldassanoComplaint} target="_blank" rel="noreferrer">original complaint and exhibits</a> are public. Bumb&apos;s Diaz opinion cites a November 2022 order directing discovery into whether they viewed, acknowledged or signed the agreement.</td></tr>

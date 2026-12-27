@@ -20,7 +20,7 @@ const localBindingConfig = {
       namespace_id: "451001",
       simple: {
         limit: 45,
-        period: 60,
+        period: 60 as const,
       },
     },
   ],

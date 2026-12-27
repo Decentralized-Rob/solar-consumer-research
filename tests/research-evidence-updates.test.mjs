@@ -23,16 +23,16 @@ test("historical evidence updates keep original URLs, original dates and one exp
   const sitemap = await render("/sitemap.xml");
   for (const slug of slugs) {
     const story = researchStories.find(s => s.slug === slug);
-    assert.equal(story.dateModified, "2026-12-26");
+    assert.equal(story.dateModified, "2026-12-27");
     assert.ok(story.datePublished < story.dateModified);
     const html = await render(story.href);
     assert.equal((html.match(/<strong>TL;DR:<\/strong>/g) ?? []).length, 1, slug);
     assert.match(html, /What’s new/);
     assert.ok(html.includes('dateTime="' + story.datePublished + '"'));
     assert.ok(html.includes('"datePublished":"' + story.datePublished + '"'));
-    assert.ok(html.includes('"dateModified":"2026-12-26"'));
+    assert.ok(html.includes('"dateModified":"2026-12-27"'));
     assert.ok(html.includes('href="https://solarcomplaint.com'+story.href+'"'));
-    assert.ok(sitemap.split("</url>").some(x=>x.includes("<loc>https://solarcomplaint.com"+story.href+"</loc>") && x.includes("<lastmod>2026-12-26")));
+    assert.ok(sitemap.split("</url>").some(x=>x.includes("<loc>https://solarcomplaint.com"+story.href+"</loc>") && x.includes("<lastmod>2026-12-27")));
   }
 });
 test("recently updated research is separate from publication order and searchable", async () => {

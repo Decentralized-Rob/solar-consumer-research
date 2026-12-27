@@ -135,7 +135,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const complaintRoute = consumerProtectionByState[state.code];
   const caseReference = getStateSolarCase(state.code);
   const titanReference = getTitanStateBankruptcy(state.code);
-  const title = `${complaintRoute.title} | Solar Consumer Research`;
+  const title = `How to File a Solar Complaint in ${state.name} | SolarComplaint`;
   const description = [
     complaintRoute.summary,
     caseReference ? `This directory also links to a documented ${caseReference.caseType} reference.` : "",

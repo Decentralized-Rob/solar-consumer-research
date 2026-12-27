@@ -11,10 +11,10 @@ export const story = {
   seoTitle: "Sunrun Complaints: Common Problems and How to File",
   seoDescription: "Contact Sunrun customer service, file a BBB complaint or find your state consumer office. See what to include for billing, production or contract disputes.",
   socialDescription: "Read documented Sunrun customer complaints about billing, system production and disputed contracts. Find official state complaint channels.",
-  lede: "A California Sunrun customer checked their solar app after an unusually high utility bill. The app showed zero production. In a November 4, 2026 complaint to the Better Business Bureau, the customer said the panels had been down since August and the Sunrun bills kept coming.",
+  lede: "Start with the dates on the Sunrun bill, the utility’s permission-to-operate date and the production history for the same period. Identify the charge or contract term you dispute and the result you’re asking for.",
   publishedAt: "November 15, 2026",
   datePublished: "2026-11-15",
-  dateModified: "2026-12-22",
+  dateModified: "2026-12-27",
   stateCodes: ["MA", "CA", "CT"],
   companies: ["Sunrun"],
   topics: ["Sunrun solar complaints", "Sunrun billing", "solar system production", "Massachusetts consumer complaints"],
@@ -56,7 +56,18 @@ export function SunrunComplaintsBody() {
       <Link href="/resources">Solar complaint resources by state</Link>
       <Link href="/research/sunrun-25-year-solar-contracts">Sunrun contract terms</Link>
     </nav>
-    <p><a href={bbbComplaint}>Read the November 4 BBB complaint</a>.</p>
+    <section className="info-section">
+      <h2 id="how-to-file">How to file a complaint against Sunrun</h2>
+      <p>Choose the route that fits what you need. Keep a copy of what you send and any case number you receive.</p>
+      <ul>
+        <li><strong>Billing or repair request.</strong> Call <a href={sunrunSupport}>Sunrun customer service</a> at <a href="tel:+18554786786">855-478-6786</a>. Ask for a case number and a date for the next update.</li>
+        <li><strong>BBB complaint.</strong> Check the <a href={bbbProfile}>Sunrun, Inc. business profile</a>, then use the <a href={bbbFiling}>Better Business Bureau complaint form</a>. Describe the outcome you want, such as a corrected invoice or a repair appointment.</li>
+        <li><strong>State consumer complaint.</strong> Find your <a href={stateOffices}>state consumer protection office on USA.gov</a> or use our <Link href="/resources">state directory</Link> for solar records and local contacts.</li>
+      </ul>
+      <p>In Massachusetts, use the <a href={massachusettsComplaintForm}>Attorney General’s online complaint form</a>. The <Link href="/guides/massachusetts-sunrun-complaint">Massachusetts Sunrun complaint center</Link> covers supporting records. The <Link href="/guides/massachusetts-solar-complaint">Massachusetts complaint guide</Link> walks through the form.</p>
+    </section>
+
+    <p>A California Sunrun customer checked their solar app after an unusually high utility bill. The app showed zero production. In a November 4, 2026 complaint to the Better Business Bureau, the customer said the panels had been down since August and the Sunrun bills kept coming. <a href={bbbComplaint}>Read the November 4 BBB complaint</a>.</p>
     <section className="info-section">
       <h2>When the panels stop working and the bills keep coming</h2>
       <p>Alberto Lara described a similar problem in a Massachusetts lawsuit. He said he paid Sunrun about $11,000 while the panels weren’t working and his utility bills stayed as high as before. His complaint says a change order also lowered the estimated share of his electricity use the system would cover from 79% to 62%. The National Consumer Law Center, which represented Lara, says the case ended in his favor. <a href={laraComplaint}>Lara’s complaint, paragraphs 75–85</a> · <a href={laraCase}>NCLC’s case summary</a></p>
@@ -67,17 +78,6 @@ export function SunrunComplaintsBody() {
       <h2>When the complaint is about the contract itself</h2>
       <p>If a solar design or payment changed after signing, compare your documents with the <Link href="/research/sunrun-solar-design-changes-change-orders">Massachusetts permit and Sunrun change-order investigation</Link>. If the dispute reached court or a state enforcement agency, <Link href="/cases/sunrun-court-records">search Sunrun court records</Link> by case name, docket number, or keyword.</p>
       <p>Connecticut’s attorney general alleged that some homeowners were locked into long-term Sunrun contracts without their consent. Under the October 2026 settlement, Sunrun must investigate covered fraud complaints and respond within 60 days. If it substantiates fraud, relief can include a payment, an account credit, cancellation or removal of the system. The settlement has no cap on restitution. <a href={connecticutAnnouncement}>Connecticut Attorney General’s announcement</a> · <Link href="/cases/connecticut-attorney-general-sunrun-lawsuit">SolarComplaint’s coverage of the case</Link></p>
-    </section>
-
-    <section className="info-section">
-      <h2 id="how-to-file">How to file a complaint against Sunrun</h2>
-      <p>Choose the route that fits what you need. Keep a copy of what you send and any case number you receive.</p>
-      <ul>
-        <li><strong>Billing or repair request.</strong> Call <a href={sunrunSupport}>Sunrun customer service</a> at <a href="tel:+18554786786">855-478-6786</a>. Ask for a case number and a date for the next update.</li>
-        <li><strong>BBB complaint.</strong> Check the <a href={bbbProfile}>Sunrun, Inc. business profile</a>, then use the <a href={bbbFiling}>Better Business Bureau complaint form</a>. Describe the outcome you want, such as a corrected invoice or a repair appointment.</li>
-        <li><strong>State consumer complaint.</strong> Find your <a href={stateOffices}>state consumer protection office on USA.gov</a> or use our <Link href="/resources">state directory</Link> for solar records and local contacts.</li>
-      </ul>
-      <p>In Massachusetts, use the <a href={massachusettsComplaintForm}>Attorney General’s online complaint form</a>. The <Link href="/guides/massachusetts-sunrun-complaint">Massachusetts Sunrun complaint center</Link> covers supporting records. The <Link href="/guides/massachusetts-solar-complaint">Massachusetts complaint guide</Link> walks through the form.</p>
     </section>
 
     <section className="info-section">

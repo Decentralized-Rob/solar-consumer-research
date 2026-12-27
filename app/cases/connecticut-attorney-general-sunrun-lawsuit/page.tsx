@@ -9,8 +9,8 @@ const settlementAnnouncement = "https://portal.ct.gov/ag/press-releases/2026-pre
 const sunrunStipulation = "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33860223";
 const originalComplaint = "https://portal.ct.gov/-/media/ag/press_releases/2024/2024-07-01-sunrun-complaint.pdf";
 const connecticutPublic = "https://www.ctpublic.org/news/2024-07-19/ct-attorney-general-files-lawsuit-against-sunrun-alleging-deceptive-and-unlawful-sales-tactics";
-const attorneyGeneralComplaints = "https://ct.gov/agcomplaints";
-const dcpComplaints = "https://portal.ct.gov/DCP/Complaint-Center/Consumers---Complaint-Center";
+const attorneyGeneralComplaints = "https://portal.ct.gov/AG/Common/Complaint-Form-Landing-Page";
+const dcpComplaints = "https://portal.ct.gov/dcp/file-a-complaint";
 
 export const metadata: Metadata = {
   title: "Connecticut Sunrun Settlement: Fraud Claims and Consumer Relief",
@@ -47,7 +47,7 @@ export default function ConnecticutSunrunCasePage() {
     headline: "Connecticut Sunrun Settlement: The Rejected Lease, the Verification Call and the Path to Consumer Relief",
     description: "An examination of Connecticut's original solar sales complaint and the October 2026 Sunrun settlement, based on the court record and the Attorney General's announcement.",
     datePublished: "2026-10-31",
-    dateModified: "2026-10-31",
+    dateModified: "2026-12-27",
     mainEntityOfPage: canonicalUrl,
     author: { "@type": "Organization", name: "Jules Young", url: "https://solarcomplaint.com/authors/jules-young" },
     publisher: { "@type": "Organization", name: "Solar Consumer Research", url: "https://solarcomplaint.com" },
@@ -92,6 +92,8 @@ export default function ConnecticutSunrunCasePage() {
         <ArticleShareButtons href="/cases/connecticut-attorney-general-sunrun-lawsuit" title="Connecticut Sunrun Settlement: The Rejected Lease, the Verification Call and the Path to Consumer Relief" />
 
         <section className="info-section">
+          <p><strong>How to submit a Connecticut claim.</strong> If you believe someone enrolled you in a Sunrun contract without your consent, the <a href={settlementAnnouncement} target="_blank" rel="noreferrer">Attorney General’s October 23 announcement</a> lists <a href="mailto:CTSupport@sunrun.com">CTSupport@sunrun.com</a>. It calls for notice to customers solicited by Elevate, Sierra Howes, Dakota Grumet or certain associated individuals. Sunrun must investigate fraud claims and respond within 60 days. Relief depends on the facts and the settlement terms.</p>
+          <p>You can also file with the <a href={attorneyGeneralComplaints} target="_blank" rel="noreferrer">Connecticut Attorney General</a> or the <a href={dcpComplaints} target="_blank" rel="noreferrer">Department of Consumer Protection</a>.</p>
           <p>According to a lawsuit filed by Connecticut Attorney General William Tong, the contract was signed electronically anyway. Her first and last names were reversed, as were her initials.</p>
           <p>Then came a recorded verification call to Sunrun. The person claiming to be the homeowner had a deep male voice, the state alleged. The caller also reversed the homeowner&apos;s name and agreed to the same contract terms she had already rejected.</p>
           <p>A few weeks later, 36 solar panels were installed on her roof.</p>
@@ -148,7 +150,7 @@ export default function ConnecticutSunrunCasePage() {
           <p>Elevate must dissolve. The three defendants face a combined $200,000 penalty, with $100,000 suspended subject to compliance.</p>
           <p>Grumet faces a ten-year restriction on owning a business engaged in home solicitation sales and must operate under company supervision. Howes must surrender her home improvement salesperson registrations and cannot seek new ones for ten years.</p>
           <p>Sunrun and the settling sales defendants did not admit liability.</p>
-          <p>One defendant remains outside the announced resolution. Connecticut says its lawsuit against Bright Planet Solar is still pending.</p>
+          <p>On October 23, 2026, Connecticut reported that its case against Bright Planet Solar remained pending.</p>
         </section>
 
         <section className="info-section">
@@ -158,7 +160,6 @@ export default function ConnecticutSunrunCasePage() {
           <p>The state has not disclosed how many Connecticut customers will receive notices, how many claims may be substantiated or how many contracts could ultimately be cancelled.</p>
           <p>The filed agreement also leaves Sunrun responsible for conducting the initial investigations. Customers who dispute the outcome have access to the independent arbitration process established in the settlement.</p>
           <p>Connecticut officials have said they intend to monitor Sunrun&apos;s compliance.</p>
-          <p>For homeowners who believe they were placed into a contract without their consent, the Attorney General has identified a direct complaint address: <a href="mailto:CTSupport@sunrun.com">CTSupport@sunrun.com</a>. Connecticut consumers can also contact the <a href={attorneyGeneralComplaints} target="_blank" rel="noreferrer">Attorney General&apos;s Office</a> or the <a href={dcpComplaints} target="_blank" rel="noreferrer">Department of Consumer Protection</a>.</p>
           <p>The Windsor allegations demonstrate why the underlying records matter. An electronic signature appeared on a contract the customer had rejected. A verification call then appeared to confirm that same agreement. The system was installed before the homeowner received the contract, according to the state.</p>
           <p>Connecticut&apos;s settlement puts those procedures under new requirements through December 31, 2031.</p>
           <p>The unanswered question is how many other customers experienced similar problems and whether the new process will deliver the relief the state has secured.</p>

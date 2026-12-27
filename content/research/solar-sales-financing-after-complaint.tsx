@@ -8,12 +8,12 @@ export const story = {
   slug: "solar-sales-financing-after-complaint",
   href: "/research/solar-sales-financing-after-complaint",
   title: "Solar Sales, Financing and What Happens After a Complaint",
-  deck: "Michigan is testing how far responsibility extends after a solar sale. Separate actions in Texas and Arizona show why Sunrun customers should be paying attention.",
+  deck: "Michigan sued Climax Solar and several financing companies. Sunrun was not a defendant in that case. Separate actions in Texas and Arizona involved Sunrun.",
   summary: "A source-backed look at Michigan's Climax Solar lawsuit, Texas's residential-solar investigation involving Sunrun, and Arizona's settlement with Sunrun and Vivint Solar.",
   seoDescription: "Michigan's Climax Solar lawsuit, Texas's Sunrun investigation, and Arizona's Sunrun settlement show how states are examining solar sales, financing, service, and complaint handling.",
   keywords: ["solar financing complaints", "Sunrun investigation", "Michigan solar lawsuit", "Arizona Sunrun settlement", "residential solar complaints", "solar consumer protection"],
   articleSection: "Featured Research",
-  publishedAt: "August 27, 2026", datePublished: "2026-08-27", dateModified: "2026-08-27",
+  publishedAt: "August 27, 2026", datePublished: "2026-08-27", dateModified: "2026-12-27",
   stateCodes: ["MI", "TX", "AZ"], companies: ["Climax Solar", "Sunrun", "Vivint Solar"],
   topics: ["solar sales", "solar financing", "consumer complaints", "state enforcement"],
   section: "Research", featured: true,
@@ -62,7 +62,7 @@ export function SolarSalesFinancingBody() {
         <section className="info-section case-notice" aria-label="Article status and sourcing">
           <strong>Source-backed research</strong>
           <p>
-            Published August 27, 2026 by Solar Consumer Research. This story separates allegations,
+            This story separates allegations,
             investigations, and settlements and links directly to the government records behind each section.
           </p>
         </section>

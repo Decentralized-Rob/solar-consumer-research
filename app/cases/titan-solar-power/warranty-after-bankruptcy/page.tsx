@@ -24,7 +24,7 @@ const schema = {
   headline: "Titan Solar Power Warranty After Bankruptcy: What Is Still Covered?",
   description: "A source-backed guide to Titan Solar Power workmanship and manufacturer warranty questions after the company's Chapter 7 bankruptcy.",
   datePublished: "2026-08-28",
-  dateModified: "2026-08-28",
+  dateModified: "2026-12-27",
   mainEntityOfPage: "https://solarcomplaint.com/cases/titan-solar-power/warranty-after-bankruptcy",
   author: { "@type": "Organization", name: "Solar Consumer Research" },
   publisher: { "@type": "Organization", name: "Solar Consumer Research" },
@@ -32,7 +32,6 @@ const schema = {
     "https://www.azb.uscourts.gov/re-titan-solar-power-inc-and-its-affiliates",
     "https://www.solaredge.com/us/support/system-owner/my-installer-went-out-of-business",
     "https://enphase.com/learn/home-energy/using-your-system/enphase-energy-system-warranties",
-    "https://energyaid.net/titan-facts/",
   ],
 };
 
@@ -47,9 +46,8 @@ export default function TitanWarrantyPage() {
 
       <section className="info-section">
         <h2>What happened to Titan&apos;s workmanship warranty?</h2>
-        <p>The U.S. Bankruptcy Court for the District of Arizona says Titan Solar Power is no longer operational and will not provide services to customers. EnergyAid says it did not acquire Titan or assume Titan&apos;s warranties or liabilities.</p>
+        <p>The U.S. Bankruptcy Court for the District of Arizona says Titan Solar Power is no longer operational and will not provide services to customers.</p>
         <p><a href="https://www.azb.uscourts.gov/re-titan-solar-power-inc-and-its-affiliates" target="_blank" rel="noreferrer">U.S. Bankruptcy Court: Titan Solar Power case hub</a></p>
-        <p><a href="https://energyaid.net/titan-solar-power-is-out-of-business/" target="_blank" rel="noreferrer">EnergyAid: Titan customer FAQ</a></p>
       </section>
 
       <section className="info-section">
@@ -73,8 +71,7 @@ export default function TitanWarrantyPage() {
 
       <section className="info-section">
         <h2>Before paying to “reinstate” a warranty</h2>
-        <p>EnergyAid says a manufacturer warranty that is still valid does not need to be reinstated. Check directly with the equipment manufacturer before paying another company for a claimed warranty reinstatement.</p>
-        <p><a href="https://energyaid.net/titan-facts/" target="_blank" rel="noreferrer">EnergyAid: Titan manufacturer warranty Q&amp;A</a></p>
+        <p>Check directly with the equipment manufacturer before paying another company for a claimed warranty reinstatement.</p>
       </section>
 
       <section className="info-section">
