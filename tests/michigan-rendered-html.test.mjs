@@ -110,6 +110,6 @@ test("keeps Michigan discoverable to search and AI crawlers", async () => {
   assert.doesNotMatch(robots, /User-agent:\s*OAI-SearchBot[\s\S]*?Disallow:\s*\//i);
   assert.match(
     sitemap,
-    /<loc>https:\/\/solarcomplaint\.com\/states\/michigan<\/loc>[\s\S]*?<lastmod>2026-09-05/i,
+    /<loc>https:\/\/solarcomplaint\.com\/states\/michigan<\/loc>[\s\S]*?<lastmod>2026-12-27/i,
   );
 });

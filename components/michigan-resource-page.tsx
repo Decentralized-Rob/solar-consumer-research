@@ -1,3 +1,4 @@
+import { UtilityHelp } from "./utility-help";
 import Link from "next/link";
 import { InfoPage } from "./info-page";
 
@@ -148,7 +149,7 @@ export function MichiganResourcePage() {
         name: "Michigan Solar Complaints, Financing & Consumer Resources",
         description:
           "Michigan solar complaint resources, installer and financing issues, permits and utility approval, current enforcement cases, and official state sources.",
-        dateModified: "2026-09-05",
+        dateModified: "2026-12-27",
         inLanguage: "en-US",
         spatialCoverage: { "@type": "AdministrativeArea", name: "Michigan" },
         isPartOf: { "@id": "https://solarcomplaint.com/#website" },
@@ -187,7 +188,7 @@ export function MichiganResourcePage() {
   return (
     <InfoPage
       className="state-resource-page michigan-resource-page"
-      eyebrow="Michigan solar consumer resources · reviewed September 5, 2026"
+      eyebrow="Michigan solar consumer resources · utility resources updated December 27, 2026"
       title="Have a solar problem in Michigan?"
       lede="Find trusted information, real cases, and official resources based on what is happening with your project."
     >
@@ -231,6 +232,8 @@ export function MichiganResourcePage() {
           </article>
         </div>
       </section>
+
+      <UtilityHelp code="MI" />
 
       <section id="featured-michigan" className="state-source-lead" aria-labelledby="featured-michigan-title">
         <div className="state-source-meta">

@@ -1,0 +1,18 @@
+.block {
+  margin: 24px 0;
+  background: #f2f7f4;
+  border: 1px solid #cfdfd6;
+  border-left: 4px solid #226044;
+  scroll-margin-top: 96px;
+  color: #193a2d;
+  overflow-wrap: anywhere;
+}
+.main, .record {padding: clamp(18px, 4vw, 32px);}
+.block h2, .block h3 {margin: 0; font: 500 clamp(23px, 3vw, 31px)/1.2 Georgia, serif;}
+.block h3 {font-size: 22px;}
+.block p {margin: 12px 0; max-width: 74ch; color: #354a40; font-size: 16px; line-height: 1.6;}
+.block a {display: inline-block; color: #13563a; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; padding: 5px 0;}
+.block details {margin-top: 12px; border-top: 1px solid #c6d7ce;}
+.block summary {padding: 15px 0 4px; font-weight: 650; cursor: pointer;}
+.block :focus-visible {outline: 3px solid #835d00; outline-offset: 4px;}
+.record {border-top: 1px solid #cfdfd6; background: #fff;}
