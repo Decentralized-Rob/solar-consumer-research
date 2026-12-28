@@ -220,10 +220,13 @@ test("homepage keeps a short main area with three stories and a working state di
 test("technology explains AI, source review, publishing and direct contact", async () => {
   const html = await render("/technology");
   for (const phrase of [
-    "How SolarComplaint is built",
-    "built and maintained with AI assistance",
-    "The findings stand on the records we cite",
-    "A person reviews the original source",
+    "How AI builds the research tools",
+    "ChatGPT",
+    "Codex",
+    "PyMuPDF",
+    "Tesseract",
+    "original page",
+    'href="/methodology"',
     "GitHub pull requests",
     "Cloudflare Workers",
     "Vinext",
@@ -232,4 +235,28 @@ test("technology explains AI, source review, publishing and direct contact", asy
     assert.ok(html.includes(phrase), phrase);
   }
   assert.doesNotMatch(html, /<form\b|Turnstile|FormSubmit/i);
+});
+
+test("publication pages disclose AI research and authorship without company promotion", async () => {
+  for (const path of ["/about", "/technology", "/methodology"]) {
+    const html = await render(path);
+    const body = html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/)?.[1].replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, "") ?? "";
+    assert.match(body, /AI conducts the research and writes every story/, path);
+    assert.doesNotMatch(body, /Sunrun|AI may help|A person reviews the original source/i, path);
+    assert.match(body, /aria-label="Mobile primary navigation"/);
+    assert.match(body, /aria-label="Footer navigation"/);
+    assert.equal(body.replace(/<[^>]*>/g, " ").match(/\bRob\b/g)?.length ?? 0, path === "/about" ? 1 : 0, path);
+    if (path === "/about") {
+      assert.match(body, /Rob Beland<\/strong>\s*<span>Founder and Publisher<\/span>/);
+      assert.ok(body.indexOf("Rob Beland") < body.indexOf("<h2"));
+      assert.doesNotMatch(body, /Massachusetts|Illinois/);
+    }
+    if (path === "/methodology") {
+      assert.match(body, /AI output is never used as evidence/);
+      assert.match(body, /href="\/corrections"/);
+    }
+  }
+  const stories = await render("/stories");
+  assert.match(stories, /Sunrun Research/);
+  assert.match(stories, /Sunrun Complaints/);
 });

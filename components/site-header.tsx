@@ -3,16 +3,19 @@
 import { useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { useShowCompanyLinks } from "./company-navigation";
 
 const destinations = [
   { href: "/stories", label: "Latest Stories" },
-  { href: "/companies/sunrun", label: "Sunrun Research" },
+  { href: "/companies/sunrun", label: "Sunrun Research", companySpecific: true },
   { href: "/lawsuits-settlements", label: "Lawsuits & Settlements" },
   { href: "/guides", label: "Consumer Help" },
   { href: "/resources", label: "States" },
 ];
 
 export function SiteHeader() {
+  const showCompanyLinks = useShowCompanyLinks();
+  const items = destinations.filter(item => showCompanyLinks || !item.companySpecific);
   const menuRef = useRef<HTMLDetailsElement>(null);
 
   function closeMobileMenu() {
@@ -36,7 +39,7 @@ export function SiteHeader() {
           <Image src="/brand/solar-consumer-research.svg" alt="Solar Consumer Research" width={690} height={104} priority unoptimized />
         </Link>
         <nav className="site-header-desktop" aria-label="Primary navigation">
-          {destinations.map(item => <Link href={item.href} key={item.href}>{item.label}</Link>)}
+          {items.map(item => <Link href={item.href} key={item.href}>{item.label}</Link>)}
           <Link className="site-header-search" href="/search">Search</Link>
         </nav>
         <details
@@ -51,7 +54,7 @@ export function SiteHeader() {
         >
           <summary>Menu</summary>
           <nav aria-label="Mobile primary navigation">
-            {destinations.map(item => <Link href={item.href} key={item.href} onClick={closeMobileMenu}>{item.label}</Link>)}
+            {items.map(item => <Link href={item.href} key={item.href} onClick={closeMobileMenu}>{item.label}</Link>)}
             <Link href="/search" onClick={closeMobileMenu}>Search reporting</Link>
           </nav>
         </details>
