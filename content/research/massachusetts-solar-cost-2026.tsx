@@ -6,15 +6,15 @@ export const story = {
   id: "massachusetts-solar-cost-2026",
   slug: "massachusetts-solar-cost-2026",
   href: "/research/massachusetts-solar-cost-2026",
-  title: "What Solar Costs in Massachusetts Right Now",
-  deck: "A typical Massachusetts solar system is running about $32,000 this fall. Cash, financing, leases and PPAs put very different contracts underneath the panels.",
-  summary: "September 2026 Massachusetts solar pricing, state incentives, financing, leases and Sunrun PPA research built around current primary and marketplace sources.",
-  seoTitle: "Massachusetts Solar Cost 2026: What Solar Costs Right Now",
-  seoDescription: "Massachusetts solar averages $31,910 in September 2026. Compare cash, financing, Sunrun leases and PPAs, state tax credits and SMART 3.0.",
-  socialDescription: "A typical Massachusetts solar system is running about $32,000 this fall. Here is what changes when you buy, finance, lease or sign a PPA.",
-  twitterDescription: "Massachusetts solar averages about $32,000 this fall. Compare buying, financing, leasing and Sunrun PPAs.",
-  lede: "A typical Massachusetts solar system is running about $32,000 this fall. The way you pay can change the deal just as much as the equipment.",
-  publishedAt: "September 18, 2026", datePublished: "2026-09-18", dateModified: "2026-09-18",
+  title: "What Solar Cost in Massachusetts in December 2026",
+  deck: "EnergySage estimated $31,486 before incentives for an 11.01 kW Massachusetts system in December 2026. Compare purchase, financing, lease and PPA terms.",
+  summary: "Massachusetts solar prices in September and December 2026, plus what to check in a loan, lease or power purchase agreement.",
+  seoTitle: "Massachusetts Solar Cost in December 2026 | $2.86 per Watt",
+  seoDescription: "December 2026 Massachusetts solar estimate of $31,486 before incentives for 11.01 kW at $2.86 per watt. Compare purchases, loans, leases and PPAs.",
+  socialDescription: "EnergySage estimated $31,486 before incentives for an 11.01 kW Massachusetts solar system in December 2026.",
+  twitterDescription: "Massachusetts solar averaged $2.86 per watt in December 2026, according to EnergySage.",
+  lede: "In December 2026, EnergySage estimated $31,486 before incentives for an 11.01 kW solar system in Massachusetts, or $2.86 per watt.",
+  publishedAt: "September 18, 2026", datePublished: "2026-09-18", dateModified: "2026-12-27",
   stateCodes: ["MA"], companies: ["Sunrun"],
   topics: ["Massachusetts solar cost", "Massachusetts solar incentives", "SMART 3.0", "Sunrun Massachusetts", "solar financing", "solar leases", "power purchase agreements"],
   author: "Jules Young", authorSlug: "jules-young", section: "Short Read", featured: true,
@@ -27,7 +27,7 @@ export const sunrunMa = "https://www.sunrun.com/solar-by-state/ma";
 export const sunrunPpa = "https://www.sunrun.com/go-solar-center/solar-terms/definition/power-purchase-agreement";
 
 export const articleConfig = {
-  schemaDescription: "A September 2026 look at Massachusetts solar costs, state incentives, financing, leases and Sunrun power purchase agreements.",
+  schemaDescription: "A December 2026 look at Massachusetts solar costs, state incentives, financing, leases and Sunrun power purchase agreements.",
   breadcrumbLabel: "Massachusetts solar cost",
   imageAlt: "Massachusetts solar cost research from SolarComplaint.com",
   sources: [
@@ -43,11 +43,9 @@ export function MassachusettsSolarCostBody() {
   return <>
     <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/research">Research</Link><Link href="/states/massachusetts">Massachusetts</Link><span aria-current="page">Solar cost</span></nav>
 
-    <p className="page-updated">By <Link href="/authors/jules-young">Jules Young</Link></p>
 
     <section className="info-section">
-      <p>If you take a snapshot of the Massachusetts solar market this fall, a typical residential system lands around $31,910.</p>
-      <p>That figure comes from <a href={energySage} target="_blank" rel="noreferrer">EnergySage’s September data</a>, which puts the average system size at 10.98 kilowatts and the price at $2.91 per watt. Actual costs vary with the house, equipment and installer, but $32,000 gives us a useful starting point.</p>
+      <p>In September, <a href={energySage} target="_blank" rel="noreferrer">EnergySage’s Massachusetts estimate</a> was $31,910 for 10.98 kW at $2.91 per watt. The December estimate was $424 lower, but the average system size also changed.</p>
       <p>Massachusetts has state incentives that can reduce the cost. The <a href={maTaxCredit} target="_blank" rel="noreferrer">residential renewable energy tax credit</a> covers 15% of eligible net costs, capped at $1,000. The state’s <a href={smart} target="_blank" rel="noreferrer">SMART 3.0 program</a> also provides production-based incentives for qualifying systems, with 2026 rates based on system size and program category.</p>
       <p>Once you know the price, another question matters: who owns the equipment?</p>
     </section>
@@ -67,18 +65,17 @@ export function MassachusettsSolarCostBody() {
     </section>
 
     <section className="info-section">
-      <h2>A $32,000 decision has many forms</h2>
-      <p>Consider how the current Massachusetts average can play out.</p>
+      <h2>How the payment method changes the contract</h2>
+      <p>Compare offers for the same system size and expected annual production.</p>
       <p>One homeowner pays cash for the system. Another finances it. A third signs a PPA and buys the electricity the panels produce. A fourth leases the equipment.</p>
       <p>They can all end up with solar panels on a Massachusetts roof. The contracts underneath them look very different.</p>
       <p>For a purchase, the main numbers include the installed cost, equipment, available state incentives and projected production. Financing adds the interest rate and total loan payments.</p>
       <p>For a PPA, the key terms include the starting kilowatt-hour rate, annual price increases and contract length. For a lease, the payment schedule, lease term and home-transfer provisions matter.</p>
-      <p>Massachusetts homeowners have several ways to pay for residential solar. With an average purchased system running around $32,000 this fall, the agreement can matter as much as the equipment on the roof.</p>
     </section>
 
     <section className="info-section">
       <h2>Sources and further research</h2>
-      <p><strong>EnergySage.</strong> <a href={energySage} target="_blank" rel="noreferrer">Massachusetts solar panel cost, updated September 11, 2026</a> — average system price, size and price per watt.</p>
+      <p><strong>EnergySage.</strong> <a href={energySage} target="_blank" rel="noreferrer">Massachusetts solar panel cost, December 2026 estimate</a> — average system price, size and price per watt.</p>
       <p><strong>Massachusetts Department of Revenue.</strong> <a href={maTaxCredit} target="_blank" rel="noreferrer">Massachusetts Residential Property Tax Credits</a> — residential renewable energy credit.</p>
       <p><strong>Massachusetts Department of Energy Resources.</strong> <a href={smart} target="_blank" rel="noreferrer">SMART 3.0 Program Details</a> — 2026 incentive rates and program details.</p>
       <p><strong>Sunrun.</strong> <a href={sunrunMa} target="_blank" rel="noreferrer">Massachusetts solar plans</a> and <a href={sunrunPpa} target="_blank" rel="noreferrer">PPA explainer</a>.</p>

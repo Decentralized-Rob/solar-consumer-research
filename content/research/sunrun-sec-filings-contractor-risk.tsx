@@ -6,7 +6,7 @@ export const story = {
   slug: "sunrun-sec-filings-contractor-risk",
   href: "/research/sunrun-sec-filings-contractor-risk",
   title: "Sunrun’s SEC Filings Warn About Installation Risk. A Roofing Lawsuit Shows Where It Draws the Line.",
-  deck: "Sunrun says it is responsible for every energy system installation. In Connecticut, it called a roofing introduction a personal referral and sought reimbursement for money it said it paid the roofer.",
+  deck: "Sunrun said it paid for Christopher Mishler’s roof and denied supervising the roofer. The Connecticut case settled before trial, leaving the question of who controlled the work unresolved.",
   summary: "Sunrun’s SEC filings, earnings remarks, court filings and Massachusetts permit records show which contractor risks the affiliate sales figures don’t measure.",
   seoTitle: "Sunrun (RUN) Contractor Risk: SEC Filings and Roofing Litigation",
   seoDescription: "Sunrun’s SEC filings describe its installation risk. Court filings and permit records show how it handles roofing tied to solar sales.",
@@ -27,7 +27,7 @@ export const story = {
   ],
   publishedAt: "December 10, 2026",
   datePublished: "2026-12-10",
-  dateModified: "2026-12-10",
+  dateModified: "2026-12-27",
   author: "Solar Consumer Research",
   section: "Research"
 } satisfies ResearchStory;
@@ -41,7 +41,7 @@ const articleConfig = {
   ],
   sources: [
     { name: "November 2026 quarterly filing", url: "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm#:~:text=ultimately%20responsible" },
-    { name: "Sunrun’s motion", url: "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32417267#page=6" },
+    { name: "Sunrun’s memorandum supporting summary judgment", url: "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32417267#page=6" },
     { name: "Cross-complaint, page 3", url: "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31145839#page=3" },
     { name: "annual report signed by CEO Mary Powell", url: "https://www.sec.gov/Archives/edgar/data/1469367/000162828026012289/run-20251231.htm#:~:text=ultimately%20responsible" },
     { name: "Powell’s prepared remarks, page 2", url: "https://d1io3yog0oux5.cloudfront.net/_ab2d204c0bc67178567038ae4c22dd7a/sunrun/db/418/4148/conference_call_remarks/Sunrun-3Q2026-PreparedRemarks.pdf#page=2" },
@@ -65,10 +65,9 @@ function SunrunContractorRiskBody() {
     <nav className="case-question-links" aria-label="Breadcrumb">
       <Link href="/">Home</Link><Link href="/research">Research</Link><Link href="/companies/sunrun">Sunrun</Link><span aria-current="page">Contractor risk</span>
     </nav>
-    <p className="page-updated">By <Link href="/about">Solar Consumer Research</Link></p>
 
     <section className="info-section">
-      <p>Sunrun’s <a href={"https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm#:~:text=ultimately%20responsible"}>November 2026 quarterly filing</a> says the company is “ultimately responsible as the contracting party for every energy system installation.” In a Connecticut lawsuit, Sunrun argued that a new roof its own site evaluation called for was outside its solar work. It described the salesperson’s introduction to the roofer as a “personal referral.” In another filing in the same case, Sunrun asked to recover money it said it had paid that roofer. <a href={"https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32417267#page=6"}>Sunrun’s motion</a> · <a href={"https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31145839#page=3"}>Cross-complaint, page 3</a></p>
+      <p>Sunrun’s <a href={"https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm#:~:text=ultimately%20responsible"}>November 2026 quarterly filing</a> says the company is “ultimately responsible as the contracting party for every energy system installation.” In a Connecticut lawsuit, Sunrun argued that a new roof its own site evaluation called for was outside its solar work. It described the salesperson’s introduction to the roofer as a “personal referral.” In another filing in the same case, Sunrun asked to recover money it said it had paid that roofer. <a href={"https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32417267#page=6"}>Sunrun’s memorandum supporting summary judgment</a> · <a href={"https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31145839#page=3"}>Cross-complaint, page 3</a></p>
 
       <p>The two positions can coexist. The SEC filing covers responsibility for installing the energy system. The lawsuit concerned who was responsible for replacing the roof before the panels went on. The <a href={"https://www.sec.gov/Archives/edgar/data/1469367/000162828026012289/run-20251231.htm#:~:text=ultimately%20responsible"}>annual report signed by CEO Mary Powell</a> addresses both risks: Sunrun can face liability for leaks where its installers or partners penetrate a roof, and it can lose a sale if a site visit shows the roof needs repair or replacement. The filings don’t show how often Sunrun or its salespeople arrange or fund that earlier work to get a project to installation.</p>
     </section>

@@ -1,8 +1,9 @@
+import Link from "next/link";
 import { InfoPage } from "../../components/info-page";
 
 export const metadata = {
   title: "Methodology | Solar Consumer Research",
-  description: "How Solar Consumer Research selects sources, verifies facts, and maintains published residential solar research.",
+  description: "How AI compares solar complaints with original documents, checks for duplicate reports and distinguishes allegations from findings.",
   alternates: { canonical: "/methodology" },
   openGraph: { url: "/methodology" },
 };
@@ -10,43 +11,38 @@ export const metadata = {
 export default function MethodologyPage() {
   return (
     <InfoPage
+      className="publication-page"
       eyebrow="Research methodology"
-      title="How information is selected, verified, and published."
-      lede="The site is built around primary records, a clear source hierarchy, and review before publication."
+      title="How AI tests a pattern against the evidence"
+      lede="AI conducts the research and writes every story at Solar Consumer Research, including revisions. The evidence for a published claim comes from the underlying records."
     >
       <section className="info-section">
-        <h2>Source priority</h2>
-        <ul>
-          <li>Government agencies, regulators, courts, statutes, regulations, filed complaints, orders, judgments, and official state programs</li>
-          <li>Original forms, notices, enforcement records, licensing records, and public guidance from the responsible institution</li>
-          <li>Company filings and statements when they are relevant and clearly identified as company material</li>
-          <li>Independent reporting for context when it adds useful information without replacing the controlling primary record</li>
-        </ul>
-        <p>Facebook, Reddit, complaint sites, and other user-generated material may identify a topic worth researching, but they are not treated as proof of a public factual claim.</p>
+        <h2>Starting with the original source</h2>
+        <p>A consumer post or news report can point to a question worth pursuing. AI looks for the record that can answer it. A signed agreement shows the terms of a particular transaction. A billing statement can show whether a charge appeared on a bill. A payment record can show whether the customer paid it.</p>
+        <p>For government actions, the primary sources include agency notices, enforcement records, statutes, regulations and court filings. Company statements identify the company’s position. Independent reporting can add context. A social media post alone cannot establish what happened.</p>
       </section>
       <section className="info-section">
-        <h2>Publication controls</h2>
-        <p>Content moves through draft, review, and published states. Public-source material should include the original URL, publisher, source type, relevant jurisdiction or state coverage, and last verification date before publication.</p>
+        <h2>Distinguishing claims from findings</h2>
+        <p>AI compares the wording of a complaint with the response, exhibits and any later decision. It checks who made each statement and whether a court or regulator decided that issue. An order can repeat an allegation without resolving it. A settlement can require changes without an admission of wrongdoing.</p>
       </section>
       <section className="info-section">
-        <h2>Article updates</h2>
-        <p>Substantive new evidence is incorporated into the relevant existing article rather than republishing it at a different URL. The publication date is preserved; the updated date and a short summary identify the change. A TL;DR summarizes the complete revised story. Original record dates remain separate from the publication and review dates.</p>
-      </section>
-      <section className="info-section">
-        <h2>How AI is used</h2>
-        <p>AI may help locate and organize public records or prepare a draft. Before anything is published, the editor reviews the underlying sources, checks factual claims against them, and decides whether the work meets the site’s standards. AI output is never used as evidence.</p>
+        <h2>Checking what the numbers count</h2>
+        <p>Complaint IDs identify records. Docket numbers group filings in a case. Neither tells us how many households are involved. AI compares dates, parties and transaction details before treating reports as independent accounts.</p>
+        <p>Python scripts can repeat a count using an exact business name, a narrower date range or a single contract version. If the result changes, the matching rule matters. Calculating a complaint rate per customer also requires a customer count covering the same company, place and period.</p>
       </section>
       <section className="info-section">
         <h2>What “verified” means</h2>
-        <p>Verified means the cited source was checked and the site’s description or factual use of that source was compared with what the publisher made available on the listed date. It does not mean that an agency will accept a particular complaint or produce a particular result.</p>
+        <p>Verification means checking a published statement against what the cited source showed on the date of review. Verifying that someone filed a complaint establishes that the complaint exists. The allegations still need separate evidence. AI output is never used as evidence.</p>
+        <p>Source details should include the original URL, publisher, record type, jurisdiction and verification date. Readers can use those details to check the article against the record. The <Link href="/technology">technology page</Link> explains how the software locates passages and detects duplicate files.</p>
       </section>
       <section className="info-section">
-        <h2>Boundaries</h2>
-        <p>The site publishes and analyzes public information. It does not evaluate personal claims, interpret contracts, calculate damages, recommend allegations, determine that conduct was unlawful, or predict what an agency or court may decide.</p>
+        <h2>Publication and corrections</h2>
+        <p>Content moves through draft, review and publication. When new evidence changes a story, AI revises the existing article at its original URL. The original publication date stays in place. An updated date and a short summary identify the change. The TL;DR summarizes the revised story. Record dates remain separate from publication and review dates.</p>
+        <p>To flag an error, <Link href="/corrections">request a correction</Link> or propose a public source through <a href="https://github.com/Decentralized-Rob/solar-consumer-research/blob/main/CONTRIBUTING.md">GitHub</a>. Keep personal details out of public issues and pull requests.</p>
       </section>
       <section className="info-section">
-        <h2>Public source corrections</h2>
-        <p>Public-source corrections and focused website improvements can be proposed through the <a href="https://github.com/Decentralized-Rob/solar-consumer-research/blob/main/CONTRIBUTING.md" target="_blank" rel="noreferrer">public contribution process on GitHub</a>. Email the research team about individual situations, not in a public issue or pull request.</p>
+        <h2>Independence and limits</h2>
+        <p><Link href="/about">Solar Consumer Research</Link> is an independent publication. Companies cannot pay for coverage or preferred placement. The site does not provide legal advice, evaluate individual claims, calculate damages or predict what an agency or court will decide.</p>
       </section>
     </InfoPage>
   );

@@ -37,7 +37,7 @@ export const sunrunHub = {
   dateModified: "2026-12-26",
 };
 
-const latestSunrunResearchDate = researchStories
+export const latestSunrunResearchDate = researchStories
   .filter((story) => story.companies.some((name) => name.toLowerCase() === "sunrun"))
   .reduce(
     (latest, story) => story.dateModified > latest ? story.dateModified : latest,
@@ -100,7 +100,7 @@ export const publishedDestinations: PublishedDestination[] = [
     trackerLabel: "Freedom Forever bankruptcy, Chapter 7 and customer-help tracker",
     showInTrackerDiscovery: true,
     sitemap: {
-      lastModified: "2026-09-09",
+      lastModified: "2026-12-27",
       changeFrequency: "daily",
       priority: 0.95,
     },
@@ -117,7 +117,7 @@ export const publishedDestinations: PublishedDestination[] = [
     trackerLabel: "Titan Solar Power bankruptcy, closure and customer-help tracker",
     showInTrackerDiscovery: true,
     sitemap: {
-      lastModified: "2026-09-07",
+      lastModified: "2026-12-27",
       changeFrequency: "weekly",
       priority: 0.9,
     },
@@ -132,7 +132,7 @@ export const publishedDestinations: PublishedDestination[] = [
     trackerLabel: "Connecticut Sunrun settlement, contract-fraud relief and continuing Bright Planet case",
     showInTrackerDiscovery: true,
     sitemap: {
-      lastModified: "2026-10-31",
+      lastModified: "2026-12-27",
       changeFrequency: "weekly",
       priority: 0.9,
     },

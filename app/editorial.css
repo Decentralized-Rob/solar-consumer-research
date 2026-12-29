@@ -486,6 +486,23 @@
 .state-source-lead p { max-width: 800px; color: #596159; font-size: 14px; line-height: 1.75; }
 .state-source-lead .state-source-note { margin-top: 16px; padding-left: 16px; border-left: 3px solid var(--sun); color: #465047; }
 .state-source-lead > a { display: inline-block; margin-top: 20px; color: var(--green); font-size: 12px; font-weight: 900; }
+.state-source-lead > h2:first-child { margin-top: 0; font-size: clamp(24px, 3vw, 32px); }
+.state-source-lead > a.state-filing-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  max-width: 100%;
+  margin: 0 0 12px;
+  padding: 12px 18px;
+  background: var(--green);
+  color: white;
+  font-size: 16px;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.state-source-lead > a.state-filing-link:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
+
 .state-case-feature { margin-top: 18px; padding: 38px; border: 1px solid var(--line); background: #f0f1eb; }
 .state-case-feature h2 { max-width: 820px; margin: 34px 0 16px; font-family: Georgia, serif; font-size: clamp(30px, 3.6vw, 44px); font-weight: 500; line-height: 1.08; }
 .state-case-feature p { max-width: 820px; color: #596159; font-size: 14px; line-height: 1.75; }

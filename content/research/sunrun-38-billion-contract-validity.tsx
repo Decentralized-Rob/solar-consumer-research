@@ -14,11 +14,11 @@ export const story = {
   openGraphTitle: "Sunrun's $38.9 Billion Contract Question",
   socialDescription: "Sunrun’s SEC filings describe signed customer agreements. In New Jersey, homeowners disputed signatures and courts ordered limited discovery into whether agreements were formed.",
   twitterDescription: "Sunrun Q3 2026: $38.9B in future contracted revenue, repeated signed-agreement language, and court disputes over signatures.",
-  lede: "Sunrun's November 4 SEC filing reports $38.9 billion in contracted but unrecognized revenue. Five years of language about signed customer agreements now sit beside federal litigation over who actually signed them.",
+  lede: "Sunrun counts on payments over the life of its customer agreements. What happens when homeowners say they never signed?",
   publishedAt: "November 5, 2026",
   datePublished: "2026-11-05",
-  dateModified: "2026-12-26",
-  tldr: "Sunrun disclosed $38.9 billion in contracted but unrecognized revenue in November 2026. In Diaz, the court ordered limited discovery into whether the parties formed an agreement. Connecticut’s fraud-review settlement and older federal cancellation-reporting records show why verification matters. Neither the revenue figure nor these individual disputes establishes a dollar amount at risk.",
+  dateModified: "2026-12-27",
+  tldr: "Sunrun reported $38.9 billion in contracted revenue it had yet to recognize. Several homeowners disputed signing their agreements. The filings do not put a dollar value on the disputed contracts across the portfolio.",
   updateSummary: "Added the 2017–2018 FBI investigation and intake record, the 2016 change in booking methodology, the 2019 board-oversight judgment and three Puerto Rico appellate comparisons.",
   stateCodes: [],
   companies: ["Sunrun"],
@@ -77,10 +77,10 @@ export function SunrunContractValidityBody() {
     <section className="info-section">
       <h2>Five New Jersey lawsuits over signatures</h2>
       <p>Our <Link href="/companies/sunrun">Sunrun lawsuits, class actions and settlements index</Link> collects the related court and enforcement records. Separate from these cases, our <Link href="/research/sunrun-solar-design-changes-change-orders">Massachusetts permit research</Link> compares approval packages, roofing agreements and electronic signing records.</p>
-      <p>In <a href={diaz} target="_blank" rel="noreferrer"><em>Diaz v. Sunrun</em></a>, decided July 18, 2025, Chief U.S. District Judge Renée Marie Bumb considered Sunrun&apos;s motion to compel arbitration under a 25-year agreement. The opinion recounts the homeowner&apos;s allegation that Sunrun&apos;s email inviting her to review the agreement arrived at 2:27 p.m., after an electronic signature attributed to her was time-stamped 11:30 a.m. She also cited records showing the document as sent, viewed and signed in less than three minutes.</p>
+      <p>In <a href={diaz} target="_blank" rel="noreferrer"><em>Diaz v. Sunrun</em></a>, Chief U.S. District Judge Renée Marie Bumb denied Sunrun’s motion to compel arbitration without prejudice on July 18, 2025. The court ordered limited discovery into whether the parties formed an agreement. The opinion recounts the homeowner&apos;s allegation that Sunrun&apos;s email inviting her to review the agreement arrived at 2:27 p.m., after an electronic signature attributed to her was time-stamped 11:30 a.m. She also cited records showing the document as sent, viewed and signed in less than three minutes.</p>
       <p>Judge Bumb identified four other New Jersey lawsuits involving similar signature disputes: <em>Valerio</em>, <em>Pereira</em>, <em>Tighe</em> and <em>Baldassano</em>. She wrote:</p>
       <blockquote><p>In this District alone, Sunrun has been sued on numerous occasions based upon strikingly similar allegations of forged customer signatures.</p></blockquote>
-      <p>The judge declined to compel arbitration at that stage and ordered limited discovery into whether the agreement had been formed. An earlier court had also ordered examination of agreement execution in <em>Baldassano</em>. The court records show exactly what became disputed: the identity of the signer, the timing of electronic acceptance and the customer&apos;s opportunity to review the contract.</p>
+      <p>The parties later settled and the case was dismissed. See the <Link href="/cases/sunrun/new-jersey">New Jersey case history</Link>. An earlier court had also ordered examination of agreement execution in <em>Baldassano</em>. The court records show exactly what became disputed: the identity of the signer, the timing of electronic acceptance and the customer&apos;s opportunity to review the contract.</p>
       <p><Link href="/research/sunrun-new-jersey-complaints-lawsuits">Read the New Jersey investigation and original case documents</Link>, including the decisions, filed exhibits and docket history behind the five cases.</p>
     </section>
 

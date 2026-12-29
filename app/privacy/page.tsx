@@ -13,15 +13,15 @@ export default function PrivacyPage() {
     <InfoPage
       eyebrow="Privacy"
       title="Public research. Private questions."
-      lede="The public site can be browsed without an account. Personal information is requested only when someone chooses to submit a private question."
+      lede="You can browse without an account. If you email a question or suggest a public source, we receive your email address and the information you include."
     >
       <section className="info-section">
         <h2>Information collected</h2>
         <ul>
           <li>Email address used to respond to a submitted question</li>
-          <li>Selected state</li>
+          <li>State or city, if supplied</li>
           <li>Questions intentionally submitted by the user</li>
-          <li>Optional email address and explanation provided with a suggested public source</li>
+          <li>Links and explanations sent with a suggested public source</li>
           <li>Basic technical records needed to operate and protect the service</li>
           <li>Anonymous counts of article-link clicks and when story lists become visible, including the on-site source and destination paths; no search terms or personal identifiers are included in these events</li>
         </ul>

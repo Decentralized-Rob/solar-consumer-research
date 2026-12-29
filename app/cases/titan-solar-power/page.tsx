@@ -1,29 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "../../../components/site-header";
-import SubscribeForm from "./SubscribeForm";
 import "./titan-tracker.css";
 
 export const metadata: Metadata = {
   title: "Titan Solar Power Bankruptcy: Who Took Over? Loans & Warranties",
-  description: "Titan closed and filed Chapter 7 in 2024. See who acquired selected assets, why warranties did not transfer, and where customers can research loans and service.",
+  description: "Titan closed and filed Chapter 7 in 2024. Find the bankruptcy docket and check who issued each warranty before paying for service.",
   alternates: { canonical: "/cases/titan-solar-power" },
   openGraph: {
     title: "Titan Solar Power Bankruptcy: Who Took Over? Loans & Warranties",
-    description: "Titan Solar Power's Chapter 7 bankruptcy, EnergyAid's selected asset acquisition, warranty limits and links for customers with loans or service issues.",
+    description: "Titan Solar Power's Chapter 7 bankruptcy, service options, warranty documents and links for customers with loans or service issues.",
     url: "/cases/titan-solar-power",
     type: "article",
   },
 };
 
 const developments = [
-  {
-    date: "April 2025",
-    title: "EnergyAid acquires selected Titan assets",
-    copy: "EnergyAid says it acquired selected assets, including intellectual property, to offer service options to former Titan customers. It did not acquire Titan, its liabilities, or its warranties.",
-    href: "https://energyaid.net/titan-solar-power-is-out-of-business/",
-    source: "EnergyAid FAQ",
-  },
   {
     date: "July 2024",
     title: "Customers report unfinished work and uncertain support",
@@ -49,8 +41,6 @@ const developments = [
 
 const resources = [
   { label: "Bankruptcy case hub", meta: "Court notices, case numbers and claims information", href: "https://www.azb.uscourts.gov/re-titan-solar-power-inc-and-its-affiliates", tag: "Official" },
-  { label: "EnergyAid Titan FAQ", meta: "Commercial service options and limits of responsibility", href: "https://energyaid.net/titan-solar-power-is-out-of-business/", tag: "Service provider" },
-  { label: "Former Titan website", meta: "Historical company domain; availability may change", href: "https://titansolarpower.com/", tag: "Historical" },
   { label: "Titan Solar Power on LinkedIn", meta: "Former company profile and later support-related updates", href: "https://www.linkedin.com/company/titansolarpower", tag: "Social" },
 ];
 
@@ -94,16 +84,10 @@ export default function TitanSolarPowerPage() {
           </div>
         </section>
 
-        <section className="tt-context" aria-label="Important context">
-          <b>Verified context</b>
-          <p><strong>EnergyAid says it acquired selected assets</strong> to offer support options, but it did not take over Titan or assume its warranties, debts or legal obligations.</p>
-          <ExternalLink href="https://energyaid.net/titan-solar-power-is-out-of-business/">Read the FAQ</ExternalLink>
-        </section>
-
         <section className="tt-section" id="who-took-over">
           <div className="tt-section-heading"><div><p>Quick answer</p><h2>Who took over Titan Solar Power?</h2></div><span>No company identified in the sources reviewed by this site took over Titan Solar Power itself.</span></div>
-          <p>EnergyAid says it acquired selected Titan assets, including intellectual property, so it could offer service options to former customers. EnergyAid also says it did not acquire Titan, Titan&apos;s liabilities, or Titan&apos;s warranties.</p>
-          <ExternalLink href="https://energyaid.net/titan-solar-power-is-out-of-business/">Read EnergyAid&apos;s Titan FAQ</ExternalLink>
+          <p>Otovo offers paid inspections to former Titan customers. Its offer does not establish who is responsible for your warranty. Check the issuer listed on your workmanship warranty and the manufacturer named on each equipment warranty.</p>
+          <ExternalLink href="https://otovo.com/titan-solar-is-now-otovo">Otovo service offer for Titan customers</ExternalLink>
         </section>
 
         <section className="tt-section" id="what-happened">
@@ -159,10 +143,6 @@ export default function TitanSolarPowerPage() {
           <div className="tt-community"><div><p className="tt-label">Community discussions</p><h2>Compare notes with other customers</h2><p>These spaces may help surface shared experiences and local leads. Posts are user-generated and have not been independently verified.</p></div><div>{community.map((item) => <ExternalLink href={item.href} key={item.href}><span><small>{item.meta}</small><strong>{item.title}</strong></span></ExternalLink>)}</div></div>
         </section>
 
-        <section className="tt-subscribe" id="tt-subscribe">
-          <div><p>Titan Solar alerts</p><h2>Get the next verified update in your inbox.</h2><span>We’ll notify you when new court records, customer resources or verified developments are added to this tracker.</span></div>
-          <SubscribeForm />
-        </section>
       </main>
 
       

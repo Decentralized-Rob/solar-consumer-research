@@ -217,12 +217,18 @@ test("federal filings distinguish allegations, disputed consent and discovery", 
   assert.equal(banks.eventDate,"2026-12-23");
   assert.match(banks.eventLabel,/ECF 102/);
   assert.match(banks.summary,/PDF was unavailable/);
-  assert.ok(banks.sources.some(([,url]) => url.includes("/69364576/102/")));
+  assert.ok(banks.sources.some(([label, url]) =>
+    label.includes("ECF 102 (docket only)") &&
+    url === "https://www.courtlistener.com/docket/69364576/102/banks-v-sunrun-inc/"
+  ));
   const [teasley] = filterCourtRecords({q:"2:26-at-01340"});
   assert.equal(teasley.filedDate,"2026-08-09");
   assert.equal(teasley.eventDate,"2026-10-27");
   assert.match(teasley.summary,/notice of voluntary dismissal on October 25, 2026.*October 27 minute order/);
-  assert.ok(teasley.sources.some(([,url]) => url.includes("/73743803/6/")));
+  assert.ok(teasley.sources.some(([label, url]) =>
+    label.includes("ECF 6 (docket only)") &&
+    url === "https://www.courtlistener.com/docket/73743803/6/teasley-v-sunrun-inc/"
+  ));
   assert.equal(teasley.addedAt.slice(0,10),"2026-12-26");
 });
 

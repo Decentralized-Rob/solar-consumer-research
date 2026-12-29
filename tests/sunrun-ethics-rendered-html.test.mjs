@@ -59,27 +59,12 @@ test("includes Sunrun ethics guide in sitemap and keeps review routes out of ind
   assert.doesNotMatch(sitemap, /ethics-compliance\/preview-a/);
   assert.doesNotMatch(sitemap, /ethics-compliance\/preview-b/);
 
-  for (const [slug, asset] of [
-    ["preview-a", "ethics-hero-option-a.svg"],
-    ["preview-b", "ethics-hero-option-b.svg"],
-  ]) {
-    const previewResponse = await worker.fetch(
+  for (const slug of ["preview-a", "preview-b", "preview-images"]) {
+    const response = await worker.fetch(
       new Request(`http://localhost/companies/sunrun/ethics-compliance/${slug}`, { headers: { accept: "text/html" } }),
       env,
       ctx,
     );
-    assert.equal(previewResponse.status, 200);
-    const previewHtml = await previewResponse.text();
-    assert.match(previewHtml, /noindex/i);
-    assert.match(previewHtml, new RegExp(asset.replace(".", "\\."), "i"));
-    assert.match(previewHtml, /<h1[^>]*>Sunrun<\/h1>/i);
-    assert.match(previewHtml, />Timeline</i);
-    assert.match(previewHtml, />Evidence</i);
-    assert.match(previewHtml, />Featured</i);
-    assert.match(previewHtml, />The latest</i);
-    assert.match(previewHtml, /sunrun\.allvoices\.co/i);
-    assert.doesNotMatch(previewHtml, /866-602-6613/);
-    assert.doesNotMatch(previewHtml, /ethics hotline/i);
-    assert.doesNotMatch(previewHtml, /Becki Berkeley/i);
+    assert.equal(response.status, 404);
   }
 });

@@ -801,7 +801,7 @@ reviewed.push(...([
     "summary": "The public docket mirror names Sunrun as a defendant in a commercial contract action filed by Summit Solar Solutions. It lists a notice of voluntary dismissal as to Sunrun on June 12, 2023. That entry does not establish a ruling on the merits.",
     "sources": [
       [
-        "Public docket (mirror)",
+        "Docket including June 12 voluntary dismissal (registration may be required)",
         "https://trellis.law/case/25027/2385cv00200/summit-solar-solutions-llc-d-b-a-summit-energy-group-vs-oppong-francis-et-al"
       ]
     ],
@@ -841,7 +841,7 @@ reviewed.push(...([
     "summary": "Sunrun filed this contract action as plaintiff on October 4, 2024. The docket mirror records receipt of Marcotte’s answer on December 4. No judgment or other outcome has been verified.",
     "sources": [
       [
-        "Public docket (mirror)",
+        "Docket including December 4 answer (registration may be required)",
         "https://trellis.law/case/25017/2481cv02611/sunrun-inc-f-d-b-a-vivint-solar-developer-llc-vs-william-marcotte-also-known-as-william-roland-marcotte"
       ]
     ],
@@ -900,7 +900,7 @@ reviewed.push({
   "topic": "Consumer protection",
   "evidence": "Court filing",
   "eventDate": "2026-05-11",
-  "summary": "The May 11, 2026 complaint names Sunrun and National Grid and asserts a Chapter 93A claim. Paragraphs 23–27 describe an April 6 voicemail and quote an April 13 email attributed to Sunrun stating, “This list applies specifically to Sunrun and does not extend to independent third-party vendors.” The original email has not been separately verified. The complaint is available as text through a mirror; any ruling remains unverified.",
+  "summary": "The May 11, 2026 complaint names Sunrun and National Grid and asserts a Chapter 93A claim. Paragraphs 23–27 describe an April 6 voicemail and quote an April 13 email attributed to Sunrun stating, “This list applies specifically to Sunrun and does not extend to independent third-party vendors.” The original email has not been separately verified. The docket lists the filing. The full text may require an account. No ruling has been verified.",
   "sources": [
     [
       "May 11 original complaint, paragraphs 23–27 (court-document mirror)",
@@ -957,7 +957,7 @@ reviewed.push(...([
     "topic": "Consumer protection and contract promises",
     "evidence": "Court filing",
     "eventDate": "2026-10-08",
-    "summary": "A six-page complaint filed October 8, 2026 alleges that Sunrun’s salesperson promised the system would cover two units with one bill and no further National Grid bills. The complaint also alleges a $1-per-month first-year promotion ended after three months and asserts a Massachusetts Chapter 93A claim. The complaint text is available through the linked court-document mirror; no merits ruling has been verified.",
+    "summary": "A six-page complaint filed October 8, 2026 alleges that Sunrun’s salesperson promised the system would cover two units with one bill and no further National Grid bills. The complaint also alleges a $1-per-month first-year promotion ended after three months and asserts a Massachusetts Chapter 93A claim. The mirror provides a preview. No merits ruling has been verified.",
     "sources": [
       [
         "October 8 filed complaint text (court-document mirror)",
@@ -1025,7 +1025,7 @@ reviewed.push(...([
     "topic": "Roof leakage and property claims",
     "evidence": "Court filing",
     "eventDate": "2026-05-20",
-    "summary": "An insurer’s May 20, 2026 subrogation complaint alleges a July 30, 2025 solar installation was followed the next day by a leak during rain. The insurer states it paid $61,939.45 on the property claim. The complaint is available as text through the linked mirror; those allegations and any resulting liability have not been decided.",
+    "summary": "An insurer’s May 20, 2026 subrogation complaint alleges a July 30, 2025 solar installation was followed the next day by a leak during rain. The insurer states it paid $61,939.45 on the property claim. The payment amount comes from the complaint. No finding of liability has been verified.",
     "sources": [
       [
         "May 20 original civil complaint, paragraphs 5–14 (court-document mirror)",
@@ -1062,13 +1062,13 @@ reviewed.push(...([
     "dockets": [
       "BUR-L-002649-26"
     ],
-    "topic": "Roof damage, disputed signing and arbitration",
-    "evidence": "Court filing",
+    "topic": "Filing under review",
+    "evidence": "Docket reference",
     "eventDate": "2026-11-10",
-    "summary": "The November 10, 2026 complaint alleges that an original Vivint installation damaged roof decking. The plaintiff denies signing a 2017 power purchase agreement or placing preprinted checkmarks relating to arbitration, waivers, electronic records and cancellation. The court-document text mirror contains the 49-page complaint; there is no verified ruling on the allegations.",
+    "summary": "Verification pending. Our earlier record cites a November 10, 2026 complaint in Burlington County. We could not independently confirm the filing or check its text. Use the docket number above to search New Jersey’s civil case records.",
     "sources": [
       [
-        "November 10 complaint, paragraphs 3–5 and 23–30 (court-document mirror)",
+        "Complaint reference under review (registration may be required)",
         "https://trellis.law/doc/294668208/complaint-with-jury-demand-for-bur-l-002649-26-submitted-by-rivers-noel-rivers-law-firm-llc-on-behalf-leon-wojciechowski-against-sunrun-inc-sunrun-installation-services-inc-xyz-corporation-1-10-john-doe-1-10-1-complaint-with-jury-demand"
       ]
     ],

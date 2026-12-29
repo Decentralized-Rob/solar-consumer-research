@@ -7,12 +7,12 @@ export const story = {
   slug: "sunrun-home-depot-sales-home-visit",
   href: "/research/sunrun-home-depot-sales-home-visit",
   title: "Sunrun at Home Depot: Shopper Says Store Pitch Followed Him Home",
-  deck: "A shopper tried a fake phone number and email to dodge the follow-up. The address was real. That turned out to matter.",
-  summary: "A September 2026 Sunrun sales story, backed by Sunrun and Home Depot records plus current Home Depot store reviews showing shoppers are still encountering Sunrun salespeople in 2026.",
-  seoDescription: "A Home Depot shopper says a Sunrun sales encounter followed him home. Current Home Depot reviews show the in-store Sunrun pitch is still getting noticed in 2026.",
+  deck: "A Home Depot shopper said he gave a solar salesperson a false phone number and email but his real address. He said someone later came to his home.",
+  summary: "A shopper’s account of a Sunrun sales pitch at Home Depot, the companies’ 2019 and 2021 announcements and California store reviews from 2026.",
+  seoDescription: "A Home Depot shopper described a home visit after a Sunrun sales pitch. See the retail partnership announcements and 2026 store reviews.",
   socialDescription: "A shopper tried a fake phone number and email. The address was real. Then, he says, someone showed up at his house.",
   twitterDescription: "He gave the Sunrun rep a fake number. The address was real.",
-  publishedAt: "September 16, 2026", datePublished: "2026-09-16", dateModified: "2026-09-16",
+  publishedAt: "September 16, 2026", datePublished: "2026-09-16", dateModified: "2026-12-27",
   stateCodes: ["CA"], companies: ["Sunrun", "Home Depot"],
   topics: ["Sunrun sales", "Home Depot solar", "retail solar sales", "solar sales representatives"],
   author: "Jules Young", authorSlug: "jules-young", section: "Short Read", featured: true,
@@ -47,30 +47,21 @@ export function SunrunHomeDepotBody() {
   return <>
     <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/research">Research</Link><Link href="/companies/sunrun">Sunrun</Link><span aria-current="page">Home Depot sales</span></nav>
 
-      <p className="page-updated">By <Link href="/authors/jules-young">Jules Young</Link></p>
 
       <section className="info-section">
-        <p>He just wanted out of the conversation.</p>
-        <p>A Home Depot shopper says he was in the plumbing section when a Sunrun salesperson approached him about solar. So he tried an old trick: real address, fake phone number, fake email.</p>
-        <p>Problem solved, right?</p>
-        <p>Apparently not.</p>
-        <p>The shopper later wrote on Reddit that someone showed up at his house while he was sleeping. The story was picked up September 16 by The Cool Down, where it turned into a debate over an increasingly familiar part of shopping at big-box stores: getting pitched on home services when you came in for something else.</p>
-        <p><a href={coolDownSource} target="_blank" rel="noreferrer">Read The Cool Down’s September 16 report</a></p>
+        <p>In a Reddit post quoted by <a href={coolDownSource} target="_blank" rel="noreferrer">The Cool Down on September 16</a>, the shopper said the conversation started in the plumbing aisle. He identified the salesperson as a Sunrun representative.</p>
       </section>
 
       <section className="info-section">
         <h2>This wasn’t a random place to meet Sunrun</h2>
         <p>Home Depot announced in 2019 that Sunrun would become its leading home-solar vendor in 15 states, with representatives planned for nearly 700 stores. Sunrun said in 2021 that its Home Depot presence had expanded further.</p>
-        <p>And the retail strategy is bigger than one hardware chain. In its latest annual filing, Sunrun says it finds customers through retail, canvassing, field marketing, in-home sales and strategic retail partnerships.</p>
-        <p>In other words, meeting Sunrun while shopping is part of the sales model, not an accident.</p>
-        <p><a href={homeDepotPartnership} target="_blank" rel="noreferrer">Read Home Depot’s partnership announcement</a><br/><a href={sunrun10k} target="_blank" rel="noreferrer">Read Sunrun’s latest annual filing at the SEC</a></p>
+        <p>In its 2025 annual report, Sunrun says it finds customers through retail, canvassing, field marketing, in-home sales and strategic retail partnerships.</p>
+        <p><a href={homeDepotPartnership} target="_blank" rel="noreferrer">Read Home Depot’s partnership announcement</a><br/><a href={sunrun10k} target="_blank" rel="noreferrer">Read Sunrun’s 2025 annual report at the SEC</a></p>
       </section>
 
       <section className="info-section">
-        <h2>And shoppers are still noticing in 2026</h2>
-        <p>The Reddit story isn’t the only recent sign of Sunrun salespeople inside Home Depot stores.</p>
+        <h2>What California shoppers reported in 2026</h2>
         <p>Home Depot’s own store-review pages contain 2026 comments from shoppers in California mentioning Sunrun salespeople in Mission Viejo, Burbank, Yucca Valley and Placerville. The reactions aren’t all the same. Some shoppers complained about being approached. One Placerville reviewer described a Home Depot-Sunrun salesperson as professional and not pushy.</p>
-        <p>That mix is more useful than pretending every store encounter goes the same way. What it does show is that the Sunrun pitch inside Home Depot is still very much a thing shoppers are encountering in 2026.</p>
         <p><a href={missionViejoReviews} target="_blank" rel="noreferrer">Mission Viejo Home Depot reviews</a><br/><a href={burbankReviews} target="_blank" rel="noreferrer">Burbank Home Depot reviews</a><br/><a href={yuccaValleyReviews} target="_blank" rel="noreferrer">Yucca Valley Home Depot reviews</a><br/><a href={placervilleReviews} target="_blank" rel="noreferrer">Placerville Home Depot reviews</a></p>
       </section>
 

@@ -12,10 +12,10 @@ export const story = {
   seoDescription: "Two California judges denied EverBright’s arbitration requests. Compare the disputed signatures in Gill and Sher, read both orders and see what EverBright appealed.",
   socialDescription: "A federal judge reviewing an EverBright solar contract cited an earlier case involving another disputed signature. Here’s what the two courts found.",
   twitterDescription: "Read the Gill and Sher rulings and compare the email records behind two disputed EverBright solar agreements.",
-  lede: "On December 21, 2026, U.S. District Judge Charles Breyer denied EverBright’s request to force Malkiat Gill into arbitration. After comparing Gill’s case with Sonja Sher’s, he wrote, “Nevertheless, the fact pattern is concerningly familiar.”",
+  lede: "Gill and Sher each disputed a signature on an EverBright solar agreement. Both judges denied motions to compel arbitration. Neither ruling decided the remaining consumer claims.",
   publishedAt: "December 2, 2026",
   datePublished: "2026-12-02",
-  dateModified: "2026-12-25",
+  dateModified: "2026-12-27",
   stateCodes: ["CA"],
   companies: ["EverBright"],
   topics: ["EverBright solar lawsuit", "Gill v EverBright", "Sher v EverBright", "DocuSign", "solar power purchase agreement", "disputed electronic signature", "arbitration", "California solar contracts"],
@@ -72,6 +72,7 @@ export function EverbrightSherLawsuitBody() {
 
     <section className="info-section" id="gill">
       <h2>One minute, eight signatures and 36 initials</h2>
+      <p>On December 21, 2026, U.S. District Judge Charles Breyer denied EverBright’s request to force Malkiat Gill into arbitration. After comparing Gill’s case with Sonja Sher’s, he wrote, “Nevertheless, the fact pattern is concerningly familiar.”</p>
       <p>In <em>Gill v. EverBright</em>, the <a href={gillOrder + "#page=5"}>DocuSign certificate described on page 5 of the order</a> recorded a first view of the 70-page power purchase agreement at 5:10:47 p.m. and a signing time of 5:11:47 p.m. It listed eight electronic signatures and 36 initials. The salesperson testified that a customer could review the agreement before opening it for signature. Breyer found the timing just as consistent with someone else signing as with Gill signing it himself.</p>
       <p>Who controlled the email account? On <a href={gillOrder + "#page=6"}>page 6</a>, Breyer noted that the salesperson confirmed that the phone number used to set up the Yahoo account was his. EverBright argued that he had helped Gill open the account. Gill testified that he never authorized the salesperson to create it and said he could not access it.</p>
       <p>After two evidentiary hearings, Breyer found that EverBright had failed to prove a valid agreement. On <a href={gillOrder + "#page=14"}>page 14 of the order</a>, he explained why the evidence in <em>Sher</em> was weaker still. At the time of the first ruling, EverBright had supplied neither a recording nor a declaration from anyone who had dealt directly with Sher about the agreement.</p>
@@ -108,7 +109,6 @@ export function EverbrightSherLawsuitBody() {
           </tr>
         </tbody>
       </table>
-      <p>Both judges denied motions to compel arbitration. Neither ruling decided the remaining consumer claims.</p>
     </section>
 
     <section className="info-section" id="docket-status">

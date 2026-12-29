@@ -55,8 +55,8 @@ export default function TitanCustomerHelpPage() {
           <div><p>Manufacturer warranties are separate from Titan&apos;s own workmanship or service obligations. SolarEdge and Enphase both publish guidance for homeowners whose installer went out of business.</p><Link href="/cases/titan-solar-power/warranty-after-bankruptcy">Check Titan Solar Power warranty coverage →</Link></div>
         </section>
         <section className="th-note" id="energyaid">
-          <div><p className="th-eyebrow">EnergyAid’s role</p><h2>Service option, not Titan’s replacement.</h2></div>
-          <div><p>EnergyAid says it acquired certain Titan assets and records and offers commercial service options to former Titan customers. It says it did not acquire Titan or assume Titan’s warranties, debts, liabilities, or legal obligations.</p><p>That distinction matters: EnergyAid may be useful when a system needs service, but it is not a successor responsible for every Titan issue.</p><a href="https://energyaid.net/titan-solar-power-is-out-of-business/" target="_blank" rel="noreferrer">Read EnergyAid’s Titan FAQ</a></div>
+          <div><p className="th-eyebrow">Paid service</p><h2>Check coverage before booking an inspection</h2></div>
+          <div><p>Ask the manufacturer which repairs it covers and whether it requires an authorized technician. If you need a separate inspection, ask what the fee includes.</p><a href="https://otovo.com/titan-solar-is-now-otovo" target="_blank" rel="noreferrer">Otovo service offer for Titan customers</a></div>
         </section>
         <section className="th-section">
           <div className="th-section-head"><div><p className="th-eyebrow">Before contacting anyone</p><h2>Preserve the basic record set.</h2></div><p>Keep copies of the original documents and take screenshots before portals, servicing arrangements, or equipment access changes. Do not upload account numbers, government ID, or unredacted loan documents to a public form.</p></div>

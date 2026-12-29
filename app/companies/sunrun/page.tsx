@@ -3,7 +3,7 @@ import Link from "next/link";
 import { InfoPage } from "../../../components/info-page";
 import { SunrunEthicsSpotlight } from "../../../components/sunrun-ethics-spotlight";
 import { featuredStateSources } from "../../../lib/featured-state-sources";
-import { sunrunHub } from "../../../lib/published-destinations";
+import { latestSunrunResearchDate, sunrunHub } from "../../../lib/published-destinations";
 import { getResearchStoriesForCompany } from "../../../lib/research-stories";
 
 const texasSource = featuredStateSources.TX[0];
@@ -104,7 +104,7 @@ export default function SunrunCompanyPage() {
         name: sunrunHub.title,
         description,
         url: canonicalUrl,
-        dateModified: sunrunHub.dateModified,
+        dateModified: latestSunrunResearchDate,
         isPartOf: { "@id": "https://solarcomplaint.com/#website" },
         publisher: { "@id": "https://solarcomplaint.com/#publisher" },
         about: { "@type": "Organization", name: "Sunrun" },
@@ -144,7 +144,7 @@ export default function SunrunCompanyPage() {
           <span aria-current="page">Sunrun</span>
         </nav>
 
-        <p><small>Updated <time dateTime={sunrunHub.dateModified}>December 26, 2026</time></small></p>
+        <p><small>Research updated <time dateTime={latestSunrunResearchDate}>{new Date(latestSunrunResearchDate).toLocaleDateString("en-US", { timeZone: "UTC", dateStyle: "long" })}</time></small></p>
         <nav className="editorial-shortcuts sunrun-topic-nav" aria-label="Browse Sunrun reporting">
           <a href="#sunrun-settlements-title">Settlements</a>
           <Link href="/cases/sunrun-court-records">Search court records</Link>

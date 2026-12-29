@@ -14,10 +14,11 @@ export const story = {
   openGraphTitle: "Sunrun Solar Design Changes: SEC Records and Change Orders",
   socialDescription: "Sunrun described final-plan reviews in 2015. A 2026 SEC-filed KPMG report records discrepancies in system capacity, payments and escalators.",
   twitterDescription: "What Sunrun’s 2015 design-change process and 2026 KPMG asset-data report show about solar contracts and approvals.",
-  lede: "Sunrun told investors it checked final solar designs against signed contracts and processed change orders when needed. Eleven years later, an SEC-filed KPMG report documented discrepancies in the system sizes and payment terms of sampled solar assets. The records show why a homeowner’s approved design and final contract details matter.",
+  lede: "When a solar design changes, which version did the homeowner sign? A KPMG review filed with the SEC shows why the original proposal alone may leave that question open.",
   publishedAt: "October 16, 2026",
   datePublished: "2026-10-16",
-  dateModified: "2026-11-29",
+  tldr: "KPMG found two sizes for the same system, 1.84 kW and 2.28 kW. Another file listed a monthly payment of $95.72 where the comparison record showed $102.41. The discrepancies alone do not tell us what the customers approved or paid.",
+  dateModified: "2026-12-27",
   stateCodes: ["MA"],
   companies: ["Sunrun"],
   topics: ["Sunrun change orders", "solar design changes", "solar panel count", "homeowner approval", "written contract amendments", "home improvement contractor laws"],
@@ -74,6 +75,7 @@ export function SunrunSolarDesignChangesBody() {
     <nav className="case-question-links" aria-label="Breadcrumb"><Link href="/">Home</Link><Link href="/research">Research</Link><Link href="/companies/sunrun">Sunrun</Link><span aria-current="page">Design changes</span></nav>
 
     <section className="info-section">
+      <p><a href={secReview2026} target="_blank" rel="noreferrer">See Exhibit D in KPMG’s report filed with the SEC</a> for the side-by-side values.</p>
       <h2>Sunrun described a formal change-order process</h2>
       <p>In a <a href={sec2015} target="_blank" rel="noreferrer">June 2015 registration statement filed with the SEC</a>, Sunrun described what happened after a homeowner signed a solar agreement. An installer inspected the roof and measured shading, then prepared a final system design. Sunrun said it reviewed those plans against the executed contract and processed a change order when required. It also prepared a second production estimate and modified the homeowner agreement when the expected output changed beyond specified thresholds.</p>
       <p>Sunrun still describes a final-design approval step on its <a href={sunrunInstallation} target="_blank" rel="noreferrer">solar installation page</a>. The company says designers account for conditions identified at the property, make necessary adjustments and obtain the customer&apos;s final approval before plans go to permitting. The 2015 filing and current guidance both describe how revisions are supposed to enter the project record.</p>

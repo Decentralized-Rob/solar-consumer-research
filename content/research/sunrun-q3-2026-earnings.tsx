@@ -14,11 +14,11 @@ export const story = {
   openGraphTitle: "Sunrun Q3 Earnings: Consumer Complaints and Wall Street\'s Solar Contracts",
   socialDescription: "Sunrun reported $1.10B in Q3 revenue as subscriber additions fell 24% year over year. Connecticut disputes and securities financing put customer contracts in focus.",
   twitterDescription: "Sunrun Q3 2026: $1.10B revenue, $0.56 diluted EPS, $6M Cash Generation, and the consumer contracts behind long-term solar financing.",
-  lede: "Sunrun reported $1.10 billion in third-quarter revenue, but subscriber additions fell 24% from a year earlier. The results land amid a Connecticut settlement and fresh questions about the customer agreements behind solar financing.",
+  lede: "How much cash did Sunrun generate as revenue grew and subscriber additions fell? Sunrun’s November filing gives two figures, separated by $50 million in equipment investments.",
   publishedAt: "November 2, 2026",
   datePublished: "2026-11-02",
-  dateModified: "2026-12-26",
-  tldr: "Sunrun reported $1,099.5 million in Q3 2026 revenue, up 52%, and $0.56 in diluted earnings per share. Subscriber additions fell 24% to 22,957. Sunrun recorded $6 million in Cash Generation, or $56 million excluding $50 million of equipment safe-harbor investments; Cash Generation is a non-GAAP metric. Connecticut’s settlement and historical cancellation-reporting disclosures raise a question about how disputed agreements are handled in the financing behind those results.",
+  dateModified: "2026-12-27",
+  tldr: "Sunrun reported $1.10 billion in third-quarter revenue, up 52% from a year earlier. Subscriber additions fell 24% to 22,957.",
   updateSummary: "Added primary FBI records, the 2015–2016 change in booking measurement and the separate 2019 governance judgment to the historical context; Q3 figures remain unchanged.",
   stateCodes: [],
   companies: ["Sunrun"],
@@ -32,6 +32,7 @@ export const story = {
 const sunrunEarningsDate = "https://investors.sunrun.com/news-events/press-releases/detail/383/sunrun-announces-date-for-third-quarter-2026-earnings-report";
 const sunrunQ3Results = "https://investors.sunrun.com/news-events/press-releases/detail/386/sunrun-reports-third-quarter-2026-financial-results";
 const zacksForecast = "https://www.zacks.com/stock/news/3017186/sunrun-run-earnings-expected-to-grow-should-you-buy";
+const novemberPreview = "https://www.dailypolitical.com/2026/11/03/sunrun-run-projected-to-announce-quarterly-earnings-on-wednesday.html";
 const marketbeatForecast = "https://www.marketbeat.com/earnings/reports/2026-11-4-sunrun-inc-stock/";
 const tipranksTargets = "https://www.tipranks.com/stocks/run/forecast";
 const marketbeatTargets = "https://www.marketbeat.com/stocks/NASDAQ/RUN/forecast/";
@@ -64,6 +65,7 @@ export const articleConfig = {
     { name: "Sunrun official November 4 earnings schedule", url: sunrunEarningsDate, datePublished: "2026-10-07" },
     { name: "Sunrun third-quarter 2026 financial results, November 4", url: sunrunQ3Results, datePublished: "2026-11-04" },
     { name: "Zacks Q3 2026 earnings consensus, October 28", url: zacksForecast, datePublished: "2026-10-28" },
+    { name: "Daily Political, November 3 earnings preview", url: novemberPreview },
     { name: "MarketBeat Q3 earnings estimates and prior-quarter comparison", url: marketbeatForecast },
     { name: "TipRanks analyst ratings and October 2026 target changes", url: tipranksTargets },
     { name: "MarketBeat analyst target-change history", url: marketbeatTargets },
@@ -85,9 +87,10 @@ export function SunrunQ3EarningsBody() {
 
     <section className="info-section">
 
+      <p><a href={sunrunQ3Results} target="_blank" rel="noreferrer">Sunrun reported</a> $6 million in Cash Generation, a non-GAAP measure. Excluding $50 million in net equipment safe-harbor investments brought that figure to $56 million.</p>
       <p>The October 23 <a href={ctSettlement} target="_blank" rel="noreferrer">Connecticut settlement</a> requires review of covered fraud claims and allows remedies including contract cancellations and restitution. <a href={kbra} target="_blank" rel="noreferrer">KBRA identifies 37,595 Sunrun solar contracts backing securities</a>. The question remains how canceled or disputed customer agreements are reflected in the company&apos;s financial and financing records.</p>
 
-      <h2>The customer contracts behind Sunrun\&rsquo;s earnings</h2>
+      <h2>The customer contracts behind Sunrun’s earnings</h2>
       <p>Sunrun released its third-quarter results November 4, 2026, and held an earnings call at 4:30 p.m. Eastern. <a href={sunrunQ3Results} target="_blank" rel="noreferrer">Its report</a> showed revenue growth alongside weaker year-over-year subscriber additions. The October 23 Connecticut settlement requires Sunrun to investigate covered claims of deceptive or unauthorized sales, with remedies that can include refunds, cancellations and equipment removal. The underlying agreements are central to the business: Sunrun expects payments from customers over decades, and those projected payments also underpin financing transactions.</p>
 
       <p>The connection between consumer contracts and Wall Street&rsquo;s interests has surfaced before. Reports of an SEC inquiry into Sunrun&rsquo;s handling of canceled contracts shook the stock in 2017. The latest settlement brings that history back into focus just as analysts are revising their financial expectations for the business. The <Link href="/companies/sunrun">Sunrun lawsuits, class actions and settlements tracker</Link> collects the underlying court and enforcement records.</p>
@@ -96,7 +99,7 @@ export function SunrunQ3EarningsBody() {
     <section id="estimates" className="info-section">
       <h2>Sunrun Q3 2026 earnings: results versus earlier forecasts</h2>
       <p>Sunrun&apos;s <a href={sunrunQ3Results} target="_blank" rel="noreferrer">November 4 earnings release</a> reported $1,099.5 million in revenue, $153.2 million in net income attributable to common stockholders and $0.56 in diluted earnings per share. Revenue was 52% higher than a year earlier. The company added 22,957 subscribers, 24% fewer than in Q3 2025, and revised its full-year Cash Generation outlook to approximately $200 million excluding equipment safe-harbor investments, down from a prior range of $200 million to $375 million on that basis.</p>
-      <p>Before the release, <a href={zacksForecast} target="_blank" rel="noreferrer">Zacks Equity Research reported on October 28</a> a forecast of $0.26 per share on $804.1 million in third-quarter revenue. Zacks said the earnings-per-share consensus had risen nearly 50% over the preceding month. <a href={marketbeatForecast} target="_blank" rel="noreferrer">MarketBeat displayed a different forecast</a> of about $0.20 per share on $757.53 million in revenue. These are the pre-release estimates, preserved here alongside the published results.</p>
+      <p>Before the release, <a href={zacksForecast} target="_blank" rel="noreferrer">Zacks Equity Research reported on October 28</a> a forecast of $0.26 per share on $804.1 million in third-quarter revenue. Zacks said the earnings-per-share consensus had risen nearly 50% over the preceding month. <a href={novemberPreview} target="_blank" rel="noreferrer">Daily Political’s November 3 preview</a> put the forecast at $0.2009 per share on $757.53 million in revenue. <a href={marketbeatForecast} target="_blank" rel="noreferrer">MarketBeat’s results page</a> lists the same revenue estimate and a lower earnings estimate of $0.1616 per share.</p>
 
       <p>Price targets tell another part of the story. <a href={tipranksTargets} target="_blank" rel="noreferrer">TipRanks</a> and <a href={marketbeatTargets} target="_blank" rel="noreferrer">MarketBeat</a> report October reductions from Morgan Stanley ($15 to $10), JPMorgan ($14 to $12), Goldman Sachs ($13 to $11), BMO Capital Markets ($10.50 to $7.75) and Mizuho ($18 to $15). Most of those revisions preceded Connecticut&rsquo;s October 23 announcement. They show analysts had already been reassessing Sunrun ahead of the next results, even as some maintained positive ratings.</p>
 
