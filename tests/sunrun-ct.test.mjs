@@ -59,8 +59,11 @@ test("Taggart, Steins and the state case distinguish outcomes and missing record
   const [st] = filterCourtRecords({q:steins.docket});
   assert.match(st.summary,/out-of-court settlement/);
   assert.match(st.evidenceNotes.join(" "),/connection remains unconfirmed/);
+  assert.match(st.summary,/as to all defendants/);
   assert.equal(st.eventDate,"2025-12-05");
   const [ag] = filterCourtRecords({q:"HHD-CV24-6188068-S"});
+  assert.equal(ag.statePayment.amountCents,30000000);
+  assert.equal(ag.statePayment.judgmentDate,"2026-10-26");
   assert.equal(ag.eventLabel,"Default against Bright Planet only");
   assert.ok(filterCourtRecords({q:"Chandler Anderson"}).some(r=> r.name === "Wada v. Sunrun"));
 });

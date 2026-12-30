@@ -12,6 +12,12 @@ const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-laws
 
 type SourceExcerpt = { text: string; label: string; url: string };
 type Case = {
+  statePayment?: {
+    obligatedParty: string;
+    amountCents: number;
+    recipient: string;
+    judgmentDate: string;
+  };
   collection?: {
     claimCents: number;
     outcome: "Damages hearing" | "Stipulated" | "Withdrawn" | "Dismissed" | "Nonsuit" | "None listed";
@@ -335,6 +341,12 @@ const reviewed: Case[] = [
     "evidence": "Official agency record",
     "eventDate": "2026-12-07",
     "eventLabel": "Default against Bright Planet only",
+    "statePayment": {
+      "obligatedParty": "Sunrun, Inc. and Sunrun Installation Services, Inc.",
+      "amountCents": 30000000,
+      "recipient": "State of Connecticut",
+      "judgmentDate": "2026-10-26"
+    },
     "evidenceNotes": [
       "The attorney general reports a $300,000 payment obligation to Connecticut for Sunrun and no cap on consumer restitution. The agreement requires investigation of fraud claims and a response within 60 days. The separate $200,000 penalty for Elevate and the individual salespeople is suspended after $100,000 subject to compliance.",
       "The October 21 order covers Elevate, Howes and Grumet. The October 26 order directs judgment under the stipulation with Sunrun, Inc. and Sunrun Installation Services, Inc. The November 30 motion and December 7 default concern only Bright Planet Solar."
