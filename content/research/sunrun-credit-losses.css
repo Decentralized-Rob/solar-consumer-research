@@ -1,3 +1,49 @@
+/* Keep this long headline and its introduction together on the story page. */
+.info-main:has(> .credit-review) {
+  padding-top: clamp(32px, 5vw, 60px);
+}
+.info-main:has(> .credit-review) > h1 {
+  font-size: clamp(32px, 8.8vw, 56px);
+  line-height: 1.09;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.info-main:has(> .credit-review) > .info-lede {
+  margin: 18px 0;
+  color: #495c54;
+  font-size: clamp(18px, 3vw, 22px);
+  text-wrap: pretty;
+}
+.credit-review .info-section p {
+  font-size: clamp(16px, 2.2vw, 17px);
+  line-height: 1.65;
+  margin: 0 0 16px;
+}
+.credit-review .info-section h2 {
+  font-size: clamp(25px, 4.6vw, 31px);
+  line-height: 1.18;
+  text-wrap: balance;
+}
+.credit-review .info-section p:last-child {
+  margin-bottom: 0;
+}
+.credit-review th a {
+  white-space: nowrap;
+}
+.credit-review #balances {
+  scroll-margin-top: 80px;
+}
+@media (max-width: 359px) {
+  .credit-review #balances :is(td, th) {
+    padding-inline: 2px;
+  }
+}
+.info-main:has(> .credit-review) > .page-updated {
+  font-size: 14px;
+  text-wrap: balance;
+  margin-bottom: 14px;
+}
+
 .credit-review .chart,
 .credit-review details {
   background: #f3f7f5;
