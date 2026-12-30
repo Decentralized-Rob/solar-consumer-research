@@ -67,7 +67,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/guides/selling-house-leased-solar-panels`, lastModified: new Date("2026-11-29"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/guides/solar-complaint-record-checklist`, lastModified: new Date("2026-09-04"), changeFrequency: "monthly", priority: 0.85 },
     { url: `${baseUrl}/updates`, lastModified: new Date(latestPublication > updatesPageEdited ? latestPublication : updatesPageEdited), changeFrequency: "weekly", priority: 0.7 },
-    { url: `${baseUrl}/about`, lastModified: new Date("2026-12-28"), changeFrequency: "yearly", priority: 0.4 },
+    { url: `${baseUrl}/about`, lastModified: new Date("2026-12-30"), changeFrequency: "yearly", priority: 0.4 },
     { url: `${baseUrl}/authors/jules-young`, lastModified: new Date(getLatestResearchModifiedDate()), changeFrequency: "monthly", priority: 0.5 },
     { url: `${baseUrl}/methodology`, lastModified: new Date("2026-12-28"), changeFrequency: "yearly", priority: 0.5 },
     { url: `${baseUrl}/technology`, lastModified: new Date("2026-12-28"), changeFrequency: "monthly", priority: 0.4 },

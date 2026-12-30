@@ -1,8 +1,9 @@
+import Link from "next/link";
 import { InfoPage } from "../../components/info-page";
 
 export const metadata = {
   title: "About | Solar Consumer Research",
-  description: "How AI researches residential solar, compares public records, tests patterns and writes every story published by Solar Consumer Research.",
+  description: "How SolarComplaint.com was built with ChatGPT and Codex, how AI conducts research and writes every story, and who decides what gets published.",
   alternates: { canonical: "/about" },
   openGraph: { url: "/about" },
 };
@@ -11,9 +12,12 @@ export default function AboutPage() {
   return (
     <InfoPage
       className="publication-page"
-      eyebrow="About Solar Consumer Research"
-      title="How AI investigates residential solar"
-      lede="AI conducts the research and writes every story published by Solar Consumer Research. It also builds and tests the software used to find patterns across thousands of public records."
+      eyebrow="About"
+      title="Solar Consumer Research"
+      lede={[
+        "SolarComplaint.com was built using artificial intelligence. AI writes the code, develops the research tools, conducts the research and writes every story published on this website.",
+        "My role is to direct that work, challenge the results and decide what gets published.",
+      ]}
       byline={
         <p className="publisher-credit">
           <strong>Rob Beland</strong> <span>Founder and Publisher</span>
@@ -21,31 +25,36 @@ export default function AboutPage() {
       }
     >
       <section className="info-section">
-        <h2>Finding connections that keyword searches miss</h2>
-        <p>A homeowner might describe giving permission for a credit check. A court filing might say the homeowner disputes signing a financing agreement. A search for “credit check” could miss the filing entirely.</p>
-        <p><strong>ChatGPT’s large language models</strong> analyze the surrounding text to find passages that raise a common question. In this case, what did the homeowner believe they were authorizing?</p>
-        <p>AI extracts the relevant wording, identifies who made each statement and records where it appears. It can then compare accounts while preserving the difference between someone who denies signing and someone who says the terms were misrepresented.</p>
+        <h2>Building a website with AI</h2>
+        <p>Development began in August 2026 with a website supporting a single state, Massachusetts. Within days, it expanded to all 50 states.</p>
+        <p>The development process starts with a conversation. I describe what I want the website to do, work through the requirements with ChatGPT and use OpenAI&apos;s Codex to implement those ideas.</p>
+        <p>Codex writes the software, examines existing code, identifies potential problems and develops automated tests. I review the results, request revisions and approve changes before they reach the public website.</p>
+        <p>That process continues today. The website is constantly evolving as the research creates new demands on the technology behind it.</p>
       </section>
       <section className="info-section">
-        <h2>Turning documents into searchable records</h2>
-        <p><strong>Codex</strong> writes and tests Python scripts that process documents in batches. <strong>PyMuPDF</strong> extracts text from digital PDFs page by page. <strong>Tesseract</strong> uses optical character recognition to make scanned pages searchable.</p>
-        <p>The scripts index terms by page number. AI uses that index to locate relevant clauses and organize them by contract version, effective date and payment terms. Comparing the exact language side by side can reveal a change as small as a single word in a cancellation clause.</p>
-        <p>For web research, <strong>Beautiful Soup</strong> extracts text from the page’s HTML. <strong>Playwright</strong> opens the page in Chromium so AI can check which disclosures appear immediately and which require a click.</p>
+        <h2>The technology behind SolarComplaint.com</h2>
+        <p>The website is built with <strong>React and TypeScript</strong>, using Vinext as its application framework. <strong>Supabase</strong> provides the underlying PostgreSQL database, while <strong>Cloudflare Workers</strong> delivers the website to visitors.</p>
+        <p><strong>GitHub</strong> maintains the development history. Proposed changes undergo automated testing and code review before publication. <strong>Playwright</strong> allows AI to open the website in a real browser, interact with its features and examine how pages appear on desktop and mobile devices.</p>
+        <p>The website&apos;s <a href="https://github.com/Decentralized-Rob/solar-consumer-research">source code and development history</a> are publicly available.</p>
       </section>
       <section className="info-section">
-        <h2>Counting the same event once</h2>
-        <p>Python scripts match complaints by ID and group court filings by docket number. For PDF collections, the scripts use <strong>SHA-256</strong> fingerprints to identify identical files saved under different names.</p>
-        <p>Different files can still describe the same event. AI compares dates, parties and transaction details to trace a homeowner’s account from a complaint through a lawsuit to a court order. Three documents may describe a single transaction.</p>
+        <h2>AI as a research tool</h2>
+        <p>One of the most interesting aspects of this project is the ability to develop custom software for a research task as the need arises.</p>
+        <p>ChatGPT can identify an approach to a problem, and Codex can write a Python program to carry it out. That program can process thousands of documents, organize information into searchable datasets and perform calculations that can be independently repeated.</p>
+        <p>Those tools become available for future research and can be modified as new questions emerge.</p>
+        <p><Link href="/technology">Explore the technology</Link></p>
       </section>
       <section className="info-section">
-        <h2>Testing a pattern against the evidence</h2>
-        <p>When a problem appears repeatedly, AI looks for what the cases have in common. It can use Python to group records by contract version, compare time periods and rerun counts under different matching rules.</p>
-        <p>AI then compares the original accounts with company responses, regulatory records and court decisions. Did a judge decide the issue or summarize one party’s allegation? Did a regulator document a violation or record a complaint?</p>
-        <p>Those distinctions determine what the evidence supports. A contract can establish that a fee was listed. Showing that a homeowner paid it takes a payment record.</p>
+        <h2>AI and editorial responsibility</h2>
+        <p>AI participates in every stage of publication, from developing research questions through writing and revising the finished article.</p>
+        <p>Artificial intelligence makes mistakes. It can misinterpret language, overlook context and produce convincing explanations that are incorrect. Original sources remain central to the research process and are made available so readers can examine the work themselves.</p>
+        <p>I remain responsible for what appears on this website.</p>
+        <p><Link href="/methodology">Research methodology</Link> · <Link href="/corrections">Corrections</Link></p>
       </section>
       <section className="info-section">
-        <h2>Writing the stories</h2>
-        <p>AI writes each article from the first draft through subsequent revisions. A language model can miss a qualification or attribute a statement to the wrong party. Links to the original records let readers check the wording, follow the calculations and judge the conclusions for themselves.</p>
+        <h2>Contact</h2>
+        <p>Solar Consumer Research is an independent publication, free to access.</p>
+        <p><a href="mailto:contact@solarcomplaint.com">contact@solarcomplaint.com</a></p>
       </section>
     </InfoPage>
   );
