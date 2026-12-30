@@ -82,3 +82,85 @@ test("Section 113 serves the reviewed files and all local source excerpts", asyn
     assert.equal(createHash("sha256").update(bytes).digest("hex"), digest);
   }
 });
+
+const contract = "/research/massachusetts-solar-contract-protections";
+const hearing = "/research/massachusetts-solar-bill-hearing";
+test("Solar research pages have distinct URLs, search listings and working section references", async () => {
+  const index = await render("/research");
+  const sitemap = await render("/sitemap.xml");
+  const pages = new Map();
+  const titles = new Set();
+  for (const route of [path, contract, hearing]) {
+    const html = await render(route);
+    pages.set(route, html);
+    assert.ok(index.includes('href="' + route + '"'));
+    assert.ok(
+      sitemap.includes("<loc>https://solarcomplaint.com" + route + "</loc>"),
+    );
+    const canonical = html.match(/<link\b[^>]*rel="canonical"[^>]*>/g) || [];
+    assert.equal(canonical.length, 1);
+    assert.ok(
+      canonical[0].includes('href="https://solarcomplaint.com' + route + '"'),
+    );
+    const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
+    assert.ok(title?.includes("solar"));
+    titles.add(title);
+    assert.match(html, /name="description"[^>]+content="[^"]+"/);
+    assert.ok(html.includes("2026-12-30"));
+  }
+  assert.equal(titles.size, 3);
+  for (const [route, html] of pages) {
+    for (const [, base, id] of html.matchAll(/href="([^"#]*)#([\w-]+)"/g)) {
+      const target = pages.get(base || route);
+      if (target)
+        assert.ok(
+          target.includes('id="' + id + '"'),
+          route + " → " + base + "#" + id,
+        );
+    }
+  }
+  for (const id of ["questions", "downloads", "status", "submissions"]) {
+    assert.ok(pages.get(path).includes('id="' + id + '"'));
+  }
+  assert.ok(pages.get(path).includes("2026-12-27"));
+  assert.ok(pages.get(hearing).includes("H5320"));
+  assert.ok(pages.get(hearing).includes("sj07012026_1100AM.pdf#page=41"));
+});
+
+test("All 95 solar comparisons and source pinpoints render before hydration", async () => {
+  const groups = JSON.parse(
+    await readFile(
+      new URL("../content/solar-comparison.json", import.meta.url),
+      "utf8",
+    ),
+  );
+  const rows = groups.flatMap((group) => group.items);
+  assert.equal(groups.length, 11);
+  assert.equal(rows.length, 95);
+  const html = await render(contract);
+  for (const [i, row] of rows.entries()) {
+    assert.equal(row.id, "item-" + String(i + 1).padStart(3, "0"));
+    assert.equal(html.split('id="' + row.id + '"').length, 2);
+    assert.ok(row.question.endsWith("?") && row.products.length && row.review);
+    assert.ok(row.houseRefs.length);
+    for (const [bill, refs] of [
+      ["H450", row.filedRefs],
+      ["H5175", row.houseRefs],
+    ]) {
+      for (const { page, lines } of refs) {
+        assert.ok(html.includes(bill + ".pdf#page=" + page));
+        assert.match(lines, /^\d+(?:–\d+)?$/);
+      }
+    }
+  }
+  const name = "MA-Solar-Contract-Comparison-2026-12-30.pdf";
+  assert.ok(html.includes('download="' + name + '"'));
+  const bytes = await readFile(
+    new URL("../public/research-files/" + name, import.meta.url),
+  );
+  assert.equal(bytes.subarray(0, 4).toString(), "%PDF");
+  assert.equal(
+    (bytes.toString("latin1").match(/\/Subtype \/Link/g) || []).length,
+    rows.reduce((n, row) => n + row.houseRefs.length + row.filedRefs.length, 0),
+  );
+});

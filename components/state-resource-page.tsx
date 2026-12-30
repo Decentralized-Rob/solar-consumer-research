@@ -225,7 +225,7 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
             <small>{localExample.court} · {localExample.evidence}</small>
             <a href={localExample.sources[0][1]} target="_blank" rel="noreferrer">{localExample.sources[0][0]}</a>
           </>}
-          {state.code === "MA" && <p><Link href="/research/massachusetts-solar-bill-section-113">Compare complaints naming Sunrun with the Massachusetts solar complaint data</Link></p>}
+          {state.code === "MA" && <p><Link href="/research/massachusetts-solar-bill-section-113">Massachusetts solar bill and Section 113 | Compare proposed contract rules and homeowner complaints</Link></p>}
           <p>{localExample ? "The index also includes other types of disputes." : "The state filter includes all indexed matters, even those unrelated to residential solar sales."} A case can have several filings.</p>
           <Link href={recordsUrl}>View {localRecords.length} {state.name} {localRecords.length === 1 ? "record" : "records"} and available sources →</Link>
         </section>
