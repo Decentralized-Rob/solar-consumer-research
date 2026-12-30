@@ -1,0 +1,94 @@
+.credit-review .chart,
+.credit-review details {
+  background: #f3f7f5;
+  border-block: 1px solid var(--line);
+  margin: 24px 0;
+  padding: clamp(14px, 3vw, 26px);
+}
+.credit-review .chart {
+  margin-bottom: 0;
+  border-top: 3px solid var(--green);
+}
+.credit-review :is(figcaption, caption, h3) {
+  color: var(--green);
+  font: 600 21px/1.25 Georgia, serif;
+  text-align: left;
+  margin: 0 0 10px;
+}
+.credit-review h3 {
+  margin-top: 28px;
+}
+.credit-review .bar {
+  display: grid;
+  grid-template-columns: 4ch 1fr 8ch;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  line-height: 2.15;
+  font-variant-numeric: tabular-nums;
+}
+.credit-review .bar b {
+  text-align: right;
+}
+.credit-review .bar div {
+  background: #dce6e1;
+}
+.credit-review .bar i {
+  display: block;
+  height: 14px;
+  background: #468276;
+}
+.credit-review .bar:last-of-type i {
+  background: var(--green);
+}
+.credit-review table {
+  margin: 24px 0 14px;
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  font-size: 16px;
+}
+.credit-review :is(td, th) {
+  padding: 12px 10px;
+  text-align: right;
+  border-bottom: 1px solid var(--line);
+}
+.credit-review th:first-child {
+  text-align: left;
+}
+.credit-review thead {
+  color: white;
+  background: var(--green);
+}
+.credit-review tbody tr:nth-child(even) {
+  background: #f3f7f5;
+}
+.credit-review .info-section p:is(.caption, .source) {
+  color: #485b55;
+  margin-block: 14px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.credit-review .chart p.source {
+  margin-bottom: 0;
+}
+.credit-review summary {
+  cursor: pointer;
+  color: var(--green);
+  font-weight: 700;
+}
+.credit-review details[open] summary {
+  margin-bottom: 15px;
+}
+@media (max-width: 540px) {
+  .credit-review table {
+    font-size: clamp(13px, 3.6vw, 15px);
+  }
+  .credit-review :is(td, th) {
+    padding: 11px 4px;
+  }
+  .credit-review .bar {
+    font-size: 14px;
+    gap: 8px;
+  }
+}

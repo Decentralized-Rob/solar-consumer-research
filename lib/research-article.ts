@@ -121,7 +121,7 @@ export function buildResearchStructuredData({
 }: ResearchArticleConfig) {
   const canonicalUrl = `${baseUrl}${story.href}`;
   const authorUrl = story.authorSlug ? `${baseUrl}/authors/${story.authorSlug}` : `${baseUrl}/about`;
-  const author = story.author
+  const author = story.author && story.author !== "Solar Consumer Research"
     ? {
         "@type": "Organization",
         name: `${story.author}, an editorial byline of Solar Consumer Research`,
