@@ -17,7 +17,7 @@ const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: courtRecordsTitle, description: courtRecordsDescription, images: ["/og.png"] },
 };
 
-const fields = [["state","State or territory"],["topic","Issue"],["evidence","Evidence type"]] as const;
+const fields = [["state","State, territory or nationwide"],["topic","Issue"],["evidence","Evidence type"]] as const;
 type Filters = { sort?:string|string[]; q?:string|string[]; state?:string|string[]; topic?:string|string[]; evidence?:string|string[]; page?:string|string[] };
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<Filters> }): Promise<Metadata> {
@@ -58,7 +58,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
         nextPage={more ? firstPage : secondPage}
       />}
       <p className={styles.meta}>{courtRecordStats.indexedRecords} indexed records · {courtRecordStats.jurisdictions} states and territories · Updated <time dateTime={courtRecordsUpdated}>{formatDate(courtRecordsUpdated)}</time></p>
-      <p className={styles.meta}>{courtRecordStats.courtCaseEntries} court case entries (including {courtRecordStats.historicalVivint} historical Vivint Solar cases) · {courtRecordStats.regulatoryTopics} regulatory and investigative topics</p>
+      <p className={styles.meta}>{courtRecordStats.courtCaseEntries} court case entries (including {courtRecordStats.historicalVivint} historical Vivint Solar cases) · {courtRecordStats.regulatoryTopics} regulatory and investigative topics · {courtRecordStats.advertisingReviews} advertising self-regulation {courtRecordStats.advertisingReviews === 1 ? "review" : "reviews"}</p>
       <form action={courtRecordsPath} method="get" role="search" aria-label="Search Sunrun court and complaint records" className={styles.form}>
         <label htmlFor="court-query">Search court records</label>
         <p id="court-search-tip" className={styles.tip}>Try similar words separately. “Forged” and “forgery” can return different results.</p>
@@ -70,7 +70,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           </select>
           <button type="submit">Apply sort</button>
         </div>
-        <p id="court-sort-tip" className={styles.tip}>Date order uses the cited docket entry, document or agency notice. The filing date shows when the federal case began.</p>
+        <p id="court-sort-tip" className={styles.tip}>Date order uses the cited docket entry, document or announcement. The filing date shows when the federal case began.</p>
         <details className={styles.filterDetails} open={filtersActive || undefined}>
           <summary>Filters</summary>
           <fieldset className={styles.facets} aria-label="Filter court records">
@@ -88,7 +88,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
       <section aria-labelledby="court-results">
         <h2 id="court-results">{searching ? `${results.length} ${results.length === 1 ? "result" : "results"}` : more ? `Records ${firstPageCount + 1}–${results.length} of ${results.length}` : `First ${visible.length} of ${results.length} records`}</h2>
         {visible.length ? <div className={styles.list}>{visible.map(r=><article className={styles.card} id={r.id} key={r.id} aria-labelledby={r.id+"-name"}>
-          <p id={r.legacyId} className={styles.meta}>{r.historicalVivint && "Historical Vivint Solar case · "}{r.state} · {r.topic} · {r.evidence}</p>
+          <p id={r.legacyId} className={styles.meta}>{r.historicalVivint && (r.dockets.length ? "Historical Vivint Solar case · " : "Historical Vivint Solar agency record · ")}{r.state} · {r.topic} · {r.evidence}</p>
           <h3 id={r.id+"-name"}><Link href={(courtRecords.indexOf(r) < firstPageCount ? courtRecordsPath : reviewPagePath)+"#"+r.id}>{r.name}</Link></h3>
           <p>{r.court}{r.dockets.length ? <><br/><strong>Docket {r.dockets.length===1?"number":"numbers"}:</strong> {r.dockets.join(" · ")}</> : null}
           {r.caseReference ? <><br/><strong>Provider case reference:</strong> {r.caseReference}</> : null}
@@ -97,7 +97,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
             <span key={date}>{index > 0 && " · "}<time dateTime={date}>{formatDate(date)}</time></span>)}</>}
           <br/><strong>{r.eventLabel ?? "Record cited"}:</strong> {r.eventDate ? <time dateTime={r.eventDate}>{formatDate(r.eventDate)}</time> : "Undated"}
           {sort === "added" && <><br/><strong>Added to index:</strong> <time dateTime={r.addedAt}>{formatDate(r.addedAt, "America/New_York")}</time></>}</p>
-          <p>{r.summary}</p>
+          <p>{r.summary}{r.partyNote && " " + r.partyNote}</p>
           {r.evidence === "Regulatory archive summary" && <p className={styles.tip}>Source: Illinois Shines records obtained through a public records request. The underlying correspondence is unpublished.</p>}
           {r.sourceExcerpt ? <figure>
             <blockquote cite={r.sourceExcerpt.url}><p>{r.sourceExcerpt.text}</p></blockquote>
@@ -126,10 +126,11 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           <dl>
             <dt>Court order</dt><dd>A filed decision, order, or court-approved agreement.</dd>
             <dt>Court filing</dt><dd>A document filed in the case, not a ruling.</dd>
-            <dt>Historical Vivint Solar case</dt><dd>These cases concern Vivint Solar before the acquisition. The original suits did not name Sunrun. They are included for context.</dd>
+            <dt>Historical Vivint Solar case</dt><dd>These records concern Vivint Solar transactions before the acquisition. The original proceedings did not name Sunrun. Only entries with a court docket count toward the historical case total.</dd>
             <dt>Tentative ruling</dt><dd>A proposed decision, not a verified final order.</dd>
             <dt>Docket only or docket reference</dt><dd>A docket can list a filing date or a court action even when the full document is unavailable. A closure date alone does not explain how a dispute ended.</dd>
             <dt>Official agency record</dt><dd>A government record or announcement.</dd>
+            <dt>Advertising self-regulation</dt><dd>The National Advertising Division of BBB National Programs reviews advertising claims. Its recommendations are separate from court decisions and government enforcement.</dd>
             <dt>Regulatory archive summary</dt><dd>An Illinois Shines topic may cover several notices. A notice raises a potential violation. A formal warning records a separate agency action.</dd>
           </dl>
           <p>A settlement is not a court ruling on liability.</p>

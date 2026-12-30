@@ -26,7 +26,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
       assert.ok(r.eventDate);
     } else {
       assert.ok(r.sources.length);
-      assert.ok(r.dockets.length || r.caseReference || r.evidence === "Official agency record");
+      assert.ok(r.dockets.length || r.caseReference || r.evidence === "Official agency record" || r.evidence === "Advertising self-regulation");
     }
     if (r.caseReference) {
       assert.equal(r.dockets.length,0);
@@ -39,7 +39,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
       seen.add(key);
     }
     for (const [,url] of [...r.sources, ...(r.filings ?? [])]) {
-      assert.ok(["securities.stanford.edu","illinoisshines.com","storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal","www.courtlistener.com","gryphon.ai","www.docketbird.com","www.cslb.ca.gov","investors.sunrun.com","www.plainsite.org"].includes(new URL(url).hostname),url);
+      assert.ok(["securities.stanford.edu","illinoisshines.com","storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal","www.courtlistener.com","gryphon.ai","www.docketbird.com","www.cslb.ca.gov","investors.sunrun.com","www.plainsite.org","www.texasattorneygeneral.gov","treinenlawoffice.com","www.nj.gov","ag.ny.gov","rivcoda.org","www.sdcda.org","bbbprograms.org"].includes(new URL(url).hostname),url);
       assert.equal(new URL(url).protocol,"https:");
     }
   }
@@ -99,8 +99,8 @@ test("discovery links and sitemap point to the canonical index", async () => {
 
 test("expanded index searches regulatory matters and keeps them separate from dockets", () => {
   assert.ok(courtRecords.length > 50);
-  assert.equal(courtRecordStats.courtCaseEntries + courtRecordStats.regulatoryTopics, courtRecordStats.indexedRecords);
-  assert.equal(courtRecordStats.regulatoryTopics, 15);
+  assert.equal(courtRecordStats.courtCaseEntries + courtRecordStats.regulatoryTopics + courtRecordStats.advertisingReviews, courtRecordStats.indexedRecords);
+  assert.equal(courtRecordStats.regulatoryTopics, 18);
   assert.equal(filterCourtRecords({state:"Puerto Rico"}).length, 6);
   assert.equal(filterCourtRecords({q:"signature", state:"Illinois"})[0]?.id, "il-signatures");
   assert.equal(filterCourtRecords({q:"318A-SF-2174348"})[0].id,"sunrun-fbi-investigation-2017");
@@ -214,11 +214,22 @@ test("federal filings distinguish allegations, disputed consent and discovery", 
   assert.equal(record.eventDate,"2026-12-23");
   assert.match(record.sourceExcerpt.url,/102\.2\.pdf#page=4$/);
   const [banks] = filterCourtRecords({q:"07877"});
-  assert.equal(banks.eventDate,"2026-12-22");
+  assert.equal(banks.eventDate,"2026-12-23");
+  assert.match(banks.eventLabel,/ECF 102/);
+  assert.match(banks.summary,/PDF was unavailable/);
   assert.ok(banks.sources.some(([label, url]) =>
     label.includes("ECF 102 (docket only)") &&
     url === "https://www.courtlistener.com/docket/69364576/102/banks-v-sunrun-inc/"
   ));
+  const [teasley] = filterCourtRecords({q:"2:26-at-01340"});
+  assert.equal(teasley.filedDate,"2026-08-09");
+  assert.equal(teasley.eventDate,"2026-10-27");
+  assert.match(teasley.summary,/notice of voluntary dismissal on October 25, 2026.*October 27 minute order/);
+  assert.ok(teasley.sources.some(([label, url]) =>
+    label.includes("ECF 6 (docket only)") &&
+    url === "https://www.courtlistener.com/docket/73743803/6/teasley-v-sunrun-inc/"
+  ));
+  assert.equal(teasley.addedAt.slice(0,10),"2026-12-26");
 });
 
 test("reviewed docket summaries retain one case per dispute and verified sources", async () => {
@@ -256,9 +267,11 @@ test("Lopez docket source resolves to the verified case and preserves dismissal 
 
 
 test("reconciliation counts distinguish court references and agency records", async () => {
-  assert.equal(courtRecordStats.indexedRecords,170);
-  assert.equal(courtRecordStats.courtCaseEntries,155);
-  assert.equal(courtRecordStats.regulatoryTopics,15);
+  assert.equal(courtRecordStats.indexedRecords,177);
+  assert.equal(courtRecordStats.courtCaseEntries,158);
+  assert.equal(courtRecordStats.regulatoryTopics,18);
+  assert.equal(courtRecordStats.advertisingReviews,1);
+  assert.equal(courtRecordStats.jurisdictions,18);
   const [hernandez] = filterCourtRecords({q:"TCN-964622"});
   assert.equal(hernandez.id,"hernandez-amalia-v-sunrun");
   assert.deepEqual(hernandez.dockets,[]);
@@ -426,7 +439,7 @@ test("orders and notices preserve the scope of the documented outcomes", () => {
 
 test("federal updates distinguish signatures, authorization, employment and historical cases", () => {
   const byId = id => courtRecords.find(r => r.id === id);
-  assert.equal(courtRecordStats.historicalVivint, 8);
+  assert.equal(courtRecordStats.historicalVivint, 10);
   assert.deepEqual(filterCourtRecords({q:"historical Vivint Solar"}).map(r => r.id),
     courtRecords.filter(r => r.historicalVivint).map(r => r.id));
   assert.equal(filterCourtRecords({q:"Sunrun"}).some(r => r.historicalVivint), false);
@@ -462,4 +475,37 @@ test("search exposes exhibit links and keeps docket-only materials clearly label
   const brown = await render("8:18-cv-02838");
   assert.match(brown, /Historical Vivint Solar case/);
   assert.match(brown, /357362\.21\.3\.pdf/);
+});
+
+test("state investigations, court proceedings and advertising reviews keep distinct counts", () => {
+  for (const [q, state, id, date, evidence, docketCount] of [
+    ["Texas attorney general", "Texas", "texas-ag-sunrun-investigation", "2026-04-03", "Official agency record", 0],
+    ["25VECV02844", "California", "parra-v-tesla-sunrun", "2026-09-16", "Tentative ruling", 1],
+    ["D-202-CV-2018-01936", "New Mexico", "new-mexico-v-vivint-solar", "2020-10-01", "Court order", 1],
+    ["consent order", "New Jersey", "new-jersey-vivint-solar-consent-order", "2019-08-19", "Official agency record", 0],
+    ["19-161", "New York", "new-york-vivint-solar-assurance", "2020-01-06", "Official agency record", 0],
+    ["CVRI2506720", "California", "california-vivint-solar-settlement", "2026-02-19", "Official agency record", 1],
+    ["NAD", "Nationwide", "sunrun-nad-savings-claims", "2020-01-29", "Advertising self-regulation", 0],
+  ]) {
+    const results = filterCourtRecords({q, state, evidence});
+    assert.deepEqual(results.map(r => r.id), [id]);
+    assert.equal(results[0].eventDate, date);
+    assert.equal(results[0].dockets.length, docketCount);
+    assert.equal(results[0].addedAt.slice(0,10), "2026-12-27");
+  }
+  assert.equal(filterCourtRecords({q:"historical Vivint Solar"}).length, 12);
+  assert.equal(filterCourtRecords({q:"25VECV02844", evidence:"Court order"}).length, 0);
+  assert.equal(filterCourtRecords({q:"G3 Solar"}).length, 0);
+  assert.deepEqual(filterCourtRecords({q:"nad"}).map(r => r.id), ["sunrun-nad-savings-claims"]);
+});
+
+test("the advertising filter exposes the NAD source without a court docket", async () => {
+  const query = new URLSearchParams({evidence:"Advertising self-regulation"});
+  const response = await worker.fetch(new Request("http://localhost"+path+"?"+query),env,ctx);
+  assert.equal(response.status,200);
+  const html = await response.text();
+  assert.deepEqual(ids(html), ["sunrun-nad-savings-claims"]);
+  assert.match(html, /href="https:\/\/bbbprograms\.org\/media\/newsroom\/decisions\//);
+  assert.doesNotMatch(html, /<strong>Docket number/);
+  assert.match(html, /<dt>Advertising self-regulation<\/dt>/);
 });

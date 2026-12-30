@@ -20,9 +20,11 @@ export const caseGuides = [
     description: "Find the Arizona consumer agreement, the Utah commercial order and federal records on disputed solar contracts, credit checks and signatures.",
     question: "Where can homeowners find the consumer agreement?",
     detail: "Look for the Arizona case numbered CV2025-017541. The state brought that case against Sunrun and Vivint Solar. The Arizona attorney general links the consumer instructions to that agreement.",
-    context: "The Utah docket starts with 2:24-cv-00034. Vivint brought that case against Sunrun. Document 174 addresses a request for a preliminary injunction in a commercial dispute. Mayhew and Griffin name Sunrun as a defendant. The historical Vivint Solar cases below concern earlier transactions.",
+    context: "The Utah docket starts with 2:24-cv-00034. Vivint brought that case against Sunrun. Document 174 addresses a request for a preliminary injunction in a commercial dispute. Mayhew and Griffin name Sunrun as a defendant. The historical records include court proceedings in California and New Mexico and agency agreements in New Jersey and New York.",
     ids: [
       "arizona-v-sunrun", "vivint-v-sunrun", "mayhew-v-vivint-sunrun", "griffin-v-vivint-sunrun-nmd",
+      "california-vivint-solar-settlement", "new-mexico-v-vivint-solar",
+      "new-york-vivint-solar-assurance", "new-jersey-vivint-solar-consent-order",
       "sf-c27", "sf-c31", "reilly-v-vivint-solar", "littlejohn-v-vivint-solar", "droney-v-vivint-solar",
       "brown-cardona-v-vivint-solar-mosaic", "del-llano-v-vivint-solar", "shackleford-v-vivint-solar",
       "dekker-v-vivint-solar", "crumrine-v-vivint-solar",
