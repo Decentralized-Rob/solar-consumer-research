@@ -76,7 +76,7 @@
           "Community solar"
         ],
         "change": "Changed",
-        "filed": "Excludes real estate transfers or rentals, finance-only parties outside the three agreements, nonresidential systems and solar built into new construction across §§23–25.",
+        "filed": "Proposed §22 excludes property transfers or rentals, certain financing parties outside the purchase, lease or PPA, nonresidential systems and solar built into new construction from §§23–25.",
         "filedRefs": [
           {
             "lines": "49–55",
@@ -91,7 +91,7 @@
             "page": 9
           }
         ],
-        "house": "Repeats the exclusions in (e) and (g). No identical blanket exclusion for (b)–(d). Paragraph (f) describes forms required under (e).",
+        "house": "The exceptions appear in (e) for disclosures and (g) for contracts, including cancellation. Subsections (b)–(d) lack that blanket exception.",
         "houseRefs": [
           {
             "lines": "944–950",
@@ -245,7 +245,7 @@
             "page": 4
           }
         ],
-        "house": "At least four months, with a ceiling and a reference to the federal lease definition in 12 CFR 1013.2.",
+        "house": "Uses “not less than 4 months” and retains the ceiling and reference to 12 CFR 1013.2.",
         "houseRefs": [
           {
             "lines": "828–832",
@@ -346,14 +346,14 @@
           "Community solar"
         ],
         "change": "Broader",
-        "filed": "Employees and independent contractors hired by a licensed solar company who solicit, sell, negotiate or execute.",
+        "filed": "Employees or independent contractors of licensed solar companies who solicit, sell, negotiate or execute solar agreements.",
         "filedRefs": [
           {
             "lines": "24–26",
             "page": 3
           }
         ],
-        "house": "Adds roles with providers and energy marketers and related products.",
+        "house": "Extends the definition to sales roles with providers and marketers and to agreements for related products.",
         "houseRefs": [
           {
             "lines": "841–844",
@@ -372,14 +372,14 @@
           "Community solar"
         ],
         "change": "Changed",
-        "filed": "Officers, listed LLC roles, general partners, appointment-only callers, OCABR-listed associates and referral-only sources.",
+        "filed": "Exceptions include certain corporate and LLC officers, managers, members, listed general partners, appointment setters, listed associates of a licensee and referral-only sources.",
         "filedRefs": [
           {
             "lines": "26–33",
             "page": 3
           }
         ],
-        "house": "Largely retained. Partners keyed to secretary records. Referral wording shifts to providers. The OCABR association exclusion survives.",
+        "house": "Keeps similar exceptions. General partners must appear in the state secretary’s records. Referrals must concern licensed providers.",
         "houseRefs": [
           {
             "lines": "845–852",
@@ -415,7 +415,7 @@
         "change": "Added",
         "filed": "No separate provider or subscription definitions.",
         "filedRefs": [],
-        "house": "Includes organizers, owners, operators and qualifying solicitors. Subscriptions exchange credits between provider and consumer.",
+        "house": "Defines the provider to include organizers, owners, operators and certain solicitors. The subscription covers buying and selling net metering or other bill credits.",
         "houseRefs": [
           {
             "lines": "803–808",
@@ -466,7 +466,7 @@
             "page": 7
           }
         ],
-        "house": "Imports environmental attributes from c. 25A §22 and expands disclosure of ownership.",
+        "house": "Uses the definition in Chapter 25A, §22 and adds an ownership disclosure.",
         "houseRefs": [
           {
             "lines": "827",
@@ -542,7 +542,7 @@
         "change": "Added",
         "filed": "No dedicated solar license test.",
         "filedRefs": [],
-        "house": "DPU may deny, suspend or revoke for knowing material falsehood to DPU, regulatory revocation or noncompliance with section or rules.",
+        "house": "DPU could deny, suspend or revoke a license for a knowingly false material statement to DPU, prior regulatory license revocation or noncompliance with the section or its regulations.",
         "houseRefs": [
           {
             "lines": "874–878",
@@ -619,7 +619,7 @@
         "change": "Added",
         "filed": "No parallel fine or express discipline in §25.",
         "filedRefs": [],
-        "house": "Up to $5,000 per violation for selling without required registration or required training. Denial, suspension or revocation for stated grounds parallel to providers.",
+        "house": "Up to $5,000 per violation for selling without required registration or required training. DPU could also deny, suspend or revoke a registration on grounds similar to those for providers.",
         "houseRefs": [
           {
             "lines": "884–898",
@@ -638,14 +638,14 @@
           "Community solar"
         ],
         "change": "Broader",
-        "filed": "Before selling, identify company and purpose. Badge gives photo, name, company and both numbers.",
+        "filed": "Before sales or marketing, identify the company and purpose. Wear a badge with a photo, name, company, company license number and salesperson registration number.",
         "filedRefs": [
           {
             "lines": "244–247",
             "page": 13
           }
         ],
-        "house": "Identify provider and applicable marketer. Same badge essentials.",
+        "house": "Identify the provider, any applicable marketer and the purpose. Keep the same badge requirements.",
         "houseRefs": [
           {
             "lines": "899–904",
@@ -697,7 +697,7 @@
             "page": 14
           }
         ],
-        "house": "Also restricts government logos and claims of affiliation with other suppliers.",
+        "house": "Adds restrictions on supplier and government logos and bars false claims of affiliation with a retail electricity supplier.",
         "houseRefs": [
           {
             "lines": "910–914",
@@ -718,7 +718,7 @@
         "change": "Added",
         "filed": "No training mandate in the filed text.",
         "filedRefs": [],
-        "house": "DPU may require training. Section 75 orders evaluation including ANSI SEIA 401 beginning Jan. 1, 2027, with a decision about a Jan. 1, 2028 requirement.",
+        "house": "DPU could require training and certification. Section 75 calls for evaluation of programs including ANSI SEIA 401 starting January 1, 2027, for a possible January 1, 2028 requirement.",
         "houseRefs": [
           {
             "lines": "915–916",
@@ -811,7 +811,7 @@
         "change": "Added",
         "filed": "No equivalent DPU mechanism.",
         "filedRefs": [],
-        "house": "Size, gravity and good-faith compliance efforts after notice matter. Required restitution to identified harmed customers is outside the penalty.",
+        "house": "The penalty depends on business size, violation severity and good-faith efforts after notice. Any restitution ordered for harmed customers is separate.",
         "houseRefs": [
           {
             "lines": "929–934",
@@ -866,7 +866,7 @@
         "change": "Added",
         "filed": "No comparable ownership-change notice.",
         "filedRefs": [],
-        "house": "A provider selling itself through a stock sale, asset sale or bankruptcy must notify DPU and its contract customers and give successor contact details within 90 days of completion.",
+        "house": "A provider selling itself through a stock sale, asset sale or bankruptcy would have 90 days after completion to notify DPU and its contract customers and give the new company’s contact details.",
         "houseRefs": [
           {
             "lines": "1099–1105",
@@ -1024,14 +1024,14 @@
           "Community solar"
         ],
         "change": "Moved",
-        "filed": "DOER and OCABR develop it. Deliver by the disclosure. Suggested topics include technology, compensation, tax, questions and rights.",
+        "filed": "DOER and OCABR would develop a brochure for delivery by the time of disclosure. Possible topics include technology, compensation, taxes and consumer rights.",
         "filedRefs": [
           {
             "lines": "138–144",
             "page": 8
           }
         ],
-        "house": "Section 73 assigns DOER with DPU consultation and a public process. Similar topics and timing. Use required 90 days after availability.",
+        "house": "Section 73 assigns development to DOER in consultation with DPU through a public process. Use becomes mandatory 90 days after the brochure becomes available.",
         "houseRefs": [
           {
             "lines": "2354–2362",
@@ -1050,14 +1050,14 @@
           "Community solar"
         ],
         "change": "Kept",
-        "filed": "§23(b)(1)–(3) identify company, different installer and different maintenance provider by address, phone, email and credential.",
+        "filed": "§23(b)(1)–(3) lists the solar company and any separate installer and maintenance provider, with address, phone, email and license or registration number.",
         "filedRefs": [
           {
             "lines": "78–83",
             "page": 6
           }
         ],
-        "house": "(f)(1)(i)–(iii) keeps the three roles.",
+        "house": "The House keeps the same three roles in (f)(1)(i)–(iii).",
         "houseRefs": [
           {
             "lines": "951–957",
@@ -1207,14 +1207,14 @@
           "Community solar"
         ],
         "change": "Kept",
-        "filed": "§23(b)(9) describes or points to the guarantee if offered.",
+        "filed": "§23(b)(9) requires the form to describe any guarantee or say where to find it in the agreement.",
         "filedRefs": [
           {
             "lines": "94–95",
             "page": 6
           }
         ],
-        "house": "(f)(1)(ix) also permits a reference.",
+        "house": "The House keeps both options in (f)(1)(ix).",
         "houseRefs": [
           {
             "lines": "968–969",
@@ -1232,7 +1232,7 @@
           "PPA"
         ],
         "change": "Moved",
-        "filed": "Purchase disclosure dates plus contract estimates and delay caveat for each rooftop product.",
+        "filed": "The purchase disclosure includes estimated dates. Each of the three rooftop contracts also gives dates and a warning about delays.",
         "filedRefs": [
           {
             "lines": "130–131",
@@ -1251,7 +1251,7 @@
             "page": 12
           }
         ],
-        "house": "(f)(1)(x) adds estimated dates and delay caveat to the common form. Purchase item (f)(2)(iii) repeats dates.",
+        "house": "The common rooftop form gains estimated dates and a warning about delays in (f)(1)(x). The purchase provision repeats the dates in (f)(2)(iii).",
         "houseRefs": [
           {
             "lines": "969–972",
@@ -1371,7 +1371,7 @@
         "change": "Added",
         "filed": "No explicit cash comparison in purchase disclosure.",
         "filedRefs": [],
-        "house": "(f)(2)(ii) adds amount of dealer fees or financing charges absent from a similar cash deal.",
+        "house": "Under (f)(2)(ii), the form must show the amount of any dealer fees or financing charges that a comparable cash buyer would avoid.",
         "houseRefs": [
           {
             "lines": "986–988",
@@ -1387,14 +1387,14 @@
           "Purchase"
         ],
         "change": "Omitted",
-        "filed": "Prescribes §25D nonrefundability, carryforward and IRS notice plus updating for refundability. Two clauses are numbered (4).",
+        "filed": "The purchase script describes a nonrefundable federal credit, carryforward and IRS information. It calls for updates if the refundability rules change.",
         "filedRefs": [
           {
             "lines": "132–137",
             "page": 8
           }
         ],
-        "house": "Specific purchase script and update instruction drop out. General warning remains.",
+        "house": "Drops the purchase script and update rule. The general warning about changes to incentives remains.",
         "houseRefs": [
           {
             "lines": "982–990",
@@ -1468,7 +1468,7 @@
             "page": 7
           }
         ],
-        "house": "(f)(3)(vii) still covers any one-time or recurring fees. Only late triggers remain as an example.",
+        "house": "The broad duty to disclose one-time and recurring fees remains. Only late fee triggers remain as a named example in (f)(3)(vii).",
         "houseRefs": [
           {
             "lines": "996–998",
@@ -1781,7 +1781,7 @@
           "PPA"
         ],
         "change": "Moved",
-        "filed": "§24(e)(8),(f)(7),(g)(6) places estimated dates and delay wording in the contract.",
+        "filed": "The purchase, lease and PPA terms in §24(e)(8), (f)(7) and (g)(6) include estimated dates and a delay warning.",
         "filedRefs": [
           {
             "lines": "175–178",
@@ -1796,7 +1796,7 @@
             "page": 12
           }
         ],
-        "house": "Specific solar contract lists omit those items. Common form gains them. Section 2 still addresses scheduled dates.",
+        "house": "The common form gains the dates and warning. The solar contract lists omit them, but Chapter 142A, §2 still addresses scheduled dates.",
         "houseRefs": [
           {
             "lines": "969–972",
@@ -1855,7 +1855,7 @@
           "PPA"
         ],
         "change": "Kept",
-        "filed": "Names who files permits and interconnection requests. Purchase tail is unnumbered.",
+        "filed": "All three contracts identify who files for permits and interconnection. The purchase provision is unnumbered.",
         "filedRefs": [
           {
             "lines": "179–180",
@@ -1870,7 +1870,7 @@
             "page": 12
           }
         ],
-        "house": "(g)(2)(vii),(3)(viii),(4)(viii) keeps allocation.",
+        "house": "Keeps that requirement for purchases, leases and PPAs in (g)(2)(vii), (3)(viii) and (4)(viii).",
         "houseRefs": [
           {
             "lines": "1046–1048",
@@ -2083,7 +2083,7 @@
           "PPA"
         ],
         "change": "Kept",
-        "filed": "§24(g)(8),(11)–(12) assigns service, permitting and interconnection, and describes security interests including UCC-1.",
+        "filed": "§24(g)(8) and (11)–(12) address service duties, permits, interconnection and security interests, including UCC-1 filings.",
         "filedRefs": [
           {
             "lines": "217–218",
@@ -2094,7 +2094,7 @@
             "page": 12
           }
         ],
-        "house": "(g)(4)(v),(viii)–(ix) retains these items.",
+        "house": "The same subjects appear in (g)(4)(v) and (viii)–(ix).",
         "houseRefs": [
           {
             "lines": "1072–1073",
@@ -2133,7 +2133,7 @@
             "page": 12
           }
         ],
-        "house": "Adds residential qualifier, community subscriptions and an override of contrary law. Still uses sale.",
+        "house": "The House names sales of residential systems and community solar subscription agreements and overrides contrary laws. The exceptions in (g)(1) still apply.",
         "houseRefs": [
           {
             "lines": "793–797",
@@ -2349,7 +2349,7 @@
         "change": "Added",
         "filed": "No separate community subscription provision.",
         "filedRefs": [],
-        "house": "(f)(5)(i)–(iv) Form identifies provider contacts, payment timing for signing or enrollment, subscription size and first-year rates or payments.",
+        "house": "Under (f)(5)(i)–(iv), the form identifies the provider, upfront payments, subscription size and first-year rates or expected payments.",
         "houseRefs": [
           {
             "lines": "1010–1014",
@@ -2367,7 +2367,7 @@
         "change": "Added",
         "filed": "No separate community subscription provision.",
         "filedRefs": [],
-        "house": "(f)(5)(v)–(vi) Show increases and timing plus a guarantee description or location, if applicable.",
+        "house": "Under (f)(5)(v)–(vi), the form shows increases and their timing and describes any performance guarantee or gives its location in the agreement.",
         "houseRefs": [
           {
             "lines": "1014–1016",
@@ -2385,7 +2385,7 @@
         "change": "Added",
         "filed": "No separate community subscription provision.",
         "filedRefs": [],
-        "house": "(f)(5)(vii)–(ix) Requires rates, assumed increases, output, export compensation, environmental rights and warnings.",
+        "house": "For any savings estimate, (f)(5)(vii) requires rates, assumed increases, estimated production and utility compensation status. Items (viii)–(ix) cover environmental attributes and warnings.",
         "houseRefs": [
           {
             "lines": "1016–1026",
@@ -2403,7 +2403,7 @@
         "change": "Added",
         "filed": "No separate community subscription provision.",
         "filedRefs": [],
-        "house": "(g)(5)(i)–(ii) Agreement identifies provider credentials and contacts plus salesperson information if applicable.",
+        "house": "Under (g)(5)(i)–(ii), the contract identifies the provider and its credentials and gives salesperson information if applicable.",
         "houseRefs": [
           {
             "lines": "1080–1083",
@@ -2421,7 +2421,7 @@
         "change": "Added",
         "filed": "No separate community subscription provision.",
         "filedRefs": [],
-        "house": "(g)(5)(iii)–(iv) Explain billing, subscription sizing, expected utility-bill effects and all possible fees or charges.",
+        "house": "The contract must explain billing, subscription sizing and expected utility bill effects, and list all possible fees or charges under (g)(5)(iii)–(iv).",
         "houseRefs": [
           {
             "lines": "1083–1085",
@@ -2439,7 +2439,7 @@
         "change": "Added",
         "filed": "No separate community subscription provision.",
         "filedRefs": [],
-        "house": "(g)(5)(v)–(vi) Explain early termination by either side and applicable renewal terms and procedures.",
+        "house": "Under (g)(5)(v)–(vi), the contract gives terms for early termination by either side and explains applicable renewal terms and procedures.",
         "houseRefs": [
           {
             "lines": "1085–1087",
@@ -2457,7 +2457,7 @@
         "change": "Added",
         "filed": "No separate community subscription provision.",
         "filedRefs": [],
-        "house": "(g)(5)(vii) Describes provider transfer options and conditions.",
+        "house": "Under (g)(5)(vii), the provider must describe its options for transferring the contract to another party and the conditions for doing so.",
         "houseRefs": [
           {
             "lines": "1087–1088",

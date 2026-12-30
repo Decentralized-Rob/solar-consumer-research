@@ -170,10 +170,11 @@ function Hearing() {
       <section id="cronin">
         <h2>Who would investigate solar complaints?</h2>
         <p>
-          The Senate chose a 13-member group. The Attorney General and the chair
-          of the Department of Public Utilities, or their designees, would lead
-          it. The consumer affairs undersecretary or a designee and one
-          appointee from each legislative leader would fill three more seats.
+          The Senate proposed a 13-member group. The Attorney General and the
+          chair of the Department of Public Utilities, or their designees, would
+          lead it. The consumer affairs undersecretary or a designee would hold
+          a third seat. The Senate president and House speaker would each
+          appoint one member.
         </p>
         <p>
           The governor would choose eight people. Three would come from lists
@@ -181,8 +182,8 @@ function Hearing() {
           Alliance and League of Women Voters of Massachusetts. Three would come
           from lists submitted by the Solar Energy Industries Association, Solar
           Energy Business Association of New England and Vote Solar. Two would
-          bring legal and financial expertise. The organizations propose
-          candidates. The governor appoints them.
+          bring legal and financial expertise. The organizations would propose
+          candidates. The governor would appoint them.
         </p>
         <div className="solar-pair">
           <div>

@@ -56,7 +56,7 @@ export const researchStories: ResearchStory[] = ([
   href: "/research/massachusetts-solar-bill-section-113",
   title: "What would change for Massachusetts solar customers?",
   deck: "Compare proposed solar contract rules with the nine questions the Senate wants investigated, from sales promises to repairs and refunds.",
-  lede: "How long would you have to cancel? Who pays when the panels stop working? The House proposed rules for solar sales. Senate Section 113 would investigate problems from the first sales pitch through the last payment.",
+  lede: "How long would you have to cancel? Who pays when the panels stop working? The House proposed rules for solar sales. Under Senate Section 113, a working group would investigate problems from the first sales pitch through the last payment.",
   summary:
     "Compare the House proposal with Senate Section 113. Explore nine homeowner questions and the Massachusetts records behind them.",
   seoTitle: "Massachusetts solar bill | Section 113 and homeowner protections",

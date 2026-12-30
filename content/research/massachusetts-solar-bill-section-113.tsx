@@ -12,7 +12,7 @@ export const story = {
   href: "/research/massachusetts-solar-bill-section-113",
   title: "What would change for Massachusetts solar customers?",
   deck: "Compare proposed solar contract rules with the nine questions the Senate wants investigated, from sales promises to repairs and refunds.",
-  lede: "How long would you have to cancel? Who pays when the panels stop working? The House proposed rules for solar sales. Senate Section 113 would investigate problems from the first sales pitch through the last payment.",
+  lede: "How long would you have to cancel? Who pays when the panels stop working? The House proposed rules for solar sales. Under Senate Section 113, a working group would investigate problems from the first sales pitch through the last payment.",
   summary:
     "Compare the House proposal with Senate Section 113. Explore nine homeowner questions and the Massachusetts records behind them.",
   seoTitle: "Massachusetts solar bill | Section 113 and homeowner protections",
@@ -68,19 +68,23 @@ function Section113() {
       <section className="solar-example" id="cancellation">
         <h2>How long would I have to cancel?</h2>
         <p>
-          The House proposal gives buyers of residential solar systems and
-          community solar subscribers at least{" "}
+          Under the House proposal, buyers of residential solar systems and
+          community solar subscribers would generally have at least{" "}
           <strong>five business days</strong> to cancel without a financial
           penalty. Two events matter. The transaction must take place and you
           must receive the signed agreement. If you sign on Monday and get the
-          copy on Wednesday, both conditions are met on Wednesday.
+          copy on Wednesday, both conditions are met on Wednesday. The{" "}
+          <Link href="/research/massachusetts-solar-contract-protections#item-003">
+            exceptions
+          </Link>{" "}
+          include solar systems installed as part of new construction.
         </p>
         <p>
           What if you lease the panels or buy the electricity under a power
           purchase agreement (PPA)? The bill includes both in its definition of
           an agreement, but the cancellation clause uses the word “sale.”{" "}
           <Link href="/research/massachusetts-solar-contract-protections#cancellation">
-            See the exact wording and how it compares with current law
+            Compare the proposals with current law
           </Link>
           .
         </p>
@@ -257,7 +261,8 @@ function Section113() {
           </p>
           <p className="solar-note">
             <strong>In the proposals. </strong>The House would require a rep to
-            identify the business and show a badge.{" "}
+            identify the business, explain the purpose of the visit and wear an
+            identification badge.{" "}
             <Link href="/research/massachusetts-solar-contract-protections#item-025">
               Check the identification rules
             </Link>
@@ -490,7 +495,7 @@ function Section113() {
           </p>
           <p className="solar-note">
             <strong>In the proposals. </strong>The House would let a provider
-            point to a guarantee elsewhere in the paperwork. The Senate would
+            give the location of a guarantee in the agreement. The Senate would
             examine its value and whether customers can enforce it.{" "}
             <Link href="/research/massachusetts-solar-contract-protections#item-047">
               Find the guarantee language
@@ -818,9 +823,10 @@ function Section113() {
             closing?
           </p>
           <p className="solar-note">
-            <strong>In the proposals. </strong>The House would ask about storage
-            and backup requirements. The Senate would examine the consequences
-            of letting a virtual power plant use a household system.{" "}
+            <strong>In the proposals. </strong>The House proposal calls for
+            disclosure of storage capacity and the equipment needed for backup
+            power. The Senate would examine the consequences of letting a
+            virtual power plant use a household system.{" "}
             <Link href="/research/massachusetts-solar-contract-protections#item-043">
               Check the battery disclosure
             </Link>

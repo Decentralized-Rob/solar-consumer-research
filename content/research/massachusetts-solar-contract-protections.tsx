@@ -49,19 +49,22 @@ function Contracts() {
       <section id="cancellation">
         <h2>When would my five days start?</h2>
         <p>
-          Under both proposals, you would have at least five business days after
-          the transaction and receipt of the signed agreement to cancel without
-          a financial penalty. Both events must happen. Neither clause defines
-          which holidays count.
+          For a covered sale, both proposals would give you at least five
+          business days after the transaction and receipt of the signed
+          agreement to cancel without a financial penalty. Both events must
+          happen. Neither clause defines which holidays count. The{" "}
+          <a href="#item-003">exceptions</a> include real estate transfers and
+          rentals, certain financing arrangements, nonresidential systems and
+          solar built into new construction.
         </p>
         <div className="solar-pair">
           <div>
             <b>H.450 · As filed</b>
             <p>
               The seller would explain cancellation when you sign and supply
-              forms. The suggested bold notice next to the signature says “fifth
-              day” after the transaction. It leaves out “business” and the
-              receipt condition.
+              forms. The agreement would also need a bold notice next to the
+              signature. The proposed wording says “fifth day” after the
+              transaction. It leaves out “business” and the receipt condition.
             </p>
             <a href="https://malegislature.gov/Bills/194/H450.pdf#page=12">
               Read lines 224–237
@@ -87,11 +90,12 @@ function Contracts() {
           customer’s request.
         </p>
         <p>
-          <strong>Lease or power purchase agreement (PPA).</strong> A lease pays
-          for equipment use. A PPA pays for the power it generates. Both appear
-          in the <a href="#item-006">agreement definition</a>. Would either
-          count as a “sale” under the cancellation clause? The text leaves that
-          question open.
+          <strong>Lease or power purchase agreement (PPA).</strong> With a
+          lease, you pay to use the equipment. With a PPA, you buy the power it
+          generates. Both appear in the{" "}
+          <a href="#item-006">agreement definition</a>. Would either count as a
+          “sale” under the cancellation clause? The text leaves that question
+          open.
         </p>
       </section>
       <section id="current">
@@ -143,9 +147,10 @@ function Contracts() {
       <section id="price">
         <h2>What would I pay over the full term?</h2>
         <p>
-          On a purchase, the House would disclose{" "}
-          <a href="#item-053">dealer fees or financing charges</a> missing from
-          a comparable cash deal. For leases, the form would show{" "}
+          For a system purchase, the House proposal would require the provider
+          to disclose any{" "}
+          <a href="#item-053">dealer fees or financing charges</a> that a
+          comparable cash buyer would avoid. For leases, the form would show{" "}
           <a href="#item-056">monthly payments for the full term</a> and an
           estimated total. A PPA would show{" "}
           <a href="#item-059">rates for the full term</a>. If you pay by the
