@@ -10,17 +10,18 @@ export const story = {
   id: "massachusetts-solar-bill-section-113",
   slug: "massachusetts-solar-bill-section-113",
   href: "/research/massachusetts-solar-bill-section-113",
-  title:
-    "What Massachusetts’ proposed solar investigation could mean for Sunrun and other solar companies",
-  deck: "Sunrun’s share of matched Massachusetts solar complaints rose from 11.7% to 34.1% in three years. We looked at the records lawmakers could request under Section 113.",
-  lede: "In 2022, 63 of the 537 Massachusetts solar complaints we found in both Attorney General data files named Sunrun. In 2025, that number rose to 162, even as the total fell to 475. Sunrun’s share went from 11.7% to 34.1%.",
+  title: "What would change for Massachusetts solar customers?",
+  deck: "Compare proposed solar contract rules with the nine questions the Senate wants investigated, from sales promises to repairs and refunds.",
+  lede: "How long would you have to cancel? Who pays when the panels stop working? The House proposed rules for solar sales. Under Senate Section 113, a working group would investigate problems from the first sales pitch through the last payment.",
   summary:
-    "Sunrun appeared in 162 of 475 Massachusetts solar complaints we matched for 2025. Section 113 would let a state working group ask companies for records.",
-  seoTitle: "Sunrun and Massachusetts’ proposed solar review | Section 113",
+    "Compare the House proposal with Senate Section 113. Explore nine homeowner questions and the Massachusetts records behind them.",
+  seoTitle: "Massachusetts solar bill | Section 113 and homeowner protections",
+  seoDescription:
+    "Compare proposed Massachusetts solar contract rules and Senate Section 113. See what the research shows about Sunrun complaints, repairs, guarantees and refunds.",
   articleSection: "Massachusetts solar research",
   publishedAt: "December 27, 2026",
   datePublished: "2026-12-27",
-  dateModified: "2026-12-27",
+  dateModified: "2026-12-30",
   stateCodes: ["MA"],
   companies: ["Sunrun"],
   topics: [
@@ -37,27 +38,71 @@ export const story = {
 function Section113() {
   return (
     <div className="ma113">
-      <p className="context">
-        Did complaints grow faster than Sunrun’s business in Massachusetts? To
-        answer that, we need to know how many customers Sunrun had here each
-        year. Neither file gives us that number.
-      </p>
-      <p className="context">
-        The Massachusetts Senate has proposed a review of the residential solar
-        industry. Under{" "}
-        <a href="https://malegislature.gov/Bills/194/S3166.pdf#page=165">
-          Section 113 of S.3166
-        </a>
-        , a working group could ask Sunrun and other companies for those
-        figures. We went through Massachusetts permit files and Sunrun contracts
-        to see what homeowners agreed to pay and what happens when something
-        goes wrong.
+      <p className="solar-status">
+        <strong>In conference · December 30, 2026</strong> The latest action we
+        found on the{" "}
+        <a href="https://malegislature.gov/Bills/194/H5175">
+          legislative docket
+        </a>{" "}
+        was the appointment of six negotiators on July 16. Both versions are
+        proposals.
       </p>
       <nav className="hub-nav" aria-label="Section 113">
         <a href="#questions">Nine questions</a>
         <a href="#downloads">Downloads</a>
         <a href="#status">Bill status</a>
         <a href="#submissions">Who we contacted</a>
+      </nav>
+      <div className="solar-paths">
+        <Link href="/research/massachusetts-solar-contract-protections">
+          <span>Before you sign</span>
+          <strong>Compare the contract rules →</strong>Check cancellation,
+          prices and design changes by agreement type.
+        </Link>
+        <a href="#questions">
+          <span>Already have solar?</span>
+          <strong>Explore the nine questions →</strong>Find the records behind
+          production guarantees, outages and refunds.
+        </a>
+      </div>
+      <section className="solar-example" id="cancellation">
+        <h2>How long would I have to cancel?</h2>
+        <p>
+          Under the House proposal, buyers of residential solar systems and
+          community solar subscribers would generally have at least{" "}
+          <strong>five business days</strong> to cancel without a financial
+          penalty. Two events matter. The transaction must take place and you
+          must receive the signed agreement. If you sign on Monday and get the
+          copy on Wednesday, both conditions are met on Wednesday. The{" "}
+          <Link href="/research/massachusetts-solar-contract-protections#item-003">
+            exceptions
+          </Link>{" "}
+          include solar systems installed as part of new construction.
+        </p>
+        <p>
+          What if you lease the panels or buy the electricity under a power
+          purchase agreement (PPA)? The bill includes both in its definition of
+          an agreement, but the cancellation clause uses the word “sale.”{" "}
+          <Link href="/research/massachusetts-solar-contract-protections#cancellation">
+            Compare the proposals with current law
+          </Link>
+          .
+        </p>
+        <p>
+          The Senate would ask for a plain-English comparison of the costs and
+          legal obligations of all four arrangements.{" "}
+          <a href="#area-3">
+            See how a renewal deadline can affect that choice
+          </a>
+          .
+        </p>
+      </section>
+      <nav className="hub-nav" aria-label="Homeowner shortcuts">
+        <a href="#area-1">Sales</a>
+        <a href="#area-3">Costs</a>
+        <a href="#area-4">Guarantees</a>
+        <a href="#area-5">Outages</a>
+        <a href="#area-7">Remedies</a>
       </nav>
       <div className="hub-overview">
         <section className="hub-findings">
@@ -76,8 +121,8 @@ function Section113() {
             <li>
               <a href="#area-2">Complaints naming Sunrun rose 157%</a>
               <p>
-                Over the same three years, the total number of solar complaints
-                we matched fell 11.5%. Vision Solar and Sunnova also appear in
+                From 2022 to 2025, complaints naming Sunrun rose from 63 to 162.
+                All matched solar complaints fell 11.5%, from 537 to 475. See
                 the{" "}
                 <a href="/research-files/MA-Solar-Consumer-Protection-Research.pdf#page=8">
                   complaint files
@@ -214,6 +259,15 @@ function Section113() {
             that risk. The final invoice and payment records would show who
             paid.
           </p>
+          <p className="solar-note">
+            <strong>In the proposals. </strong>The House would require a rep to
+            identify the business, explain the purpose of the visit and wear an
+            identification badge.{" "}
+            <Link href="/research/massachusetts-solar-contract-protections#item-025">
+              Check the identification rules
+            </Link>
+            .
+          </p>
           <div className="references">
             <strong>Sources</strong>
             <ul>
@@ -316,6 +370,15 @@ function Section113() {
             complaints from people who never signed up belong in a separate
             count.
           </p>
+          <p className="solar-note">
+            <strong>In the proposals. </strong>The Senate would examine gaps in
+            reporting. A list of licensed companies answers a different question
+            from how many customers each serves.{" "}
+            <Link href="/research/massachusetts-solar-contract-protections#item-020">
+              Compare the proposed public list and confidential sales data
+            </Link>
+            .
+          </p>
           <div className="references">
             <strong>Sources</strong>
             <ul>
@@ -370,6 +433,15 @@ function Section113() {
             new owner. The state could request the same figures from other
             providers.
           </p>
+          <p className="solar-note">
+            <strong>In the proposals. </strong>The House would require PPA rates
+            for the full term. The renewal price after that term is a separate
+            question.{" "}
+            <Link href="/research/massachusetts-solar-contract-protections#item-059">
+              Compare the rate disclosures
+            </Link>
+            .
+          </p>
           <div className="references">
             <strong>Sources</strong>
             <ul>
@@ -421,6 +493,15 @@ function Section113() {
             deadline. How many more customers would get paid if the credit
             appeared automatically on their bill?
           </p>
+          <p className="solar-note">
+            <strong>In the proposals. </strong>The House would let a provider
+            give the location of a guarantee in the agreement. The Senate would
+            examine its value and whether customers can enforce it.{" "}
+            <Link href="/research/massachusetts-solar-contract-protections#item-047">
+              Find the guarantee language
+            </Link>
+            .
+          </p>
           <div className="references">
             <strong>Sources</strong>
             <ul>
@@ -468,6 +549,15 @@ function Section113() {
             compare utility bills with outage dates and any refunds Sunrun or
             another provider issued.
           </p>
+          <p className="solar-note">
+            <strong>In the proposals. </strong>The House would require an
+            explanation of repair coverage. The Senate would examine whether
+            customers should get compensation for downtime.{" "}
+            <Link href="/research/massachusetts-solar-contract-protections#item-044">
+              Compare the maintenance disclosure
+            </Link>
+            .
+          </p>
           <div className="references">
             <strong>Sources</strong>
             <ul>
@@ -513,6 +603,15 @@ function Section113() {
             Sunrun’s work orders could show how long a homeowner waited for the
             part and how much longer it took to get a technician out. Did other
             installers have the same delays with that model?
+          </p>
+          <p className="solar-note">
+            <strong>In the proposals. </strong>The House addresses substitute
+            equipment in a proposed design. The Senate would also investigate
+            how parts shortages affect repairs after installation.{" "}
+            <Link href="/research/massachusetts-solar-contract-protections#item-045">
+              Check the substitution terms
+            </Link>
+            .
           </p>
           <div className="references">
             <strong>Sources</strong>
@@ -568,6 +667,14 @@ function Section113() {
             omission could have changed the homeowner’s decision. For roof work,
             we also looked at Chapter 142A, which requires a written contract
             for covered residential work over $1,000.
+          </p>
+          <p className="solar-note">
+            <strong>In the proposals. </strong>The House separates civil
+            penalties from restitution for customers.{" "}
+            <Link href="/research/massachusetts-solar-contract-protections#item-032">
+              See where a refund fits into enforcement
+            </Link>
+            .
           </p>
           <div className="references">
             <strong>Sources</strong>
@@ -642,6 +749,15 @@ function Section113() {
             homes would help separate the tax change from shifts in interest
             rates and equipment prices.
           </p>
+          <p className="solar-note">
+            <strong>In the proposals. </strong>H.450 proposed specific federal
+            tax language for purchases. The House version keeps a general
+            warning about changes in incentives.{" "}
+            <Link href="/research/massachusetts-solar-contract-protections#item-054">
+              Compare the tax disclosures
+            </Link>
+            .
+          </p>
           <div className="references">
             <strong>Sources</strong>
             <ul>
@@ -706,6 +822,16 @@ function Section113() {
             the seller keep the payment for power the battery supplied before
             closing?
           </p>
+          <p className="solar-note">
+            <strong>In the proposals. </strong>The House proposal calls for
+            disclosure of storage capacity and the equipment needed for backup
+            power. The Senate would examine the consequences of letting a
+            virtual power plant use a household system.{" "}
+            <Link href="/research/massachusetts-solar-contract-protections#item-043">
+              Check the battery disclosure
+            </Link>
+            .
+          </p>
           <div className="references">
             <strong>Sources</strong>
             <ul>
@@ -729,10 +855,22 @@ function Section113() {
         <section id="status" tabIndex={-1}>
           <h2>Where the bill stands</h2>
           <p>
-            The Senate passed its version of the energy bill 32 to 8 on July 1,
-            2026. The House and Senate named six legislators to resolve their
-            differences on July 16. As of December 27, Section 113 is still a
-            proposal.
+            <strong>February 26, 2026.</strong> The House passed a proposal
+            covering solar sales, disclosures and contracts. The text appeared
+            as H.5175 the next day.
+          </p>
+          <p>
+            <strong>July 1.</strong> The Senate passed S.3166, including the
+            Section 113 solar study, 32 to 8.
+          </p>
+          <p>
+            <strong>July 16.</strong> The chambers appointed a conference
+            committee to resolve their differences.{" "}
+            <Link href="/research/massachusetts-solar-bill-hearing">
+              Follow the hearing, votes and proposed changes to the solar
+              working group
+            </Link>
+            .
           </p>
           <p>
             The Attorney General and the chair of the Department of Public
@@ -770,6 +908,10 @@ export const article = defineResearchArticle({
   config: {
     breadcrumbLabel: "Massachusetts solar bill, Section 113",
     sources: [
+      {
+        name: "House solar contract proposal, Section 26",
+        url: "https://malegislature.gov/Bills/194/H5175.pdf#page=38",
+      },
       {
         name: "Section 113 of S.3166",
         url: "https://malegislature.gov/Bills/194/S3166.pdf#page=165",

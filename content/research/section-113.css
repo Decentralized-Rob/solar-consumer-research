@@ -415,3 +415,186 @@
     padding: 8px 3px;
   }
 }
+
+.ma113 .solar-status,
+.ma113 .solar-note {
+  background: #edf3eb;
+  border-left: 3px solid var(--green);
+  padding: 14px 18px;
+  margin: 16px 0;
+}
+.ma113 .solar-status strong {
+  display: block;
+  color: var(--green);
+}
+.ma113 .solar-pair,
+.ma113 .solar-paths {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 22px 0;
+}
+.ma113 .solar-paths a,
+.ma113 .solar-pair > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid #c4d2c4;
+  padding: clamp(16px, 2vw, 26px);
+  gap: 10px;
+  line-height: 1.5;
+  font-size: 16px;
+  background: #fff;
+  border-radius: 6px;
+  color: #263f31;
+  text-decoration: none;
+}
+.ma113 .solar-paths a:first-child {
+  background: var(--green);
+  color: white;
+}
+.ma113 .solar-paths a:hover strong {
+  text-decoration: underline;
+}
+.ma113 .solar-paths strong {
+  font:
+    500 clamp(21px, 2.4vw, 28px)/1.16 Georgia,
+    serif;
+  color: inherit;
+}
+.ma113 .solar-paths span,
+.ma113 .solar-pair b {
+  font:
+    700 13px/1.4 Arial,
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+.ma113 .solar-example {
+  margin: 30px 0;
+}
+.ma113 .solar-example p + p,
+.ma113.solar-guide p + p {
+  margin-top: 14px;
+}
+.ma113.solar-guide > section {
+  margin: 32px 0;
+}
+.ma113.solar-guide ol {
+  padding-inline-start: 24px;
+}
+.ma113.solar-guide li {
+  margin: 8px 0;
+}
+.ma113.solar-guide h3 {
+  font:
+    500 25px/1.2 Georgia,
+    serif;
+  margin: 26px 0 12px;
+}
+.ma113.solar-guide a,
+.ma113 .solar-example a,
+.ma113 .solar-status a {
+  text-decoration: underline;
+}
+.ma113 .solar-pair a,
+.ma113 .solar-refs {
+  margin-top: auto;
+}
+.ma113 .solar-pdf {
+  display: inline-block;
+  margin: 18px 0 0;
+  font-weight: 650;
+}
+.ma113 .solar-filters {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1.25fr;
+  gap: 12px;
+  padding: 18px;
+  background: #edf3eb;
+  margin-top: 18px;
+}
+.ma113 .solar-filters label {
+  font-size: 15px;
+  font-weight: 600;
+  min-width: 0;
+}
+.ma113 .solar-filters :is(select, input) {
+  border-radius: 4px;
+  background: white;
+  border: 1px solid #798e80;
+  color: #203b29;
+  font:
+    400 16px/1.3 Arial,
+    sans-serif;
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 9px;
+  margin-top: 6px;
+}
+.ma113 .solar-filters > div {
+  grid-column: 1/-1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 16px;
+}
+.ma113 .solar-filters button {
+  flex-shrink: 0;
+  min-height: 44px;
+}
+.ma113.solar-guide .solar-group h3 {
+  background: var(--green);
+  color: #fff;
+  padding: 14px 18px;
+  margin-bottom: 0;
+}
+.ma113 .solar-item {
+  scroll-margin-top: 92px;
+  padding: 24px 0 14px;
+  border-bottom: 1px solid var(--line);
+}
+.ma113 .solar-item:target {
+  background: #f7f7eb;
+  box-shadow: 0 0 0 5px #f7f7eb;
+}
+.ma113 .solar-item h4 {
+  margin: 0;
+  font:
+    500 23px/1.22 Georgia,
+    serif;
+}
+.ma113 .solar-item .solar-pair {
+  margin: 15px 0;
+}
+.ma113 .solar-refs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  font-size: 15px;
+}
+.ma113 .solar-refs:empty {
+  display: none;
+}
+.ma113 .solar-back {
+  display: inline-block;
+  padding: 6px 0 10px;
+  font-size: 15px;
+}
+@media (max-width: 740px) {
+  .ma113 .solar-paths,
+  .ma113 .solar-pair,
+  .ma113 .solar-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ma113 .solar-pair,
+  .ma113 .solar-paths {
+    gap: 10px;
+    margin: 16px 0;
+  }
+  .ma113 .solar-refs a {
+    padding-block: 6px;
+  }
+}
