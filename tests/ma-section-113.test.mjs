@@ -164,3 +164,33 @@ test("All 95 solar comparisons and source pinpoints render before hydration", as
     rows.reduce((n, row) => n + row.houseRefs.length + row.filedRefs.length, 0),
   );
 });
+
+test("Massachusetts series connects each story and presents the findings before the searchable comparison", async () => {
+  const paths = [path, contract, hearing];
+  for (const route of paths) {
+    const html = await render(route);
+    const nav = html.match(
+      /<nav class="solar-series"[^>]*>([\s\S]+?)<\/nav>/,
+    )?.[1];
+    assert.ok(nav, route);
+    assert.equal(nav.match(/aria-current="page"/g)?.length, 1);
+    for (const other of paths.filter((item) => item !== route)) {
+      assert.ok(nav.includes('href="' + other + '"'), route + " → " + other);
+    }
+    if (route === contract) {
+      const positions = [
+        "findings",
+        "compare",
+        "cancellation",
+        "current",
+        "price",
+        "review",
+      ].map((id) => html.indexOf('id="' + id + '"'));
+      assert.ok(
+        positions.every((p, i) => p >= 0 && (!i || p > positions[i - 1])),
+      );
+      assert.equal(html.match(/<details class="solar-group"/g)?.length, 11);
+      assert.ok(html.includes("H5175.pdf#page=110"));
+    }
+  }
+});

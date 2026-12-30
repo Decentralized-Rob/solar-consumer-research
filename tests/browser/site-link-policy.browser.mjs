@@ -292,3 +292,20 @@ test("EverBright report keeps the appeal anchor, source links and comparison usa
     }
   });
 });
+
+test("Massachusetts solar links open the right topic even after filtering", async () => {
+  await withPage({ width: 390, height: 844 }, async (page) => {
+    const route = "/research/massachusetts-solar-contract-protections";
+    await open(page, route + "#item-083");
+    await page.locator("#item-083").waitFor({ state: "visible" });
+    const filters = page.locator(".solar-filters");
+    await filters.getByRole("searchbox").fill("059");
+    await page.locator("#item-059").waitFor({ state: "visible" });
+    assert.equal(await page.locator(".solar-item:visible").count(), 1);
+    await page.locator('#findings a[href="#item-083"]').click();
+    await page.locator("#item-083").waitFor({ state: "visible" });
+    assert.equal(await filters.getByRole("searchbox").inputValue(), "");
+    await assertNewTab(page.locator("#item-083 .solar-refs a").first());
+    assert.equal(await page.locator(".solar-item").count(), 95);
+  });
+});

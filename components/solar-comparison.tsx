@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import groups from "../content/solar-comparison.json";
 
 type Item = (typeof groups)[number]["items"][number];
@@ -41,6 +41,7 @@ function matches(item: Item, query: string) {
 }
 
 export function SolarComparison() {
+  const list = useRef<HTMLElement>(null);
   const [text, setText] = useState("");
   const [product, setProduct] = useState("");
   const [topic, setTopic] = useState("");
@@ -51,11 +52,33 @@ export function SolarComparison() {
   }
 
   useEffect(() => {
+    const expand = Boolean(text.trim() || topic || product);
+    const root = list.current;
+    if (!root) return;
+    // A new search can hide a linked answer. Clear its stale fragment so the
+    // same link can be followed again without first visiting a different one.
+    if (root.querySelector(".solar-item:target[hidden]")) {
+      history.replaceState(
+        history.state,
+        "",
+        location.pathname + location.search,
+      );
+    }
+    for (const group of root.querySelectorAll("details")) {
+      group.open =
+        (expand && !group.hidden) ||
+        !!group.querySelector(".solar-item:target:not([hidden])");
+    }
+  }, [text, topic, product]);
+
+  useEffect(() => {
     function follow() {
       if (!/^#item-\d{3}$/.test(location.hash)) return;
       const target = document.getElementById(location.hash.slice(1));
       if (!target) return;
-      if (!target.getClientRects().length) reset();
+      if (target.hidden) reset();
+      const group = target.closest("details");
+      if (group) group.open = true;
       requestAnimationFrame(() => {
         target.focus({ preventScroll: true });
         target.scrollIntoView({ block: "start" });
@@ -82,13 +105,37 @@ export function SolarComparison() {
   );
 
   return (
-    <section id="compare" aria-labelledby="compare-heading">
-      <h2 id="compare-heading">Compare the solar provisions</h2>
+    <section id="compare" aria-labelledby="compare-heading" ref={list}>
+      <h2 id="compare-heading">Explore the 95 comparisons</h2>
       <p>
-        These 95 questions break the two proposals into 11 topics. Each link
-        opens the first page of the cited lines. Agreement filters show relevant
-        questions, including cases where coverage is uncertain.
+        Choose a topic below or search for a term such as “warranty.” Each
+        answer compares{" "}
+        <a href="https://malegislature.gov/Bills/194/H450.pdf">
+          H.450 as filed
+        </a>{" "}
+        with the House bill’s{" "}
+        <a href="https://malegislature.gov/Bills/194/H5175.pdf#page=38">
+          Section 26, proposed Section 1M
+        </a>{" "}
+        and{" "}
+        <a href="https://malegislature.gov/Bills/194/H5175.pdf#page=110">
+          Sections 73–75
+        </a>
+        . The line numbers open the relevant pages of each bill.
       </p>
+      <p>
+        We grouped the questions into 11 topics. “Omitted” means we found no
+        matching language in the House solar provisions. Other laws may still
+        apply. The filters include agreements where coverage is uncertain. Our
+        analysis follows each comparison.
+      </p>
+      <a
+        className="solar-pdf"
+        href="/research-files/MA-Solar-Contract-Comparison-2026-12-30.pdf"
+        download="MA-Solar-Contract-Comparison-2026-12-30.pdf"
+      >
+        Download all 95 comparisons (PDF, December 30, 2026)
+      </a>
       <div className="solar-filters">
         <label>
           Search all topics
@@ -96,7 +143,7 @@ export function SolarComparison() {
             type="search"
             value={text}
             onChange={(event) => setText(event.target.value)}
-            placeholder="Try warranty or 083"
+            placeholder="Search by word or number"
           />
         </label>
         <label>
@@ -135,12 +182,14 @@ export function SolarComparison() {
         </div>
       </div>
       {results.map(({ name, rows }) => (
-        <section
+        <details
           className="solar-group"
           key={name}
           hidden={!rows.some((row) => row.show)}
         >
-          <h3>{name}</h3>
+          <summary>
+            {name} <span>({rows.filter(({ show }) => show).length})</span>
+          </summary>
           {rows.map(({ item, show }) => (
             <div
               className="solar-item"
@@ -149,14 +198,14 @@ export function SolarComparison() {
               hidden={!show}
               tabIndex={-1}
             >
-              <h4>
+              <h3>
                 <a href={"#" + item.id}>
                   {item.id.slice(-3)} · {item.question}
                 </a>
-              </h4>
+              </h3>
               <div className="solar-pair">
                 <div>
-                  <b>H.450 · Filed</b>
+                  <b>H.450 · As filed</b>
                   <p>{item.filed}</p>
                   <BillLinks bill="H450" refs={item.filedRefs} />
                 </div>
@@ -167,7 +216,7 @@ export function SolarComparison() {
                 </div>
               </div>
               <p className="solar-note">
-                <strong>SCR review. </strong>
+                <strong>Our analysis. </strong>
                 {item.review}
               </p>
               <a className="solar-back" href="#compare">
@@ -175,7 +224,7 @@ export function SolarComparison() {
               </a>
             </div>
           ))}
-        </section>
+        </details>
       ))}
     </section>
   );
