@@ -4,7 +4,7 @@
     "items": [
       {
         "id": "item-001",
-        "question": "Where would the rules live?",
+        "question": "Which law would cover solar sales?",
         "products": [
           "Purchase",
           "Lease",
@@ -12,7 +12,7 @@
           "Community solar"
         ],
         "change": "Moved",
-        "filed": "Adds definitions to c. 142A §2 and proposes §§22–25 in that chapter.",
+        "filed": "H.450 puts the new rules in Chapter 142A, the home improvement law.",
         "filedRefs": [
           {
             "lines": "1–3",
@@ -23,7 +23,7 @@
             "page": 4
           }
         ],
-        "house": "Proposes §1M in Chapter 164. The Department of Public Utilities (DPU) would oversee providers and sales practices.",
+        "house": "The House puts them in Chapter 164. The Department of Public Utilities (DPU) would oversee providers and sales practices.",
         "houseRefs": [
           {
             "lines": "699–701",
@@ -34,7 +34,7 @@
             "page": 38
           }
         ],
-        "review": "Preserve remedies expressly. A new c. 164 duty does not automatically carry every c. 142A consequence."
+        "review": "Chapter 142A links violations to consumer remedies. Question 033 explains the difference."
       },
       {
         "id": "item-002",
@@ -46,14 +46,14 @@
           "Community solar"
         ],
         "change": "Omitted",
-        "filed": "Proposed §22 applies §§23–25 to agreements made at least 180 days after enactment.",
+        "filed": "The rules would cover agreements made at least 180 days after the bill becomes law.",
         "filedRefs": [
           {
             "lines": "48–50",
             "page": 4
           }
         ],
-        "house": "No equivalent general delay in §26. Section 74 separately delays use of the DPU disclosure form.",
+        "house": "The House sets a separate deadline for the disclosure form but has no matching 180-day wait for all the rules.",
         "houseRefs": [
           {
             "lines": "1027–1035",
@@ -64,11 +64,11 @@
             "page": 111
           }
         ],
-        "review": "Specify interim duties, new sales, transfers, renewals and material amendments. Neither text orders wholesale rewriting of old deals."
+        "review": "An agreement signed before the form is ready could fall between deadlines. The bill could spell out what the seller must provide then."
       },
       {
         "id": "item-003",
-        "question": "Which agreements are excluded?",
+        "question": "Which deals would the rules exclude?",
         "products": [
           "Purchase",
           "Lease",
@@ -76,7 +76,7 @@
           "Community solar"
         ],
         "change": "Changed",
-        "filed": "Proposed §22 excludes property transfers or rentals, certain financing parties outside the purchase, lease or PPA, nonresidential systems and solar built into new construction from §§23–25.",
+        "filed": "The exclusions cover property sales and rentals, certain outside financing parties, nonresidential systems and solar built into new construction.",
         "filedRefs": [
           {
             "lines": "49–55",
@@ -91,7 +91,7 @@
             "page": 9
           }
         ],
-        "house": "The exceptions appear in (e) for disclosures and (g) for contracts, including cancellation. Subsections (b)–(d) lack that blanket exception.",
+        "house": "Similar exceptions apply to disclosures and contracts, including cancellation. The licensing and sales sections have no such general exception.",
         "houseRefs": [
           {
             "lines": "944–950",
@@ -102,36 +102,36 @@
             "page": 49
           }
         ],
-        "review": "Do not extend a disclosure exception to all conduct. Clarify treatment of a builder’s PPA and an incoming buyer assuming a contract."
+        "review": "A home sale can involve an existing solar contract. A buyer needs to know which protections apply when taking it over."
       },
       {
         "id": "item-004",
-        "question": "Does my system qualify?",
+        "question": "Would my rooftop system qualify?",
         "products": [
           "Purchase",
           "Lease",
           "PPA"
         ],
         "change": "Kept",
-        "filed": "System or facility on a utility customer’s property, behind the meter, primarily for household use and load offset.",
+        "filed": "The system must sit on a utility customer’s property, connect on the customer’s side of the meter and mainly serve household needs there.",
         "filedRefs": [
           {
             "lines": "4–8",
             "page": 2
           }
         ],
-        "house": "Uses facility and consumer but keeps the core tests.",
+        "house": "The House retains those tests. A separate definition covers community solar.",
         "houseRefs": [
           {
             "lines": "836–840",
             "page": 40
           }
         ],
-        "review": "Distinguish a shared project from on-site solar. Specify coverage of mixed-use premises."
+        "review": "A home with a business on the premises may use power for both. The main use matters."
       },
       {
         "id": "item-005",
-        "question": "Who counts as a consumer?",
+        "question": "Who qualifies as a consumer?",
         "products": [
           "Purchase",
           "Lease",
@@ -139,21 +139,21 @@
           "Community solar"
         ],
         "change": "Kept",
-        "filed": "Natural person seeking or obtaining household goods or services.",
+        "filed": "The bill covers individuals seeking or obtaining goods or services for personal, family or household use.",
         "filedRefs": [
           {
             "lines": "34–35",
             "page": 4
           }
         ],
-        "house": "Same personal, family or household test.",
+        "house": "The House uses the same test for individuals and household use.",
         "houseRefs": [
           {
             "lines": "811–812",
             "page": 39
           }
         ],
-        "review": "An LLC or trust on title can complicate coverage. Identify the individual obligor."
+        "review": "If a company or trust owns the home, the name on the solar agreement can matter as much as the name on the deed."
       },
       {
         "id": "item-006",
@@ -165,44 +165,44 @@
           "Community solar"
         ],
         "change": "Broader",
-        "filed": "Purchase, third-party lease or power purchase agreement (PPA) between company and consumer.",
+        "filed": "The bill names a purchase, a lease of a system owned by someone else and a power purchase agreement (PPA).",
         "filedRefs": [
           {
             "lines": "9–11",
             "page": 2
           }
         ],
-        "house": "Nonexclusive list of provider agreements for distributed energy or related products, including community subscriptions.",
+        "house": "The House also names community solar subscriptions. Its definition extends to other energy resources and related products.",
         "houseRefs": [
           {
             "lines": "793–797",
             "page": 38
           }
         ],
-        "review": "State when an upgrade, monitoring or battery contract counts as related."
+        "review": "Both definitions include leases and PPAs. The cancellation clauses use the narrower word “sale.” See question 080."
       },
       {
         "id": "item-007",
-        "question": "What is a power purchase agreement (PPA)?",
+        "question": "What am I buying under a PPA?",
         "products": [
           "PPA"
         ],
         "change": "Changed",
-        "filed": "Solar company arranges design, permits, financing and installation and sells power.",
+        "filed": "A solar company arranges the design, permits, financing and installation. It sells you the electricity the system produces.",
         "filedRefs": [
           {
             "lines": "12–14",
             "page": 3
           }
         ],
-        "house": "Distributed energy resource provider replaces solar company. Residential system specified.",
+        "house": "The House assigns that role to an energy provider and specifies a residential system.",
         "houseRefs": [
           {
             "lines": "833–835",
             "page": 40
           }
         ],
-        "review": "Address split roles if different entities arrange installation and sell the electricity."
+        "review": "When different companies handle installation and billing, the agreement should identify which one is selling you the power."
       },
       {
         "id": "item-008",
@@ -211,14 +211,14 @@
           "Purchase"
         ],
         "change": "Omitted",
-        "filed": "Defines household credit. No dedicated loan schedule follows.",
+        "filed": "The bill defines a loan as credit for personal, family or household purposes. It gives no separate list of loan terms.",
         "filedRefs": [
           {
             "lines": "36–37",
             "page": 4
           }
         ],
-        "house": "No standalone loan definition. Adds purchase financing disclosures.",
+        "house": "The House omits that definition but adds a disclosure for costs that a comparable cash buyer would avoid.",
         "houseRefs": [
           {
             "lines": "793–797",
@@ -229,30 +229,30 @@
             "page": 47
           }
         ],
-        "review": "Require a cash comparison and identify the lender. Removing the definition alone removes little operative protection."
+        "review": "A buyer comparing offers needs the price of the same system with and without financing."
       },
       {
         "id": "item-009",
-        "question": "Does a four-month lease qualify?",
+        "question": "Would a four-month lease qualify?",
         "products": [
           "Lease"
         ],
         "change": "Changed",
-        "filed": "More than four months, subject to an obligation ceiling and federal reference.",
+        "filed": "The lease must last more than four months. The bill also refers to a federal definition and a limit on the total obligation.",
         "filedRefs": [
           {
             "lines": "38–42",
             "page": 4
           }
         ],
-        "house": "Uses “not less than 4 months” and retains the ceiling and reference to 12 CFR 1013.2.",
+        "house": "The House says at least four months and retains the federal reference and dollar limit.",
         "houseRefs": [
           {
             "lines": "828–832",
             "page": 40
           }
         ],
-        "review": "Resolve exactly four months and high-value contracts explicitly. Check the applicable threshold before classifying."
+        "review": "The state wording differs at exactly four months. The reference to the federal rule makes that boundary worth clarifying."
       }
     ]
   },
@@ -261,28 +261,28 @@
     "items": [
       {
         "id": "item-010",
-        "question": "Who counts as a solar company?",
+        "question": "Which businesses count as solar companies?",
         "products": [
           "Purchase",
           "Lease",
           "PPA"
         ],
         "change": "Broader",
-        "filed": "Covers direct sale and installation or installation of third-party systems. Excludes self-installers and passive owners or financiers that do neither.",
+        "filed": "The definition covers companies that sell and install residential systems or install systems owned by others. It excludes self-installers and owners or lenders that neither sell nor install.",
         "filedRefs": [
           {
             "lines": "15–23",
             "page": 3
           }
         ],
-        "house": "Adds energy storage. Retains exclusions in the solar company definition.",
+        "house": "The House extends the definition to energy storage and keeps similar exclusions.",
         "houseRefs": [
           {
             "lines": "853–862",
             "page": 41
           }
         ],
-        "review": "A dealer that only sells needs separate analysis as provider or marketer. An exclusion here does not resolve every other definition."
+        "review": "A dealer who only sells might still fall under the House definitions of provider or marketer."
       },
       {
         "id": "item-011",
@@ -294,25 +294,25 @@
           "Community solar"
         ],
         "change": "Added",
-        "filed": "Solar company is the principal regulated counterparty.",
+        "filed": "H.450 describes the solar company that contracts with the customer.",
         "filedRefs": [
           {
             "lines": "9–23",
             "page": 2
           }
         ],
-        "house": "Includes solar companies, community solar providers and providers of distributed generation, storage or demand response.",
+        "house": "The House covers solar companies, community solar providers and suppliers of distributed generation, storage and demand response services.",
         "houseRefs": [
           {
             "lines": "823–826",
             "page": 40
           }
         ],
-        "review": "Stand-alone battery providers may be covered even where a solar-specific form or salesperson rule does not fit."
+        "review": "A battery company could qualify as a provider even when a rule specifically for rooftop solar would not fit the product."
       },
       {
         "id": "item-012",
-        "question": "Who oversees marketing?",
+        "question": "Who is responsible for marketing solar?",
         "products": [
           "Purchase",
           "Lease",
@@ -320,21 +320,21 @@
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No comparable organizational category.",
+        "filed": "H.450 defines individual salespeople without a separate category for marketing companies.",
         "filedRefs": [
           {
             "lines": "24–33",
             "page": 3
           }
         ],
-        "house": "Compensated lead or sales networks, including certain downstream marketers acting for providers. Covers door, phone, mail and in-person channels.",
+        "house": "The House covers certain paid marketers generating leads or selling for providers, including some hired through other marketers.",
         "houseRefs": [
           {
             "lines": "813–822",
             "page": 39
           }
         ],
-        "review": "Identify the paying party and supervising provider. Test referral-only activity against the narrower individual rule."
+        "review": "A homeowner may meet a marketing company first. The name of the provider that hired it helps trace responsibility for an offer."
       },
       {
         "id": "item-013",
@@ -346,25 +346,25 @@
           "Community solar"
         ],
         "change": "Broader",
-        "filed": "Employees or independent contractors of licensed solar companies who solicit, sell, negotiate or execute solar agreements.",
+        "filed": "An employee or contractor of a licensed solar company who seeks customers, sells, negotiates or signs solar agreements qualifies, subject to exceptions.",
         "filedRefs": [
           {
             "lines": "24–26",
             "page": 3
           }
         ],
-        "house": "Extends the definition to sales roles with providers and marketers and to agreements for related products.",
+        "house": "The House includes salespeople working for providers and marketers on energy resources and related products.",
         "houseRefs": [
           {
             "lines": "841–844",
             "page": 41
           }
         ],
-        "review": "Registration in (c)(1) names residential solar and subscriptions. Clarify standalone storage, lead conversion and sales for an unlicensed business."
+        "review": "The House definition reaches more products than the registration clause names. Standalone battery sales are one example to clarify."
       },
       {
         "id": "item-014",
-        "question": "Who can skip registration?",
+        "question": "Who falls outside the salesperson definition?",
         "products": [
           "Purchase",
           "Lease",
@@ -372,21 +372,21 @@
           "Community solar"
         ],
         "change": "Changed",
-        "filed": "Exceptions include certain corporate and LLC officers, managers, members, listed general partners, appointment setters, listed associates of a licensee and referral-only sources.",
+        "filed": "Exceptions include certain company officers, partners, people listed with a licensee, appointment setters and people who only make referrals.",
         "filedRefs": [
           {
             "lines": "26–33",
             "page": 3
           }
         ],
-        "house": "Keeps similar exceptions. General partners must appear in the state secretary’s records. Referrals must concern licensed providers.",
+        "house": "The House keeps similar exceptions, changes which record must list a general partner and ties referrals to licensed providers.",
         "houseRefs": [
           {
             "lines": "845–852",
             "page": 41
           }
         ],
-        "review": "Require a functional test if a supposed referrer negotiates. Clarify whose OCABR listing excuses DPU registration."
+        "review": "Someone who negotiates a price does more than make a referral. The work a person actually did matters here."
       },
       {
         "id": "item-015",
@@ -395,59 +395,59 @@
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No parallel definition.",
+        "filed": "H.450 has no separate definition of a community solar facility.",
         "filedRefs": [],
-        "house": "Bill-credit or net-metering allocation for compensation to one or more residential customers. Excludes an owner receiving its own allocation.",
+        "house": "A project distributes utility bill credits to residential customers in exchange for payment. The definition excludes a facility giving credits to a customer who owns it.",
         "houseRefs": [
           {
             "lines": "798–802",
             "page": 39
           }
         ],
-        "review": "Check who owns the project and how the customer pays."
+        "review": "Two homes can receive bill credits under different arrangements. Ownership helps distinguish them."
       },
       {
         "id": "item-016",
-        "question": "Who sells the bill credits?",
+        "question": "Who sells community solar credits?",
         "products": [
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No separate provider or subscription definitions.",
+        "filed": "The bill has no separate definitions for community solar providers or subscriptions.",
         "filedRefs": [],
-        "house": "Defines the provider to include organizers, owners, operators and certain solicitors. The subscription covers buying and selling net metering or other bill credits.",
+        "house": "The House includes businesses that organize, own or operate projects and certain businesses that recruit subscribers. Customers buy credits toward utility bills.",
         "houseRefs": [
           {
             "lines": "803–808",
             "page": 39
           }
         ],
-        "review": "Identify who can resolve mismatches between billed fees and utility credits."
+        "review": "When the subscription charge and the credit disagree, the customer needs to know who can correct each one."
       },
       {
         "id": "item-017",
-        "question": "Can the installer substitute equipment?",
+        "question": "What counts as comparable equipment?",
         "products": [
           "Purchase",
           "Lease",
           "PPA"
         ],
         "change": "Kept",
-        "filed": "Comparable equipment must preserve both AC and DC capacity and be similar to the proposal.",
+        "filed": "Replacement equipment must be similar to the proposed design and preserve at least the proposed system size in both AC and DC kilowatts.",
         "filedRefs": [
           {
             "lines": "43–44",
             "page": 4
           }
         ],
-        "house": "Same definition. Separate acknowledgment is conditional in (f)(1) and the purchase contract.",
+        "house": "The House uses the same definition. Question 045 covers the separate acknowledgment.",
         "houseRefs": [
           {
             "lines": "809–810",
             "page": 39
           }
         ],
-        "review": "Equal kW can produce fewer kWh with different shade, orientation or clipping. Require a revised production estimate."
+        "review": "Capacity alone cannot tell a customer how much electricity the new layout will produce. Shade and panel placement also matter."
       },
       {
         "id": "item-018",
@@ -459,14 +459,14 @@
           "Community solar"
         ],
         "change": "Broader",
-        "filed": "Mentions retention of renewable credits.",
+        "filed": "H.450 requires a disclosure about who retains renewable energy credits.",
         "filedRefs": [
           {
             "lines": "99–100",
             "page": 7
           }
         ],
-        "house": "Uses the definition in Chapter 25A, §22 and adds an ownership disclosure.",
+        "house": "The House also addresses ownership of renewable energy certificates and other environmental benefits defined in state law.",
         "houseRefs": [
           {
             "lines": "827",
@@ -477,7 +477,7 @@
             "page": 47
           }
         ],
-        "review": "Separate certificates from utility credits and battery dispatch income."
+        "review": "A certificate and a credit on a utility bill can go to different people. A customer needs both answers."
       }
     ]
   },
@@ -486,7 +486,7 @@
     "items": [
       {
         "id": "item-019",
-        "question": "Who needs a provider license?",
+        "question": "Who would need to apply for a license?",
         "products": [
           "Purchase",
           "Lease",
@@ -494,16 +494,16 @@
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No comparable new provider licensing process.",
+        "filed": "The bill has no comparable application process for energy providers.",
         "filedRefs": [],
-        "house": "All providers seeking business must apply under DPU rules and pay an application fee. No required docket submission or public comment period.",
+        "house": "Providers seeking to do business in Massachusetts would apply to the DPU and pay a fee. The process would require neither a formal docket nor public comment.",
         "houseRefs": [
           {
             "lines": "863–867",
             "page": 42
           }
         ],
-        "review": "Specify that sales must wait for approval, and publish license status and lapse dates."
+        "review": "The text could make clear whether companies must wait for approval before soliciting customers."
       },
       {
         "id": "item-020",
@@ -515,9 +515,9 @@
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No equivalent provider list or fee mechanism.",
+        "filed": "The bill has no matching rule for a public provider list or annual licensing fee.",
         "filedRefs": [],
-        "house": "Annual provider fee capped at $1,000. List of licensed providers available to consumers on request. Sales volume confidential. DPU retains licensing and registration fees for administration.",
+        "house": "Consumers could request a DPU list of licensed providers. The annual fee would be at most $1,000 per license. The DPU would keep sales volume confidential and retain fees to cover its costs.",
         "houseRefs": [
           {
             "lines": "868–873",
@@ -528,7 +528,7 @@
             "page": 52
           }
         ],
-        "review": "Offer a public lookup and define privacy-safe complaint denominators separately."
+        "review": "The list could help verify a company. It would still leave the state needing customer counts to compare complaint rates."
       },
       {
         "id": "item-021",
@@ -540,16 +540,16 @@
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No dedicated solar license test.",
+        "filed": "H.450 has no matching test for a new provider license.",
         "filedRefs": [],
-        "house": "DPU could deny, suspend or revoke a license for a knowingly false material statement to DPU, prior regulatory license revocation or noncompliance with the section or its regulations.",
+        "house": "The DPU could deny, suspend or revoke a license for a knowingly false material statement to the agency, a prior regulatory license revocation or failure to follow these rules.",
         "houseRefs": [
           {
             "lines": "874–878",
             "page": 42
           }
         ],
-        "review": "A misstatement to a customer calls for a different enforcement basis. Preserve evidence of the pitch."
+        "review": "The false statement provision concerns what the business told the agency. A misleading sales pitch would need a different basis for enforcement."
       },
       {
         "id": "item-022",
@@ -561,14 +561,14 @@
           "Community solar"
         ],
         "change": "Changed",
-        "filed": "Salespersons selling residential systems register with the Office of Consumer Affairs and Business Regulation (OCABR).",
+        "filed": "Residential solar salespeople would register with the Office of Consumer Affairs and Business Regulation.",
         "filedRefs": [
           {
             "lines": "257–258",
             "page": 14
           }
         ],
-        "house": "Annual DPU registration includes community subscriptions. Fee at application and renewal capped at $250 a year.",
+        "house": "The DPU would register residential solar and community subscription salespeople annually. The fee at application or renewal could reach $250 per year.",
         "houseRefs": [
           {
             "lines": "879–880",
@@ -579,11 +579,11 @@
             "page": 43
           }
         ],
-        "review": "Require a searchable person-to-company history. A current badge may miss a former affiliation."
+        "review": "A dated registration history would help a homeowner identify the company a salesperson represented when the deal was signed."
       },
       {
         "id": "item-023",
-        "question": "Can a rep sell for multiple companies?",
+        "question": "Could a salesperson work for several companies?",
         "products": [
           "Purchase",
           "Lease",
@@ -591,25 +591,25 @@
           "Community solar"
         ],
         "change": "Broader",
-        "filed": "Employment or independent contracting for multiple licensed solar companies permitted.",
+        "filed": "An employee or independent contractor may sell for more than one licensed solar company.",
         "filedRefs": [
           {
             "lines": "238–243",
             "page": 13
           }
         ],
-        "house": "Multiple providers or marketers permitted.",
+        "house": "The House also permits work for multiple providers or marketers.",
         "houseRefs": [
           {
             "lines": "880–884",
             "page": 42
           }
         ],
-        "review": "Name the principal and salesperson for each transaction, including a linked trade referral."
+        "review": "The salesperson’s name alone may leave a customer unsure which company made a particular promise."
       },
       {
         "id": "item-024",
-        "question": "What if the rep skips registration?",
+        "question": "What if a salesperson skips registration?",
         "products": [
           "Purchase",
           "Lease",
@@ -617,20 +617,20 @@
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No parallel fine or express discipline in §25.",
+        "filed": "The salesperson section sets no matching fine or specific discipline process.",
         "filedRefs": [],
-        "house": "Up to $5,000 per violation for selling without required registration or required training. DPU could also deny, suspend or revoke a registration on grounds similar to those for providers.",
+        "house": "Selling without required registration or training could draw a fine of up to $5,000 per violation. The DPU could deny, suspend or revoke registrations on specified grounds.",
         "houseRefs": [
           {
             "lines": "884–898",
             "page": 42
           }
         ],
-        "review": "A fine is separate from a refund. Specify what happens to a sale already made."
+        "review": "The fine addresses the seller’s conduct. The clause leaves the effect on a signed contract unclear."
       },
       {
         "id": "item-025",
-        "question": "What should a rep show at my door?",
+        "question": "What should a salesperson show at my door?",
         "products": [
           "Purchase",
           "Lease",
@@ -638,25 +638,25 @@
           "Community solar"
         ],
         "change": "Broader",
-        "filed": "Before sales or marketing, identify the company and purpose. Wear a badge with a photo, name, company, company license number and salesperson registration number.",
+        "filed": "Before a pitch, the salesperson must name the company and purpose. A badge must show a photo, name, company, license number and registration number.",
         "filedRefs": [
           {
             "lines": "244–247",
             "page": 13
           }
         ],
-        "house": "Identify the provider, any applicable marketer and the purpose. Keep the same badge requirements.",
+        "house": "The salesperson must identify the provider and any relevant marketer, explain the visit and wear a badge with the same details.",
         "houseRefs": [
           {
             "lines": "899–904",
             "page": 43
           }
         ],
-        "review": "Require both business identities in digital records and confirmation on the copy the customer keeps."
+        "review": "Keeping those names and numbers on the customer’s copy would make them available long after the visit."
       },
       {
         "id": "item-026",
-        "question": "When can a rep visit?",
+        "question": "When could a salesperson visit?",
         "products": [
           "Purchase",
           "Lease",
@@ -664,25 +664,25 @@
           "Community solar"
         ],
         "change": "Changed",
-        "filed": "Default hours are 9 a.m. to 8 p.m. unless a state or local ordinance says otherwise. Customers can schedule outside those hours.",
+        "filed": "Visits generally run from 9 a.m. to 8 p.m. State or local rules can change the hours, and customers can arrange other times.",
         "filedRefs": [
           {
             "lines": "248–252",
             "page": 13
           }
         ],
-        "house": "Keeps those hours with a local ordinance exception and a customer scheduling exception.",
+        "house": "The House keeps those hours, allows a contrary local ordinance and lets consumers schedule a visit outside the usual hours.",
         "houseRefs": [
           {
             "lines": "905–909",
             "page": 43
           }
         ],
-        "review": "Log who requested the visit. Doorstep restrictions do not specify an equivalent rule for remote follow-up."
+        "review": "For a late visit, the key fact is whether the customer scheduled it."
       },
       {
         "id": "item-027",
-        "question": "Can a rep use a utility logo?",
+        "question": "Could a salesperson use a utility logo?",
         "products": [
           "Purchase",
           "Lease",
@@ -690,25 +690,25 @@
           "Community solar"
         ],
         "change": "Broader",
-        "filed": "Bars distribution company branding and false utility or government ties.",
+        "filed": "H.450 bars utility distribution company logos on clothing, equipment or materials and false claims of utility or government ties.",
         "filedRefs": [
           {
             "lines": "253–256",
             "page": 14
           }
         ],
-        "house": "Adds restrictions on supplier and government logos and bars false claims of affiliation with a retail electricity supplier.",
+        "house": "The House adds restrictions on retail electricity supplier and government logos and false claims of a supplier relationship.",
         "houseRefs": [
           {
             "lines": "910–914",
             "page": 44
           }
         ],
-        "review": "Test mailers, uniforms and sales scripts for implied sponsorship. Keep the actual materials."
+        "review": "A badge, flyer or sales message could help establish how the person described the company’s role."
       },
       {
         "id": "item-028",
-        "question": "Would the rep need training?",
+        "question": "Would a salesperson need training?",
         "products": [
           "Purchase",
           "Lease",
@@ -716,9 +716,9 @@
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No training mandate in the filed text.",
+        "filed": "H.450 sets no training requirement.",
         "filedRefs": [],
-        "house": "DPU could require training and certification. Section 75 calls for evaluation of programs including ANSI SEIA 401 starting January 1, 2027, for a possible January 1, 2028 requirement.",
+        "house": "The DPU would evaluate training programs, including ANSI SEIA 401, beginning January 1, 2027. It could require training and certification for registration effective January 1, 2028.",
         "houseRefs": [
           {
             "lines": "915–916",
@@ -729,7 +729,7 @@
             "page": 111
           }
         ],
-        "review": "Evaluation is mandatory. Certification is conditional. Update calendar dates if refiled."
+        "review": "The House would require the evaluation. The DPU would decide whether salespeople must complete the training."
       }
     ]
   },
@@ -738,7 +738,7 @@
     "items": [
       {
         "id": "item-029",
-        "question": "Who writes the sales rules?",
+        "question": "Who would write the sales rules?",
         "products": [
           "Purchase",
           "Lease",
@@ -746,16 +746,16 @@
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No express solar conduct code process.",
+        "filed": "The bill sets rules for salespeople without creating a separate process for a solar code of conduct.",
         "filedRefs": [],
-        "house": "DPU must establish a code and necessary rules for providers, salespersons and marketing and sales, tied to (c).",
+        "house": "The DPU would write a code of conduct and any necessary regulations covering providers, salespeople and the marketing and sale of energy products.",
         "houseRefs": [
           {
             "lines": "917–920",
             "page": 44
           }
         ],
-        "review": "Specify controls over partners, signing destinations, complaint retention and changes in the field."
+        "review": "One useful rule would say how a provider must verify where it sends an electronic signing invitation."
       },
       {
         "id": "item-030",
@@ -767,20 +767,20 @@
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No equivalent c. 164 licensing remedy.",
+        "filed": "H.450 does not create this DPU licensing process.",
         "filedRefs": [],
-        "house": "Providers or marketers face license conditions, including revocation, for code, implementing rule or c. 93A violations.",
+        "house": "Providers and marketers could face license restrictions or revocation for violating the code, related regulations or Chapter 93A, the state consumer protection law.",
         "houseRefs": [
           {
             "lines": "921–925",
             "page": 44
           }
         ],
-        "review": "Translate statutory duties into rules. Paragraph (b)(4) has its own grounds. Clarify license treatment for a marketer that is not a provider."
+        "review": "The House should explain how a licensing penalty would work when the marketer and the licensed provider are separate businesses."
       },
       {
         "id": "item-031",
-        "question": "How large could the penalty be?",
+        "question": "How large could a civil penalty be?",
         "products": [
           "Purchase",
           "Lease",
@@ -788,20 +788,20 @@
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No analogous daily civil schedule.",
+        "filed": "There is no matching schedule of daily civil penalties in H.450.",
         "filedRefs": [],
-        "house": "Up to $2,500 per violation per day, capped at $50,000 per related series. Public hearing unless agreed in informal review or consent agreement.",
+        "house": "The DPU could impose up to $2,500 per violation per day, capped at $50,000 for a related series. A public hearing would generally precede a penalty unless the parties agree to one.",
         "houseRefs": [
           {
             "lines": "923–929",
             "page": 44
           }
         ],
-        "review": "Define when related sales count as one series. At the ceiling one continuing violation reaches $50,000 in 20 days."
+        "review": "At the maximum daily amount, one continuing violation would reach the cap in 20 days. How the state groups related violations matters."
       },
       {
         "id": "item-032",
-        "question": "Would a penalty pay my refund?",
+        "question": "Would a company penalty pay my refund?",
         "products": [
           "Purchase",
           "Lease",
@@ -809,20 +809,20 @@
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No equivalent DPU mechanism.",
+        "filed": "H.450 has no matching DPU process for ordering repayment.",
         "filedRefs": [],
-        "house": "The penalty depends on business size, violation severity and good-faith efforts after notice. Any restitution ordered for harmed customers is separate.",
+        "house": "The DPU would consider business size, severity and efforts to comply after notice. Any money it orders paid to harmed customers would be separate from the penalty.",
         "houseRefs": [
           {
             "lines": "929–934",
             "page": 45
           }
         ],
-        "review": "Give customers a claim path, written calculation and appeal. The text sets no automatic payout."
+        "review": "A fine alone would tell a homeowner little about whether to expect a payment or how much it would be."
       },
       {
         "id": "item-033",
-        "question": "How does Chapter 93A apply?",
+        "question": "How would the state consumer protection law apply?",
         "products": [
           "Purchase",
           "Lease",
@@ -830,7 +830,7 @@
           "Community solar"
         ],
         "change": "Changed",
-        "filed": "Placement in c. 142A points to §17’s rule treating violations of that chapter as unfair or deceptive.",
+        "filed": "H.450 puts the rules in Chapter 142A. Section 17 of that chapter treats violations as unfair or deceptive acts under Chapter 93A.",
         "filedRefs": [
           {
             "lines": "1–3",
@@ -841,7 +841,7 @@
             "page": 4
           }
         ],
-        "house": "A c. 93A violation can trigger DPU action. Section 1M(h) expressly permits c. 93A recovery for that subsection. No equivalent blanket sentence for all of §1M.",
+        "house": "A Chapter 93A violation could trigger DPU action. The House expressly allows a Chapter 93A claim for failure to meet the company sale notice rule.",
         "houseRefs": [
           {
             "lines": "921–934",
@@ -852,11 +852,11 @@
             "page": 52
           }
         ],
-        "review": "Make the relationship explicit. Do not reverse the direction of (d)(2) or read (h) as eliminating independent claims."
+        "review": "The House text does not say that every breach of the new solar rules is itself a Chapter 93A violation. Other grounds for a claim may exist."
       },
       {
         "id": "item-034",
-        "question": "What if another company buys my provider?",
+        "question": "Who would tell me if my provider was sold?",
         "products": [
           "Purchase",
           "Lease",
@@ -864,20 +864,20 @@
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No comparable ownership-change notice.",
+        "filed": "The bill includes no comparable notice of a change in ownership.",
         "filedRefs": [],
-        "house": "A provider selling itself through a stock sale, asset sale or bankruptcy would have 90 days after completion to notify DPU and its contract customers and give the new company’s contact details.",
+        "house": "A provider selling itself through a stock sale, asset sale or bankruptcy would have 90 days after the sale to notify the DPU and its contract customers and give the new company’s contact details.",
         "houseRefs": [
           {
             "lines": "1099–1105",
             "page": 52
           }
         ],
-        "review": "Specify treatment of a portfolio assignment, servicer switch or failed business with no buyer. Require transfer of open claims and credits."
+        "review": "Customers with repairs or credits pending also need to know who will handle those claims. A change in billing companies alone may be a different event."
       },
       {
         "id": "item-035",
-        "question": "Which existing rules carry over?",
+        "question": "Which home improvement rules carry over?",
         "products": [
           "Purchase",
           "Lease",
@@ -885,21 +885,21 @@
           "Community solar"
         ],
         "change": "Kept",
-        "filed": "Incorporates c. 142A §2 in addition to the new terms.",
+        "filed": "H.450 requires covered agreements to follow Chapter 142A, Section 2, along with the new solar terms.",
         "filedRefs": [
           {
             "lines": "145–149",
             "page": 9
           }
         ],
-        "house": "Keeps the cross-reference for provider agreements. Does not expressly import every section of c. 142A.",
+        "house": "The House retains that reference for covered provider agreements.",
         "houseRefs": [
           {
             "lines": "1027–1029",
             "page": 49
           }
         ],
-        "review": "Clarify how construction duties work for electricity-only or community deals. Preserve stronger remedies and any applicable arbitration protections."
+        "review": "Some construction requirements are hard to apply to a community solar subscription where nobody works on the subscriber’s home."
       },
       {
         "id": "item-036",
@@ -911,14 +911,14 @@
           "Community solar"
         ],
         "change": "Open",
-        "filed": "The new duties would apply to agreements made at least 180 days after enactment.",
+        "filed": "The proposed rules generally apply to agreements made at least 180 days after enactment.",
         "filedRefs": [
           {
             "lines": "48–55",
             "page": 4
           }
         ],
-        "house": "Form rule expressly applies to new agreements. Recordkeeping and successor provisions need clear transition terms.",
+        "house": "The House sets a deadline for using a form with new agreements. Its separate recordkeeping and ownership notice clauses raise questions for existing accounts.",
         "houseRefs": [
           {
             "lines": "1091–1105",
@@ -929,7 +929,7 @@
             "page": 111
           }
         ],
-        "review": "Expressly cover future servicing, records requests and complaints on active accounts. State when an amendment requires new disclosures."
+        "review": "Neither bill calls for every old contract to be rewritten. The treatment of renewals and major revisions deserves a direct answer."
       }
     ]
   },
@@ -938,7 +938,7 @@
     "items": [
       {
         "id": "item-037",
-        "question": "When do I get the disclosure?",
+        "question": "When would I get the disclosure form?",
         "products": [
           "Purchase",
           "Lease",
@@ -946,25 +946,25 @@
           "Community solar"
         ],
         "change": "Kept",
-        "filed": "Separate written disclosure before agreement, no more than four pages, at least 10-point type.",
+        "filed": "The solar company must give you a separate written form before you enter the agreement. The limit is four pages, with at least 10-point type.",
         "filedRefs": [
           {
             "lines": "56–61",
             "page": 5
           }
         ],
-        "house": "Same limits, with the provider responsible.",
+        "house": "The provider must supply the form before you agree, with the same length and type limits.",
         "houseRefs": [
           {
             "lines": "935–937",
             "page": 45
           }
         ],
-        "review": "Neither fixes a minimum review interval. Preserve the delivery event separately from the signature."
+        "review": "Neither proposal sets a minimum time to read it. Delivery just before signing could leave little time to compare offers."
       },
       {
         "id": "item-038",
-        "question": "Who designs the form?",
+        "question": "Who would design the form?",
         "products": [
           "Purchase",
           "Lease",
@@ -972,25 +972,25 @@
           "Community solar"
         ],
         "change": "Changed",
-        "filed": "Department of Energy Resources (DOER) and OCABR use industry and public input and may draw on existing forms and standards.",
+        "filed": "The Department of Energy Resources and the Office of Consumer Affairs and Business Regulation would seek input from solar companies and the public.",
         "filedRefs": [
           {
             "lines": "61–67",
             "page": 5
           }
         ],
-        "house": "DPU leads with provider and public input. May differentiate community, lease, PPA and purchase forms.",
+        "house": "The DPU would develop the forms with providers and the public. It could make different forms for different products.",
         "houseRefs": [
           {
             "lines": "937–944",
             "page": 45
           }
         ],
-        "review": "Make versions public. Add plain-language and translated forms and test them with homeowners."
+        "review": "A dated public copy would let a customer check which version the company used."
       },
       {
         "id": "item-039",
-        "question": "When would the form become mandatory?",
+        "question": "When would companies have to use the state form?",
         "products": [
           "Purchase",
           "Lease",
@@ -998,25 +998,25 @@
           "Community solar"
         ],
         "change": "Moved",
-        "filed": "New agreements 180 days after publication of the final form, alongside §22’s separate enactment clock.",
+        "filed": "Companies would use it for new agreements starting 180 days after the agencies publish the final form.",
         "filedRefs": [
           {
             "lines": "67–70",
             "page": 5
           }
         ],
-        "house": "Section 74 uses 180 days after publication of DPU’s initial final form.",
+        "house": "Section 74 starts a similar 180-day clock when the DPU publishes the first final form.",
         "houseRefs": [
           {
             "lines": "2363–2366",
             "page": 111
           }
         ],
-        "review": "Set a deadline to publish the forms. Clarify what written disclosure applies pending publication."
+        "review": "Both deadlines depend on publication. Customers also need to know what disclosures they would receive while the state develops the form."
       },
       {
         "id": "item-040",
-        "question": "When do I get the state brochure?",
+        "question": "When would I receive the state brochure?",
         "products": [
           "Purchase",
           "Lease",
@@ -1024,25 +1024,25 @@
           "Community solar"
         ],
         "change": "Moved",
-        "filed": "DOER and OCABR would develop a brochure for delivery by the time of disclosure. Possible topics include technology, compensation, taxes and consumer rights.",
+        "filed": "State energy and consumer affairs officials would prepare a brochure. Customers would get it by the time they receive the disclosure form.",
         "filedRefs": [
           {
             "lines": "138–144",
             "page": 8
           }
         ],
-        "house": "Section 73 assigns development to DOER in consultation with DPU through a public process. Use becomes mandatory 90 days after the brochure becomes available.",
+        "house": "Energy officials would consult the DPU and use a public process. The same delivery deadline applies. Use becomes mandatory 90 days after the brochure is available.",
         "houseRefs": [
           {
             "lines": "2354–2362",
             "page": 110
           }
         ],
-        "review": "Coordinate the 90-day and 180-day triggers. Give a dated link and durable customer copy."
+        "review": "The brochure and the form have different start dates. A receipt showing when each arrived would help establish what the customer could review."
       },
       {
         "id": "item-041",
-        "question": "Whom do I call for service?",
+        "question": "Whom would I call for service?",
         "products": [
           "Purchase",
           "Lease",
@@ -1050,25 +1050,25 @@
           "Community solar"
         ],
         "change": "Kept",
-        "filed": "§23(b)(1)–(3) lists the solar company and any separate installer and maintenance provider, with address, phone, email and license or registration number.",
+        "filed": "The form must identify the solar company, any separate installer and any separate maintenance provider, with contacts and license or registration numbers.",
         "filedRefs": [
           {
             "lines": "78–83",
             "page": 6
           }
         ],
-        "house": "The House keeps the same three roles in (f)(1)(i)–(iii).",
+        "house": "The House keeps the contact and registration details for those businesses.",
         "houseRefs": [
           {
             "lines": "951–957",
             "page": 46
           }
         ],
-        "review": "Add each related contractor, marketer and payment source. Identify who handles a leak before a dispute arises."
+        "review": "A homeowner reporting a leak may need both the installer and the service company. A clear first contact would save time."
       },
       {
         "id": "item-042",
-        "question": "Which payments are due up front?",
+        "question": "What would I owe up front?",
         "products": [
           "Purchase",
           "Lease",
@@ -1076,96 +1076,96 @@
           "Community solar"
         ],
         "change": "Kept",
-        "filed": "§23(b)(4) states payment schedule at signing, start and completion where applicable.",
+        "filed": "The form must show the schedule for upfront costs, including payments due at signing, the start of installation and completion, if applicable.",
         "filedRefs": [
           {
             "lines": "83–85",
             "page": 6
           }
         ],
-        "house": "(f)(1)(iv) keeps it.",
+        "house": "The House keeps the same payment milestones.",
         "houseRefs": [
           {
             "lines": "957–958",
             "page": 46
           }
         ],
-        "review": "Show contingent charges on cancellation and their triggers."
+        "review": "A separate roofing agreement can make a payment due if the solar project falls through. The solar schedule alone might miss that cost."
       },
       {
         "id": "item-043",
-        "question": "How much power should I expect?",
+        "question": "How much electricity should I expect?",
         "products": [
           "Purchase",
           "Lease",
           "PPA"
         ],
         "change": "Kept",
-        "filed": "§23(b)(5) gives size, first-year output, annual degradation, storage, capacity and backup requirements.",
+        "filed": "The form must describe system size, estimated first-year output, expected annual decline, battery capacity and equipment needed for backup.",
         "filedRefs": [
           {
             "lines": "85–87",
             "page": 6
           }
         ],
-        "house": "(f)(1)(v) retains these fields.",
+        "house": "The House keeps those design and production disclosures.",
         "houseRefs": [
           {
             "lines": "958–961",
             "page": 46
           }
         ],
-        "review": "Add historical consumption, layout and shade, offset, backup reserve and dispatch rights. Compare to the installed design."
+        "review": "Comparing expected output with past electricity use helps show how much of the household’s demand the panels could cover."
       },
       {
         "id": "item-044",
-        "question": "Who pays for maintenance?",
+        "question": "Who pays for maintenance and repairs?",
         "products": [
           "Purchase",
           "Lease",
           "PPA"
         ],
         "change": "Kept",
-        "filed": "§23(b)(6) identifies included maintenance and repairs and customer maintenance costs.",
+        "filed": "The form must explain what maintenance and repairs the agreement covers and which maintenance costs fall to the customer.",
         "filedRefs": [
           {
             "lines": "87–90",
             "page": 6
           }
         ],
-        "house": "(f)(1)(vi) retains the obligation.",
+        "house": "The House keeps those requirements.",
         "houseRefs": [
           {
             "lines": "961–963",
             "page": 46
           }
         ],
-        "review": "No uniform response time, repair deadline or automatic credit for downtime."
+        "review": "Knowing who pays still leaves a practical question. How long could the homeowner wait for service?"
       },
       {
         "id": "item-045",
-        "question": "How would I approve substitutions?",
+        "question": "How would I know if the installer could substitute equipment?",
         "products": [
           "Purchase",
           "Lease",
           "PPA"
         ],
         "change": "Kept",
-        "filed": "§23(b)(7) requires separate acknowledgment near the description when applicable. Comparable equipment cannot lower either AC or DC size.",
+        "filed": "When applicable, you must separately acknowledge a statement near the project description. It says comparable equipment may be used without reducing either AC or DC system size.",
         "filedRefs": [
           {
             "lines": "90–93",
             "page": 6
           }
         ],
-        "house": "(f)(1)(vii) keeps the conditional statement in the common disclosure.",
+        "house": "The House retains the separate acknowledgment on the disclosure form when applicable.",
         "houseRefs": [
           {
             "lines": "963–966",
             "page": 46
           }
         ],
-        "review": "This is not a universal prohibition on agreed redesign. Require affirmative approval of reductions and other material changes."
+        "review": "A proposal to reduce capacity goes beyond the substitution described here. The bills could specify how a customer approves a revised design."
       }
     ]
   },
@@ -1181,25 +1181,25 @@
           "PPA"
         ],
         "change": "Kept",
-        "filed": "§23(b)(8) describes warranties for damage from installation or removal.",
+        "filed": "The form must describe warranties for repairing damage to the home caused by installing or removing the system.",
         "filedRefs": [
           {
             "lines": "93–94",
             "page": 6
           }
         ],
-        "house": "(f)(1)(viii) retains the description.",
+        "house": "The House keeps this requirement.",
         "houseRefs": [
           {
             "lines": "966–968",
             "page": 46
           }
         ],
-        "review": "Show penetration coverage, exclusions and dates beside the workmanship term."
+        "review": "The warranty dates and exclusions matter if a leak appears years after the crew leaves."
       },
       {
         "id": "item-047",
-        "question": "Where is the production guarantee?",
+        "question": "Would I see how a production guarantee works?",
         "products": [
           "Purchase",
           "Lease",
@@ -1207,32 +1207,32 @@
           "Community solar"
         ],
         "change": "Kept",
-        "filed": "§23(b)(9) requires the form to describe any guarantee or say where to find it in the agreement.",
+        "filed": "If a guarantee applies, the form can describe it or point to where it appears in the agreement.",
         "filedRefs": [
           {
             "lines": "94–95",
             "page": 6
           }
         ],
-        "house": "The House keeps both options in (f)(1)(ix).",
+        "house": "The House gives the provider the same choice.",
         "houseRefs": [
           {
             "lines": "968–969",
             "page": 46
           }
         ],
-        "review": "Ask for the guaranteed output, test dates, price per missing kWh and a worked refund example. The disclosure alone creates no guarantee."
+        "review": "A page number helps locate the promise. To check a refund, the customer needs the output threshold, review dates and payment rate."
       },
       {
         "id": "item-048",
-        "question": "When will the work finish?",
+        "question": "When would installation finish?",
         "products": [
           "Purchase",
           "Lease",
           "PPA"
         ],
         "change": "Moved",
-        "filed": "The purchase disclosure includes estimated dates. Each of the three rooftop contracts also gives dates and a warning about delays.",
+        "filed": "Purchase disclosures give estimated dates. The purchase, lease and PPA contracts include estimates and a warning about possible delays.",
         "filedRefs": [
           {
             "lines": "130–131",
@@ -1251,7 +1251,7 @@
             "page": 12
           }
         ],
-        "house": "The common rooftop form gains estimated dates and a warning about delays in (f)(1)(x). The purchase provision repeats the dates in (f)(2)(iii).",
+        "house": "The House includes estimates and the warning on the residential disclosure form. It also lists dates in the purchase disclosure requirements.",
         "houseRefs": [
           {
             "lines": "969–972",
@@ -1262,32 +1262,32 @@
             "page": 47
           }
         ],
-        "review": "Keep the schedule in the binding agreement. The imported §2 also addresses work dates. Distinguish completion from permission to operate."
+        "review": "An installation can be complete before the utility lets the system start delivering electricity. Both milestones matter to a household budget."
       },
       {
         "id": "item-049",
-        "question": "What assumptions drive the savings estimate?",
+        "question": "What assumptions support a savings estimate?",
         "products": [
           "Purchase",
           "Lease",
           "PPA"
         ],
         "change": "Broader",
-        "filed": "§23(b)(10) covers purchaser estimates, rates, assumed increases, production and export compensation at signing.",
+        "filed": "When a purchaser receives an estimate, the form must explain the utility rates, expected rate increases, production and compensation for excess power used in the calculation.",
         "filedRefs": [
           {
             "lines": "95–99",
             "page": 6
           }
         ],
-        "house": "(f)(1)(xi) refers to consumer estimates, retaining inputs.",
+        "house": "The House refers to estimates given to the consumer, with the same factors.",
         "houseRefs": [
           {
             "lines": "972–976",
             "page": 46
           }
         ],
-        "review": "Require comparison to bills for the same usage, fixed fees and rate class. Show flat-rate and lower-price cases, and preserve the pitch."
+        "review": "If the utility rate rises more slowly than assumed, the projected savings can shrink. A second calculation using today’s rates would show how much depends on that assumption."
       },
       {
         "id": "item-050",
@@ -1298,21 +1298,21 @@
           "PPA"
         ],
         "change": "Broader",
-        "filed": "§23(b)(11) identifies retention of renewable energy credits.",
+        "filed": "The form must address who retains renewable energy credits.",
         "filedRefs": [
           {
             "lines": "99–100",
             "page": 7
           }
         ],
-        "house": "(f)(1)(xii) covers ownership or retention of certificates and other environmental attributes.",
+        "house": "The House requires disclosure of who retains or owns certificates and other environmental benefits.",
         "houseRefs": [
           {
             "lines": "976–978",
             "page": 47
           }
         ],
-        "review": "Identify who receives which dollars, at what dates. Do not combine certificates, net metering and tax benefits."
+        "review": "The equipment owner might keep the certificates even when the homeowner receives a credit for electricity sent to the grid."
       },
       {
         "id": "item-051",
@@ -1323,85 +1323,85 @@
           "PPA"
         ],
         "change": "Kept",
-        "filed": "§23(b)(12) describes changing assumptions, unavoidable fees, export value, utility or DPU contact and changing incentives.",
+        "filed": "The required warning covers changing rates, fees that solar may not offset, lower credits for exports and possible changes to incentives.",
         "filedRefs": [
           {
             "lines": "100–107",
             "page": 7
           }
         ],
-        "house": "(f)(1)(xiii) keeps the warning.",
+        "house": "The House keeps those warnings for residential systems.",
         "houseRefs": [
           {
             "lines": "978–984",
             "page": 47
           }
         ],
-        "review": "A standard warning does not validate a specific savings guarantee. Reconcile written and oral promises."
+        "review": "A general warning cannot tell a customer whether the salesperson used the right utility rate for that home."
       },
       {
         "id": "item-052",
-        "question": "What must a purchase quote show?",
+        "question": "What must a purchase offer show?",
         "products": [
           "Purchase"
         ],
         "change": "Kept",
-        "filed": "§23(e)(1)–(3) requires price, dates and responsibility for interconnection approval.",
+        "filed": "The form lists the price, estimated installation dates and who is responsible for securing approval to connect to the grid.",
         "filedRefs": [
           {
             "lines": "129–132",
             "page": 8
           }
         ],
-        "house": "(f)(2)(i),(iii),(iv) carries these forward as minimum terms.",
+        "house": "The House keeps those details and adds financing information where applicable.",
         "houseRefs": [
           {
             "lines": "985–990",
             "page": 47
           }
         ],
-        "review": "Separate responsibility for filing from responsibility for pursuing approval and correcting a rejection."
+        "review": "Filing an application is only part of getting approval. A homeowner needs to know who will fix a rejected application."
       },
       {
         "id": "item-053",
-        "question": "Can I see the extra cost of financing?",
+        "question": "Could I see the extra cost of financing?",
         "products": [
           "Purchase"
         ],
         "change": "Added",
-        "filed": "No explicit cash comparison in purchase disclosure.",
+        "filed": "The purchase form has no specific requirement to compare charges with a cash sale.",
         "filedRefs": [],
-        "house": "Under (f)(2)(ii), the form must show the amount of any dealer fees or financing charges that a comparable cash buyer would avoid.",
+        "house": "The form must show the amount of dealer fees or other financing charges a similar cash buyer would avoid.",
         "houseRefs": [
           {
             "lines": "986–988",
             "page": 47
           }
         ],
-        "review": "Require both actual offers for the same scope. A listed fee cannot identify a changed baseline or bundled extra on its own."
+        "review": "Comparing two prices is easiest when the equipment, installation work and warranties are the same."
       },
       {
         "id": "item-054",
-        "question": "What must the seller say about tax credits?",
+        "question": "What would the seller say about tax credits?",
         "products": [
           "Purchase"
         ],
         "change": "Omitted",
-        "filed": "The purchase script describes a nonrefundable federal credit, carryforward and IRS information. It calls for updates if the refundability rules change.",
+        "filed": "The proposed purchase notice describes a federal credit, limits on refunds and carrying an unused credit forward. It calls for updates if refund rules change.",
         "filedRefs": [
           {
             "lines": "132–137",
             "page": 8
           }
         ],
-        "house": "Drops the purchase script and update rule. The general warning about changes to incentives remains.",
+        "house": "The House omits that purchase notice and keeps a general warning that tax incentives can change or end.",
         "houseRefs": [
           {
             "lines": "982–990",
             "page": 47
           }
         ],
-        "review": "Replace with dated eligibility, owner and completion assumptions. Do not restore stale language."
+        "review": "A buyer needs the rules for the year the work qualifies. The wording in a bill filed in 2025 cannot establish eligibility today."
       }
     ]
   },
@@ -1410,187 +1410,187 @@
     "items": [
       {
         "id": "item-055",
-        "question": "How much will the lease cost in total?",
+        "question": "Would I see the total cost of a lease?",
         "products": [
           "Lease"
         ],
         "change": "Kept",
-        "filed": "§23(c)(1),(3) gives length and estimated total lease payments.",
+        "filed": "The form must give the length of the lease and estimated total lease payments.",
         "filedRefs": [
           {
             "lines": "108–110",
             "page": 7
           }
         ],
-        "house": "(f)(3)(i),(iii) keeps both.",
+        "house": "The House keeps both figures.",
         "houseRefs": [
           {
             "lines": "991–993",
             "page": 47
           }
         ],
-        "review": "Distinguish nominal payment total from cost after rebates or avoided electricity purchases."
+        "review": "The total shows what the customer expects to pay the leasing company. Remaining utility bills are a separate household expense."
       },
       {
         "id": "item-056",
-        "question": "Can I see every year’s lease payment?",
+        "question": "Could I see the monthly payment for every year of a lease?",
         "products": [
           "Lease"
         ],
         "change": "Broader",
-        "filed": "§23(c)(2),(4)–(6) gives first-year monthly charges, increases and timing, count, due dates and invoicing.",
+        "filed": "The form shows monthly payments for year one, the timing and amount of increases, payment count, due dates and billing method.",
         "filedRefs": [
           {
             "lines": "109–112",
             "page": 7
           }
         ],
-        "house": "(f)(3)(ii),(iv)–(vi) extends monthly figures across the term. Other fields remain.",
+        "house": "The House requires monthly amounts for the entire lease and keeps the other billing information.",
         "houseRefs": [
           {
             "lines": "992–996",
             "page": 47
           }
         ],
-        "review": "Show all years plus any reconciliation outside the monthly schedule."
+        "review": "A customer could look up the year 15 payment directly instead of calculating it from the annual increases."
       },
       {
         "id": "item-057",
-        "question": "Which extra lease fees must appear?",
+        "question": "Which extra lease fees would appear?",
         "products": [
           "Lease"
         ],
         "change": "Narrower",
-        "filed": "§23(c)(7) lists late triggers, estimated removal, UCC notice removal and refiling, internet and automated bank payment fees.",
+        "filed": "The form covers one-time and recurring fees. Examples include late fees, estimated removal costs, filing fees, internet charges and automatic bank payment fees.",
         "filedRefs": [
           {
             "lines": "112–115",
             "page": 7
           }
         ],
-        "house": "The broad duty to disclose one-time and recurring fees remains. Only late fee triggers remain as a named example in (f)(3)(vii).",
+        "house": "The House still requires one-time and recurring fees. Only the circumstances that trigger late fees remain as a specific example.",
         "houseRefs": [
           {
             "lines": "996–998",
             "page": 47
           }
         ],
-        "review": "Examples disappear. The general duty survives. Restore explicit estimates or formulas for contingent events."
+        "review": "Removing an example leaves the general fee requirement in place. The difference is how much detail the form expressly calls for."
       },
       {
         "id": "item-058",
-        "question": "What if I sell my home during a lease?",
+        "question": "What if I sell my home during the lease?",
         "products": [
           "Lease"
         ],
         "change": "Kept",
-        "filed": "§23(c)(8)–(9) flags fixture filing, transferability and home-sale conditions.",
+        "filed": "The form must explain whether the lease can transfer, any conditions on transfer and whether the lessor plans a fixture filing against the system.",
         "filedRefs": [
           {
             "lines": "115–118",
             "page": 7
           }
         ],
-        "house": "(f)(3)(viii)–(ix) keeps both.",
+        "house": "The House keeps the transfer and filing disclosures.",
         "houseRefs": [
           {
             "lines": "997–1000",
             "page": 48
           }
         ],
-        "review": "Give transfer quote timing, credit conditions and lien-release process for a closing."
+        "review": "A seller may need time before closing to arrange the transfer or deal with a filing that records a financial interest in the equipment."
       },
       {
         "id": "item-059",
-        "question": "Can I see the PPA rate for every year?",
+        "question": "Could I see the electricity rate for every year of a PPA?",
         "products": [
           "PPA"
         ],
         "change": "Broader",
-        "filed": "§23(d)(1)–(3) describes term, first-year rates and escalation timing.",
+        "filed": "The form gives the agreement length, first-year rates and the timing and amount of rate or payment increases.",
         "filedRefs": [
           {
             "lines": "119–122",
             "page": 7
           }
         ],
-        "house": "(f)(4)(i)–(iii) requires rates for the term, with increase terms.",
+        "house": "The House requires rates for the entire term as well as information about increases.",
         "houseRefs": [
           {
             "lines": "1001–1004",
             "page": 48
           }
         ],
-        "review": "No parallel express estimated lifetime PPA total here. Show fixed sums or scenarios for variable output."
+        "review": "For a customer paying by the kilowatt-hour, the total also depends on production. Neither form expressly requires an estimated lifetime PPA total."
       },
       {
         "id": "item-060",
-        "question": "How often will I be billed?",
+        "question": "How often would I receive a PPA bill?",
         "products": [
           "PPA"
         ],
         "change": "Kept",
-        "filed": "§23(d)(4)–(5) gives total count, due dates and invoice method.",
+        "filed": "The form must give the number of payments, their due dates and how the company will send invoices.",
         "filedRefs": [
           {
             "lines": "122–123",
             "page": 8
           }
         ],
-        "house": "(f)(4)(iv)–(v) keeps all three.",
+        "house": "The House keeps those billing details.",
         "houseRefs": [
           {
             "lines": "1004–1005",
             "page": 48
           }
         ],
-        "review": "Explain the difference between a solar invoice, utility bill, production reconciliation and rebate."
+        "review": "The utility and the solar provider may bill on different dates. A customer comparing costs needs both statements."
       },
       {
         "id": "item-061",
-        "question": "Which PPA fees must appear?",
+        "question": "Which extra PPA fees must appear?",
         "products": [
           "PPA"
         ],
         "change": "Narrower",
-        "filed": "§23(d)(6) lists the same specific fee types as leases.",
+        "filed": "The form lists one-time and recurring fees, including late fees, estimated removal costs, filing fees, internet charges and automatic bank payment fees.",
         "filedRefs": [
           {
             "lines": "123–126",
             "page": 8
           }
         ],
-        "house": "(f)(4)(vi) retains broad coverage and late triggers, drops other named examples.",
+        "house": "The House keeps the broad fee requirement and singles out the circumstances that trigger late fees.",
         "houseRefs": [
           {
             "lines": "1005–1007",
             "page": 48
           }
         ],
-        "review": "Require a dollar schedule for paper, ACH, connectivity, removal, reinstallation and UCC-related costs. Identify who may change it."
+        "review": "A customer may owe a fee only when a particular event occurs. Knowing the amount and the trigger helps estimate the cost of a move or roof repair."
       },
       {
         "id": "item-062",
-        "question": "What happens to the PPA system at closing?",
+        "question": "What happens to the solar system when I sell my home?",
         "products": [
           "PPA"
         ],
         "change": "Kept",
-        "filed": "§23(d)(7)–(8) identifies a fixture filing and system transferability on home sale.",
+        "filed": "The PPA disclosure must say whether the system can transfer when the home sells and whether the system owner plans a fixture filing.",
         "filedRefs": [
           {
             "lines": "126–128",
             "page": 8
           }
         ],
-        "house": "(f)(4)(vii)–(viii) retains both. Still refers to a purchaser.",
+        "house": "The House retains both disclosures.",
         "houseRefs": [
           {
             "lines": "1007–1009",
             "page": 48
           }
         ],
-        "review": "Distinguish a system transfer from assignment of the power contract. Do not imply a fixture filing is automatically a home mortgage."
+        "review": "A transfer of the equipment and a transfer of the obligation to buy power are different steps. Question 078 covers the contract."
       }
     ]
   },
@@ -1607,25 +1607,25 @@
           "Community solar"
         ],
         "change": "Changed",
-        "filed": "§24(c) requires retention for the term and refers to a four-year minimum from consummation.",
+        "filed": "The text ties retention of signed agreements to the length of the agreement and a minimum of four years from the transaction.",
         "filedRefs": [
           {
             "lines": "157–158",
             "page": 9
           }
         ],
-        "house": "(g)(6) clarifies the duration with a four-year minimum from execution.",
+        "house": "The provider keeps a copy throughout the agreement and for at least four years from signing.",
         "houseRefs": [
           {
             "lines": "1091–1092",
             "page": 52
           }
         ],
-        "review": "The rule does not add four years after expiration. Require originals, logs, revisions and recovery after transfer."
+        "review": "For a 25-year agreement, the four-year minimum runs from the beginning. It does not add four years at the end."
       },
       {
         "id": "item-064",
-        "question": "Will I get a signed copy in the same format?",
+        "question": "Would I get a signed copy in the same format I used?",
         "products": [
           "Purchase",
           "Lease",
@@ -1633,14 +1633,18 @@
           "Community solar"
         ],
         "change": "Omitted",
-        "filed": "§24(d) requires a signed copy at contracting in the physical or electronic format used to sign.",
+        "filed": "The company must give you a signed copy when you enter the agreement, on paper or electronically to match how you signed.",
         "filedRefs": [
           {
             "lines": "159–161",
             "page": 9
+          },
+          {
+            "lines": "148–149",
+            "page": 9
           }
         ],
-        "house": "No express format-matching clause. Retention and receipt-based cancellation remain. Both drafts incorporate c. 142A §2.",
+        "house": "The House omits that format requirement. It still addresses keeping the agreement and receiving the signed copy for cancellation.",
         "houseRefs": [
           {
             "lines": "1027–1029",
@@ -1651,18 +1655,18 @@
             "page": 52
           }
         ],
-        "review": "Keep the explicit rule and require proof of delivery to a verified destination. Covered §2 contracts still require a signed copy at signing."
+        "review": "Both proposals refer to the home improvement law, which requires a signed copy at signing for covered work. A delivery record would help establish when it arrived."
       },
       {
         "id": "item-065",
-        "question": "How readable must the contract be?",
+        "question": "How large must the print be?",
         "products": [
           "Purchase",
           "Lease",
           "PPA"
         ],
         "change": "Omitted",
-        "filed": "Purchase, lease and PPA must be written in at least 10-point type.",
+        "filed": "H.450 calls for written purchases, leases and PPAs in at least 10-point type.",
         "filedRefs": [
           {
             "lines": "162–163",
@@ -1677,7 +1681,7 @@
             "page": 11
           }
         ],
-        "house": "The size floor covers the separate form. No equivalent whole-contract floor in (g).",
+        "house": "The House keeps a 10-point minimum for the disclosure form without repeating it in the solar contract lists.",
         "houseRefs": [
           {
             "lines": "935–937",
@@ -1688,18 +1692,18 @@
             "page": 49
           }
         ],
-        "review": "Carry the minimum into agreements, amendments and exhibits. Current law separately protects certain notices and written contracts."
+        "review": "A short form and a long agreement can have different print sizes. Other laws may also govern particular notices."
       },
       {
         "id": "item-066",
-        "question": "Which companies must be named?",
+        "question": "Which companies would my contract name?",
         "products": [
           "Purchase",
           "Lease",
           "PPA"
         ],
         "change": "Kept",
-        "filed": "Each product lists company or lessor and separate installer with credentials and full contact details.",
+        "filed": "The agreements identify the solar company or lessor and any separate installer, including contact and license or registration details.",
         "filedRefs": [
           {
             "lines": "163–166",
@@ -1714,7 +1718,7 @@
             "page": 11
           }
         ],
-        "house": "(g)(2)–(4)(i) groups the parties into each product’s first item.",
+        "house": "The House keeps company and installer details for purchases, leases and PPAs.",
         "houseRefs": [
           {
             "lines": "1036–1038",
@@ -1729,18 +1733,18 @@
             "page": 50
           }
         ],
-        "review": "Add legal provider name, doing-business-as name, financier, asset owner and a permanent project ID."
+        "review": "A homeowner may also need the names of a separate equipment owner, lender or billing company."
       },
       {
         "id": "item-067",
-        "question": "Can I identify the person who sold it?",
+        "question": "Could I identify the salesperson who negotiated the deal?",
         "products": [
           "Purchase",
           "Lease",
           "PPA"
         ],
         "change": "Kept",
-        "filed": "Each names the salesperson where applicable with telephone, email and registration or license number.",
+        "filed": "When applicable, the agreement must list the salesperson’s name, license or registration number, phone and email.",
         "filedRefs": [
           {
             "lines": "166–168",
@@ -1755,7 +1759,7 @@
             "page": 11
           }
         ],
-        "house": "(g)(2)–(4)(ii) retains the contact rule.",
+        "house": "The House keeps these details for purchases, leases and PPAs.",
         "houseRefs": [
           {
             "lines": "1038–1040",
@@ -1770,18 +1774,18 @@
             "page": 51
           }
         ],
-        "review": "Record everyone who negotiated, referred related work or changed the agreement, with employer at that time."
+        "review": "More than one person might negotiate the sale. A record of who revised a price or arranged related work would help resolve later disputes."
       },
       {
         "id": "item-068",
-        "question": "Will dates be in my contract?",
+        "question": "Would the installation dates be in my contract?",
         "products": [
           "Purchase",
           "Lease",
           "PPA"
         ],
         "change": "Moved",
-        "filed": "The purchase, lease and PPA terms in §24(e)(8), (f)(7) and (g)(6) include estimated dates and a delay warning.",
+        "filed": "The purchase, lease and PPA must give estimated start and finish dates and a warning about delays.",
         "filedRefs": [
           {
             "lines": "175–178",
@@ -1796,7 +1800,7 @@
             "page": 12
           }
         ],
-        "house": "The common form gains the dates and warning. The solar contract lists omit them, but Chapter 142A, §2 still addresses scheduled dates.",
+        "house": "The House puts the estimates and warning on the disclosure form. Its solar contract lists omit that instruction but still refer to Chapter 142A, Section 2.",
         "houseRefs": [
           {
             "lines": "969–972",
@@ -1807,18 +1811,18 @@
             "page": 49
           }
         ],
-        "review": "Attach the final scope and schedule. Require revised dates with a right to exit after material delay."
+        "review": "The home improvement law separately requires scheduled dates for covered work. A customer needs to know which schedule applies after a change."
       },
       {
         "id": "item-069",
-        "question": "Do warranties transfer with the house?",
+        "question": "Would the warranty follow the house?",
         "products": [
           "Purchase",
           "Lease",
           "PPA"
         ],
         "change": "Omitted",
-        "filed": "All three contracts explain warranties, guarantees and transferability of obligations.",
+        "filed": "Purchase, lease and PPA contracts must explain warranties and guarantees, including whether obligations can transfer.",
         "filedRefs": [
           {
             "lines": "178–179",
@@ -1833,7 +1837,7 @@
             "page": 12
           }
         ],
-        "house": "No equivalent express explanation in the three lists. Damage warranties, guarantee references and §2 notices remain.",
+        "house": "The House keeps damage warranty and performance guarantee disclosures. Its contract lists omit the general transfer explanation.",
         "houseRefs": [
           {
             "lines": "966–969",
@@ -1844,7 +1848,7 @@
             "page": 49
           }
         ],
-        "review": "Require a transfer table for roof, equipment, labor and production rights, exclusions, deadlines and responsible firm."
+        "review": "A buyer taking over a system needs to know which roof, equipment and labor protections continue after closing."
       },
       {
         "id": "item-070",
@@ -1855,7 +1859,7 @@
           "PPA"
         ],
         "change": "Kept",
-        "filed": "All three contracts identify who files for permits and interconnection. The purchase provision is unnumbered.",
+        "filed": "Each agreement must say who files the permits and the application to connect the system to the grid.",
         "filedRefs": [
           {
             "lines": "179–180",
@@ -1870,7 +1874,7 @@
             "page": 12
           }
         ],
-        "house": "Keeps that requirement for purchases, leases and PPAs in (g)(2)(vii), (3)(viii) and (4)(viii).",
+        "house": "The House keeps that requirement for all three rooftop arrangements.",
         "houseRefs": [
           {
             "lines": "1046–1048",
@@ -1885,7 +1889,7 @@
             "page": 51
           }
         ],
-        "review": "Filing authority does not itself authorize a separate debt. Attach final plans, authority and municipal submissions."
+        "review": "The permit record can show who filed. A separate agreement may determine who pays for related roof work."
       }
     ]
   },
@@ -1894,26 +1898,26 @@
     "items": [
       {
         "id": "item-071",
-        "question": "What purchase payments must I make?",
+        "question": "What payments would a purchase contract list?",
         "products": [
           "Purchase"
         ],
         "change": "Kept",
-        "filed": "§24(e)(4)–(5) gives price and applicable payment schedule.",
+        "filed": "The contract specifies the price and the payment schedule, if any.",
         "filedRefs": [
           {
             "lines": "168–169",
             "page": 10
           }
         ],
-        "house": "(g)(2)(iii)–(iv) retains both.",
+        "house": "The House keeps both the price and any payment schedule.",
         "houseRefs": [
           {
             "lines": "1040–1041",
             "page": 49
           }
         ],
-        "review": "Link each payment to completion evidence and the person who authorized it. Reconcile any advance deposit."
+        "review": "Comparing each due date with the work scheduled by then shows how much a buyer could pay before installation is complete."
       },
       {
         "id": "item-072",
@@ -1922,90 +1926,94 @@
           "Purchase"
         ],
         "change": "Kept",
-        "filed": "§24(e)(6)–(7) specifies AC, DC, modules, inverters, monitoring, storage and conditional separate acknowledgment.",
+        "filed": "The contract gives the AC and DC size, panels, inverters, monitoring and any storage. When applicable, you must separately acknowledge the substitution statement.",
         "filedRefs": [
           {
             "lines": "169–175",
             "page": 10
           }
         ],
-        "house": "(g)(2)(v)–(vi) repeats the conditional capacity language in the contract.",
+        "house": "The House retains the same equipment list and the separate acknowledgment for comparable substitutions.",
         "houseRefs": [
           {
             "lines": "1041–1046",
             "page": 49
           }
         ],
-        "review": "Neither draft repeats it in the lease and PPA contract lists. The common disclosure is broader."
+        "review": "The purchase contract repeats that statement. The lease and PPA contract lists differ, although the shared disclosure form addresses substitutions."
       },
       {
         "id": "item-073",
-        "question": "Does the lease show the total in dollars?",
+        "question": "Would the signed lease give a dollar total?",
         "products": [
           "Lease"
         ],
         "change": "Changed",
-        "filed": "§24(f)(4)–(5) asks for total of payments and a schedule with count, amounts and timing.",
+        "filed": "The lease must show the total of payments plus a schedule with the number, amounts and timing of payments.",
         "filedRefs": [
           {
             "lines": "187–188",
             "page": 10
           }
         ],
-        "house": "(g)(3)(iii) refers to total number of payments and the schedule. The form still requires estimated total dollars.",
+        "house": "The lease must give the total number of payments and a schedule. The separate form still asks for estimated total payments.",
         "houseRefs": [
           {
             "lines": "1053–1054",
             "page": 50
+          },
+          {
+            "lines": "991–993",
+            "page": 47
           }
         ],
-        "review": "Require count and dollar total side by side in the signed lease. Check c. 142A §2 separately."
+        "review": "A count of monthly bills and the sum of those bills answer different questions. Showing both in the lease would make the commitment easier to check."
       },
       {
         "id": "item-074",
-        "question": "Which specifications belong in my lease?",
+        "question": "Which equipment details belong in a lease?",
         "products": [
           "Lease"
         ],
         "change": "Kept",
-        "filed": "§24(f)(6) lists DC size, modules, inverters and storage.",
+        "filed": "The lease describes system size in DC kilowatts, panels, inverters and any energy storage.",
         "filedRefs": [
           {
             "lines": "188–191",
             "page": 10
           }
         ],
-        "house": "(g)(3)(iv) keeps the list. No express AC size or monitoring item here.",
+        "house": "The House keeps the same equipment list.",
         "houseRefs": [
           {
             "lines": "1054–1057",
             "page": 50
           }
         ],
-        "review": "Apply the same technical schedule and performance standard across all three products."
+        "review": "Unlike the purchase and PPA lists, the lease list does not expressly call for AC capacity or a description of monitoring equipment."
       },
       {
         "id": "item-075",
-        "question": "Can I buy the leased panels?",
+        "question": "Could I buy the panels I lease?",
         "products": [
           "Lease"
         ],
         "change": "Kept",
-        "filed": "§24(f)(9)–(13) covers repairs, consumer purchase right and price during or at end, transfer options and conditions, permits and security interests including UCC-1.",
+        "filed": "The lease must say whether the customer can buy the system during or at the end of the term and at what price. It also covers repair duties, transfers, permits and security interests.",
         "filedRefs": [
           {
             "lines": "195–201",
             "page": 11
           }
         ],
-        "house": "(g)(3)(v)–(ix) keeps the substance and the consumer reference.",
+        "house": "The House retains those terms, including the reference to the customer and details of any financing filings against the system.",
         "houseRefs": [
           {
             "lines": "1057–1062",
             "page": 50
           }
         ],
-        "review": "A duty to describe a buyout option does not require offering one. Ask for dated prices and release deadlines."
+        "review": "The clause requires an explanation. It does not guarantee the customer an option to buy."
       },
       {
         "id": "item-076",
@@ -2014,67 +2022,67 @@
           "PPA"
         ],
         "change": "Kept",
-        "filed": "§24(g)(4)–(5) lists output payment amounts, count and timing plus AC, DC, modules, inverters, monitoring and storage.",
+        "filed": "The agreement lists the number, amount and timing of payments for electricity. It describes AC and DC size, panels, inverters, monitoring and any battery.",
         "filedRefs": [
           {
             "lines": "208–212",
             "page": 11
           }
         ],
-        "house": "(g)(4)(iii)–(iv) keeps the schedule and system list.",
+        "house": "The House retains the payment schedule and system description.",
         "houseRefs": [
           {
             "lines": "1067–1072",
             "page": 51
           }
         ],
-        "review": "Show how metered or estimated output becomes a bill and which schedule controls after revision."
+        "review": "Customers need to see how the company converts measured or estimated production into a bill, especially after a design change."
       },
       {
         "id": "item-077",
-        "question": "Who gets the option to buy under a PPA?",
+        "question": "Who could buy the panels under a PPA?",
         "products": [
           "PPA"
         ],
         "change": "Changed",
-        "filed": "§24(g)(9) names the consumer when describing the purchase right and price during or at term end.",
+        "filed": "The agreement must say whether the consumer can buy the system during or at the end of the agreement and give the price.",
         "filedRefs": [
           {
             "lines": "218–220",
             "page": 12
           }
         ],
-        "house": "(g)(4)(vi) uses “owner” without a local definition. The lease still uses consumer.",
+        "house": "The House uses “owner” in place of “consumer” here. Its lease language still names the consumer.",
         "houseRefs": [
           {
             "lines": "1073–1075",
             "page": 51
           }
         ],
-        "review": "Specify consumer or successor customer. The wording creates uncertainty without proving that anyone lost an existing right."
+        "review": "The homeowner and equipment owner may be different people. Specifying which one the text means would clear up who could exercise an option."
       },
       {
         "id": "item-078",
-        "question": "Who can transfer the PPA?",
+        "question": "Who could transfer the PPA?",
         "products": [
           "PPA"
         ],
         "change": "Changed",
-        "filed": "§24(g)(10) describes the consumer’s options and conditions to transfer the agreement.",
+        "filed": "The agreement describes the consumer’s options for transferring the contract and the conditions that apply.",
         "filedRefs": [
           {
             "lines": "220–221",
             "page": 12
           }
         ],
-        "house": "(g)(4)(vii) switches to “owner” here too.",
+        "house": "The House describes the “owner” transferring the agreement to another party.",
         "houseRefs": [
           {
             "lines": "1075–1077",
             "page": 51
           }
         ],
-        "review": "Require separate disclosures for a homeowner selling the home and a provider assigning the account."
+        "review": "A homeowner selling a house needs to know whether the buyer can take over the PPA. A provider selling accounts has a different reason to transfer it."
       },
       {
         "id": "item-079",
@@ -2083,7 +2091,7 @@
           "PPA"
         ],
         "change": "Kept",
-        "filed": "§24(g)(8) and (11)–(12) address service duties, permits, interconnection and security interests, including UCC-1 filings.",
+        "filed": "The agreement assigns maintenance and repair duties, identifies who files for permits and grid connection and describes any security interests, including UCC-1 filings.",
         "filedRefs": [
           {
             "lines": "217–218",
@@ -2094,7 +2102,7 @@
             "page": 12
           }
         ],
-        "house": "The same subjects appear in (g)(4)(v) and (viii)–(ix).",
+        "house": "The House retains the requirements for repair duties, applications and financial interests in the system.",
         "houseRefs": [
           {
             "lines": "1072–1073",
@@ -2105,7 +2113,7 @@
             "page": 51
           }
         ],
-        "review": "State who performs emergency repairs, releases filings and pays for removal after a covered defect."
+        "review": "For emergency work, a homeowner also needs a number to call and a way to find out who will pay for temporary repairs."
       }
     ]
   },
@@ -2114,7 +2122,7 @@
     "items": [
       {
         "id": "item-080",
-        "question": "Which deals get five business days?",
+        "question": "Which deals would get five business days?",
         "products": [
           "Purchase",
           "Lease",
@@ -2122,7 +2130,7 @@
           "Community solar"
         ],
         "change": "Broader",
-        "filed": "§24(h) refers to a sale of a solar electric system. The broader definition of agreement includes leases and PPAs.",
+        "filed": "The cancellation clause names a sale of a solar system. The broader agreement definition also includes leases and PPAs.",
         "filedRefs": [
           {
             "lines": "9–11",
@@ -2133,7 +2141,7 @@
             "page": 12
           }
         ],
-        "house": "The House names sales of residential systems and community solar subscription agreements and overrides contrary laws. The exceptions in (g)(1) still apply.",
+        "house": "The House names residential system sales and community solar subscriptions. It says the rule takes priority over conflicting laws. Exceptions still apply.",
         "houseRefs": [
           {
             "lines": "793–797",
@@ -2142,13 +2150,17 @@
           {
             "lines": "1093–1095",
             "page": 52
+          },
+          {
+            "lines": "1029–1035",
+            "page": 49
           }
         ],
-        "review": "Name purchases, leases, PPAs, prepaid deals and material amendments explicitly. Preserve longer or stronger rights."
+        "review": "Neither cancellation clause names leases or PPAs. Listing each covered product would help customers tell whether the proposed five days apply."
       },
       {
         "id": "item-081",
-        "question": "When does the cancellation clock start?",
+        "question": "When would the cancellation period begin?",
         "products": [
           "Purchase",
           "Lease",
@@ -2156,25 +2168,25 @@
           "Community solar"
         ],
         "change": "Kept",
-        "filed": "At least five business days after transaction and receipt of signed agreement, without financial penalty.",
+        "filed": "A covered customer gets at least five business days after the transaction and receipt of the signed agreement to cancel without financial penalty.",
         "filedRefs": [
           {
             "lines": "224–226",
             "page": 12
           }
         ],
-        "house": "Same two triggers and minimum. No explicit definition of business day in §1M.",
+        "house": "Both events must occur under the House bill too. It keeps the same minimum period and protection from financial penalties.",
         "houseRefs": [
           {
             "lines": "1094–1096",
             "page": 52
           }
         ],
-        "review": "Use the later event, define holidays and publish the exact deadline, time zone and receipt evidence. Clarify effect of a missing exhibit."
+        "review": "When the signed copy arrives later, that date matters. Printing the actual deadline would save customers from having to count holidays themselves."
       },
       {
         "id": "item-082",
-        "question": "Who must explain how to cancel?",
+        "question": "Who would have to explain cancellation?",
         "products": [
           "Purchase",
           "Lease",
@@ -2182,25 +2194,25 @@
           "Community solar"
         ],
         "change": "Changed",
-        "filed": "Seller must verbally explain rescission without penalty at signing.",
+        "filed": "The seller must explain out loud at signing that the customer can cancel without penalty.",
         "filedRefs": [
           {
             "lines": "226–228",
             "page": 12
           }
         ],
-        "house": "The salesperson must explain it.",
+        "house": "The House assigns that explanation to the salesperson at signing.",
         "houseRefs": [
           {
             "lines": "1096–1098",
             "page": 52
           }
         ],
-        "review": "Make provider responsible even for self-service or online enrollment and document delivery in the sales language."
+        "review": "If a customer signs up online without speaking to a salesperson, who gives that explanation?"
       },
       {
         "id": "item-083",
-        "question": "Will I see a warning next to my signature?",
+        "question": "Would I see a warning next to my signature?",
         "products": [
           "Purchase",
           "Lease",
@@ -2208,25 +2220,25 @@
           "Community solar"
         ],
         "change": "Omitted",
-        "filed": "Bold notice by the signature. The model says fifth day after the transaction, leaving out the business-day and receipt wording in the rule.",
+        "filed": "The notice must be bold and next to the signature. The sample says “fifth day” after the transaction and leaves out “business” and receipt of the signed copy.",
         "filedRefs": [
           {
             "lines": "224–232",
             "page": 12
           }
         ],
-        "house": "No corresponding solar-specific signature warning in (g)(7).",
+        "house": "The House solar clause requires a spoken explanation without that specific written warning.",
         "houseRefs": [
           {
             "lines": "1093–1098",
             "page": 52
           }
         ],
-        "review": "Fix the original inconsistency. Show the actual deadline and a revised notice after late delivery. Keep applicable state and federal notices."
+        "review": "The sample could lead to an earlier deadline than the rule provides. Existing notice requirements may apply independently."
       },
       {
         "id": "item-084",
-        "question": "Will I receive cancellation forms?",
+        "question": "Would I receive cancellation forms?",
         "products": [
           "Purchase",
           "Lease",
@@ -2234,25 +2246,25 @@
           "Community solar"
         ],
         "change": "Omitted",
-        "filed": "Requires copies substantially following 16 CFR 429 and allows a signed notification copy for duplication.",
+        "filed": "Agreements must include copies of a form modeled on the federal rule in 16 CFR Part 429. A signed copy of the notice can satisfy the duplicate requirement.",
         "filedRefs": [
           {
             "lines": "233–235",
             "page": 13
           }
         ],
-        "house": "No solar-specific form or duplication instructions here.",
+        "house": "The House solar clause gives no matching instructions for cancellation forms or duplicate copies.",
         "houseRefs": [
           {
             "lines": "1093–1098",
             "page": 52
           }
         ],
-        "review": "Specify durable, accessible forms and proof of delivery. Distinguish an agreement copy from the means to cancel it."
+        "review": "A signed contract and a form a customer can use to cancel serve different purposes. Both need to reach the customer."
       },
       {
         "id": "item-085",
-        "question": "Would a federal notice suffice?",
+        "question": "Could a company use a federal notice?",
         "products": [
           "Purchase",
           "Lease",
@@ -2260,25 +2272,25 @@
           "Community solar"
         ],
         "change": "Omitted",
-        "filed": "FTC compliance satisfies the proposed notification requirement.",
+        "filed": "Compliance with the Federal Trade Commission rule would satisfy the proposed notice requirements.",
         "filedRefs": [
           {
             "lines": "236–237",
             "page": 13
           }
         ],
-        "house": "No express FTC shortcut under §1M.",
+        "house": "The House solar clause gives no equivalent option for the notice.",
         "houseRefs": [
           {
             "lines": "1093–1098",
             "page": 52
           }
         ],
-        "review": "How would a substitute notice communicate the longer period?"
+        "review": "A substitute notice could confuse a buyer if it lists a shorter deadline than the solar bill provides."
       },
       {
         "id": "item-086",
-        "question": "Can work begin during the five days?",
+        "question": "Could work start during the five days?",
         "products": [
           "Purchase",
           "Lease",
@@ -2286,21 +2298,21 @@
           "Community solar"
         ],
         "change": "Open",
-        "filed": "No express five-day stop-work provision here.",
+        "filed": "The cancellation clause does not expressly require a company to wait all five business days before starting work.",
         "filedRefs": [
           {
             "lines": "224–237",
             "page": 12
           }
         ],
-        "house": "No express five-day stop-work or cross-contract unwind rule in (g)(7).",
+        "house": "The House clause also leaves that question open. It does not say what happens to a separate contract for related work.",
         "houseRefs": [
           {
             "lines": "1093–1098",
             "page": 52
           }
         ],
-        "review": "For a covered sale, c. 93 §48(J) speaks to three business days. Address days four and five, expedited jobs and related debts."
+        "review": "For covered services, Chapter 93, Section 48(J) addresses the three business days under current law. The proposals leave days four and five unclear."
       },
       {
         "id": "item-087",
@@ -2311,7 +2323,7 @@
           "PPA"
         ],
         "change": "Open",
-        "filed": "No express new cooling-off period for revised terms.",
+        "filed": "The bill addresses comparable equipment. It sets no express new cancellation period for revised terms.",
         "filedRefs": [
           {
             "lines": "90–93",
@@ -2322,7 +2334,7 @@
             "page": 12
           }
         ],
-        "house": "No express restart linked to a changed price, production floor, subsidy, equipment or services.",
+        "house": "The House does not expressly restart the five days for a change to equipment, price or expected production.",
         "houseRefs": [
           {
             "lines": "963–966",
@@ -2333,7 +2345,7 @@
             "page": 52
           }
         ],
-        "review": "Ask for a revised price and production estimate before approving a change. Which deadline would apply to the revision?"
+        "review": "If a redesign reduces output, a homeowner needs the new estimate and price before deciding whether to agree to it."
       }
     ]
   },
@@ -2342,57 +2354,57 @@
     "items": [
       {
         "id": "item-088",
-        "question": "What does the subscription cost initially?",
+        "question": "What would a community solar subscription cost at first?",
         "products": [
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No separate community subscription provision.",
+        "filed": "H.450 has no separate disclosure for community solar subscriptions.",
         "filedRefs": [],
-        "house": "Under (f)(5)(i)–(iv), the form identifies the provider, upfront payments, subscription size and first-year rates or expected payments.",
+        "house": "The form must identify the provider, upfront charges, subscription size and first-year rates or expected payments.",
         "houseRefs": [
           {
             "lines": "1010–1014",
             "page": 48
           }
         ],
-        "review": "Require price per credit, sample utility bill and the first month with an expected credit."
+        "review": "A sample bill would show how the subscription payment compares with the first expected utility credit."
       },
       {
         "id": "item-089",
-        "question": "Can the subscription price rise?",
+        "question": "Could the subscription price rise?",
         "products": [
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No separate community subscription provision.",
+        "filed": "H.450 gives no separate rule for subscription price increases.",
         "filedRefs": [],
-        "house": "Under (f)(5)(v)–(vi), the form shows increases and their timing and describes any performance guarantee or gives its location in the agreement.",
+        "house": "The form must show rate or payment increases and when they occur. It must describe any performance guarantee or say where to find it.",
         "houseRefs": [
           {
             "lines": "1014–1016",
             "page": 48
           }
         ],
-        "review": "First-year disclosure still leaves uncertainty about long-term net savings. Show full-term scenarios."
+        "review": "An increase can change the value of a subscription even if the dollar amount of the utility credit stays the same."
       },
       {
         "id": "item-090",
-        "question": "How are bill credit savings calculated?",
+        "question": "How would the company estimate savings on my utility bill?",
         "products": [
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No separate community subscription provision.",
+        "filed": "The bill gives no separate formula for community solar savings.",
         "filedRefs": [],
-        "house": "For any savings estimate, (f)(5)(vii) requires rates, assumed increases, estimated production and utility compensation status. Items (viii)–(ix) cover environmental attributes and warnings.",
+        "house": "The provider must explain any estimate using rates, assumed increases, production and utility compensation. The form covers environmental benefits and warns that assumptions may change.",
         "houseRefs": [
           {
             "lines": "1016–1026",
             "page": 48
           }
         ],
-        "review": "State what the customer pays if credits fall, stop or roll over. Show the treatment of unused credits."
+        "review": "Customers also need to know what happens to unused credits and what they owe if credits arrive late."
       },
       {
         "id": "item-091",
@@ -2401,88 +2413,88 @@
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No separate community subscription provision.",
+        "filed": "The bill gives no separate identification rule for subscription contracts.",
         "filedRefs": [],
-        "house": "Under (g)(5)(i)–(ii), the contract identifies the provider and its credentials and gives salesperson information if applicable.",
+        "house": "The contract must identify the provider, its license or registration and contact details. It must also identify the salesperson when applicable.",
         "houseRefs": [
           {
             "lines": "1080–1083",
             "page": 51
           }
         ],
-        "review": "Account for lead generators and enrollment agents. Use independently verified utility account authorization."
+        "review": "A record of who approved enrollment would help resolve a disputed subscription."
       },
       {
         "id": "item-092",
-        "question": "How will credits affect my utility bill?",
+        "question": "How would credits affect my utility bill?",
         "products": [
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No separate community subscription provision.",
+        "filed": "H.450 gives no separate billing requirements for subscriptions.",
         "filedRefs": [],
-        "house": "The contract must explain billing, subscription sizing and expected utility bill effects, and list all possible fees or charges under (g)(5)(iii)–(iv).",
+        "house": "The contract must explain billing, how the provider sizes the subscription and the expected impact on the utility bill. It must list all possible charges.",
         "houseRefs": [
           {
             "lines": "1083–1085",
             "page": 51
           }
         ],
-        "review": "Reconcile subscriptions with credits actually posted. Give the subscriber one contact to correct discrepancies."
+        "review": "The useful comparison is between the subscription charge and the credit that actually appears on the utility statement."
       },
       {
         "id": "item-093",
-        "question": "How do I stop or renew a subscription?",
+        "question": "How would I stop or renew a subscription?",
         "products": [
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No separate community subscription provision.",
+        "filed": "H.450 gives no separate subscription renewal or cancellation terms.",
         "filedRefs": [],
-        "house": "Under (g)(5)(v)–(vi), the contract gives terms for early termination by either side and explains applicable renewal terms and procedures.",
+        "house": "The contract must explain how either side can end it early and describe any renewal terms and procedures.",
         "houseRefs": [
           {
             "lines": "1085–1087",
             "page": 51
           }
         ],
-        "review": "Disclose actual last action date and send renewal terms before it. Define responsibility for credits that post late."
+        "review": "A calendar deadline would help a subscriber decide in time. The final bill should also account for credits that arrive after cancellation."
       },
       {
         "id": "item-094",
-        "question": "Can the provider transfer my subscription?",
+        "question": "Could a provider transfer my subscription?",
         "products": [
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No separate community subscription provision.",
+        "filed": "H.450 has no separate rule for transferring a subscription.",
         "filedRefs": [],
-        "house": "Under (g)(5)(vii), the provider must describe its options for transferring the contract to another party and the conditions for doing so.",
+        "house": "The provider must explain its options for transferring the contract to another party and the conditions for doing so.",
         "houseRefs": [
           {
             "lines": "1087–1088",
             "page": 51
           }
         ],
-        "review": "Add notice and protections for customer moves or a change of utility territory."
+        "review": "This addresses a transfer by the provider. A subscriber moving to a different utility territory may need a separate answer."
       },
       {
         "id": "item-095",
-        "question": "Can I be charged for leaving community solar?",
+        "question": "Could I be charged for leaving community solar?",
         "products": [
           "Community solar"
         ],
         "change": "Added",
-        "filed": "No separate community subscription provision.",
+        "filed": "H.450 has no separate rule on subscription exit fees.",
         "filedRefs": [],
-        "house": "No early termination fee. The provider would have to process a consumer’s early termination within 60 days.",
+        "house": "The contract could not include an early termination fee. The provider would have to process a customer’s early termination within 60 days.",
         "houseRefs": [
           {
             "lines": "1088–1090",
             "page": 51
           }
         ],
-        "review": "Specify effective stop date and final charges. Processed may differ from effective. Do not extend this fee ban to every rooftop contract."
+        "review": "The House says when to process the request. A subscriber also needs to know when charges stop. The fee ban here concerns community solar."
       }
     ]
   }

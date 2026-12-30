@@ -4,20 +4,21 @@ import {
   type ResearchStory,
 } from "../../lib/research-article";
 import { SolarComparison } from "../../components/solar-comparison";
+import { MassachusettsSolarSeries } from "../../components/massachusetts-solar-series";
 import "./section-113.css";
 
 export const story = {
   id: "massachusetts-solar-contract-protections",
   slug: "massachusetts-solar-contract-protections",
   href: "/research/massachusetts-solar-contract-protections",
-  title: "What would change in a Massachusetts solar contract?",
-  deck: "H.450 and the House solar proposal compared, from the five-day cancellation period to the price of buying out a PPA.",
-  lede: "A homeowner who signs on Monday might get a copy days later. Both proposals tie the cancellation period to receiving that signed copy. Only one puts a solar warning next to the signature.",
+  title: "How two Massachusetts proposals would change solar contracts",
+  deck: "The House bill would show customers more of the long-term cost. Both proposals leave a question about who gets five business days to cancel.",
+  lede: "If you buy solar panels for your home, two Massachusetts proposals would generally give you at least five business days to cancel without penalty. If you lease those same panels or buy the electricity they produce, neither proposal clearly says whether you would get the same five days.",
   summary:
-    "Search 95 questions about solar purchases, leases, power purchase agreements and community solar. Compare H.450 with Section 26 of H.5175.",
-  seoTitle: "Massachusetts solar contracts | Cancellation, fees and PPAs",
+    "Compare Massachusetts solar bills H.450 and H.5175 across 95 questions about purchases, leases, power purchase agreements and community solar.",
+  seoTitle: "Massachusetts solar contracts | Cancellation rights and costs",
   seoDescription:
-    "Compare H.450 and H.5175 with current Massachusetts law. Check the proposed five-day solar cancellation window, dealer fees, lease payments and PPA rates.",
+    "Compare H.450 and the House energy bill on solar cancellation rights, fees and prices. Search 95 questions and see what Massachusetts law already requires.",
   articleSection: "Massachusetts solar research",
   publishedAt: "December 30, 2026",
   datePublished: "2026-12-30",
@@ -35,195 +36,263 @@ export const story = {
 } satisfies ResearchStory;
 
 const hub = "/research/massachusetts-solar-bill-section-113";
-const pdf = "/research-files/MA-Solar-Contract-Comparison-2026-12-30.pdf";
 
 function Contracts() {
   return (
     <div className="ma113 solar-guide">
-      <nav className="hub-nav" aria-label="Contract comparison">
-        <a href="#compare">Search 95 questions</a>
-        <a href="#current">Current law</a>
-        <a href="#review">Drafting questions</a>
-        <Link href={hub}>Section 113 hub</Link>
-      </nav>
-      <section id="cancellation">
-        <h2>When would my five days start?</h2>
+      <div className="solar-intro">
         <p>
-          For a covered sale, both proposals would give you at least five
-          business days after the transaction and receipt of the signed
-          agreement to cancel without a financial penalty. Both events must
-          happen. Neither clause defines which holidays count. The{" "}
-          <a href="#item-003">exceptions</a> include real estate transfers and
-          rentals, certain financing arrangements, nonresidential systems and
-          solar built into new construction.
+          Solar Consumer Research compared{" "}
+          <a href="https://malegislature.gov/Bills/194/H450">H.450</a>, a solar
+          consumer protection bill from Representatives Steven Owens and Mark
+          Sylvia, with the solar provisions of{" "}
+          <a href="https://malegislature.gov/Bills/194/H5175">H.5175</a>, the
+          energy bill the Massachusetts House passed in February 2026. We asked
+          95 questions about what you would know before signing and what rights
+          you would have afterward.
+        </p>
+        <p>
+          Lawmakers referred H.450 for further study. The House and Senate
+          appointed{" "}
+          <Link href="/research/massachusetts-solar-bill-hearing#conference">
+            a committee to negotiate the energy bill
+          </Link>
+          . As of December 30, 2026, the proposed five-day rule has not become
+          law.
+        </p>
+      </div>
+      <MassachusettsSolarSeries current={story.slug} />
+      <section id="findings">
+        <h2>What we found</h2>
+        <p>
+          The House bill would make it easier to see what solar could cost years
+          from now. Under H.450, the disclosure form would show the first year’s
+          monthly lease payments or electricity rates, plus the timing and size
+          of increases. The House would require{" "}
+          <a href="#item-056">monthly lease payments</a> and{" "}
+          <a href="#item-059">power purchase rates</a> for the entire term.
+          Buyers who finance their panels would also see{" "}
+          <a href="#item-053">fees they could avoid by paying cash</a>.
+        </p>
+        <p>
+          H.450 would put a <a href="#item-083">bold cancellation notice</a>{" "}
+          next to the buyer’s signature and require{" "}
+          <a href="#item-084">cancellation forms</a>. The House solar provisions
+          leave out those specific instructions.{" "}
+          <a href="#current">Existing Massachusetts law</a> already requires
+          notices and forms for certain transactions.
+        </p>
+        <p>
+          Both bills list leases and power purchase agreements (PPAs) in their{" "}
+          <a href="#item-006">definition of an agreement</a>. In the
+          cancellation clause, both refer to a “sale” of a solar system. A
+          customer who signs a PPA buys electricity while someone else owns the
+          panels. Neither clause says whether that transaction or a lease counts
+          as a sale of the system.
+        </p>
+      </section>
+      <nav className="hub-nav" aria-label="Contract guide">
+        <a href="#compare">Search 95 questions</a>
+        <a href="#cancellation">Five-day proposal</a>
+        <a href="#current">Current law</a>
+        <a href="#price">Long-term costs</a>
+        <a href="#review">Questions for lawmakers</a>
+      </nav>
+      <SolarComparison />
+      <section id="cancellation">
+        <h2>When the five days would begin</h2>
+        <p>
+          For a <a href="#item-080">covered sale</a>, the transaction must take
+          place and the customer must receive the signed agreement. If you sign
+          on Monday and receive your copy on Wednesday, both conditions are met
+          on Wednesday. Under either proposal, you would then have at least five
+          business days to cancel without a financial penalty.
+        </p>
+        <p>
+          The two bills differ on what you would see in writing. Both would also
+          require someone to explain the cancellation right out loud when you
+          sign.
         </p>
         <div className="solar-pair">
           <div>
-            <b>H.450 · As filed</b>
+            <b>H.450 · Solar consumer bill</b>
             <p>
-              The seller would explain cancellation when you sign and supply
-              forms. The agreement would also need a bold notice next to the
-              signature. The proposed wording says “fifth day” after the
-              transaction. It leaves out “business” and the receipt condition.
+              The seller would explain the right to cancel. The sample notice
+              beside the signature says “fifth day” after the transaction. It
+              leaves out the word “business” and the requirement that the
+              customer receive a signed copy. A buyer reading that notice could
+              count an earlier deadline.
             </p>
             <a href="https://malegislature.gov/Bills/194/H450.pdf#page=12">
-              Read lines 224–237
+              Read H.450, lines 224–237
             </a>
           </div>
           <div>
-            <b>H.5175 · House version</b>
+            <b>H.5175 · House energy bill</b>
             <p>
-              The salesperson would explain the right when you sign. The House
-              keeps the minimum period and adds community subscriptions. It
-              drops that specific warning and the solar form instructions.
+              The salesperson would explain the right to cancel. The House
+              clause expressly covers community solar subscriptions as well as
+              system sales. It gives no sample wording for a written notice.
             </p>
             <a href="https://malegislature.gov/Bills/194/H5175.pdf#page=52">
-              Read lines 1093–1098
+              Read H.5175, lines 1093–1098
             </a>
           </div>
         </div>
         <p>
-          <strong>Purchase or subscription.</strong> The House names a sale of a
-          residential solar system or a community solar subscription agreement.
-          For community solar, a <a href="#item-095">separate exit rule</a> also
-          bars early termination fees and allows up to 60 days to process a
-          customer’s request.
-        </p>
-        <p>
-          <strong>Lease or power purchase agreement (PPA).</strong> With a
-          lease, you pay to use the equipment. With a PPA, you buy the power it
-          generates. Both appear in the{" "}
-          <a href="#item-006">agreement definition</a>. Would either count as a
-          “sale” under the cancellation clause? The text leaves that question
-          open.
+          Both proposals have <a href="#item-003">exceptions</a>, including
+          systems built into new homes. Neither cancellation clause spells out
+          which holidays count or whether a{" "}
+          <a href="#item-087">revised design</a> would start a new cancellation
+          period.
         </p>
       </section>
       <section id="current">
         <h2>What Massachusetts law already requires</h2>
         <p>
+          For many household purchases, leases and services worth more than $25,
+          the usual cancellation deadline is midnight on the third business day
+          after signing.{" "}
           <a href="https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter93/Section48">
-            Chapter 93, §48
+            Chapter 93, Section 48
           </a>{" "}
-          generally covers household sales, leases or services over $25
-          concluded away from the seller’s or lessor’s business address, subject
-          to exceptions. The usual deadline is midnight of the third business
-          day after signing. Under §48(B), missing required or agreed terms or
-          failure to deliver the seller’s or lessor’s signed copy can delay the
-          start of that period. Section 48 calls for a bold notice of at least
-          10 points near the signature and cancellation forms. It also permits
-          qualifying federal notices and forms.
+          generally applies when a party completes the agreement away from the
+          seller’s or lessor’s business address. The law lists exceptions.
         </p>
         <p>
+          That clock can start later. If a required or agreed term is missing,
+          or the customer has yet to receive a copy signed by the seller or
+          lessor, the period waits until the problem is corrected. Section 48
+          calls for a bold notice of at least 10 points near the signature on
+          the front page and cancellation forms. It allows the Federal Trade
+          Commission’s prescribed notices and forms as substitutes.
+        </p>
+        <p>
+          Both proposals also refer to Massachusetts home improvement law. For
+          covered work over $1,000,{" "}
           <a href="https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter142A/Section2">
-            Chapter 142A, §2
+            Chapter 142A, Section 2
           </a>{" "}
-          requires written contracts for covered home improvement work over
-          $1,000. It addresses applicable cancellation rights and requires a
-          signed copy at signing. Both proposals refer to §2. Check which
-          existing notice requirements apply to the transaction separately.
+          requires a written contract and a copy signed by both parties at
+          signing. It also addresses applicable cancellation rights.
         </p>
         <p>
+          If the installer changes the plans,{" "}
           <a href="https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter142A/Section17">
-            Chapter 142A, §17
+            Section 17
           </a>{" "}
-          bars material departures from plans or specifications without owner
-          consent and treats chapter violations as unfair or deceptive
-          practices.{" "}
+          bars material departures from the plans or specifications without the
+          owner’s consent on covered jobs. A violation of Chapter 142A counts as
+          an unfair or deceptive act under Chapter 93A. That matters because{" "}
           <a href="#item-033">
-            See why the placement of the House rules matters
+            the proposals put the new rules in different chapters
           </a>
           .
+        </p>
+        <h3>Leaving a community solar subscription</h3>
+        <p>
+          With community solar, a subscriber pays for credits on a utility bill.
+          The proposed five days concern the initial decision to sign up. A{" "}
+          <a href="#item-095">separate House provision</a> would bar early
+          termination fees and give providers 60 days to process a customer’s
+          request to leave.
         </p>
         <p>
           For community shared solar contracts covered by{" "}
           <a href="https://www.mass.gov/doc/225-cmr-28-solar-massachusetts-renewable-target-smart-program-30/download#page=28">
-            SMART 3.0, 225 CMR 28.12(7)(c), pages 28–29
+            Massachusetts’ SMART 3.0 rules, pages 28–29
           </a>
-          , state rules already bar early termination fees. A customer’s
+          , the state already bars those fees. Under those rules, the
           termination must be processed <em>and effective</em> within 60 days.
-          The House clause says “processed.”
+          The House proposal says “processed.”
         </p>
       </section>
       <section id="price">
-        <h2>What would I pay over the full term?</h2>
+        <h2>How a $256.53 monthly payment reaches $585.74</h2>
         <p>
-          For a system purchase, the House proposal would require the provider
-          to disclose any{" "}
-          <a href="#item-053">dealer fees or financing charges</a> that a
-          comparable cash buyer would avoid. For leases, the form would show{" "}
-          <a href="#item-056">monthly payments for the full term</a> and an
-          estimated total. A PPA would show{" "}
-          <a href="#item-059">rates for the full term</a>. If you pay by the
-          kilowatt-hour, the rate alone cannot tell you how many dollars you
-          will pay.
+          In one{" "}
+          <Link href={hub + "#area-3"}>Stoughton contract we reviewed</Link>,
+          the monthly payment rises 3.5% a year, from $256.53 to $585.74 by year
+          25. Adding up the scheduled payments with the automatic payment
+          discount gives $119,901.60. That figure excludes taxes, utility bills,
+          credits and any cost of ending the agreement early.
         </p>
         <p>
-          <strong>If the design changes,</strong> check the revised output as
-          well as the panel specifications. The{" "}
-          <a href="#item-045">equipment substitution rule</a> addresses
-          capacity. Neither proposal expressly{" "}
-          <a href="#item-087">restarts cancellation</a> for a revised design.
+          For a lease, both bills would require an{" "}
+          <a href="#item-055">estimated total</a> on the disclosure form. With a
+          PPA that charges by the kilowatt-hour, the{" "}
+          <a href="#item-059">rate schedule</a> tells you the price of each
+          unit. Your total bill also depends on how much electricity the system
+          produces.
         </p>
         <p>
-          The Senate’s <Link href={hub + "#area-3"}>third study question</Link>{" "}
-          asks for a comparison across all four ways of getting solar. Its{" "}
-          <Link href={hub + "#area-4"}>fourth</Link> asks what a production
-          guarantee is worth.
+          Selling the home raises another question. H.450 asks whether the{" "}
+          <a href="#item-077">consumer can buy the system</a> and how the
+          consumer can <a href="#item-078">transfer the agreement</a>. The House
+          uses “owner” in both places. The owner of the house and the owner of
+          the panels can be different people.
         </p>
-      </section>
-      <section id="review">
-        <h2>Seven drafting questions from SCR</h2>
         <p>
-          These are our questions for reviewing the proposals. The comparisons
-          below distinguish bill language from our analysis.
-        </p>
-        <ol>
-          <li>
-            Which rights belong to the homeowner, equipment owner or next
-            customer?
-          </li>
-          <li>
-            How can each party prove when the complete signed agreement arrived?
-          </li>
-          <li>
-            Who prints the exact cancellation deadline and corrects it after
-            late delivery?
-          </li>
-          <li>Which changes require fresh approval before installation?</li>
-          <li>
-            Can a customer calculate the total price and any refund from the
-            contract?
-          </li>
-          <li>
-            Who must resolve a pending claim after the provider changes hands?
-          </li>
-          <li>
-            How can all nine Senate questions be studied while contract rules
-            take effect?
-          </li>
-        </ol>
-        <p>
-          We compared{" "}
-          <a href="https://malegislature.gov/Bills/194/H450.pdf">H.450</a> with{" "}
-          <a href="https://malegislature.gov/Bills/194/H5175.pdf#page=38">
-            House §26, proposed Chapter 164, §1M
-          </a>{" "}
-          and related §§73–75. “Omitted” means the specific language has no
-          direct counterpart in the House solar provisions.{" "}
-          <Link href="/research/massachusetts-solar-bill-hearing">
-            See how the proposals developed
+          Even a detailed payment schedule tells you little about the cost of a
+          breakdown. The Senate wants a working group to examine{" "}
+          <Link href={hub + "#area-4"}>
+            what production guarantees are worth
+          </Link>{" "}
+          and{" "}
+          <Link href={hub + "#area-5"}>
+            whether companies should compensate customers during outages
           </Link>
           .
         </p>
-        <a
-          className="solar-pdf"
-          href={pdf}
-          download="MA-Solar-Contract-Comparison-2026-12-30.pdf"
-        >
-          Download all 95 comparisons · PDF · December 30, 2026
-        </a>
       </section>
-      <SolarComparison />
+      <section id="review">
+        <h2>Seven questions for Massachusetts lawmakers</h2>
+        <p>
+          These questions reflect our analysis. We would ask legislators to
+          address them as they negotiate the energy bill.
+        </p>
+        <ol>
+          <li>
+            Which cancellation and buyout rights belong to the homeowner, the
+            equipment owner or the next customer?
+          </li>
+          <li>
+            How would the customer and the company prove when the complete
+            signed agreement arrived?
+          </li>
+          <li>
+            Who would put the actual cancellation deadline in writing and
+            correct it if the contract arrives late?
+          </li>
+          <li>
+            Which design changes would require fresh approval before
+            installation?
+          </li>
+          <li>
+            Could a customer calculate the total cost and check a promised
+            refund using the contract alone?
+          </li>
+          <li>
+            If another company takes over the account, who must resolve an open
+            claim?
+          </li>
+          <li>
+            How could the state put contract protections into effect while it
+            studies{" "}
+            <Link href={hub + "#questions"}>
+              all nine issues in Section 113
+            </Link>
+            ?
+          </li>
+        </ol>
+        <p>
+          <Link href="/research/massachusetts-solar-bill-hearing">
+            Follow the hearing and votes
+          </Link>{" "}
+          to see how the proposed contract terms changed and what the House and
+          Senate still have to resolve.
+        </p>
+      </section>
     </div>
   );
 }
@@ -233,6 +302,23 @@ export const article = defineResearchArticle({
   config: {
     breadcrumbLabel: "Massachusetts solar contracts",
     sources: [
+      {
+        name: "H.450 bill history",
+        url: "https://malegislature.gov/Bills/194/H450",
+      },
+      {
+        name: "H.5175 bill history",
+        url: "https://malegislature.gov/Bills/194/H5175",
+      },
+      {
+        name: "Changes to home improvement plans",
+        url: "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter142A/Section17",
+      },
+      {
+        name: "SMART 3.0 community solar contracts",
+        url: "https://www.mass.gov/doc/225-cmr-28-solar-massachusetts-renewable-target-smart-program-30/download#page=28",
+      },
+
       {
         name: "H.450, proposed protections for solar customers",
         url: "https://malegislature.gov/Bills/194/H450.pdf",

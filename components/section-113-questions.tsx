@@ -64,13 +64,17 @@ export function Questions({ children }: { children: ReactNode }) {
       tabIndex={-1}
       ref={list}
     >
-      <h2 id="question-heading">The nine questions</h2>
+      <h2 id="question-heading">
+        Nine questions for a Massachusetts solar review
+      </h2>
       <p>
-        We used the nine duties in{" "}
+        The proposed working group would examine the entire residential solar
+        market. We used the nine duties in{" "}
         <a href="https://malegislature.gov/Bills/194/S3166.pdf#page=166">
           Section 113(c)
         </a>{" "}
-        to frame these questions about Sunrun.
+        to frame our own questions about Sunrun. Each section shows what the
+        records establish and what the state could request to fill in the gaps.
       </p>
       {ready && (
         <div className="controls">
