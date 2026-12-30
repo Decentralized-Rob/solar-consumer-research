@@ -115,17 +115,30 @@
     "dockets": [
       "3:26-cv-00474"
     ],
-    "topic": "Docket reference",
-    "evidence": "Docket reference",
-    "eventDate": "2026-03-30",
-    "summary": "The court index identifies the parties and filing date. The underlying claims and any later disposition have not been verified.",
+    "topic": "Employment and sales practices",
+    "evidence": "Court filing",
+    "eventDate": "2026-10-16",
+    "summary": "The employee alleges discrimination and retaliation. He says staff were told to offer an energy assessment without explaining that the appointment was a solar sales pitch. The docket lists a stipulation of dismissal. The filing does not establish a finding on the sales practices.",
     "sources": [
+      [
+        "Complaint, pp. 17–18 (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.ctd.169987/gov.uscourts.ctd.169987.1.0.pdf#page=17"
+      ],
       [
         "Federal docket (CourtListener)",
         "https://www.courtlistener.com/docket/73113204/wardwell-v-sunrun-inc/"
+      ],
+      [
+        "ECF 18 · stipulation of dismissal (docket only)",
+        "https://www.courtlistener.com/docket/73113204/18/wardwell-v-sunrun-inc/"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2026-03-30",
+    "eventLabel": "Stipulation of dismissal listed",
+    "evidenceNotes": [
+      "The docket uses Wardwell. The complaint caption reads Andrew Wardell. See the complaint at paragraphs 152–161 for the account of appointment setting."
+    ]
   },
   {
     "id": "machado-martinez-v-sunrun",
@@ -1127,23 +1140,59 @@
     "dockets": [
       "3:24-cv-01423"
     ],
-    "topic": "Civil rights",
-    "evidence": "Docket reference",
+    "topic": "Contractor registration and arrest",
+    "evidence": "Court filing",
     "eventDate": "2025-12-05",
-    "summary": "On December 9, 2024, the judge extended the defendants’ deadline to respond to the complaint. CourtListener lists a later entry, number 55, without a description.",
+    "summary": "George Steins, a former contractor of record, alleged that Sunrun failed to update its Connecticut registration after he left in 2017 and that investigators wrongly linked him to a later sale. The Federal Judicial Center records an out-of-court settlement on September 22, 2025. The docket lists a dismissal order that day and a voluntary dismissal notice on December 5. The available records disclose no settlement terms.",
     "sources": [
+      [
+        "Complaint, including registration and investigation allegations (pp. 1–4)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.ctd.161127/gov.uscourts.ctd.161127.1.0.pdf"
+      ],
+      [
+        "Federal Judicial Center case record · disposition 13",
+        "https://www.fjc.gov/research/idb/interactive/24/detail/IDB-civil-since-1988/9853697?width=650&height=800"
+      ],
+      [
+        "Federal Judicial Center civil codebook · dismissal codes (p. 16)",
+        "https://www.fjc.gov/sites/default/files/idb/codebooks/Civil%20Codebook%201988%20Forward%2010252023.pdf#page=16"
+      ],
+      [
+        "Federal docket (CourtListener)",
+        "https://www.courtlistener.com/docket/69129845/steins-v-sunrun-inc/"
+      ],
+      [
+        "ECF 55 · notice of voluntary dismissal (docket only)",
+        "https://www.courtlistener.com/docket/69129845/55/steins-v-sunrun-inc/"
+      ],
       [
         "Public court record (mirror)",
         "https://dockets.justia.com/docket/connecticut/ctdce/3%3A2024cv01423/161127"
       ],
       [
-        "Federal docket (CourtListener)",
-        "https://www.courtlistener.com/docket/69129845/"
+        "Connecticut attorney general’s complaint, ¶¶ 43–55",
+        "https://portal.ct.gov/-/media/ag/press_releases/2024/2024-07-01-sunrun-complaint.pdf#page=7"
+      ],
+      [
+        "Town of Stafford public permit register",
+        "https://www.permitlinkonline.com/csp/stafford/DocumentLink.PublicWelcome.cls"
       ]
     ],
     "related": null,
     "filedDate": "2024-09-04",
-    "eventLabel": "Docket entry 55"
+    "eventLabel": "Notice of voluntary dismissal listed",
+    "evidenceNotes": [
+      "Steins said investigators interviewed a customer on August 21, 2023 and consulted the registration record for HIC.0642655 the next day. He alleged that he was arrested on February 16, 2024 and that prosecutors dropped the charges on May 8 (¶¶ 1, 3, 10–16, 32).",
+      "Both complaints refer to Howes and Grumet and to installed panels that had not been activated. The Stafford permit register corroborates the June 6, 2023 approval date alleged by the state. Steins gives November 11, 2022 as the contract date. The state describes a lease dated November 22. The state does not identify the consumer by name, so the connection remains unconfirmed.",
+      "The Federal Judicial Center records September 22 as the termination date. Disposition code 13 means the parties settled outside court. The docket listings alone do not establish how the court handled the two motions to dismiss or whether anyone paid money."
+    ],
+    "listedFilings": [
+      "February 19, 2025 · motions to dismiss (ECF 32 and 33) and supporting memorandum (34)",
+      "April 26–28 · opposition memorandum (40), exhibit (41) and objection (43)",
+      "May 17 through June 2 · objection (49) and reply briefs (50 and 51)",
+      "September 22 · order dismissing case, listed without a separate PDF",
+      "December 5 · notice of voluntary dismissal (55)"
+    ]
   },
   {
     "id": "sf-c10",
@@ -1873,10 +1922,17 @@
       [
         "Federal docket (CourtListener)",
         "https://www.courtlistener.com/docket/69547940/"
+      ],
+      [
+        "Later Massachusetts complaint against Certified Media, ¶¶ 46–47",
+        "https://storage.courtlistener.com/recap/gov.uscourts.mad.292594/gov.uscourts.mad.292594.1.0.pdf#page=11"
       ]
     ],
     "related": null,
-    "filedDate": "2025-01-15"
+    "filedDate": "2025-01-15",
+    "evidenceNotes": [
+      "LoPresti later sued Certified Media in Massachusetts. She alleged that Sunrun identified the sender of the texts during discovery. That allegation appears in the later complaint. The California judgment did not decide who sent the messages."
+    ]
   },
   {
     "id": "sf-n27",
@@ -2389,8 +2445,14 @@
         "April 10, 2023 state complaint, paragraphs 25–43 (Trellis court filing)",
         "https://trellis.law/doc/175099951/complaint-with-jury-demand-for-bur-l-000722-23-submitted-by-rivers-noel-rivers-law-firm-llc-on-behalf-virginia-morales-against-sunrun-inc-sun-access-global-inc-xyz-corporation-1-10-john-doe-1-10"
       ],
-      ["June 15 request for default (filing only, not a judgment)", "https://trellis.law/doc/175100993/request-for-default-submitted-by-rivers-noel-rivers-law-firm-llc-on-behalf-virginia-morales-against-sunrun-inc-sun-access-global-inc-xyz-corporation-1-10-john-doe-1-10"],
-      ["July 24 defense filing in the same case", "https://trellis.law/doc/175100089/corrected-added-crossclaim-counterclaim-claim-contrib-3rd-party-submitted-by-malik-suleman-gordon-rees-scully-mansukhani-llp-on-behalf-sunrun-inc-against-virginia-morales-sun-access-global-inc"]
+      [
+        "June 15 request for default (filing only, not a judgment)",
+        "https://trellis.law/doc/175100993/request-for-default-submitted-by-rivers-noel-rivers-law-firm-llc-on-behalf-virginia-morales-against-sunrun-inc-sun-access-global-inc-xyz-corporation-1-10-john-doe-1-10"
+      ],
+      [
+        "July 24 defense filing in the same case",
+        "https://trellis.law/doc/175100089/corrected-added-crossclaim-counterclaim-claim-contrib-3rd-party-submitted-by-malik-suleman-gordon-rees-scully-mansukhani-llp-on-behalf-sunrun-inc-against-virginia-morales-sun-access-global-inc"
+      ]
     ],
     "related": "/research/sunrun-new-jersey-complaints-lawsuits"
   },

@@ -39,7 +39,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
       seen.add(key);
     }
     for (const [,url] of [...r.sources, ...(r.filings ?? [])]) {
-      assert.ok(["securities.stanford.edu","illinoisshines.com","storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal","www.courtlistener.com","gryphon.ai","www.docketbird.com","www.cslb.ca.gov","investors.sunrun.com","www.plainsite.org","www.texasattorneygeneral.gov","treinenlawoffice.com","www.nj.gov","ag.ny.gov","rivcoda.org","www.sdcda.org","bbbprograms.org"].includes(new URL(url).hostname),url);
+      assert.ok(["securities.stanford.edu","illinoisshines.com","storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal","www.courtlistener.com","gryphon.ai","www.docketbird.com","www.cslb.ca.gov","investors.sunrun.com","www.plainsite.org","www.texasattorneygeneral.gov","treinenlawoffice.com","www.nj.gov","ag.ny.gov","rivcoda.org","www.sdcda.org","bbbprograms.org","www.mass.gov","www.synapse-energy.com","www.fjc.gov","www.permitlinkonline.com"].includes(new URL(url).hostname),url);
       assert.equal(new URL(url).protocol,"https:");
     }
   }
@@ -100,7 +100,7 @@ test("discovery links and sitemap point to the canonical index", async () => {
 test("expanded index searches regulatory matters and keeps them separate from dockets", () => {
   assert.ok(courtRecords.length > 50);
   assert.equal(courtRecordStats.courtCaseEntries + courtRecordStats.regulatoryTopics + courtRecordStats.advertisingReviews, courtRecordStats.indexedRecords);
-  assert.equal(courtRecordStats.regulatoryTopics, 18);
+  assert.equal(courtRecordStats.regulatoryTopics, 21);
   assert.equal(filterCourtRecords({state:"Puerto Rico"}).length, 6);
   assert.equal(filterCourtRecords({q:"signature", state:"Illinois"})[0]?.id, "il-signatures");
   assert.equal(filterCourtRecords({q:"318A-SF-2174348"})[0].id,"sunrun-fbi-investigation-2017");
@@ -267,9 +267,9 @@ test("Lopez docket source resolves to the verified case and preserves dismissal 
 
 
 test("reconciliation counts distinguish court references and agency records", async () => {
-  assert.equal(courtRecordStats.indexedRecords,177);
-  assert.equal(courtRecordStats.courtCaseEntries,158);
-  assert.equal(courtRecordStats.regulatoryTopics,18);
+  assert.equal(courtRecordStats.indexedRecords,275);
+  assert.equal(courtRecordStats.courtCaseEntries,253);
+  assert.equal(courtRecordStats.regulatoryTopics,21);
   assert.equal(courtRecordStats.advertisingReviews,1);
   assert.equal(courtRecordStats.jurisdictions,18);
   const [hernandez] = filterCourtRecords({q:"TCN-964622"});

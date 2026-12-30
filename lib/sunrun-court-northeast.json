@@ -1,0 +1,3345 @@
+[
+  {
+    "id": "ct-uwy-25-6083221",
+    "name": "Sunrun, Inc. v. Abraham",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Waterbury",
+    "dockets": [
+      "UWY-CV25-6083221-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2026-12-29",
+    "eventLabel": "Judgment of nonsuit",
+    "summary": "Sunrun, Inc. sought $23,863.00. The court entered a nonsuit for failure to prosecute after an earlier default against the defendant.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-01-27",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=UWYCV256083221S"
+      ],
+      [
+        "2025-01-27 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29230364"
+      ],
+      [
+        "2026-12-29 · 102.50 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=34376517"
+      ],
+      [
+        "2025-03-10 · 101.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29557530"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The clerk granted a default for failure to appear on 2025-03-10. A default alone does not set damages.",
+      "A change order reduces the monthly payment from $165 to $141 (complaint, p. 29). The nonsuit order cites more than a year of inactivity."
+    ],
+    "collection": {
+      "claimCents": 2386300,
+      "outcome": "Nonsuit",
+      "defaultOrders": [
+        {
+          "date": "2025-03-10",
+          "ground": "Failure to appear",
+          "document": 29557530
+        }
+      ]
+    }
+  },
+  {
+    "id": "ct-fbt-25-6143471",
+    "name": "Sunrun Installation Services v. Abreu",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Bridgeport",
+    "dockets": [
+      "FBT-CV25-6143471-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2025-06-27",
+    "eventLabel": "Stipulated judgment",
+    "summary": "Sunrun Installation Services sought $30,056.41. The court entered judgment by agreement for $30,510.41.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-02-21",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FBTCV256143471S"
+      ],
+      [
+        "2025-06-25 · 103.00 · Later complaint naming Abreu",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30315664"
+      ],
+      [
+        "2025-06-27 · 104.00 · Motion for judgment in accordance with stipulation",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30332836"
+      ],
+      [
+        "2025-06-27 · 104.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30335413"
+      ],
+      [
+        "2025-02-21 · Initial complaint link returning the Withington filing",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29420393"
+      ],
+      [
+        "2025-03-11 · 101.00 · Answer",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29554477"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The February complaint link returns the same PDF as the Withington complaint. The June 25 filing names Abreu. Under § F.2, the parties were to sign before changed work began. The amendment reduced capacity from 8.52 to 7.81 kW and the price from $32,694.50 to $30,056.41 (pp. 16, 35–36)."
+    ],
+    "collection": {
+      "claimCents": 3005641,
+      "outcome": "Stipulated",
+      "defaultOrders": [],
+      "judgmentCents": 3051041
+    }
+  },
+  {
+    "id": "ct-hhd-25-6199598",
+    "name": "Sunrun Installation Services v. Acosta",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Hartford",
+    "dockets": [
+      "HHD-CV25-6199598-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2026-01-21",
+    "eventLabel": "Judgment after damages hearing",
+    "summary": "Sunrun Installation Services sought $27,764.68. After a default for failure to appear, the court awarded $27,764.88 plus $482.00 in costs, totaling $28,246.88.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-02-21",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV256199598S"
+      ],
+      [
+        "2025-02-21 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29420689"
+      ],
+      [
+        "2026-01-21 · 106.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31815468"
+      ],
+      [
+        "2025-05-27 · 101.86 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30101647"
+      ],
+      [
+        "2026-01-21 · 103.00 · Affidavit of debt",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31801598"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The amount awarded before costs exceeds the complaint by $0.20. The affidavit on the Lewis docket also displays the Acosta docket number and the $28,246.88 total.",
+      "The 2023-03-14 deactivation notice on complaint page 58 lists $706.68 for electricity and $27,058.00 as the make-whole amount, totaling $27,764.68."
+    ],
+    "collection": {
+      "claimCents": 2776468,
+      "outcome": "Damages hearing",
+      "defaultOrders": [
+        {
+          "date": "2025-05-27",
+          "ground": "Failure to appear",
+          "document": 30101647
+        }
+      ],
+      "awardCents": 2776488,
+      "costsCents": 48200,
+      "judgmentCents": 2824688
+    }
+  },
+  {
+    "id": "ct-fst-25-6071457",
+    "name": "Sunrun Installation Services v. Aguilar",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Stamford",
+    "dockets": [
+      "FST-CV25-6071457-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court filing",
+    "eventDate": "2026-11-30",
+    "eventLabel": "Withdrawal",
+    "summary": "Sunrun Installation Services sought $13,324.00. The parties reported a settlement and withdrew the claim and counterclaim over roofing work.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-01-27",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FSTCV256071457S"
+      ],
+      [
+        "2025-01-27 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29230512"
+      ],
+      [
+        "2026-11-30 · 113.00 · Withdrawal of action",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=34133214"
+      ],
+      [
+        "2025-02-18 · 101.00 · Answer",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29384510"
+      ],
+      [
+        "2025-05-30 · 103.00 · Special defense",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30137635"
+      ],
+      [
+        "2025-05-30 · 104.00 · Counterclaim",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30137675"
+      ],
+      [
+        "2025-10-07 · 107.00 · Sunrun’s answer to the roofing counterclaim",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31074272"
+      ],
+      [
+        "2026-04-02 · 108.01 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32349734"
+      ],
+      [
+        "2026-05-29 · 109.00 · Memorandum",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32772985"
+      ],
+      [
+        "2026-07-10 · 110.01 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33085186"
+      ],
+      [
+        "2026-10-30 · 111.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33919617"
+      ],
+      [
+        "2026-10-30 · 112.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33919662"
+      ],
+      [
+        "2026-11-30 · 114.00 · Withdrawal of counterclaim",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=34134482"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The solar change order increases capacity from 7.88 to 8.58 kW (pp. 40–41). The roof contract has blank contractor signature fields (pp. 54, 58). In paragraph 5 of its answer, Sunrun acknowledged a roofing agreement and said the attached copy lacked its countersignature. The court recorded a settlement. Both sides withdrew their claims."
+    ],
+    "collection": {
+      "claimCents": 1332400,
+      "outcome": "Withdrawn",
+      "defaultOrders": []
+    }
+  },
+  {
+    "id": "ct-fbt-24-6138585",
+    "name": "Sunrun, Inc. v. Aguillon",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Bridgeport",
+    "dockets": [
+      "FBT-CV24-6138585-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2025-05-23",
+    "eventLabel": "Judgment after damages hearing",
+    "summary": "Sunrun, Inc. sought $12,319.00. After a default for failure to appear, the court awarded $12,319.00 plus $455.00 in costs, totaling $12,774.00.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-09-25",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FBTCV246138585S"
+      ],
+      [
+        "2024-09-25 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28411423"
+      ],
+      [
+        "2025-05-23 · 108.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30154656"
+      ],
+      [
+        "2024-12-12 · 101.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28960940"
+      ],
+      [
+        "2025-03-13 · 103.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29586408"
+      ],
+      [
+        "2025-03-14 · 104.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29643631"
+      ],
+      [
+        "2025-04-17 · 105.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29829187"
+      ],
+      [
+        "2025-06-09 · 109.00 · Notice of judgment",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30191845"
+      ]
+    ],
+    "related": null,
+    "collection": {
+      "claimCents": 1231900,
+      "outcome": "Damages hearing",
+      "defaultOrders": [
+        {
+          "date": "2024-12-12",
+          "ground": "Failure to appear",
+          "document": 28960940
+        }
+      ],
+      "awardCents": 1231900,
+      "costsCents": 45500,
+      "judgmentCents": 1277400
+    }
+  },
+  {
+    "id": "ct-dbd-24-6051434",
+    "name": "Sunrun Installation Services v. Arias",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Danbury",
+    "dockets": [
+      "DBD-CV24-6051434-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2025-04-29",
+    "eventLabel": "Stipulated judgment",
+    "summary": "Sunrun Installation Services sought $17,913.09. The court entered judgment by agreement for $12,000.00.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-08-26",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=DBDCV246051434S"
+      ],
+      [
+        "2024-08-26 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28193017"
+      ],
+      [
+        "2025-04-16 · 110.00 · Stipulation with payment provision",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29818637"
+      ],
+      [
+        "2025-04-29 · 110.01 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29911040"
+      ],
+      [
+        "2024-10-04 · 101.00 · Answer",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28479442"
+      ],
+      [
+        "2024-10-25 · 102.00 · Reply to special defense",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28624886"
+      ],
+      [
+        "2025-01-22 · 104.05 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29202054"
+      ],
+      [
+        "2025-03-18 · 105.05 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29606814"
+      ],
+      [
+        "2025-04-01 · 106.00 · Memorandum",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29708036"
+      ],
+      [
+        "2025-04-01 · 107.00 · Memorandum",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29708544"
+      ],
+      [
+        "2025-04-14 · 109.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29800912"
+      ],
+      [
+        "2025-05-21 · 112.00 · Caseflow request",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30071135"
+      ],
+      [
+        "2025-05-21 · 112.05 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30072859"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The change order cites fire setbacks and layout. The arrays changed from 37 panels to 22 (pp. 41, 47–48, 51). The payment clause of the stipulation names a different person from the caption. The filing leaves that difference unexplained."
+    ],
+    "collection": {
+      "claimCents": 1791309,
+      "outcome": "Stipulated",
+      "defaultOrders": [],
+      "judgmentCents": 1200000
+    }
+  },
+  {
+    "id": "ct-uwy-24-6082720",
+    "name": "Sunrun Installation Services v. Ayala",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Waterbury",
+    "dockets": [
+      "UWY-CV24-6082720-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2025-07-08",
+    "eventLabel": "Dismissal",
+    "summary": "Sunrun Installation Services sought $31,977.00. The court dismissed the case when Sunrun’s counsel failed to appear for the damages hearing.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-11-18",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=UWYCV246082720S"
+      ],
+      [
+        "2024-11-18 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28786411"
+      ],
+      [
+        "2025-07-08 · 109.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30394305"
+      ],
+      [
+        "2024-11-18 · 101.00 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28786622"
+      ],
+      [
+        "2024-12-30 · 102.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29065534"
+      ],
+      [
+        "2025-03-05 · 105.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29524520"
+      ],
+      [
+        "2025-07-08 · 107.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30393479"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The clerk granted a default for failure to appear on 2025-03-05. A default alone does not set damages."
+    ],
+    "collection": {
+      "claimCents": 3197700,
+      "outcome": "Dismissed",
+      "defaultOrders": [
+        {
+          "date": "2025-03-05",
+          "ground": "Failure to appear",
+          "document": 29524520
+        }
+      ]
+    }
+  },
+  {
+    "id": "ct-nnh-24-6146539",
+    "name": "Sunrun Installation Services v. Bentley",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Haven",
+    "dockets": [
+      "NNH-CV24-6146539-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2025-06-09",
+    "eventLabel": "Judgment after damages hearing",
+    "summary": "Sunrun Installation Services sought $60,649.24. After a default for failure to appear, the court awarded $59,573.00 plus $457.50 in costs, totaling $60,030.50.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-08-15",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNHCV246146539S"
+      ],
+      [
+        "2024-08-15 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28127929"
+      ],
+      [
+        "2025-06-09 · 107.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30206106"
+      ],
+      [
+        "2024-09-25 · 101.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28412040"
+      ],
+      [
+        "2025-04-14 · 103.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29799416"
+      ],
+      [
+        "2025-06-06 · 104.00 · Affidavit of debt",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30186195"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "Paragraph 6 of the Bentley and Uddin affidavits lists $60,649.24 in both cases. Rocket Mortgage’s foreclosure complaint reports a lien matching the Bentley judgment."
+    ],
+    "collection": {
+      "claimCents": 6064924,
+      "outcome": "Damages hearing",
+      "defaultOrders": [
+        {
+          "date": "2024-09-25",
+          "ground": "Failure to appear",
+          "document": 28412040
+        }
+      ],
+      "awardCents": 5957300,
+      "costsCents": 45750,
+      "judgmentCents": 6003050
+    }
+  },
+  {
+    "id": "ct-uwy-25-6083847",
+    "name": "Sunrun Installation Services v. Bodden",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Waterbury",
+    "dockets": [
+      "UWY-CV25-6083847-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2026-03-24",
+    "eventLabel": "Dismissal",
+    "summary": "Sunrun Installation Services sought $27,027.33. The court dismissed the case when neither side appeared.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-02-21",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=UWYCV256083847S"
+      ],
+      [
+        "2025-02-21 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29422582"
+      ],
+      [
+        "2026-03-24 · 105.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32269348"
+      ],
+      [
+        "2025-06-10 · 101.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30213304"
+      ],
+      [
+        "2026-03-23 · 103.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32262906"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The clerk granted a default for failure to appear on 2025-06-10. A default alone does not set damages."
+    ],
+    "collection": {
+      "claimCents": 2702733,
+      "outcome": "Dismissed",
+      "defaultOrders": [
+        {
+          "date": "2025-06-10",
+          "ground": "Failure to appear",
+          "document": 30213304
+        }
+      ]
+    }
+  },
+  {
+    "id": "ct-wwm-24-6030727",
+    "name": "Sunrun Installation Services v. Boswell",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Putnam",
+    "dockets": [
+      "WWM-CV24-6030727-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2024-12-05",
+    "eventLabel": "Order",
+    "summary": "Sunrun Installation Services sought $26,721.00. The docket showed no overall disposition in the December 30, 2026 review.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-09-10",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=WWMCV246030727S"
+      ],
+      [
+        "2024-09-10 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28297720"
+      ],
+      [
+        "2024-12-05 · 101.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28901455"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The clerk granted a default for failure to plead on 2024-12-05. A default alone does not set damages."
+    ],
+    "collection": {
+      "claimCents": 2672100,
+      "outcome": "None listed",
+      "defaultOrders": [
+        {
+          "date": "2024-12-05",
+          "ground": "Failure to plead",
+          "document": 28901455
+        }
+      ]
+    }
+  },
+  {
+    "id": "ct-nni-24-6034480",
+    "name": "Sunrun, Inc. v. Candelaria",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Meriden",
+    "dockets": [
+      "NNI-CV24-6034480-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2025-10-20",
+    "eventLabel": "Judgment after damages hearing",
+    "summary": "Sunrun, Inc. sought $27,556.00. After a default for failure to appear, the court awarded $27,556.00 plus $483.00 in costs, totaling $28,039.00.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-10-02",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNICV246034480S"
+      ],
+      [
+        "2024-10-02 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28462682"
+      ],
+      [
+        "2025-10-20 · 111.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31160467"
+      ],
+      [
+        "2024-10-25 · 101.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28626342"
+      ],
+      [
+        "2024-11-04 · 102.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28688119"
+      ],
+      [
+        "2024-11-14 · 103.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28759794"
+      ],
+      [
+        "2024-12-03 · 104.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28877026"
+      ],
+      [
+        "2025-01-06 · 105.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29092889"
+      ],
+      [
+        "2025-06-27 · 107.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30331307"
+      ],
+      [
+        "2025-08-04 · 108.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30598786"
+      ],
+      [
+        "2025-10-20 · 110.00 · List of exhibits",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31160295"
+      ]
+    ],
+    "related": null,
+    "collection": {
+      "claimCents": 2755600,
+      "outcome": "Damages hearing",
+      "defaultOrders": [
+        {
+          "date": "2025-01-06",
+          "ground": "Failure to appear",
+          "document": 29092889
+        }
+      ],
+      "awardCents": 2755600,
+      "costsCents": 48300,
+      "judgmentCents": 2803900
+    }
+  },
+  {
+    "id": "ct-aan-24-6058306",
+    "name": "Sunrun, Inc. v. Catlin",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Milford",
+    "dockets": [
+      "AAN-CV24-6058306-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court filing",
+    "eventDate": "2026-03-11",
+    "eventLabel": "Withdrawal",
+    "summary": "Sunrun, Inc. sought $49,600.00. Sunrun withdrew the action.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-09-26",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=AANCV246058306S"
+      ],
+      [
+        "2024-09-26 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28422988"
+      ],
+      [
+        "2026-03-04 · 109.00 · Withdrawal of action",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32115688"
+      ],
+      [
+        "2024-12-04 · 103.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28893684"
+      ],
+      [
+        "2024-12-18 · 104.00 · Answer and special defense",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28993114"
+      ],
+      [
+        "2024-12-23 · 105.00 · Reply to special defense",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29026553"
+      ],
+      [
+        "2025-12-12 · 107.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31559672"
+      ],
+      [
+        "2026-03-03 · 108.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32105416"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The clerk granted a default for failure to plead on 2024-12-04. A default alone does not set damages."
+    ],
+    "collection": {
+      "claimCents": 4960000,
+      "outcome": "Withdrawn",
+      "defaultOrders": [
+        {
+          "date": "2024-12-04",
+          "ground": "Failure to plead",
+          "document": 28893684
+        }
+      ]
+    }
+  },
+  {
+    "id": "ct-aan-24-6059522",
+    "name": "Sunrun Installation Services v. Corcino",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Milford",
+    "dockets": [
+      "AAN-CV24-6059522-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court filing",
+    "eventDate": "2026-02-19",
+    "eventLabel": "Withdrawal",
+    "summary": "Sunrun Installation Services sought $42,023.00. Sunrun withdrew the action.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-12-09",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=AANCV246059522S"
+      ],
+      [
+        "2024-12-09 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28924779"
+      ],
+      [
+        "2026-02-18 · 108.00 · Withdrawal of action",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32015981"
+      ],
+      [
+        "2024-12-23 · 101.00 · Answer",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29028057"
+      ],
+      [
+        "2025-12-12 · 103.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31559114"
+      ],
+      [
+        "2026-01-02 · 104.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31676959"
+      ],
+      [
+        "2026-02-17 · 106.00 · Memorandum",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32002712"
+      ],
+      [
+        "2026-02-18 · 107.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32015461"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The filed change order raises the stated capacity from 9.18 to 10.20 kW (pp. 11–12)."
+    ],
+    "collection": {
+      "claimCents": 4202300,
+      "outcome": "Withdrawn",
+      "defaultOrders": []
+    }
+  },
+  {
+    "id": "ct-hhb-25-6093394",
+    "name": "Sunrun, Inc. v. Da Silva",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Britain",
+    "dockets": [
+      "HHB-CV25-6093394-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court filing",
+    "eventDate": "2025-02-18",
+    "eventLabel": "Complaint filed",
+    "summary": "Sunrun, Inc. sought $11,430.00. The docket showed no overall disposition in the December 30, 2026 review.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-02-18",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV256093394S"
+      ],
+      [
+        "2025-02-18 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29388574"
+      ]
+    ],
+    "related": null,
+    "collection": {
+      "claimCents": 1143000,
+      "outcome": "None listed",
+      "defaultOrders": []
+    }
+  },
+  {
+    "id": "ct-ttd-25-6032270",
+    "name": "Sunrun Installation Services v. Doody",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Rockville",
+    "dockets": [
+      "TTD-CV25-6032270-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2025-11-26",
+    "eventLabel": "Judgment after damages hearing",
+    "summary": "Sunrun Installation Services sought $54,916.20. After a default for failure to plead, the court awarded $53,641.00 plus $488.00 in costs, totaling $54,129.00.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-02-18",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=TTDCV256032270S"
+      ],
+      [
+        "2025-02-18 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29388577"
+      ],
+      [
+        "2025-11-26 · 105.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31451195"
+      ],
+      [
+        "2025-02-18 · 100.30 · Return of service",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29388578"
+      ],
+      [
+        "2025-06-04 · 101.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30162725"
+      ],
+      [
+        "2025-11-13 · 103.00 · Bill of costs",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31344484"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The order describes the principal as outstanding monthly payments. The deactivation notice calls that figure the make-whole amount. The court denied postjudgment interest.",
+      "The 2022-12-06 deactivation notice on complaint page 47 lists $1,275.20 for electricity and $53,641.00 as the make-whole amount, totaling $54,916.20."
+    ],
+    "collection": {
+      "claimCents": 5491620,
+      "outcome": "Damages hearing",
+      "defaultOrders": [
+        {
+          "date": "2025-06-04",
+          "ground": "Failure to plead",
+          "document": 30162725
+        }
+      ],
+      "awardCents": 5364100,
+      "costsCents": 48800,
+      "judgmentCents": 5412900
+    }
+  },
+  {
+    "id": "ct-hhd-24-6191798",
+    "name": "Sunrun, Inc. v. Evans",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Hartford",
+    "dockets": [
+      "HHD-CV24-6191798-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2025-10-27",
+    "eventLabel": "Judgment after damages hearing",
+    "summary": "Sunrun, Inc. sought $15,420.00. After a default for failure to appear, the court awarded $15,420.00 plus $480.00 in costs, totaling $15,900.00.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-09-24",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV246191798S"
+      ],
+      [
+        "2024-09-24 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28400949"
+      ],
+      [
+        "2025-10-27 · 108.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31206547"
+      ],
+      [
+        "2024-12-11 · 102.86 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28947550"
+      ],
+      [
+        "2025-07-01 · 104.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30367542"
+      ],
+      [
+        "2025-09-03 · 105.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30815801"
+      ],
+      [
+        "2026-01-20 · 109.00 · Notice of judgment",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31785891"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "Punctuation in the complaint amount is irregular. The court awarded $15,420 before costs."
+    ],
+    "collection": {
+      "claimCents": 1542000,
+      "outcome": "Damages hearing",
+      "defaultOrders": [
+        {
+          "date": "2024-12-11",
+          "ground": "Failure to appear",
+          "document": 28947550
+        }
+      ],
+      "awardCents": 1542000,
+      "costsCents": 48000,
+      "judgmentCents": 1590000
+    }
+  },
+  {
+    "id": "ct-hhd-25-6199832",
+    "name": "Sunrun Installation Services v. Frink",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Hartford",
+    "dockets": [
+      "HHD-CV25-6199832-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2026-10-28",
+    "eventLabel": "Stipulated judgment",
+    "summary": "Sunrun Installation Services sought $26,152.80. The court entered judgment by agreement for $26,655.80.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-02-27",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV256199832S"
+      ],
+      [
+        "2025-02-27 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29456740"
+      ],
+      [
+        "2026-10-28 · 112.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33902651"
+      ],
+      [
+        "2025-06-03 · 102.86 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30154120"
+      ],
+      [
+        "2026-02-03 · 104.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31897926"
+      ],
+      [
+        "2026-02-17 · 106.86 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32001196"
+      ],
+      [
+        "2026-02-26 · 107.00 · Memorandum",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32068135"
+      ],
+      [
+        "2026-07-13 · 108.00 · Affidavit of debt",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33092628"
+      ],
+      [
+        "2026-10-05 · 110.86 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33725778"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "Frink appeared after the first default. The court removed the damages hearing. After a second default for failure to plead, the parties stipulated to judgment."
+    ],
+    "collection": {
+      "claimCents": 2615280,
+      "outcome": "Stipulated",
+      "defaultOrders": [
+        {
+          "date": "2025-06-03",
+          "ground": "Failure to appear",
+          "document": 30154120
+        },
+        {
+          "date": "2026-02-17",
+          "ground": "Failure to plead",
+          "document": 32001196
+        }
+      ],
+      "judgmentCents": 2665580
+    }
+  },
+  {
+    "id": "ct-lli-24-6038216",
+    "name": "Sunrun, Inc. v. Guzman",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Litchfield",
+    "dockets": [
+      "LLI-CV24-6038216-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2026-04-14",
+    "eventLabel": "Dismissal",
+    "summary": "Sunrun, Inc. sought $20,657.00. The court dismissed the case after Sunrun failed to comply with an order addressing a military affidavit, proof of debt and costs.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-10-24",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=LLICV246038216S"
+      ],
+      [
+        "2024-10-24 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28620341"
+      ],
+      [
+        "2026-04-14 · 105.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32444078"
+      ],
+      [
+        "2024-12-04 · 101.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28895723"
+      ],
+      [
+        "2026-02-27 · 104.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32085695"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The clerk granted a default for failure to appear on 2024-12-04. A default alone does not set damages."
+    ],
+    "collection": {
+      "claimCents": 2065700,
+      "outcome": "Dismissed",
+      "defaultOrders": [
+        {
+          "date": "2024-12-04",
+          "ground": "Failure to appear",
+          "document": 28895723
+        }
+      ]
+    }
+  },
+  {
+    "id": "ct-wwm-25-6032367",
+    "name": "Sunrun Installation Services v. Hurd",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Putnam",
+    "dockets": [
+      "WWM-CV25-6032367-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2025-06-10",
+    "eventLabel": "Order",
+    "summary": "Sunrun Installation Services sought $17,983.69. The docket showed no overall disposition in the December 30, 2026 review.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-02-26",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=WWMCV256032367S"
+      ],
+      [
+        "2025-02-26 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29448511"
+      ],
+      [
+        "2025-06-10 · 101.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30210316"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The clerk granted a default for failure to appear on 2025-06-10. A default alone does not set damages."
+    ],
+    "collection": {
+      "claimCents": 1798369,
+      "outcome": "None listed",
+      "defaultOrders": [
+        {
+          "date": "2025-06-10",
+          "ground": "Failure to appear",
+          "document": 30210316
+        }
+      ]
+    }
+  },
+  {
+    "id": "ct-hhd-25-6199566",
+    "name": "Sunrun Installation Services v. Lewis",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Hartford",
+    "dockets": [
+      "HHD-CV25-6199566-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2026-01-21",
+    "eventLabel": "Judgment after damages hearing",
+    "summary": "Sunrun Installation Services sought $41,931.44. After a default for failure to appear, the court awarded $41,931.44 plus $508.00 in costs, totaling $42,439.44.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-02-20",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV256199566S"
+      ],
+      [
+        "2025-02-20 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29412557"
+      ],
+      [
+        "2026-01-21 · 106.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31815297"
+      ],
+      [
+        "2025-06-03 · 101.86 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30153838"
+      ],
+      [
+        "2026-01-21 · 103.00 · Affidavit of debt",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31801531"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The affidavit filed here displays the Acosta docket number and the $28,246.88 total from that case. The order follows the separate Lewis itemization of $42,439.44. M&T Bank’s later foreclosure complaint reports a judgment lien in the same amount.",
+      "The 2023-05-09 deactivation notice on complaint page 53 lists $885.44 for electricity and $41,046.00 as the make-whole amount, totaling $41,931.44."
+    ],
+    "collection": {
+      "claimCents": 4193144,
+      "outcome": "Damages hearing",
+      "defaultOrders": [
+        {
+          "date": "2025-06-03",
+          "ground": "Failure to appear",
+          "document": 30153838
+        }
+      ],
+      "awardCents": 4193144,
+      "costsCents": 50800,
+      "judgmentCents": 4243944
+    }
+  },
+  {
+    "id": "ct-hhd-25-6199831",
+    "name": "Sunrun Installation Service v. Miller",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Hartford",
+    "dockets": [
+      "HHD-CV25-6199831-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2026-01-07",
+    "eventLabel": "Judgment after damages hearing",
+    "summary": "Sunrun Installation Service sought $26,867.33. After a default for failure to appear, the court awarded $26,867.33 plus $493.00 in costs, totaling $27,360.33.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-02-27",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV256199831S"
+      ],
+      [
+        "2025-02-27 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29456737"
+      ],
+      [
+        "2026-01-07 · 106.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31709336"
+      ],
+      [
+        "2025-05-27 · 101.86 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30101373"
+      ],
+      [
+        "2026-01-07 · 103.00 · Affidavit of debt",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31699751"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The affidavit states $27,360.33 in paragraph 13 and $27,367.33 in paragraph 14. The order uses the lower amount."
+    ],
+    "collection": {
+      "claimCents": 2686733,
+      "outcome": "Damages hearing",
+      "defaultOrders": [
+        {
+          "date": "2025-05-27",
+          "ground": "Failure to appear",
+          "document": 30101373
+        }
+      ],
+      "awardCents": 2686733,
+      "costsCents": 49300,
+      "judgmentCents": 2736033
+    }
+  },
+  {
+    "id": "ct-hhb-25-6093590",
+    "name": "Sunrun Installation Services v. Moitoza",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Britain",
+    "dockets": [
+      "HHB-CV25-6093590-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2026-01-22",
+    "eventLabel": "Judgment after damages hearing",
+    "summary": "Sunrun Installation Services sought $20,591.92. After a default for failure to appear, the court awarded $20,591.22 plus $476.00 in costs, totaling $21,067.22.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-02-27",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV256093590S"
+      ],
+      [
+        "2025-02-27 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29456731"
+      ],
+      [
+        "2026-01-22 · 104.50 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31820690"
+      ],
+      [
+        "2025-06-03 · 101.01 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30153073"
+      ],
+      [
+        "2026-01-20 · 103.00 · Affidavit of debt",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31801406"
+      ]
+    ],
+    "related": null,
+    "collection": {
+      "claimCents": 2059192,
+      "outcome": "Damages hearing",
+      "defaultOrders": [
+        {
+          "date": "2025-06-03",
+          "ground": "Failure to appear",
+          "document": 30153073
+        }
+      ],
+      "awardCents": 2059122,
+      "costsCents": 47600,
+      "judgmentCents": 2106722
+    }
+  },
+  {
+    "id": "ct-aan-24-6058118",
+    "name": "Sunrun Installation Services v. Ndoj",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Milford",
+    "dockets": [
+      "AAN-CV24-6058118-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2025-06-05",
+    "eventLabel": "Judgment after damages hearing",
+    "summary": "Sunrun Installation Services sought $41,204.00. After a default for failure to appear, the court awarded $41,204.00 plus $481.00 in costs, totaling $41,685.00.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-09-16",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=AANCV246058118S"
+      ],
+      [
+        "2024-09-16 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28339031"
+      ],
+      [
+        "2025-06-05 · 104.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30179509"
+      ],
+      [
+        "2024-10-17 · 101.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28568732"
+      ],
+      [
+        "2025-06-09 · 105.00 · Application for execution",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30190764"
+      ],
+      [
+        "2025-06-09 · 106.00 · Notice of judgment",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30191838"
+      ],
+      [
+        "2025-06-13 · 105.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30234302"
+      ],
+      [
+        "2025-06-16 · 107.00 · Execution refiled",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30242000"
+      ],
+      [
+        "2025-06-17 · 108.00 · Execution issued",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30256173"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "A financial institution execution for $41,790 included a $105 fee. Issuance alone does not establish payment."
+    ],
+    "collection": {
+      "claimCents": 4120400,
+      "outcome": "Damages hearing",
+      "defaultOrders": [
+        {
+          "date": "2024-10-17",
+          "ground": "Failure to appear",
+          "document": 28568732
+        }
+      ],
+      "awardCents": 4120400,
+      "costsCents": 48100,
+      "judgmentCents": 4168500
+    }
+  },
+  {
+    "id": "ct-wwm-25-6032366",
+    "name": "Sunrun Installation Services v. Palma",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Putnam",
+    "dockets": [
+      "WWM-CV25-6032366-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2026-10-26",
+    "eventLabel": "Order",
+    "summary": "Sunrun Installation Services sought $60,309.10. The docket showed no overall disposition in the December 30, 2026 review.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-02-26",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=WWMCV256032366S"
+      ],
+      [
+        "2025-02-26 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29448508"
+      ],
+      [
+        "2026-10-26 · 104.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33870804"
+      ],
+      [
+        "2025-06-10 · 101.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30210285"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The clerk granted a default for failure to appear on 2025-06-10. A default alone does not set damages.",
+      "The October 26 order removed the case from the dormancy calendar and called for a damages hearing unless Sunrun filed an affidavit of debt and a bill of costs."
+    ],
+    "collection": {
+      "claimCents": 6030910,
+      "outcome": "None listed",
+      "defaultOrders": [
+        {
+          "date": "2025-06-10",
+          "ground": "Failure to appear",
+          "document": 30210285
+        }
+      ]
+    }
+  },
+  {
+    "id": "ct-fbt-24-6138085",
+    "name": "Sunrun, Inc. v. Perez",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Bridgeport",
+    "dockets": [
+      "FBT-CV24-6138085-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2025-04-28",
+    "eventLabel": "Stipulated judgment",
+    "summary": "Sunrun, Inc. sought $26,451.00. The court entered judgment by agreement for $20,000.00.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-09-11",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FBTCV246138085S"
+      ],
+      [
+        "2024-09-11 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28307752"
+      ],
+      [
+        "2025-04-25 · 104.00 · Motion for judgment in accordance with stipulation",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29882272"
+      ],
+      [
+        "2025-04-28 · 104.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29902203"
+      ],
+      [
+        "2024-10-24 · 102.00 · Answer",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28621684"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The stipulation reserves the right to seek the original demand after default. AmeriHome’s foreclosure complaint reports a judgment lien of $20,000 plus costs.",
+      "The 2019-12-09 deactivation notice on complaint page 8 lists $163.58 for electricity and $26,451.00 as the make-whole amount, totaling $26,614.58."
+    ],
+    "collection": {
+      "claimCents": 2645100,
+      "outcome": "Stipulated",
+      "defaultOrders": [],
+      "judgmentCents": 2000000
+    }
+  },
+  {
+    "id": "ct-dbd-25-6053338",
+    "name": "Sunrun Installation Services v. Taggart",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Danbury",
+    "dockets": [
+      "DBD-CV25-6053338-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court filing",
+    "eventDate": "2026-10-05",
+    "eventLabel": "Withdrawal",
+    "summary": "Sunrun sought $19,786.85. The clerk entered a default for failure to plead on July 31, 2026. The parties began settlement talks at the September 29 damages hearing. Sunrun withdrew without costs on October 5. The record shows no money judgment or settlement terms.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-02-10",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=DBDCV256053338S"
+      ],
+      [
+        "2025-02-10 · Complaint, original lease, change order and deactivation notice",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29330791"
+      ],
+      [
+        "2026-09-29 · 108.00 · Hearing order on settlement discussions",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33666138"
+      ],
+      [
+        "2026-10-05 · 109.00 · Withdrawal without costs",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33715759"
+      ],
+      [
+        "2025-06-03 · 101.01 · Clerk’s denial of default for failure to appear",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30152097"
+      ],
+      [
+        "2026-07-31 · 102.01 · Clerk’s default for failure to plead",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33230310"
+      ],
+      [
+        "2026-08-11 · 104.05 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33304291"
+      ],
+      [
+        "2026-09-09 · 106.05 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33517638"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "Section F of the lease uses a one or two panel reduction as an example of a change requiring written notice and a request for a signed change order (p. 18). The amendment gives no reason for this change. The customer and Sunrun signature blocks show March 4 and April 27, 2022, respectively. The lease and change order have different DocuSign envelope IDs (pp. 29, 57–58).",
+      "The design changed from 23 panels to 22, from 7.59 to 7.26 kW and from 7,828 to 6,809 kWh in estimated first-year production. The monthly price fell from $123.94 to $107.81. The annual increase dropped from 2.9% to zero (pp. 43, 57–61).",
+      "The revised year-two prepayment estimate fell from $30,452 to $19,230 (pp. 31, 59). The December 7, 2023 notice adds $556.85 in electricity charges to $19,230. Paragraph 13 of the complaint calls the entire $19,786.85 the make-whole amount (pp. 4, 63).",
+      "The June 3, 2025 order denies default because Taggart appeared on May 30. The September 29, 2026 order places her first appearance on August 26, 2026. The docket lists appearances on May 30, 2025 and August 27, 2026. The discrepancy remains unresolved. The judge ordered Sunrun to report a settlement or request trial by October 7."
+    ],
+    "listedFilings": [
+      "2025-02-10 · Summons · document 29330790",
+      "2025-02-10 · Return of service · document 29330792",
+      "2025-05-27 · Motion for default for failure to appear · document 30097036",
+      "2025-05-30 · Appearance · document 30133124",
+      "2026-07-22 · Motion for default for failure to plead · document 33161523",
+      "2026-07-22 · Motion for continuance · document 33161626",
+      "2026-08-10 · Motion for continuance · document 33288942",
+      "2026-08-14 · Certificate of closed pleadings and claim for trial list · document 33332387",
+      "2026-08-27 · Appearance · document 33433271",
+      "2026-09-08 · Caseflow request · document 33497633",
+      "2026-09-29 · Caseflow request · document 33659649"
+    ],
+    "collection": {
+      "claimCents": 1978685,
+      "outcome": "Withdrawn",
+      "defaultOrders": [
+        {
+          "date": "2026-07-31",
+          "ground": "Failure to plead",
+          "document": 33230310
+        }
+      ]
+    }
+  },
+  {
+    "id": "ct-nnh-24-6147592",
+    "name": "Sunrun Installation Services v. Uddin",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Haven",
+    "dockets": [
+      "NNH-CV24-6147592-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2025-06-09",
+    "eventLabel": "Judgment after damages hearing",
+    "summary": "Sunrun Installation Services sought $19,775.00. After a default for failure to appear, the court awarded $13,878.00 plus $481.50 in costs, totaling $14,359.50.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-09-16",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNHCV246147592S"
+      ],
+      [
+        "2024-09-16 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28339439"
+      ],
+      [
+        "2025-06-09 · 108.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30206116"
+      ],
+      [
+        "2024-10-29 · 101.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28649137"
+      ],
+      [
+        "2024-11-07 · 102.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28720950"
+      ],
+      [
+        "2025-04-14 · 104.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29799715"
+      ],
+      [
+        "2025-06-06 · 105.00 · Affidavit of debt",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30186272"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "Paragraph 6 of the affidavit gives $60,649.24, the amount in the Bentley complaint. Paragraph 10 gives $13,878, which matches the Uddin award before costs. The change order reduces the monthly payment from $80 to $76 (pp. 49–50)."
+    ],
+    "collection": {
+      "claimCents": 1977500,
+      "outcome": "Damages hearing",
+      "defaultOrders": [
+        {
+          "date": "2024-11-07",
+          "ground": "Failure to appear",
+          "document": 28720950
+        }
+      ],
+      "awardCents": 1387800,
+      "costsCents": 48150,
+      "judgmentCents": 1435950
+    }
+  },
+  {
+    "id": "ct-nni-24-6034953",
+    "name": "Sunrun, Inc. v. Velazquez",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Meriden",
+    "dockets": [
+      "NNI-CV24-6034953-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2025-10-20",
+    "eventLabel": "Judgment after damages hearing",
+    "summary": "Sunrun, Inc. sought $22,635.00. After a default for failure to appear, the court awarded $22,635.00 plus $480.00 in costs, totaling $23,115.00.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-11-07",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNICV246034953S"
+      ],
+      [
+        "2024-11-07 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28716608"
+      ],
+      [
+        "2025-10-20 · 107.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31160576"
+      ],
+      [
+        "2025-01-06 · 101.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29093111"
+      ],
+      [
+        "2025-06-27 · 103.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30331353"
+      ],
+      [
+        "2025-08-04 · 104.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30598724"
+      ],
+      [
+        "2025-10-20 · 106.00 · List of exhibits",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31160506"
+      ]
+    ],
+    "related": null,
+    "collection": {
+      "claimCents": 2263500,
+      "outcome": "Damages hearing",
+      "defaultOrders": [
+        {
+          "date": "2025-01-06",
+          "ground": "Failure to appear",
+          "document": 29093111
+        }
+      ],
+      "awardCents": 2263500,
+      "costsCents": 48000,
+      "judgmentCents": 2311500
+    }
+  },
+  {
+    "id": "ct-aan-25-6060608",
+    "name": "Sunrun Installation Services v. Velez",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Milford",
+    "dockets": [
+      "AAN-CV25-6060608-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court filing",
+    "eventDate": "2026-07-13",
+    "eventLabel": "Withdrawal",
+    "summary": "Sunrun Installation Services sought $20,094.15. Sunrun withdrew the action.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-02-13",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=AANCV256060608S"
+      ],
+      [
+        "2025-02-13 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29360805"
+      ],
+      [
+        "2026-07-13 · 105.00 · Withdrawal of action",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33093121"
+      ],
+      [
+        "2025-06-04 · 101.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30166839"
+      ],
+      [
+        "2026-04-17 · 104.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32471756"
+      ],
+      [
+        "2026-07-09 · 104.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33071407"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The clerk granted a default for failure to appear on 2025-06-04. A default alone does not set damages.",
+      "On July 9 the judge requested support for a $19,164 component and set a final July 17 deadline. Sunrun withdrew four days after the order. The withdrawal gives no reason."
+    ],
+    "collection": {
+      "claimCents": 2009415,
+      "outcome": "Withdrawn",
+      "defaultOrders": [
+        {
+          "date": "2025-06-04",
+          "ground": "Failure to appear",
+          "document": 30166839
+        }
+      ]
+    }
+  },
+  {
+    "id": "ct-wwm-24-6030534",
+    "name": "Sunrun Installation Services v. White",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Putnam",
+    "dockets": [
+      "WWM-CV24-6030534-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2026-12-14",
+    "eventLabel": "Order",
+    "summary": "Sunrun Installation Services sought $14,362.52. The docket showed no overall disposition in the December 30, 2026 review.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-08-19",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=WWMCV246030534S"
+      ],
+      [
+        "2024-08-19 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28145165"
+      ],
+      [
+        "2026-12-14 · 104.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=34242354"
+      ],
+      [
+        "2024-09-24 · 101.10 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28394467"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The clerk granted a default for failure to appear on 2024-09-24. A default alone does not set damages.",
+      "The change order addresses shade modeling. The arrays changed from 24 panels to 22 (pp. 41–46). The original customer is named in the signature block. The complaint describes White as a later buyer. The December 14 order granted a continuance."
+    ],
+    "collection": {
+      "claimCents": 1436252,
+      "outcome": "None listed",
+      "defaultOrders": [
+        {
+          "date": "2024-09-24",
+          "ground": "Failure to appear",
+          "document": 28394467
+        }
+      ]
+    }
+  },
+  {
+    "id": "ct-hhd-24-6191799",
+    "name": "Sunrun Installation Services v. Williams",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Hartford",
+    "dockets": [
+      "HHD-CV24-6191799-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court order",
+    "eventDate": "2026-02-05",
+    "eventLabel": "Stipulated judgment",
+    "summary": "Sunrun Installation Services sought $18,286.00. The court entered judgment by agreement for $18,757.00.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-09-24",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV246191799S"
+      ],
+      [
+        "2024-09-24 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28400956"
+      ],
+      [
+        "2026-02-05 · 113.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31920341"
+      ],
+      [
+        "2024-12-09 · 101.86 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=28919598"
+      ],
+      [
+        "2025-07-01 · 103.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30365971"
+      ],
+      [
+        "2025-07-29 · 104.00 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30563016"
+      ],
+      [
+        "2025-09-23 · 105.86 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30960924"
+      ],
+      [
+        "2026-01-06 · 108.00 · Affidavit of debt",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31699129"
+      ],
+      [
+        "2026-01-07 · 110.86 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31706710"
+      ],
+      [
+        "2026-01-09 · 111.86 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31726911"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The clerk granted a default for failure to plead on 2024-12-09. A default alone does not set damages.",
+      "Paragraph 6 of the affidavit gives $51,702.80. Paragraph 11 agrees with the complaint’s $18,286. The stipulation adds $471 in costs."
+    ],
+    "collection": {
+      "claimCents": 1828600,
+      "outcome": "Stipulated",
+      "defaultOrders": [
+        {
+          "date": "2024-12-09",
+          "ground": "Failure to plead",
+          "document": 28919598
+        }
+      ],
+      "judgmentCents": 1875700
+    }
+  },
+  {
+    "id": "ct-hhb-25-6093483",
+    "name": "Sunrun Installation Services v. Withington",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Britain",
+    "dockets": [
+      "HHB-CV25-6093483-S"
+    ],
+    "topic": "Collections by Sunrun",
+    "evidence": "Court filing",
+    "eventDate": "2025-02-21",
+    "eventLabel": "Complaint filed",
+    "summary": "Sunrun Installation Services sought $32,547.67. The docket showed no overall disposition in the December 30, 2026 review.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-02-21",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV256093483S"
+      ],
+      [
+        "2025-02-21 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29420136"
+      ]
+    ],
+    "related": null,
+    "collection": {
+      "claimCents": 3254767,
+      "outcome": "None listed",
+      "defaultOrders": []
+    }
+  },
+  {
+    "id": "ct-aan-26-6068178",
+    "name": "USAA Federal Savings Bank v. Calderon",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Milford",
+    "dockets": [
+      "AAN-CV26-6068178-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-03-16",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-03-16",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=AANCV266068178S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-aan-26-6071110",
+    "name": "PNC Bank v. DeLorenzo",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Milford",
+    "dockets": [
+      "AAN-CV26-6071110-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-11-10",
+    "eventLabel": "Foreclosure withdrawn",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-08-14",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=AANCV266071110S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-aan-26-6071541",
+    "name": "M&T Bank v. Maraczi",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Milford",
+    "dockets": [
+      "AAN-CV26-6071541-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-11-30",
+    "eventLabel": "Foreclosure withdrawn",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (successor to Vivint Solar Developer) (D-03) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-09-10",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=AANCV266071541S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-dbd-17-6021777",
+    "name": "M&T Bank v. Carlin",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Danbury",
+    "dockets": [
+      "DBD-CV17-6021777-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2024-07-30",
+    "eventLabel": "Strict foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-05) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2017-02-21",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=DBDCV176021777S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-dbd-26-6061120",
+    "name": "Lakeview Loan Servicing v. Zambrano",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Danbury",
+    "dockets": [
+      "DBD-CV26-6061120-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-09-30",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-09-30",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=DBDCV266061120S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-fbt-18-6080897",
+    "name": "Nationstar Mortgage v. Trombetta",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Bridgeport",
+    "dockets": [
+      "FBT-CV18-6080897-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2019-05-20",
+    "eventLabel": "Strict foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-02) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2018-11-19",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FBTCV186080897S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-fbt-19-6083428",
+    "name": "Water Pollution Control Authority for the City of Bridgeport v. Rodriguez",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Bridgeport",
+    "dockets": [
+      "FBT-CV19-6083428-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2021-07-28",
+    "eventLabel": "Administrative closure pending final disposition",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-05) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2019-02-19",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FBTCV196083428S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-fbt-21-6105018",
+    "name": "Wilmington Savings Fund Society v. Petropoulos",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Bridgeport",
+    "dockets": [
+      "FBT-CV21-6105018-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Court filing",
+    "eventDate": "2025-09-15",
+    "eventLabel": "Strict foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-06) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2021-03-29",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FBTCV216105018S"
+      ],
+      [
+        "2021-04-29 · 105.00 · Sunrun’s answer and special defense",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=20638144"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-fbt-23-6124245",
+    "name": "TLOA of CT v. Serna",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Bridgeport",
+    "dockets": [
+      "FBT-CV23-6124245-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2024-09-16",
+    "eventLabel": "Administrative closure pending final disposition",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-05) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2023-05-23",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FBTCV236124245S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-fbt-23-6126011",
+    "name": "Water Pollution Control Authority for the City of Bridgeport v. Kranwinkel",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Bridgeport",
+    "dockets": [
+      "FBT-CV23-6126011-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2024-03-12",
+    "eventLabel": "Administrative closure pending final disposition",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-07) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2023-08-01",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FBTCV236126011S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-fbt-25-6147124",
+    "name": "AmeriHome Mortgage Company v. Perez",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Bridgeport",
+    "dockets": [
+      "FBT-CV25-6147124-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Court filing",
+    "eventDate": "2026-01-13",
+    "eventLabel": "Default against Sunrun",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-02) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-05-28",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FBTCV256147124S"
+      ],
+      [
+        "2025-05-28 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30118272"
+      ],
+      [
+        "2026-01-05 · 113.00 · Motion for default",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31683979"
+      ],
+      [
+        "2026-01-13 · 113.10 · Clerk’s order on default motion",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31751568"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "AmeriHome’s complaint reports a $20,000 Sunrun judgment lien plus costs on page 4. That amount matches the Perez stipulation. The clerk entered a default against Sunrun for failure to appear in this foreclosure on January 13, 2026."
+    ]
+  },
+  {
+    "id": "ct-fbt-25-6147755",
+    "name": "CSMC 2018-RPL3 Trust v. Williams Siler",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Bridgeport",
+    "dockets": [
+      "FBT-CV25-6147755-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-03-23",
+    "eventLabel": "Strict foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-02) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-06-17",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FBTCV256147755S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-fbt-25-6151695",
+    "name": "Lakeview Loan Servicing v. Powell",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Bridgeport",
+    "dockets": [
+      "FBT-CV25-6151695-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2025-10-06",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-04) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-10-06",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FBTCV256151695S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-fbt-26-6164805",
+    "name": "KeyBank v. Blumberg",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Bridgeport",
+    "dockets": [
+      "FBT-CV26-6164805-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-09-21",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-02) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-09-21",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FBTCV266164805S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-fst-22-6057260",
+    "name": "HSBC Bank USA v. Troy",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Stamford",
+    "dockets": [
+      "FST-CV22-6057260-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2022-07-01",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-04) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2022-07-01",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FSTCV226057260S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-fst-26-6081469",
+    "name": "Legacy Mortgage Asset Trust v. Deveaux",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Stamford",
+    "dockets": [
+      "FST-CV26-6081469-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-06-04",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-06-04",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FSTCV266081469S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhb-16-6033939",
+    "name": "Wells Fargo Financial America v. Ruquist",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Britain",
+    "dockets": [
+      "HHB-CV16-6033939-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2017-05-23",
+    "eventLabel": "Supplemental judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-05) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2016-07-05",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV166033939S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhb-17-6039937",
+    "name": "loanDepot.com v. Rosario",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Britain",
+    "dockets": [
+      "HHB-CV17-6039937-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2019-08-19",
+    "eventLabel": "Strict foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-02) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2017-10-10",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV176039937S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhb-17-6040126",
+    "name": "Wells Fargo Bank v. Pagan",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Britain",
+    "dockets": [
+      "HHB-CV17-6040126-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2019-04-08",
+    "eventLabel": "Supplemental judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-02) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2017-10-20",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV176040126S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhb-18-6043278",
+    "name": "The Money Source v. Robarge",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Britain",
+    "dockets": [
+      "HHB-CV18-6043278-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2018-07-23",
+    "eventLabel": "Strict foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-02) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2018-03-19",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV186043278S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhb-18-6043526",
+    "name": "Connecticut Housing Finance Authority v. Bittner",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Britain",
+    "dockets": [
+      "HHB-CV18-6043526-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2019-01-28",
+    "eventLabel": "Strict foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-02) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2018-03-28",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV186043526S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhb-19-6056509",
+    "name": "Idaho Housing and Finance Association v. McLain",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Britain",
+    "dockets": [
+      "HHB-CV19-6056509-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2021-10-04",
+    "eventLabel": "Judgment without trial",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-04) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2019-11-18",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV196056509S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhb-20-6058593",
+    "name": "Federal Home Loan Mortgage Corporation v. Doyle",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Britain",
+    "dockets": [
+      "HHB-CV20-6058593-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Court filing",
+    "eventDate": "2021-09-13",
+    "eventLabel": "Strict foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-06) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2020-02-25",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV206058593S"
+      ],
+      [
+        "2020-03-24 · 103.00 · Sunrun’s answer and special defense",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=18945142"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhb-25-6092612",
+    "name": "Select Portfolio Servicing v. Jones",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Britain",
+    "dockets": [
+      "HHB-CV25-6092612-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-04-02",
+    "eventLabel": "Satisfaction of foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-05) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-01-16",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV256092612S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhb-26-6102435",
+    "name": "U.S. Bank Trust Company v. McDew",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Britain",
+    "dockets": [
+      "HHB-CV26-6102435-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-09-03",
+    "eventLabel": "Foreclosure withdrawn",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-02) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-01-09",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV266102435S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhd-17-6081749",
+    "name": "AmeriSave Mortgage Corporation v. West",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Hartford",
+    "dockets": [
+      "HHD-CV17-6081749-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2017-12-11",
+    "eventLabel": "Strict foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-04) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2017-09-05",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV176081749S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhd-26-6219287",
+    "name": "Dutch Point Credit Union v. Dunn",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Hartford",
+    "dockets": [
+      "HHD-CV26-6219287-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-02-10",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-04) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-02-10",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV266219287S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhd-26-6219447",
+    "name": "Federal Home Loan Mortgage Corporation v. Baker",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Hartford",
+    "dockets": [
+      "HHD-CV26-6219447-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-02-13",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-02-13",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV266219447S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhd-26-6222147",
+    "name": "Rocket Mortgage v. Merolus",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Hartford",
+    "dockets": [
+      "HHD-CV26-6222147-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-11-24",
+    "eventLabel": "Foreclosure withdrawn",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-03-31",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV266222147S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhd-26-6229732",
+    "name": "M&T Bank v. Lewis",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Hartford",
+    "dockets": [
+      "HHD-CV26-6229732-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Court filing",
+    "eventDate": "2026-08-12",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun Installation Services (D-05) and Sunrun, Inc. (D-04) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-08-12",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV266229732S"
+      ],
+      [
+        "2026-08-12 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33315592"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "Page 3 of the complaint lists a financing statement and a separate $42,439.44 judgment lien. Only the lien matches the Lewis collection judgment."
+    ]
+  },
+  {
+    "id": "ct-hhd-26-6234116",
+    "name": "Federal Home Loan Mortgage Corporation v. Jerr",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Hartford",
+    "dockets": [
+      "HHD-CV26-6234116-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-11-23",
+    "eventLabel": "Foreclosure withdrawn",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-04) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-10-28",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV266234116S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhd-26-6235117",
+    "name": "Planet Home Lending v. Lee",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Hartford",
+    "dockets": [
+      "HHD-CV26-6235117-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-11-12",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-11-12",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV266235117S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-knl-26-6080610",
+    "name": "Cascade Funding Mortgage Trust 2024-RM5 v. the heirs of Schmidt and others",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New London",
+    "dockets": [
+      "KNL-CV26-6080610-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-09-22",
+    "eventLabel": "Foreclosure withdrawn",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-02-02",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=KNLCV266080610S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-mmx-18-6021545",
+    "name": "Federal National Mortgage Association v. Botti",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Middletown",
+    "dockets": [
+      "MMX-CV18-6021545-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2019-01-02",
+    "eventLabel": "Strict foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2018-06-14",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=MMXCV186021545S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-mmx-19-6024373",
+    "name": "Citizens Bank v. Avena",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Middletown",
+    "dockets": [
+      "MMX-CV19-6024373-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2020-02-03",
+    "eventLabel": "Strict foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-02) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2019-03-22",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=MMXCV196024373S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-mmx-26-6048420",
+    "name": "Citibank v. Papageorgiou",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Middletown",
+    "dockets": [
+      "MMX-CV26-6048420-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-08-06",
+    "eventLabel": "Foreclosure withdrawn",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-04) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-01-20",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=MMXCV266048420S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-nnh-17-6070379",
+    "name": "Sun West Mortgage Company v. Bruce",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Haven",
+    "dockets": [
+      "NNH-CV17-6070379-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2017-12-04",
+    "eventLabel": "Strict foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-02) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2017-05-12",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNHCV176070379S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-nnh-19-6089235",
+    "name": "U.S. Bank v. Mestre",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Haven",
+    "dockets": [
+      "NNH-CV19-6089235-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2024-05-29",
+    "eventLabel": "Administrative closure pending final disposition",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2019-02-19",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNHCV196089235S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-nnh-25-6156550",
+    "name": "U.S. Bank v. Pirrotta",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Haven",
+    "dockets": [
+      "NNH-CV25-6156550-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2025-05-30",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (successor to Vivint Solar Developer) (D-03) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-05-30",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNHCV256156550S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-nnh-25-6158475",
+    "name": "Newtown Savings Bank v. Day",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Haven",
+    "dockets": [
+      "NNH-CV25-6158475-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-04-27",
+    "eventLabel": "Foreclosure withdrawn",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-02) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-07-22",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNHCV256158475S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-nnh-26-6165033",
+    "name": "U.S. Bank Trust Company v. Damberg",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Haven",
+    "dockets": [
+      "NNH-CV26-6165033-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-01-20",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-01-20",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNHCV266165033S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-nnh-26-6169307",
+    "name": "Planet Home Lending v. Lopez-Rivera",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Haven",
+    "dockets": [
+      "NNH-CV26-6169307-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-12-01",
+    "eventLabel": "Foreclosure withdrawn",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-02) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-05-01",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNHCV266169307S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-nnh-26-6170158",
+    "name": "Selene Finance v. Withington",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Haven",
+    "dockets": [
+      "NNH-CV26-6170158-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Court filing",
+    "eventDate": "2026-05-26",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-05-26",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNHCV266170158S"
+      ],
+      [
+        "2026-05-26 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=32734288"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "Page 2 of the complaint identifies a UCC filing on solar equipment. This does not establish a Sunrun money judgment."
+    ]
+  },
+  {
+    "id": "ct-nnh-26-6172879",
+    "name": "Rocket Mortgage v. Bentley",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Haven",
+    "dockets": [
+      "NNH-CV26-6172879-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Court filing",
+    "eventDate": "2026-07-30",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-06) and Sunrun Installations Service (D-05) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-07-30",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNHCV266172879S"
+      ],
+      [
+        "2026-07-30 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33223740"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "Page 4 of the complaint names the Bentley collection defendant and reports a $60,030.50 judgment lien matching the collection award. The abbreviated foreclosure caption names a different Bentley."
+    ]
+  },
+  {
+    "id": "ct-nnh-26-6173233",
+    "name": "Deutsche Bank National Trust Company v. Green",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Haven",
+    "dockets": [
+      "NNH-CV26-6173233-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-10-22",
+    "eventLabel": "Foreclosure withdrawn",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-08) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-08-11",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNHCV266173233S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-nnh-26-6175592",
+    "name": "Freedom Mortgage Corporation v. Derricott",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Haven",
+    "dockets": [
+      "NNH-CV26-6175592-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-10-08",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-05) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-10-08",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNHCV266175592S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-nnh-26-6175633",
+    "name": "Select Portfolio Servicing v. Nkrumah",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Haven",
+    "dockets": [
+      "NNH-CV26-6175633-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-10-08",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-04) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-10-08",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNHCV266175633S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-nni-19-6016352",
+    "name": "Webster Bank v. Patenaude",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Meriden",
+    "dockets": [
+      "NNI-CV19-6016352-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2021-02-01",
+    "eventLabel": "Supplemental judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2019-03-20",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=NNICV196016352S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-ttd-24-6031109",
+    "name": "Nationstar Mortgage v. Foley",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Rockville",
+    "dockets": [
+      "TTD-CV24-6031109-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-11-23",
+    "eventLabel": "Foreclosure withdrawn",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2024-10-09",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=TTDCV246031109S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-ttd-26-6037193",
+    "name": "Wilmington Savings Fund Society v. 3D Realty Contractors LLC",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Rockville",
+    "dockets": [
+      "TTD-CV26-6037193-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-07-14",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-04) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-07-14",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=TTDCV266037193S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-ttd-27-6038752",
+    "name": "PennyMac Loan Services v. Getz",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Rockville",
+    "dockets": [
+      "TTD-CV27-6038752-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-12-23",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-02) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-12-23",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=TTDCV276038752S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-uwy-17-6033430",
+    "name": "Wells Fargo Bank v. Heroux",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Waterbury",
+    "dockets": [
+      "UWY-CV17-6033430-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2019-04-07",
+    "eventLabel": "Supplemental judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-09) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2017-01-23",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=UWYCV176033430S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-uwy-17-6038086",
+    "name": "New Penn Financial v. McKeon",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Waterbury",
+    "dockets": [
+      "UWY-CV17-6038086-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2019-11-04",
+    "eventLabel": "Strict foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2018-01-11",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=UWYCV176038086S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-uwy-18-6044895",
+    "name": "Towd Point Mortgage Trust 2017-FRE2 v. Callanan",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Waterbury",
+    "dockets": [
+      "UWY-CV18-6044895-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2019-07-22",
+    "eventLabel": "Strict foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-04) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2018-12-10",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=UWYCV186044895S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-uwy-21-6062682",
+    "name": "Thomaston Savings Bank v. Brittain",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Waterbury",
+    "dockets": [
+      "UWY-CV21-6062682-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2023-08-21",
+    "eventLabel": "Supplemental judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-02) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2021-10-13",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=UWYCV216062682S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-uwy-22-6067403",
+    "name": "Reverse Mortgage Funding v. Jensen",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Waterbury",
+    "dockets": [
+      "UWY-CV22-6067403-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2024-06-03",
+    "eventLabel": "Supplemental judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-03) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2022-09-26",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=UWYCV226067403S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-wwm-18-6013174",
+    "name": "Idaho Housing and Finance Association v. McCollum",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Putnam",
+    "dockets": [
+      "WWM-CV18-6013174-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2019-04-22",
+    "eventLabel": "Strict foreclosure judgment",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-04) among the defendants. The disposition covers the foreclosure as a whole. It establishes no separate award to Sunrun.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2018-01-29",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=WWMCV186013174S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-wwm-25-6034477",
+    "name": "UMB Bank v. Allen",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Putnam",
+    "dockets": [
+      "WWM-CV25-6034477-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2025-08-28",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-04) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-08-28",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=WWMCV256034477S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-wwm-26-6036867",
+    "name": "Dime Bank v. Winters",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Putnam",
+    "dockets": [
+      "WWM-CV26-6036867-S"
+    ],
+    "topic": "Foreclosures naming Sunrun",
+    "evidence": "Docket only",
+    "eventDate": "2026-04-09",
+    "eventLabel": "Foreclosure filed",
+    "summary": "The foreclosure docket lists Sunrun, Inc. (D-05) among the defendants. The overall disposition field was blank at review. This listing alone gives no reason to attribute the foreclosure to a solar debt.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-04-09",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=WWMCV266036867S"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhb-18-6043548",
+    "name": "Gilliam v. Gayle",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, New Britain",
+    "dockets": [
+      "HHB-CV18-6043548-S"
+    ],
+    "topic": "Personal injury and apportionment",
+    "evidence": "Court order",
+    "eventDate": "2020-02-07",
+    "eventLabel": "Decision on claims against Sunrun",
+    "summary": "A mail carrier alleged an injury from falling snow or ice. The homeowner sought to allocate responsibility to Sunrun over the solar installation. The court held that the 120-day limit had expired and dismissed the claims against Sunrun for lack of personal jurisdiction. It did not determine what caused the injury.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2018-03-29",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV186043548S"
+      ],
+      [
+        "2020-02-07 · 152.00 · Memorandum explaining dismissal of claims against Sunrun",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=18670618"
+      ],
+      [
+        "2020-01-27 · 136.01 · Order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=18670623"
+      ],
+      [
+        "2019-10-24 · 133.00 · Summons and complaint for apportionment",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=18001047"
+      ],
+      [
+        "2019-11-27 · 136.00 · Motion to dismiss",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=18226495"
+      ],
+      [
+        "2020-01-23 · 149.00 · Reply to Gayle’s objection to Sunrun’s motion to dismiss",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=18565615"
+      ],
+      [
+        "2020-01-23 · 150.00 · Reply to Gilliam’s objection to Sunrun’s motion to dismiss",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=18565654"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The portal separately records a September 24, 2020 dismissal for the overall action."
+    ]
+  },
+  {
+    "id": "ct-fbt-25-6141966",
+    "name": "Hogarth v. Sunrun",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Bridgeport",
+    "dockets": [
+      "FBT-CV25-6141966-S"
+    ],
+    "topic": "Employment and arbitration",
+    "evidence": "Court order",
+    "eventDate": "2026-01-09",
+    "eventLabel": "Arbitration order",
+    "summary": "Hogarth alleged that Sunrun terminated him after he sought workers’ compensation for an on-the-job injury. The court compelled arbitration and stayed the lawsuit. The order leaves the employment dispute unresolved.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2025-01-06",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=FBTCV256141966S"
+      ],
+      [
+        "2026-01-09 · 102.20 · Order compelling arbitration and staying proceedings",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=31779892"
+      ],
+      [
+        "2025-01-06 · 100.31 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29084627"
+      ],
+      [
+        "2025-02-20 · 101.00 · Answer and special defense",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29410890"
+      ],
+      [
+        "2025-04-17 · 102.00 · Motion for order",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29831458"
+      ],
+      [
+        "2025-06-17 · 104.00 · Objection to motion",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30259050"
+      ],
+      [
+        "2025-06-26 · 105.00 · Reply in support",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30325904"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ct-hhd-26-6233259",
+    "name": "Wada v. Sunrun",
+    "state": "Connecticut",
+    "court": "Connecticut Superior Court, Hartford",
+    "dockets": [
+      "HHD-CV26-6233259-S"
+    ],
+    "topic": "Sales promises and system performance",
+    "evidence": "Court filing",
+    "eventDate": "2026-12-28",
+    "eventLabel": "Second extension request",
+    "summary": "Wada alleges that a sales representative promised to eliminate his Eversource bill. He says his utility costs increased and the system produced no electricity from June to October 2025. The two Sunrun defendants requested more time to respond while counsel discussed arbitration. No arbitration ruling appears in the reviewed docket.",
+    "sources": [
+      [
+        "Connecticut docket · filed 2026-10-15",
+        "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV266233259S"
+      ],
+      [
+        "2026-10-15 · Complaint",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33798746"
+      ],
+      [
+        "2026-12-28 · 102.00 · Second request to extend time to plead",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=34345458"
+      ],
+      [
+        "2026-10-15 · Summons",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33798745"
+      ],
+      [
+        "2026-10-15 · 100.30 · Return of service",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33798747"
+      ],
+      [
+        "2026-10-22 · Appearance",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33851799"
+      ],
+      [
+        "2026-11-23 · 101.00 · First request to extend time to plead",
+        "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=34095995"
+      ]
+    ],
+    "related": null,
+    "evidenceNotes": [
+      "The complaint attributes the sales presentation to Nelson Algarin. Count Two, paragraph 19, describes later conversations with Chandler Anderson about rising costs. The text also uses the spelling Andersen. The agent is not a named defendant.",
+      "The complaint identifies contractor registration HIC.0642655. The December motion requests an extension to January 27, 2027. Its heading says HHB, while the Hartford docket uses HHD."
+    ]
+  },
+  {
+    "id": "lopresti-v-certified-media-ma",
+    "name": "LoPresti v. Certified Media LLC",
+    "state": "Massachusetts",
+    "court": "U.S. District Court, District of Massachusetts",
+    "dockets": [
+      "1:25-cv-13658"
+    ],
+    "topic": "Telemarketing",
+    "evidence": "Court filing",
+    "filedDate": "2025-12-03",
+    "eventDate": "2026-09-17",
+    "eventLabel": "Voluntary dismissal notice listed",
+    "summary": "Certified Media is the defendant. Sunrun is mentioned as a source of discovery in a separate California lawsuit. LoPresti alleges that Sunrun identified Certified Media as the sender of marketing texts. The Massachusetts docket lists a voluntary dismissal notice.",
+    "sources": [
+      [
+        "Complaint, ¶¶ 46–47 (RECAP PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.mad.292594/gov.uscourts.mad.292594.1.0.pdf#page=11"
+      ],
+      [
+        "ECF 5 · notice of voluntary dismissal (docket only)",
+        "https://www.courtlistener.com/docket/71989409/5/lopresti-v-certified-media-llc/"
+      ],
+      [
+        "Separate California judgment involving Sunrun",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.442809/gov.uscourts.cand.442809.28.0.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ma-dpu-17-05-b",
+    "name": "Eversource distribution rates, D.P.U. 17-05",
+    "state": "Massachusetts",
+    "court": "Massachusetts Department of Public Utilities",
+    "dockets": [],
+    "topic": "Utility proceedings",
+    "evidence": "Official agency record",
+    "eventDate": "2018-01-05",
+    "eventLabel": "Department order",
+    "summary": "Sunrun and the Energy Freedom Coalition of America submitted expert testimony on the utility’s rate design. The 17-05-B order discusses proposals for charges to net metering customers. This is a utility rate proceeding. Sunrun participated as a party. This entry records no enforcement action against it.",
+    "sources": [
+      [
+        "Department order (PDF), see pp. 9, 128, 170",
+        "https://www.mass.gov/doc/dpu-17-05-b/download"
+      ],
+      [
+        "May 26, 2017 testimony on behalf of Sunrun and EFCA (expert firm copy)",
+        "https://www.synapse-energy.com/sites/default/files/Woolf-Whited-Sunrun-Surrebuttal-17-003.pdf"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ma-dpu-21-120",
+    "name": "Massachusetts efficiency plans, D.P.U. 21-120 through 21-129",
+    "state": "Massachusetts",
+    "court": "Massachusetts Department of Public Utilities",
+    "dockets": [],
+    "topic": "Utility proceedings",
+    "evidence": "Official agency record",
+    "eventDate": "2022-01-31",
+    "eventLabel": "Department order",
+    "summary": "The Department of Public Utilities granted Sunrun full participation in four proceedings, 21-126 through 21-129, on the 2022–2024 energy efficiency plans. The order describes the extent of its participation on PDF page 16. Sunrun participated as a party. This entry records no enforcement action against it.",
+    "sources": [
+      [
+        "Department order (PDF), see p. 16",
+        "https://www.mass.gov/doc/2022-2024-three-year-energy-efficiency-plans-order/download"
+      ]
+    ],
+    "related": null
+  },
+  {
+    "id": "ma-dpu-24-140",
+    "name": "Massachusetts efficiency plans, D.P.U. 24-140 through 24-149",
+    "state": "Massachusetts",
+    "court": "Massachusetts Department of Public Utilities",
+    "dockets": [],
+    "topic": "Utility proceedings",
+    "evidence": "Official agency record",
+    "eventDate": "2025-02-28",
+    "eventLabel": "Department order",
+    "summary": "The department lists Sunrun as a full intervenor in the proceedings on the 2025–2027 energy efficiency plans. See PDF pages 16–17 for the list of parties. Sunrun participated as a party. This entry records no enforcement action against it.",
+    "sources": [
+      [
+        "Department order (PDF), see pp. 16, 17",
+        "https://www.mass.gov/doc/2025-2027-three-year-energy-efficiency-plans-order/download"
+      ]
+    ],
+    "related": null
+  }
+]

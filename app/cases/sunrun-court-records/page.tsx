@@ -126,6 +126,8 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           <dl>
             <dt>Court order</dt><dd>A filed decision, order, or court-approved agreement.</dd>
             <dt>Court filing</dt><dd>A document filed in the case, not a ruling.</dd>
+            <dt>Collections by Sunrun</dt><dd>Sunrun filed these suits. A default can precede a dismissal or withdrawal. A judgment records the amount awarded. The index does not track actual payments.</dd>
+            <dt>Foreclosures naming Sunrun</dt><dd>Other parties filed these cases. Sunrun appears as a defendant. A reported judgment lien may overlap a collection judgment.</dd>
             <dt>Historical Vivint Solar case</dt><dd>These records concern Vivint Solar transactions before the acquisition. The original proceedings did not name Sunrun. Only entries with a court docket count toward the historical case total.</dd>
             <dt>Tentative ruling</dt><dd>A proposed decision, not a verified final order.</dd>
             <dt>Docket only or docket reference</dt><dd>A docket can list a filing date or a court action even when the full document is unavailable. A closure date alone does not explain how a dispute ended.</dd>
