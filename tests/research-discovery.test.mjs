@@ -43,7 +43,7 @@ test("site search puts matching reports and case guides first", async () => {
     ["everbright solar lawsuit california", report],
     ["sunrun lawsuit 2026", "/cases/sunrun/2026"],
     ["vivint sunrun lawsuit", "/cases/sunrun/vivint"],
-    ["sunrun diaz valerio pereira", "/cases/sunrun/new-jersey"],
+    ["sunrun new jersey signature disputes", "/cases/sunrun/new-jersey"],
   ]) {
     const html = await render("/search?q=" + encodeURIComponent(query));
     const first = html.match(/<article\b[^>]*>[\s\S]*?<\/article>/)?.[0] ?? "";

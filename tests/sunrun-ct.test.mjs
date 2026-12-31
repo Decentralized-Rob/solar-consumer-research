@@ -47,7 +47,7 @@ test("judgments are counted once and mortgage complaints never contribute awards
   assert.equal(sum(cases,"judgmentCents"),47706908);
 });
 
-test("Taggart, Steins and the state case distinguish outcomes and missing records", () => {
+test("The collection suit, registration dispute and the state case distinguish outcomes and missing records", () => {
   const [tag] = filterCourtRecords({q:"DBD-CV-25-6053338-S"});
   assert.equal(tag.collection.outcome,"Withdrawn");
   assert.equal(tag.collection.judgmentCents,undefined);
@@ -65,7 +65,7 @@ test("Taggart, Steins and the state case distinguish outcomes and missing record
   assert.equal(ag.statePayment.amountCents,30000000);
   assert.equal(ag.statePayment.judgmentDate,"2026-10-26");
   assert.equal(ag.eventLabel,"Default against Bright Planet only");
-  assert.ok(filterCourtRecords({q:"Chandler Anderson"}).some(r=> r.name === "Wada v. Sunrun"));
+  assert.ok(filterCourtRecords({q:"Chandler Anderson"}).some(r=> r.dockets.includes("HHD-CV26-6233259-S")));
 });
 
 test("the December 30 appearance categories partition the 32 collection dockets", () => {
@@ -82,7 +82,7 @@ test("the December 30 appearance categories partition the 32 collection dockets"
   assert.equal(absent.length,11);
   assert.ok(absent.every(r=>r.collection.defaultOrders.at(-1)?.ground==="Failure to appear" && r.collection.outcome==="Damages hearing"));
   assert.equal(absent.reduce((n,r)=>n+r.collection.judgmentCents,0),31501687);
-  assert.equal(rows.find(r=>r.name.endsWith("Taggart")).collection.appearance,"Self-represented");
+  assert.equal(rows.find(r=>r.dockets.includes("DBD-CV25-6053338-S")).collection.appearance,"Self-represented");
 });
 
 test("the Connecticut summary separates judgments, earlier defaults and overlapping liens", async () => {

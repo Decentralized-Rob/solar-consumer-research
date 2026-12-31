@@ -34,7 +34,7 @@ export function ConnecticutCollections({ expanded }: { expanded: boolean }) {
             <a href={l.complaintUrl}>Complaint, p. {l.page}</a>
           </li>
         )}</ul>
-        <p>The Perez complaint also mentions costs without stating an amount. SCR counted only the matching $20,000. These filings do not establish that the solar debts caused the foreclosures or that the liens remain outstanding.</p>
+        <p>The complaint in FBT-CV25-6147124-S also mentions costs without stating an amount. SCR counted only the matching $20,000. These filings do not establish that the solar debts caused the foreclosures or that the liens remain outstanding.</p>
         <Link href={collectionPath + "#court-results"}>See all {review.cases} collection cases and sources</Link>
       </div>
     </details>
