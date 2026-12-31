@@ -205,6 +205,46 @@ export const researchStories: ResearchStory[] = ([
   featured: false,
 },
   {
+  id: "sunrun-credit-losses-motley-fool-review",
+  slug: "sunrun-credit-losses-motley-fool-review",
+  href: "/research/sunrun-credit-losses-motley-fool-review",
+  title: "The Motley Fool Gave Sunrun Investors Three Key Insights. We Found a Fourth.",
+  deck: "Sunrun’s allowance for credit losses nearly tripled in four years, from $12.5 million to $35.7 million. How much came from unpaid homeowner bills?",
+  summary:
+    "Sunrun expects to collect less of each dollar it’s owed. We checked The Motley Fool’s review against five years of filings and two states’ complaint records.",
+  seoTitle: "Sunrun Credit Losses and Defaults: What The Motley Fool Missed",
+  seoDescription:
+    "Sunrun’s credit loss allowance rose from $12.5 million to $35.7 million in four years. SCR checks The Motley Fool’s Q3 review against five Sunrun filings.",
+  keywords: [
+    "Sunrun credit losses",
+    "Sunrun default rates",
+    "Sunrun affiliate sales",
+    "Sunrun Q3 2026 earnings",
+    "Sunrun consumer complaints",
+    "The Motley Fool",
+  ],
+  openGraphTitle: "The Motley Fool Gave Sunrun Investors Three Key Insights. We Found a Fourth.",
+  socialDescription:
+    "Sunrun estimated credit losses of $6.82 per $100 of receivables in September 2025. A year later it was $10.95. What can the filings tell us about unpaid bills?",
+  twitterDescription:
+    "Five years of Sunrun filings show a growing allowance for unpaid bills. We checked what the figures tell us about customer defaults.",
+  publishedAt: "January 5, 2027",
+  datePublished: "2027-01-05",
+  dateModified: "2027-01-05",
+  stateCodes: ["MA", "IL"],
+  companies: ["Sunrun"],
+  topics: [
+    "Sunrun credit losses",
+    "customer defaults",
+    "solar complaints",
+    "Sunrun earnings",
+    "The Motley Fool",
+  ],
+  author: "Solar Consumer Research",
+  section: "Research",
+  featured: true,
+},
+  {
   id: "sunrun-freedom-forever-bankruptcy-cash-outlook",
   slug: "sunrun-freedom-forever-bankruptcy-cash-outlook",
   href: "/research/sunrun-freedom-forever-bankruptcy-cash-outlook",

@@ -8,17 +8,18 @@ import { article as article5 } from "./solar-sales-financing-after-complaint";
 import { article as article6 } from "./sunrun-25-year-solar-contracts";
 import { article as article7 } from "./sunrun-38-billion-contract-validity";
 import { article as article8 } from "./sunrun-complaints-what-to-check";
-import { article as article9 } from "./sunrun-freedom-forever-bankruptcy-cash-outlook";
-import { article as article10 } from "./sunrun-home-depot-sales-home-visit";
-import { article as article11 } from "./sunrun-mishler-roofing-lawsuit";
-import { article as article12 } from "./sunrun-new-jersey-complaints-lawsuits";
-import { article as article13 } from "./sunrun-parra-roof-arbitration";
-import { article as article14 } from "./sunrun-q3-2026-earnings";
-import { article as article15 } from "./sunrun-sales-controls-investor-reporting";
-import { article as article16 } from "./sunrun-sec-filings-contractor-risk";
-import { article as article17 } from "./sunrun-solar-design-changes-change-orders";
-import { article as article18 } from "./sunrun-stock-decline-consumer-protection-2026";
-import { article as article19 } from "./titan-solar-power-loan-holder-rule";
+import { article as article9 } from "./sunrun-credit-losses-motley-fool-review";
+import { article as article10 } from "./sunrun-freedom-forever-bankruptcy-cash-outlook";
+import { article as article11 } from "./sunrun-home-depot-sales-home-visit";
+import { article as article12 } from "./sunrun-mishler-roofing-lawsuit";
+import { article as article13 } from "./sunrun-new-jersey-complaints-lawsuits";
+import { article as article14 } from "./sunrun-parra-roof-arbitration";
+import { article as article15 } from "./sunrun-q3-2026-earnings";
+import { article as article16 } from "./sunrun-sales-controls-investor-reporting";
+import { article as article17 } from "./sunrun-sec-filings-contractor-risk";
+import { article as article18 } from "./sunrun-solar-design-changes-change-orders";
+import { article as article19 } from "./sunrun-stock-decline-consumer-protection-2026";
+import { article as article20 } from "./titan-solar-power-loan-holder-rule";
 
 const discoveredArticles = [
   article0,
@@ -41,6 +42,7 @@ const discoveredArticles = [
   article17,
   article18,
   article19,
+  article20,
 ];
 
 export const researchArticles = new Map(
