@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!state) return {};
 
   if (state.code === "AZ") {
-    const title = "Arizona Solar Complaints: Sunrun Settlement & State Rules";
-    const description = "Arizona solar complaint routes, Sunrun and Vivint Solar settlement terms, contractor complaints, contract disclosures, warranty rules, interconnection and official state sources.";
+    const title = "Arizona Solar Complaints: Contractor Help & Sunrun Settlement";
+    const description = "Find where to report Arizona solar sales or installation problems, what records to keep and how to check the Sunrun settlement for roof work or a home sale.";
     return {
       title,
       description,
@@ -135,8 +135,18 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const complaintRoute = consumerProtectionByState[state.code];
   const caseReference = getStateSolarCase(state.code);
   const titanReference = getTitanStateBankruptcy(state.code);
-  const title = `How to File a Solar Complaint in ${state.name} | SolarComplaint`;
-  const description = [
+  const local = {
+    MN: {
+      title: "Minnesota Solar Loan Complaints and Dealer Fees",
+      description: "Compare the cash quote with the financed price, review Minnesota’s solar lender lawsuit and request help from the Minnesota Attorney General.",
+    },
+    NY: {
+      title: "New York Solar Complaints and Disputed Contract Signatures",
+      description: "Check a solar signing record, review New York’s allegations in the Attyx case and file a goods or services complaint with the Attorney General.",
+    },
+  }[state.code];
+  const title = local?.title ?? `How to File a Solar Complaint in ${state.name} | SolarComplaint`;
+  const description = local?.description ?? [
     complaintRoute.summary,
     caseReference ? `This directory also links to a documented ${caseReference.caseType} reference.` : "",
     titanReference ? `Titan Solar Power bankruptcy and warranty resources are included for ${state.name}.` : "",

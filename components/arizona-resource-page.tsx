@@ -84,7 +84,7 @@ export function ArizonaResourcePage() {
         name: "Arizona Solar Complaints: Sunrun Settlement, State Rules and Where to File",
         description:
           "Arizona solar complaint routes, Sunrun and Vivint Solar settlement terms, contractor complaints, contract disclosures, warranties, interconnection and official state sources.",
-        dateModified: "2026-12-27",
+        dateModified: "2026-12-31",
         inLanguage: "en-US",
         spatialCoverage: { "@type": "AdministrativeArea", name: "Arizona" },
         isPartOf: { "@id": "https://solarcomplaint.com/#website" },
@@ -123,9 +123,9 @@ export function ArizonaResourcePage() {
   return (
     <InfoPage
       className="state-resource-page arizona-resource-page"
-      eyebrow="Arizona solar consumer resources · reviewed August 29, 2026"
+      eyebrow="Arizona solar consumer resources · updated December 31, 2026"
       title="Arizona Solar Complaints: Sunrun Settlement, State Rules and Where to File"
-      lede="Arizona has different complaint routes depending on the problem. This page starts with the major Arizona solar records, then shows where to file and what state law says about contracts, installation and interconnection."
+      lede="For a disputed sales promise, start with the Arizona Attorney General. For a roof leak or unfinished installation, check the Registrar of Contractors complaint process. If both happened, keep the sales documents and the dated repair photos together."
     >
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
 
@@ -133,6 +133,13 @@ export function ArizonaResourcePage() {
         <Link href="/">Home</Link>
         <Link href="/resources">State resources</Link>
         <span aria-current="page">Arizona</span>
+      </nav>
+
+      <nav className="case-question-links" aria-label="Arizona solar complaint tasks">
+        <a href="#where-to-complain">Find the filing forms</a>
+        <a href="#sunrun-settlement">Check the Sunrun settlement</a>
+        <a href="#sunrun-specific-problems-title">Roof work and home sales</a>
+        <a href="#document-checklist-title">Gather documents</a>
       </nav>
 
       <section id="arizona-record" className="state-source-section" aria-labelledby="arizona-record-title">
@@ -274,6 +281,7 @@ export function ArizonaResourcePage() {
         <div className="state-source-section-heading">
           <span>Sunrun contract issues</span>
           <h2 id="sunrun-specific-problems-title">Roof work and selling a home</h2>
+          <p>Before setting a closing date, <Link href="/guides/selling-house-leased-solar-panels">compare the paperwork for a lease transfer and a buyout</Link> with the terms in your agreement.</p>
         </div>
         <div className="state-source-grid">
           <article>

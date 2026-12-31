@@ -1,15 +1,14 @@
+import { courtTopics, directoryGroups, recordReference, topicPath } from "../../../lib/court-topics";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { InfoPage } from "../../../components/info-page";
-import { courtRecords, courtRecordStats, courtRecordsDescription, courtRecordsPath, courtRecordsTitle, courtRecordsUpdated, courtSortOptions, filterCourtRecords } from "../../../lib/sunrun-court-records";
+import { courtRecords, courtRecordStats, courtRecordsDescription, courtRecordsPath, courtRecordsTitle, courtRecordsUpdated, courtSortOptions, filterCourtRecords, firstPageCount, recordHref, reviewPagePath } from "../../../lib/sunrun-court-records";
 import { caseGuides, guidePath } from "../../../lib/sunrun-case-guides";
 import styles from "./records.module.css";
 import { ConnecticutCollections, PairedRecord } from "./collection-review";
 import { FilingDetails } from "./filing-details";
 import { LegacyRecordAnchor } from "./legacy-record-anchor";
 
-const reviewPagePath = courtRecordsPath + "?page=2";
-const firstPageCount = 5;
 const metadata: Metadata = {
   title: courtRecordsTitle,
   description: courtRecordsDescription,
@@ -17,6 +16,10 @@ const metadata: Metadata = {
   openGraph: { title: courtRecordsTitle, description: courtRecordsDescription, url: courtRecordsPath, type: "website", images: [{url: "/og.png", width: 1200, height: 630}] },
   twitter: { card: "summary_large_image", title: courtRecordsTitle, description: courtRecordsDescription, images: ["/og.png"] },
 };
+
+const directory = directoryGroups.map(group => ({
+  group, records: courtRecords.filter(r => r.group === group),
+}));
 
 const fields = [["state","State, territory or nationwide"],["topic","Issue"],["evidence","Evidence type"],["group","Record group"]] as const;
 type Filters = { group?:string|string[]; finding?:string|string[]; sort?:string|string[]; q?:string|string[]; state?:string|string[]; topic?:string|string[]; evidence?:string|string[]; page?:string|string[] };
@@ -91,9 +94,24 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
       </form>
       {!searching && (
         <nav className={styles.indexLinks} aria-label="Browse Sunrun lawsuits">
+          {courtTopics.map(t => <Link key={t.slug} href={topicPath(t.slug)}>{t.label}</Link>)}
           {caseGuides.map(guide => <Link key={guide.slug} href={guidePath(guide.slug)}>{guide.label}</Link>)}
         </nav>
       )}
+      {showMore && <details className={styles.review} id="docket-directory">
+        <summary>Browse individual and contract cases by docket</summary>
+        <div className={styles.reviewBody}>
+          <p>Choose a state and reference to jump to the filing. Search above for companion dockets and other case types.</p>
+          {directory.map(({ group, records }) => (
+            <section key={group}>
+              <h3>{group} ({records.length})</h3>
+              <ul className={styles.directory}>
+                {records.map(r => <li key={r.id}><Link prefetch={false} href={recordHref(r)}>{r.state} · {recordReference(r)}</Link></li>)}
+              </ul>
+            </section>
+          ))}
+        </div>
+      </details>}
       {!searching && <details className={styles.review}>
         <summary>Compare the records by issue and filing party</summary>
         <div className={styles.reviewBody}>
@@ -111,7 +129,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
         <h2 id="court-results">{searching ? `${results.length} ${results.length === 1 ? "result" : "results"}` : more ? `Records ${firstPageCount + 1}–${results.length} of ${results.length}` : `First ${visible.length} of ${results.length} records`}</h2>
         {visible.length ? <div className={styles.list}>{visible.map(r=><article className={styles.card} id={r.id} key={r.id} aria-labelledby={r.id+"-name"}>
           <p id={r.legacyId} className={styles.meta}>{r.historicalVivint && (r.dockets.length ? "Historical Vivint Solar case · " : "Historical Vivint Solar agency record · ")}{r.state} · {r.topic} · {r.evidence}</p>
-          <h3 id={r.id+"-name"}><Link href={(courtRecords.indexOf(r) < firstPageCount ? courtRecordsPath : reviewPagePath)+"#"+r.id}>{r.name}</Link></h3>
+          <h3 id={r.id+"-name"}><Link href={recordHref(r)}>{r.name}</Link></h3>
           <p>{r.court}{r.dockets.length ? <><br/><strong>Docket {r.dockets.length===1?"number":"numbers"}:</strong> {r.dockets.join(" · ")}</> : null}
           {r.caseReference ? <><br/><strong>Provider case reference:</strong> {r.caseReference}</> : null}
           {r.filedDate && <><br/><strong>{r.filingLabel ?? "Federal case filed"}:</strong> <time dateTime={r.filedDate}>{formatDate(r.filedDate)}</time></>}

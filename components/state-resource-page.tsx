@@ -143,7 +143,16 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
         <h2 id="consumer-protection-title">Where to file</h2>
         <a className="state-filing-link" href={consumerProtection.url} target="_blank" rel="noreferrer">{consumerProtection.title}</a>
         {state.code === "CA" && <p>For installation or contractor disputes, check the <a href="https://www.cslb.ca.gov/Consumers/Filing_A_Complaint/" target="_blank" rel="noreferrer">Contractors State License Board’s complaint instructions</a>.</p>}
-        {state.code === "MN" && <p><Link href="/goodleap/states/minnesota">Minnesota’s solar financing lawsuit and lender records</Link></p>}
+        {state.code === "MN" && <>
+          <h3>Why is the loan larger than the cash quote?</h3>
+          <p>Compare the cash price and the amount financed for the same equipment. List any down payment, extra work and fees separately. If a gap remains, ask the lender for a written breakdown. Include both versions of the price with your Minnesota complaint.</p>
+          <p>See <a href="#solar-case-title">what Minnesota alleged about dealer fees</a> and review <Link href="/goodleap/states/minnesota">Minnesota’s solar financing lawsuit and lender records</Link>.</p>
+        </>}
+        {state.code === "NY" && <>
+          <h3>What did you agree to sign?</h3>
+          <p>If you expected a quote and received a loan agreement, save the original invitation, the completed contract and the electronic signing history. Compare the dates and delivery addresses. In your New York complaint, identify the document you dispute and describe what the salesperson said it was.</p>
+          <p>Read <a href="#solar-case-title">New York’s allegations in the Attyx lawsuit</a> and see <Link href="/research/solar-sales-financing-after-complaint">how to separate a sales issue from a financing dispute</Link>.</p>
+        </>}
         {state.code === "VA" && <p><Link href="/goodleap/states/virginia">Virginia’s solar financing lawsuit and court records</Link></p>}
         {state.code === "IL" && <p>For a project in Illinois Shines, you can also <a href="https://illinoisshines.com/consumer-complaint-center/" target="_blank" rel="noreferrer">report a problem to the program</a> or review its complaint reports.</p>}
         {state.code === "MT" && <p><a href="https://dojmt.gov/wp-content/uploads/100-Consumer-Complaint-Form-1.pdf" target="_blank" rel="noreferrer">Download Montana’s consumer complaint form (PDF)</a> for mail or fax.</p>}

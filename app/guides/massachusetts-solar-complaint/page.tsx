@@ -4,7 +4,7 @@ import { InfoPage } from "../../../components/info-page";
 
 const canonicalUrl = "https://solarcomplaint.com/guides/massachusetts-solar-complaint";
 const publishedDate = "2026-09-04";
-const reviewedDate = "2026-11-24";
+const reviewedDate = "2026-12-31";
 const agoComplaintUrl = "https://www.mass.gov/how-to/file-a-consumer-complaint";
 
 export const metadata: Metadata = {
@@ -133,6 +133,8 @@ export default function MassachusettsSolarComplaintGuidePage() {
 
         <section className="info-section">
           <h2>Related SolarComplaint.com research</h2>
+          <p>Was the problem in the sales pitch, the loan or the response you received? <Link href="/research/solar-sales-financing-after-complaint">Follow the complaint from the sale through financing and follow-up</Link>.</p>
+          <p>For background on proposed Massachusetts protections, <Link href="/research/massachusetts-solar-contract-protections">compare the contract language</Link>, read <Link href="/research/massachusetts-solar-bill-hearing">where the House and Senate differed</Link> and explore <Link href="/research/massachusetts-solar-bill-section-113">the complaint data behind the Section 113 research</Link>.</p>
           <p><Link href="/companies/sunrun">Sunrun lawsuits, settlements and consumer resources</Link></p>
           <p>
             <Link href="/states/massachusetts">Massachusetts solar complaint and consumer resources</Link>

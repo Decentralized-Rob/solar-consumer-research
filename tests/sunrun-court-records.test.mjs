@@ -91,8 +91,9 @@ test("discovery links and sitemap point to the canonical index", async () => {
     const html = await response.text();
     assert.ok(html.includes(path),p);
     if (p==="/sitemap.xml") {
-      assert.equal(html.split("https://solarcomplaint.com"+path).length-1,1);
-      assert.ok(!html.includes(path+"?"));
+      const entries = [...html.matchAll(/<loc>https:\/\/solarcomplaint\.com([^<]+)<\/loc>/g)]
+        .map(m => m[1]).filter(url => url.startsWith(path));
+      assert.deepEqual(entries.sort(), ["", "?page=2", "/arbitration", "/collections", "/disputed-signatures"].map(s => path + s).sort());
     }
   }
 });

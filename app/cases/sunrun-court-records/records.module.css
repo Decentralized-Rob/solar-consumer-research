@@ -59,3 +59,9 @@
 .liens li div{display:flex;justify-content:space-between;gap:.15rem 1rem;flex-wrap:wrap;font-weight:650}
 .liens li p{margin:.3rem 0}
 .page :global(#court-results){scroll-margin-top:6rem}
+
+.references { list-style:none; padding:0; margin:0; }
+.references li { border-bottom:1px solid var(--line); padding:.65rem 0; overflow-wrap:anywhere; }
+.references a { color:#0c606c; font-weight:650; text-underline-offset:.2em; }
+.directory { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr)); list-style:none; padding:0; }
+.directory a { display:block; padding:.55rem 0; overflow-wrap:anywhere; }
