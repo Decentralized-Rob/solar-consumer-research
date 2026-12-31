@@ -1561,18 +1561,22 @@ type CourtReview = {
   detail?: string;
   contract?: Exhibit;
   notice?: Exhibit & { electricityCents: number; makeWholeCents: number };
-  sources?: [string,string][];
+  sources?: string[][];
 };
-const reviewById = reviewData as Record<string,CourtReview>;
+const reviewById: Record<string,CourtReview> = reviewData;
 export const courtRecords = [...reviewed, ...corpus as Case[], ...northeast as Case[]].map(record => {
   const addedAt = addedById.get(record.id);
   if (!addedAt) throw new Error("Missing index publication date for " + record.id);
   const review = reviewById[record.id];
   if (!review) throw new Error("Missing review group for " + record.id);
+  const additions = (review.sources ?? []).map(([label,url,...rest]): [string,string] => {
+    if (!label || !url || rest.length) throw new Error("Invalid review source for " + record.id);
+    return [label,url];
+  });
   return {
     ...record, addedAt, group: review.group, findings: review.findings ?? [],
     reviewDetail: review.detail, contract: review.contract, notice: review.notice,
-    sources: [...record.sources, ...(review.sources ?? [])],
+    sources: [...record.sources, ...additions],
   };
 }).sort(byActivity);
 
@@ -1600,10 +1604,11 @@ export function filterCourtRecords({q="",state="",topic="",evidence="",group="",
       ...(r.evidenceNotes ?? []), ...(r.listedFilings ?? []),
       ...(r.filings ?? []).map(([label]) => label),
       ...r.sources.map(([label]) => label), ...r.dockets,
-    ].join(" ");
+    ].filter(value => value !== undefined && value !== null).map(String);
     // Match the acronym as a word, not across words like “an ad”.
-    if (terms.includes("nad") && !/\bNAD\b/i.test(fields)) return false;
-    const haystack = fold(fields);
+    if (terms.includes("nad") && !/\bNAD\b/i.test(fields.join(" "))) return false;
+    // Preserve punctuation-insensitive docket matching without joining unrelated fields.
+    const haystack = fields.map(fold).join(" ");
     return (!state || state === r.state) && (!topic || topic === r.topic) && (!evidence || evidence === r.evidence) &&
       (!group || group === r.group) && (!finding || r.findings.includes(finding)) && terms.every(t => haystack.includes(t));
   });

@@ -37,6 +37,9 @@ function readText(value: string|string[]|undefined) {
   return typeof value === "string" ? value.trim().slice(0,120) : "";
 }
 const money = new Intl.NumberFormat("en-US", {style:"currency", currency:"USD"});
+const noticeRows = courtRecords.flatMap(r => r.notice ? [r.notice] : []);
+const electricity = noticeRows.reduce((sum,n) => sum+n.electricityCents,0);
+const makeWhole = noticeRows.reduce((sum,n) => sum+n.makeWholeCents,0);
 const exhibitUrl = ({document, page}: {document:number;page:number}) =>
   "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=" + document + "#page=" + page;
 const formatDate = (date: string, timeZone = "UTC") => new Intl.DateTimeFormat("en-US",{dateStyle:"long", timeZone}).format(new Date(date));
@@ -97,7 +100,8 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           <p>Use the record group filter to separate individual claims from contract suits filed by Sunrun, foreclosures filed by other lenders, employment disputes and agency records. Each case counts once even when it has several docket numbers.</p>
           <p>Residential suits cover solar customers, people disputing consent and later owners. SCR did not verify title in every case. The separate group of individual suits with an uncertain residential link has less detail about the underlying transaction.</p>
           <p>For individual suits, SCR counts an explicit arbitration demand in an answer or a motion involving Sunrun, including agreed motions. Discussions, a contract clause alone and requests by other parties do not count. Court files cannot show how often disputes go directly to private arbitration.</p>
-          <p>In the Connecticut collection records, compare the <Link href={courtRecordsPath+"?finding=Itemized+deactivation+notice"}>itemized notices</Link> with each complaint and judgment. The notices separate electricity payments from the contractual amount Sunrun calls “make-whole.” A notice does not establish how much a customer owed or paid.</p>
+          <h3>What did Sunrun bill for?</h3>
+          <p>In <Link href={courtRecordsPath+"?finding=Itemized+deactivation+notice"}>{noticeRows.length} itemized Connecticut deactivation notices</Link>, Sunrun listed {money.format(electricity/100)} for electricity and {money.format(makeWhole/100)} in contractual charges it called “make-whole.” Compare each notice with the amount sought in court. The total on a notice does not establish what a judge awarded or a customer paid.</p>
         </div>
       </details>}
       {(!searching || (!q && !selected.group && !selected.finding && !selected.evidence && (!selected.state || selected.state === "Connecticut") &&
