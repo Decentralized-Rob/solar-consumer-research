@@ -212,12 +212,16 @@ test("federal filings distinguish allegations, disputed consent and discovery", 
   }
   const [record] = filterCourtRecords({q:"QuoteWallet"});
   assert.match(record.summary,/Counsel withdrew earlier denials/);
-  assert.equal(record.eventDate,"2026-12-23");
+  assert.equal(record.eventDate,"2026-12-30");
+  assert.match(record.summary,/March 11, 2027/);
+  assert.ok(record.sources.some(([,url]) => url.endsWith("418865.108.0.pdf")));
   assert.match(record.sourceExcerpt.url,/102\.2\.pdf#page=4$/);
   const [banks] = filterCourtRecords({q:"07877"});
-  assert.equal(banks.eventDate,"2026-12-23");
-  assert.match(banks.eventLabel,/ECF 102/);
-  assert.match(banks.summary,/PDF was unavailable/);
+  assert.equal(banks.eventDate,"2026-12-29");
+  assert.match(banks.eventLabel,/ECF 103.*ECF 104/);
+  assert.match(banks.summary,/does not reopen fact discovery/);
+  assert.ok(banks.sources.some(([,url]) => url.endsWith("439158.103.0.pdf")));
+  assert.ok(banks.sources.some(([,url]) => url.endsWith("439158.104.0.pdf#page=6")));
   assert.ok(banks.sources.some(([label, url]) =>
     label.includes("ECF 102 (docket only)") &&
     url === "https://www.courtlistener.com/docket/69364576/102/banks-v-sunrun-inc/"

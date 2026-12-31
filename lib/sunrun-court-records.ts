@@ -200,8 +200,9 @@ const reviewed: Case[] = [
     ],
     "topic": "Telemarketing",
     "evidence": "Court filing",
-    "eventDate": "2026-12-23",
-    "summary": "Sunrun said Astoria Company supplied a lead from a QuoteWallet form; its former subsidiary Clean Energy Experts LLC (Solar America) used the Zeus dialing platform. Earlier discovery filings reflected the plaintiff’s denial of submitting a solar quote request. In a December 23, 2026 motion (ECF 106), plaintiff’s counsel disclosed an audit log from a July 17, 2023 retainer matching the IP address on the June 24 and July 8 web forms. Counsel withdrew earlier denials and expert reliance. The plaintiff’s representative seeks leave to withdraw the substitution motion and dismissal of her individual claims with prejudice, without prejudice to absent putative class members. Counsel noted independent challenges to consent sufficiency, admissibility and revocation. The motion is not a ruling.",
+    "eventDate": "2026-12-30",
+    "eventLabel": "ECF 108 hearing notice",
+    "summary": "Sunrun said Astoria Company supplied a lead from a QuoteWallet form; its former subsidiary Clean Energy Experts LLC (Solar America) used the Zeus dialing platform. Earlier discovery filings reflected the plaintiff’s denial of submitting a solar quote request. In a December 23, 2026 motion (ECF 106), plaintiff’s counsel disclosed an audit log from a July 17, 2023 retainer matching the IP address on the June 24 and July 8 web forms. Counsel withdrew earlier denials and expert reliance. The plaintiff’s representative seeks leave to withdraw the substitution motion and dismissal of her individual claims with prejudice, without prejudice to absent putative class members. Counsel noted independent challenges to consent sufficiency, admissibility and revocation. The motion is not a ruling. On December 30, the clerk set a March 11, 2027, 2 p.m. Pacific video hearing on ECF 106. The notice does not grant the motion or dismiss any claims.",
     "attachments": [
       "101-1 • Declaration supporting the sealing request",
       "101-2 • Proposed sealing order",
@@ -212,6 +213,10 @@ const reviewed: Case[] = [
       "106-2 • Proposed order, not signed"
     ],
     "sources": [
+      [
+        "December 30 clerk’s hearing notice, ECF 108 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.418865/gov.uscourts.cand.418865.108.0.pdf"
+      ],
       [
         "December 23 correction and motion, pages 3–8 (ECF 106 PDF)",
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.418865/gov.uscourts.cand.418865.106.0.pdf"
@@ -261,17 +266,25 @@ const reviewed: Case[] = [
       "4:24-cv-07877"
     ],
     "topic": "Telemarketing",
-    "evidence": "Court filing",
+    "evidence": "Court order",
     "filedDate": "2024-11-11",
-    "eventDate": "2026-12-23",
-    "eventLabel": "ECF 102 listed on docket",
-    "summary": "Sunrun asked for records of settlements involving other telephone marketing claims. The plaintiff objected on confidentiality and burden grounds. On December 7, 2026, Judge Peter H. Kang ordered the plaintiff to search for and produce responsive documents. The order addressed discovery and did not decide whether Sunrun violated the Telephone Consumer Protection Act (TCPA). In a December 22 notice (ECF 101), the plaintiff reported producing the documents. The December 23 docket lists a stipulation and proposed order (ECF 102). The PDF was unavailable for review. No resulting order has been verified.",
+    "eventDate": "2026-12-29",
+    "eventLabel": "ECF 103 denied broader extension; ECF 104 limited extension",
+    "summary": "Sunrun asked for records of settlements involving other telephone marketing claims. The plaintiff objected on confidentiality and burden grounds. On December 7, 2026, Judge Peter H. Kang ordered the plaintiff to search for and produce responsive documents. The order addressed discovery and did not decide whether Sunrun violated the Telephone Consumer Protection Act (TCPA). In a December 22 notice (ECF 101), the plaintiff reported producing the documents. On December 29, Judge Jon S. Tigar denied Sunrun’s request to extend fact discovery to January 18, 2027 (ECF 103), noting the scheduling order had already been modified six times. In a separate signed order (ECF 104), he extended the deadline for disputes limited to discovery exchanged December 18 to January 14, 2027, with counsel to confer by January 7. The stipulation does not reopen fact discovery or authorize new requests, subpoenas, or depositions. Neither order decides the merits.",
     "attachments": [
       "87-1 • Supplemental responses to document requests",
       "87-2 • Privilege log",
       "88-1 • Responses and objections to document requests"
     ],
     "sources": [
+      [
+        "December 29 order denying motion to extend fact discovery, ECF 103 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.439158/gov.uscourts.cand.439158.103.0.pdf"
+      ],
+      [
+        "December 29 signed order granting limited extension, ECF 104 (PDF, page 6)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.439158/gov.uscourts.cand.439158.104.0.pdf#page=6"
+      ],
       [
         "December 22 plaintiff’s notice, ECF 101 (PDF)",
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.439158/gov.uscourts.cand.439158.101.0.pdf"
