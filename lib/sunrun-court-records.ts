@@ -1,16 +1,40 @@
 import additions from "./sunrun-court-additions.json" with { type: "json" };
+import northeast from "./sunrun-court-northeast.json" with { type: "json" };
 import corpus from "./sunrun-court-corpus.json" with { type: "json" };
 
 export const courtRecordsPath = "/cases/sunrun-court-records";
 export const courtRecordsTitle = "Search Sunrun Court Records by Case, State or Issue";
 export const courtRecordsDescription = "Search Sunrun lawsuits, court filings and regulatory records. Find complaints, motions, court orders and enforcement actions by case name, docket, state or issue.";
-export const courtRecordsUpdated = "2026-12-27";
+export const courtRecordsUpdated = "2026-12-30";
 
 const diazFootnote = "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4";
 const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-lawsuits";
 
 type SourceExcerpt = { text: string; label: string; url: string };
 type Case = {
+  statePayment?: {
+    obligatedParty: string;
+    amountCents: number;
+    recipient: string;
+    judgmentDate: string;
+  };
+  collection?: {
+    reviewedOn: string;
+    appearance: "Non-appearing" | "Self-represented" | "Attorney listed";
+    reportedLien?: {
+      foreclosureId: string;
+      document: number;
+      page: number;
+      recorded: string;
+      amountCents: number;
+    };
+    claimCents: number;
+    outcome: "Damages hearing" | "Stipulated" | "Withdrawn" | "Dismissed" | "Nonsuit" | "None listed";
+    defaultOrders: { date: string; ground: string; document: number }[];
+    awardCents?: number;
+    costsCents?: number;
+    judgmentCents?: number;
+  };
   historicalVivint?: boolean;
   partyNote?: string;
   filings?: [string, string][];
@@ -324,9 +348,28 @@ const reviewed: Case[] = [
     ],
     "topic": "Consumer enforcement",
     "evidence": "Official agency record",
-    "eventDate": "2026-10-23",
-    "summary": "Connecticut’s attorney general alleged that salespeople forged signatures and impersonated consumers. Connecticut later announced settlements with Sunrun and several other defendants without admissions of liability. The attorney general said the case against Bright Planet Solar remained pending at the time.",
+    "eventDate": "2026-12-07",
+    "eventLabel": "Default against Bright Planet only",
+    "statePayment": {
+      "obligatedParty": "Sunrun, Inc. and Sunrun Installation Services, Inc.",
+      "amountCents": 30000000,
+      "recipient": "State of Connecticut",
+      "judgmentDate": "2026-10-26"
+    },
+    "evidenceNotes": [
+      "The attorney general reports a $300,000 payment obligation to Connecticut for Sunrun and no cap on consumer restitution. The agreement requires investigation of fraud claims and a response within 60 days. The separate $200,000 penalty for Elevate and the individual salespeople is suspended after $100,000 subject to compliance.",
+      "The October 21 order covers Elevate, Howes and Grumet. The October 26 order directs judgment under the stipulation with Sunrun, Inc. and Sunrun Installation Services, Inc. The November 30 motion and December 7 default concern only Bright Planet Solar."
+    ],
+    "summary": "Connecticut’s attorney general alleged that salespeople forged signatures and impersonated consumers. Connecticut later announced settlements with Sunrun and several other defendants without admissions of liability. The court ordered judgment on the Sunrun stipulation on October 26, 2026. The clerk later granted the state’s request for default against Bright Planet for failure to appear.",
     "sources": [
+      ["Attorney general’s complaint, Stafford Springs allegations (pp. 7–8)", "https://portal.ct.gov/-/media/ag/press_releases/2024/2024-07-01-sunrun-complaint.pdf#page=7"],
+      ["Connecticut docket · filed 2024-07-15", "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV246188068S"],
+      ["2025-06-05 · 141.10 · Memorandum on motion to strike", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30180099"],
+      ["2026-10-20 · 162.00 · State’s motion for judgment as to Elevate, Howes and Grumet", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33826177"],
+      ["2026-10-21 · 162.86 · Judgment order for Elevate, Howes and Grumet", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33847314"],
+      ["2026-10-26 · 163.86 · Judgment order for the two Sunrun defendants", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33874323"],
+      ["2026-11-30 · 164.00 · Motion for default against Bright Planet", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=34131309"],
+      ["2026-12-07 · 164.86 · Clerk’s default on motion 164.00", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=34184633"],
       ["2024 Connecticut attorney general's lawsuit announcement", "https://portal.ct.gov/ag/press-releases/2024-press-releases/attorney-general-tong-sues-sunrun"],
       [
         "Connecticut attorney general announcement",
@@ -345,9 +388,14 @@ const reviewed: Case[] = [
     ],
     "topic": "Roofing and contract costs",
     "evidence": "Court order",
-    "eventDate": "2026-08-11",
-    "summary": "The August 11 order says the parties reported a settlement and takes the pending dates off the calendar. The order does not disclose terms or decide who was responsible for the roof. The linked reporting documents later withdrawals.",
+    "eventDate": "2026-09-22",
+    "eventLabel": "Withdrawal recorded",
+    "summary": "The August 11 order says the parties reported a settlement and takes the pending dates off the calendar. The order does not disclose terms or decide who was responsible for the roof. The plaintiff withdrew the action on September 15. Sunrun withdrew its cross-complaint on September 21. The docket records withdrawal on September 22.",
     "sources": [
+      ["Connecticut docket · filed 2025-06-05", "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV256096501S"],
+      ["2025-06-05 · Complaint", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30177512"],
+      ["2026-09-15 · 142.00 · Plaintiff’s withdrawal", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33554261"],
+      ["2026-09-21 · 143.00 · Withdrawal of cross-complaint", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33598262"],
       [
         "August 11 Connecticut court order (PDF)",
         "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33305031"
@@ -577,7 +625,10 @@ reviewed.push(
     court: "Connecticut Superior Court, Tolland", dockets: ["TTD-CV25-6032106-S"],
     topic: "Solar installation and arbitration", evidence: "Court filing", eventDate: "2026-10-16",
     summary: "A withdrawal signed October 16 states the plaintiffs withdrew the action as to all defendants without costs. The filing gives no reason for the withdrawal or terms of any agreement.",
-    sources: [["Withdrawal of action (Connecticut court filing)", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33808728"]],
+    sources: [
+      ["Connecticut docket · filed 2025-01-29", "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=TTDCV256032106S"],
+      ["2025-01-29 · Complaint", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29258290"],
+      ["Withdrawal of action (Connecticut court filing)", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33808728"]],
     related: null,
   },
   {
@@ -708,6 +759,7 @@ reviewed.push(...([
     "eventDate": "2026-08-14",
     "summary": "Sunrun's cross-complaint seeks indemnification and reimbursement from Bright Planet Solar over alleged installation damage. It identifies a February 7, 2017 Master Turnkey Contract for the work at issue and quotes its indemnity and insurance provisions. Sunrun denies liability. These are party allegations; no finding of liability was verified.",
     "sources": [
+      ["2026-07-13 · Complaint", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33091535"],
       [
         "Sunrun's August 14, 2026 cross-complaint (court PDF)",
         "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33333140"
@@ -1501,7 +1553,7 @@ function byActivity(a: Case, b: Case, oldest = false) {
   return (oldest ? 1 : -1) * a.eventDate.localeCompare(b.eventDate) || byName(a, b);
 }
 
-export const courtRecords = [...reviewed, ...corpus as Case[]].map(record => {
+export const courtRecords = [...reviewed, ...corpus as Case[], ...northeast as Case[]].map(record => {
   const addedAt = addedById.get(record.id);
   if (!addedAt) throw new Error("Missing index publication date for " + record.id);
   return { ...record, addedAt };
@@ -1525,7 +1577,7 @@ export function filterCourtRecords({q="",state="",topic="",evidence="",sort="new
     const fields = [
       r.historicalVivint ? "Historical Vivint Solar" : "Sunrun",
       r.name, r.state, r.court, r.topic, r.evidence, r.summary,
-      r.filedDate, r.eventDate, r.eventLabel, ...(r.priorNoticeDates ?? []),
+      r.filedDate, r.eventDate, r.eventLabel, r.collection?.appearance, ...(r.priorNoticeDates ?? []),
       r.caseReference, r.sourceExcerpt?.text, ...(r.attachments ?? []),
       ...(r.evidenceNotes ?? []), ...(r.listedFilings ?? []),
       ...(r.filings ?? []).map(([label]) => label),
@@ -1542,3 +1594,43 @@ export function filterCourtRecords({q="",state="",topic="",evidence="",sort="new
   if (sort === "az") return matches.sort(byName);
   return matches;
 }
+
+// Keep this dated review independent of later additions to the national index.
+const ctCases = courtRecords.filter(r => r.state === "Connecticut" && r.collection?.reviewedOn === "2026-12-30");
+const ctClaims = ctCases.flatMap(r => r.collection ? [r.collection] : []);
+const ctJudgments = ctClaims.filter(c => c.judgmentCents !== undefined);
+const ctDefaults = ctClaims.filter(c => c.defaultOrders.length > 0);
+const ctNoAppearance = ctJudgments.filter(c => c.outcome === "Damages hearing" &&
+  c.defaultOrders.at(-1)?.ground === "Failure to appear");
+const sumClaims = (rows: typeof ctClaims) => rows.reduce((sum,c) => sum + c.claimCents, 0);
+const sumJudgments = (rows: typeof ctClaims) => rows.reduce((sum,c) => sum + (c.judgmentCents ?? 0), 0);
+const liens = ctCases.flatMap(record => {
+  const lien = record.collection?.reportedLien;
+  if (!lien) return [];
+  const foreclosure = courtRecords.find(r => r.id === lien.foreclosureId);
+  const source = foreclosure?.sources.find(([,url]) => url.endsWith("DocumentNo=" + lien.document));
+  if (!foreclosure || !source || !record.eventDate) throw new Error("Incomplete lien reference for " + record.id);
+  return [{
+    ...lien, record, foreclosure, complaintUrl: source[1] + "#page=" + lien.page,
+    days: (Date.parse(lien.recorded) - Date.parse(record.eventDate)) / 86400000,
+  }];
+}).sort((a,b) => a.days - b.days);
+
+export const ctCollectionReview = {
+  cases: ctClaims.length,
+  claims: sumClaims(ctClaims),
+  matched: ctJudgments.length,
+  matchedClaims: sumClaims(ctJudgments),
+  judgments: sumJudgments(ctJudgments),
+  byAgreement: ctJudgments.filter(c => c.outcome === "Stipulated").length,
+  afterDefault: ctJudgments.filter(c => c.outcome === "Damages hearing").length,
+  noAppearanceJudgments: ctNoAppearance.length,
+  noAppearanceCents: sumJudgments(ctNoAppearance),
+  defaults: ctDefaults.length,
+  closedAfterDefault: ctDefaults.filter(c => ["Withdrawn","Nonsuit","Dismissed"].includes(c.outcome)).length,
+  appearance: (["Non-appearing","Self-represented","Attorney listed"] as const).map(label => ({
+    label, count: ctClaims.filter(c => c.appearance === label).length,
+  })),
+  liens,
+  lienCents: liens.reduce((sum, l) => sum + l.amountCents, 0),
+};

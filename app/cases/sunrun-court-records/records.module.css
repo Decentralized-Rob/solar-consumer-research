@@ -44,3 +44,18 @@
 .sort + .tip{margin-bottom:.6rem}
 @media(max-width:36rem){.sort{grid-template-columns:minmax(0,1fr) auto}.sort label{grid-column:1/-1}}
 @media(max-width:26rem){.sort{grid-template-columns:minmax(0,1fr)}}
+
+.review{margin:1rem 0;border:1px solid #b9d5d4;background:#f3f9f8;color:#163447;border-radius:.75rem;scroll-margin-top:6rem}
+.review summary{cursor:pointer;font-weight:700;padding:1rem;color:#0a535d;line-height:1.4}
+.reviewBody{padding:0 1rem 1rem;font-variant-numeric:tabular-nums;line-height:1.55}
+.reviewBody h3{font:600 1.2rem/1.3 Georgia,serif;margin:1.15rem 0 .45rem}
+.reviewBody p{margin:.4rem 0 .75rem}
+.reviewBody a{color:#075b65;text-underline-offset:.18em}
+.appearances,.liens{padding:0;list-style:none;margin:.6rem 0}
+.appearances{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+.appearances a{display:inline-block;padding:.5rem 0}
+.liens li{border-block-start:1px solid #c4d9d9;padding:.8rem 0;font-size:.95rem}
+.liens li:last-child{border-block-end:1px solid #c4d9d9}
+.liens li div{display:flex;justify-content:space-between;gap:.15rem 1rem;flex-wrap:wrap;font-weight:650}
+.liens li p{margin:.3rem 0}
+.page :global(#court-results){scroll-margin-top:6rem}

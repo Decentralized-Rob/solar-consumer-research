@@ -39,7 +39,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
       seen.add(key);
     }
     for (const [,url] of [...r.sources, ...(r.filings ?? [])]) {
-      assert.ok(["securities.stanford.edu","illinoisshines.com","storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal","www.courtlistener.com","gryphon.ai","www.docketbird.com","www.cslb.ca.gov","investors.sunrun.com","www.plainsite.org","www.texasattorneygeneral.gov","treinenlawoffice.com","www.nj.gov","ag.ny.gov","rivcoda.org","www.sdcda.org","bbbprograms.org"].includes(new URL(url).hostname),url);
+      assert.ok(["securities.stanford.edu","illinoisshines.com","storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal","www.courtlistener.com","gryphon.ai","www.docketbird.com","www.cslb.ca.gov","investors.sunrun.com","www.plainsite.org","www.texasattorneygeneral.gov","treinenlawoffice.com","www.nj.gov","ag.ny.gov","rivcoda.org","www.sdcda.org","bbbprograms.org","www.mass.gov","www.synapse-energy.com","www.fjc.gov","www.permitlinkonline.com"].includes(new URL(url).hostname),url);
       assert.equal(new URL(url).protocol,"https:");
     }
   }
@@ -100,7 +100,7 @@ test("discovery links and sitemap point to the canonical index", async () => {
 test("expanded index searches regulatory matters and keeps them separate from dockets", () => {
   assert.ok(courtRecords.length > 50);
   assert.equal(courtRecordStats.courtCaseEntries + courtRecordStats.regulatoryTopics + courtRecordStats.advertisingReviews, courtRecordStats.indexedRecords);
-  assert.equal(courtRecordStats.regulatoryTopics, 18);
+  assert.equal(courtRecordStats.regulatoryTopics, 21);
   assert.equal(filterCourtRecords({state:"Puerto Rico"}).length, 6);
   assert.equal(filterCourtRecords({q:"signature", state:"Illinois"})[0]?.id, "il-signatures");
   assert.equal(filterCourtRecords({q:"318A-SF-2174348"})[0].id,"sunrun-fbi-investigation-2017");
@@ -267,9 +267,9 @@ test("Lopez docket source resolves to the verified case and preserves dismissal 
 
 
 test("reconciliation counts distinguish court references and agency records", async () => {
-  assert.equal(courtRecordStats.indexedRecords,177);
-  assert.equal(courtRecordStats.courtCaseEntries,158);
-  assert.equal(courtRecordStats.regulatoryTopics,18);
+  assert.equal(courtRecordStats.indexedRecords,275);
+  assert.equal(courtRecordStats.courtCaseEntries,253);
+  assert.equal(courtRecordStats.regulatoryTopics,21);
   assert.equal(courtRecordStats.advertisingReviews,1);
   assert.equal(courtRecordStats.jurisdictions,18);
   const [hernandez] = filterCourtRecords({q:"TCN-964622"});
@@ -508,4 +508,28 @@ test("the advertising filter exposes the NAD source without a court docket", asy
   assert.match(html, /href="https:\/\/bbbprograms\.org\/media\/newsroom\/decisions\//);
   assert.doesNotMatch(html, /<strong>Docket number/);
   assert.match(html, /<dt>Advertising self-regulation<\/dt>/);
+});
+
+const visibleMarkup = html => html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,"").replaceAll("<!-- -->","");
+
+test("Connecticut findings render with the 32 cases, court links and paired filings", async () => {
+  const read = async suffix => (await worker.fetch(new Request("http://localhost"+path+suffix),env,ctx)).text();
+  const html = visibleMarkup(await read("?state=Connecticut&topic=Collections+by+Sunrun"));
+  assert.equal(ids(html).length,32);
+  assert.match(html, /<details[^>]*id="ct-collections"[^>]*open/);
+  for (const text of ["$902,195.42","$490,489.11","$477,069.08","$315,016.87","$122,469.94","66%","Attorney listed (2)","Non-appearing (21)","Self-represented (9)","7, 11, and 21 days"]) assert.ok(html.includes(text),text);
+  for (const page of ["33223740#page=4","30118272#page=4","33315592#page=3"]) assert.ok(html.includes("DocumentNo="+page));
+  assert.equal((html.match(/Defendant on the /g)??[]).length,32);
+  assert.equal((html.match(/Matching foreclosure filing/g)??[]).length,3);
+  const linked = visibleMarkup(await read("?q=FBT-CV25-6147124-S"));
+  assert.match(linked,/Matching collection judgment/);
+  assert.ok(linked.includes("?q=FBT-CV24-6138085-S"));
+  assert.ok(!linked.includes('id="ct-collections"'));
+});
+
+test("California disclosure records include a license search fallback", async () => {
+  const response = await worker.fetch(new Request("http://localhost"+path+"?q=750184"),env,ctx);
+  const html = visibleMarkup(await response.text());
+  assert.equal((html.match(/>California license search<\/a>/g) ?? []).length,3);
+  assert.match(html, /enter 750184 or 969975/);
 });

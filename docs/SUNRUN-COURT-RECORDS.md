@@ -22,6 +22,34 @@ The eleven Illinois Shines topics use the dates of agency letters in the Novembe
 
 ## Coverage
 
+The December 30, 2026 review brings the index to **275 records** across 18 states and territories. These include 253 court entries, 21 regulatory and investigative topics and one advertising review. New entries comprise 94 Connecticut state cases, the related LoPresti case against Certified Media in Massachusetts and three Massachusetts DPU proceedings. Revisions retain the original publication dates for both LoPresti’s California case and the six existing Connecticut entries.
+
+### Connecticut review
+
+The Superior Court party search returned 103 party entries on 98 distinct dockets. The docket inventory in `docs/research/ct-superior-2026-12-30.json` preserves the 2,512 court document numbers. Append a number to `https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=` to open its court link. The 212 archived links are identified separately. A byte comparison found 210 unique PDFs across the 212 links. One Abreu link returns the Withington complaint. Entries 106.00 and 107.00 in Arias return identical copies of the same pretrial memorandum. Availability can change. A docket reference alone cannot support a claim about the contents of a filing. The Steins inventory records federal docket labels and availability from CourtListener separately.
+
+The 32 collection complaints total $902,195.42. Use the integer cent fields in the court data. Twelve judgments after default total $363,380.87 plus $5,765 in costs. Eleven followed failure to appear and one followed failure to plead. Five stipulated judgments add $107,923.21. The combined $477,069.08 excludes later interest. Actual payments remain unknown. The other results are five withdrawals, three dismissals, one nonsuit and six dockets with no listed disposition. Defaults alone do not establish a money judgment.
+
+The 59 foreclosures list Sunrun as a defendant. Three creditors describe liens matching collection judgments. Summing those liens with the awards would double count them. The remaining seven cases concern other issues. Four were already indexed. The search included both party roles and the SUNRUN, SUN RUN and SUN-RUN variants. It cannot establish statewide completeness outside public records under those names.
+
+#### Connecticut collection review
+
+The December 30 snapshot covers one defendant in each of 32 collection dockets. The defendant’s entry under Party & Appearance Information lists 21 as non-appearing, nine as self-represented and two with an attorney. These labels describe the record on that date. They cannot establish who received legal advice or when an attorney first got involved. Use the docket link on each card to check the party listing. In cases with multiple complaints, the review uses the complaint naming the defendant in the indexed case.
+
+The 17 complaints with a money judgment sought $490,489.11. The corresponding judgments total $477,069.08 including awarded costs. Eleven judgments following default for failure to appear account for $315,016.87, or 66% of the total to the nearest percentage point. Use the ground of default in the court record for this calculation. A defendant’s listed appearance status alone does not establish the basis for a judgment. Twenty-five cases had at least one default recorded. Three were withdrawn, three dismissed and one ended in a nonsuit after a default. Two ended in stipulated judgments, twelve in judgments following damages hearings and four had no disposition listed.
+
+The recorded dates below come from foreclosure complaints. Compare each date with the judgment date, using calendar days. The three matching amounts total $122,469.94, counted once in the money judgments. A lien reference does not establish the outstanding balance or cause of foreclosure.
+
+| Defendant | Collection judgment | Reported lien recording | Interval | Matching amount | Court documents |
+| --- | --- | --- | ---: | ---: | --- |
+| Bentley | June 9, 2025 | June 16, 2025 | 7 days | $60,030.50 | Order 30206106 and Rocket Mortgage complaint 33223740 p. 4 |
+| Perez | April 28, 2025 | May 9, 2025 | 11 days | $20,000.00 | Stipulation 29882272 p. 3, order 29902203 and AmeriHome complaint 30118272 p. 4. Exclude unspecified additional costs. |
+| Lewis | January 21, 2026 | February 11, 2026 | 21 days | $42,439.44 | Order 31815297 and M&T Bank complaint 33315592 p. 3. The financing statement is separate. |
+
+The Massachusetts review queue keeps nine partial case leads and six request-log entries separate. A records request does not establish a state investigation. The DPU entries record participation in regulatory proceedings and carry no penalty amount.
+
+### Prior release
+
 The December 27 review covers **177 records**. The 158 court entries include 10 historical Vivint Solar cases. The 18 regulatory and investigative topics include two historical Vivint Solar agency records. One nationwide advertising self-regulation review is counted separately. The nationwide label does not increase the count of 18 states and territories.
 
 Court entries include consumer cases, commercial and employment disputes, cases brought by Sunrun and enforcement suits. Companion dockets stay together. One entry has only a provider reference. The court total includes the California settlement even though the cited evidence is a district attorney announcement. The New York assurance number identifies an agency agreement. Search for “historical Vivint Solar” to find all 12 historical records.
