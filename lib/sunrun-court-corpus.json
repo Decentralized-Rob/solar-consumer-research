@@ -1378,8 +1378,8 @@
     ],
     "topic": "Insurance and property claims",
     "evidence": "Court filing",
-    "eventDate": "2026-10-06",
-    "summary": "Citation Insurance sued Sunrun Inc. in Worcester Superior Court on June 17, 2026. The six-page state complaint alleges the homeowner warned of squirrels and requested a guard, Sunrun declined, and a March 12, 2025 fire followed. The insurer alleges it paid $215,551.42. Sunrun removed the same case on September 18, 2026 and it transferred from Boston to Worcester on September 21. The two federal docket numbers identify the same dispute; the October 6 federal docket lists a state-court record. The complaint is available as text through a mirror. No merits finding or final disposition has been verified.",
+    "eventDate": "2026-11-19",
+    "summary": "Citation Insurance sued Sunrun Inc. in Worcester Superior Court on June 17, 2026. The six-page state complaint alleges the homeowner warned of squirrels and requested a guard, Sunrun declined, and a March 12, 2025 fire followed. The insurer alleges it paid $215,551.42. Sunrun removed the same case on September 18, 2026 and it transferred from Boston to Worcester on September 21. The two federal numbers refer to one case. The docket lists a November 19 stipulation of dismissal at ECF 10. The terms were unavailable. No finding of liability was identified.",
     "sources": [
       [
         "June 17 state complaint, paragraphs 5–18 (court-document mirror)",
@@ -1388,9 +1388,15 @@
       [
         "Removal, transfer and October 6 state-court record listings (docket mirror)",
         "https://dockets.justia.com/docket/massachusetts/madce/4:2026cv14283/306507"
+      ],
+      [
+        "November 19 stipulation, ECF 10 (docket listing)",
+        "https://www.courtlistener.com/docket/74823588/"
       ]
     ],
-    "related": null
+    "related": null,
+    "filedDate": "2026-09-18",
+    "eventLabel": "Stipulation of dismissal filed"
   },
   {
     "id": "sf-c27",
@@ -2089,19 +2095,25 @@
     ],
     "topic": "Arbitration",
     "evidence": "Docket reference",
-    "eventDate": "2025-09-02",
-    "summary": "The public docket mirror records a June 12, 2025 transfer from 1:25-cv-11708 (ECF 6), an August 29 consent response (ECF 18), and September 2 entries granting the motion to compel arbitration and staying the case (ECF 19–20). The original orders and supporting exhibits have not been independently reviewed. No merits determination is established.",
+    "eventDate": "2026-12-02",
+    "summary": "The court transferred the case from Boston to Worcester. After the plaintiff consented on August 29, 2025, the docket lists September 2 orders granting the arbitration motion and staying the case (ECF 18–20). Later entries include an October 1, 2026 status report and a December 2 appearance. The listings do not disclose an arbitration outcome.",
     "sources": [
       [
         "Public docket mirror (transfer and arbitration entries)",
         "https://dockets.justia.com/docket/massachusetts/madce/4:2025cv11708/285869"
+      ],
+      [
+        "2026 status report and appearance, ECF 26 and 29 (docket listings)",
+        "https://www.courtlistener.com/docket/70521870/"
       ]
     ],
     "related": null,
     "listedFilings": [
       "ECF 1-1 · Summons and complaint",
       "ECF 19–20 · Arbitration and stay entries"
-    ]
+    ],
+    "filedDate": "2025-06-11",
+    "eventLabel": "Notice of appearance"
   },
   {
     "id": "sf-n55",
@@ -3070,5 +3082,209 @@
     ],
     "related": null,
     "historicalVivint": true
+  },
+  {
+    "id": "case-massachusetts-1-16-cv-10517",
+    "name": "Case against Vivint Solar Developer · 1:16-cv-10517",
+    "state": "Massachusetts",
+    "court": "U.S. District Court, District of Massachusetts",
+    "dockets": [
+      "1:16-cv-10517"
+    ],
+    "topic": "Installation and contract terms",
+    "evidence": "Court filing",
+    "filedDate": "2016-03-14",
+    "eventDate": "2017-01-06",
+    "eventLabel": "Dismissal stipulation filed",
+    "summary": "Two residents alleged a solar installer struck a propane line with a grounding rod before an explosion. They also alleged the homeowner received contract terms only after signing. On June 21, 2016, the court stayed the action after the parties agreed to arbitrate and found the motion to compel moot. A December 13 settlement dismissal order preceded the January stipulation. The insurer brought a separate case over the same incident, 1:17-cv-12343.",
+    "sources": [
+      [
+        "Complaint, ECF 1, pp. 1–3 and 5–6 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.mad.178588.1.0.pdf"
+      ],
+      [
+        "Arbitration and settlement entries, ECF 23, 26 and 27",
+        "https://www.courtlistener.com/docket/4276328/"
+      ],
+      [
+        "June 21 order text (docket mirror)",
+        "https://www.plainsite.org/dockets/2y5x5jikd/massachusetts-district-court/fratus-v-vivint-solar-developer-llc/"
+      ]
+    ],
+    "related": null,
+    "historicalVivint": true
+  },
+  {
+    "id": "case-massachusetts-1-17-cv-12343",
+    "name": "Quincy Mutual v. Vivint Solar Developer and Zampitella · 1:17-cv-12343",
+    "state": "Massachusetts",
+    "court": "U.S. District Court, District of Massachusetts",
+    "dockets": [
+      "1:17-cv-12343",
+      "1782CV01178"
+    ],
+    "topic": "Insurance and property claims",
+    "evidence": "Court order",
+    "filedDate": "2017-11-28",
+    "eventDate": "2019-11-13",
+    "eventLabel": "State dismissal stipulation listed",
+    "summary": "Quincy Mutual sought reimbursement after the same reported propane explosion as 1:16-cv-10517. Its claims included Chapters 93A and 142A. Vivint said the electrical permit holder was its employee. The insurer argued he was an independent contractor. On August 20, 2018, Judge Allison Burroughs found a possible claim against him and returned the case to Norfolk Superior Court. She did not decide his status or liability. The state docket mirror lists a stipulation of dismissal with prejudice on November 13, 2019.",
+    "sources": [
+      [
+        "Federal remand order, ECF 18 (PDF)",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_17-cv-12343/pdf/USCOURTS-mad-1_17-cv-12343-0.pdf"
+      ],
+      [
+        "Federal case and removal history",
+        "https://dockets.justia.com/docket/massachusetts/madce/1:2017cv12343/193900"
+      ],
+      [
+        "State docket mirror, entries 14–16 and 58",
+        "https://aicasepredict.com/case/257972590/massachusetts/1782CV01178-Quincy-Mutual-Fire-Insurance-Company-a-S-O-Alda-Donnelly-vs-Vivint-Solar-Developer-LLC-Et-Al"
+      ]
+    ],
+    "related": null,
+    "historicalVivint": true
+  },
+  {
+    "id": "case-massachusetts-1-20-cv-11464",
+    "name": "Case against Vivint Solar Developer and National Solar Program · 1:20-cv-11464",
+    "state": "Massachusetts",
+    "court": "U.S. District Court, District of Massachusetts",
+    "dockets": [
+      "1:20-cv-11464"
+    ],
+    "topic": "Telemarketing",
+    "evidence": "Court filing",
+    "filedDate": "2020-08-03",
+    "eventDate": "2020-10-13",
+    "eventLabel": "Voluntary dismissal with prejudice",
+    "summary": "The proposed class complaint alleged prerecorded marketing calls without consent to a number on the National Do Not Call Registry. The plaintiff alleged a telemarketing vendor set a solar appointment. On October 13, the plaintiff voluntarily dismissed all claims against the defendants with prejudice. The notice contains no liability finding.",
+    "sources": [
+      [
+        "TCPA complaint, ECF 1 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.mad.224128/gov.uscourts.mad.224128.1.0_1.pdf"
+      ],
+      [
+        "Dismissal notice, ECF 10 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.mad.224128/gov.uscourts.mad.224128.10.0.pdf"
+      ]
+    ],
+    "related": null,
+    "historicalVivint": true
+  },
+  {
+    "id": "case-massachusetts-1-17-cv-10398",
+    "name": "Wage case against Vivint Solar Developer · 1:17-cv-10398",
+    "state": "Massachusetts",
+    "court": "U.S. District Court, District of Massachusetts",
+    "dockets": [
+      "1:17-cv-10398",
+      "1784CV00309"
+    ],
+    "topic": "Employment",
+    "evidence": "Court filing",
+    "filedDate": "2017-03-10",
+    "eventDate": "2018-06-15",
+    "eventLabel": "Dismissal order",
+    "summary": "Vivint Solar Developer removed a proposed employee class action from Suffolk Superior Court, citing the Fair Labor Standards Act. The docket lists a motion to compel arbitration, a stay, a June 4, 2018 dismissal stipulation and a June 15 dismissal order. The dismissal terms were not verified.",
+    "sources": [
+      [
+        "Removal notice, ECF 1 (PDF)",
+        "https://storage.courtlistener.com/recap/gov.uscourts.mad.187393/gov.uscourts.mad.187393.1.0.pdf"
+      ],
+      [
+        "Federal docket",
+        "https://www.courtlistener.com/docket/6176094/"
+      ]
+    ],
+    "related": null,
+    "historicalVivint": true
+  },
+  {
+    "id": "case-massachusetts-3-21-cv-11324",
+    "name": "Employment case against Vivint Solar Developer · 3:21-cv-11324",
+    "state": "Massachusetts",
+    "court": "U.S. District Court, District of Massachusetts",
+    "dockets": [
+      "3:21-cv-11324",
+      "1:21-cv-11324"
+    ],
+    "topic": "Employment",
+    "evidence": "Docket reference",
+    "filedDate": "2021-08-16",
+    "eventDate": "2022-06-14",
+    "eventLabel": "Dismissal stipulation filed",
+    "summary": "The original federal docket classifies this as an employment discrimination matter. The Boston and Springfield docket numbers reflect a divisional transfer. The docket lists a dismissal stipulation at ECF 18. Its terms were unavailable.",
+    "sources": [
+      [
+        "Boston transfer entry",
+        "https://dockets.justia.com/docket/massachusetts/madce/1:2021cv11324/237286"
+      ],
+      [
+        "Springfield docket",
+        "https://www.courtlistener.com/docket/60271851/"
+      ],
+      [
+        "Original classification",
+        "https://www.courtlistener.com/docket/60184811/"
+      ]
+    ],
+    "related": null,
+    "vivintOnly": true
+  },
+  {
+    "id": "case-massachusetts-4-25-cv-40087",
+    "name": "AmeriHome Mortgage case naming Vivint Solar Developer · 4:25-cv-40087",
+    "state": "Massachusetts",
+    "court": "U.S. District Court, District of Massachusetts",
+    "dockets": [
+      "4:25-cv-40087"
+    ],
+    "topic": "Real property",
+    "evidence": "Docket reference",
+    "filedDate": "2025-06-29",
+    "eventDate": "2026-11-05",
+    "eventLabel": "Joint statement listed",
+    "summary": "AmeriHome filed an action classified as foreclosure with a quiet title claim. Vivint Solar Developer appears among the defendants. The docket lists a January 20, 2026 dismissal order and a November 5 joint statement. The listings do not disclose the terms or establish a homeowner claim against the solar company.",
+    "sources": [
+      [
+        "Complaint and status report listings",
+        "https://dockets.justia.com/docket/massachusetts/madce/4:2025cv40087/286422"
+      ],
+      [
+        "Federal docket",
+        "https://www.courtlistener.com/docket/70667393/"
+      ]
+    ],
+    "related": null,
+    "vivintOnly": true
+  },
+  {
+    "id": "case-massachusetts-1-24-cv-12339",
+    "name": "NewRez case naming Vivint Solar Developer · 1:24-cv-12339",
+    "state": "Massachusetts",
+    "court": "U.S. District Court, District of Massachusetts",
+    "dockets": [
+      "1:24-cv-12339"
+    ],
+    "topic": "Real property",
+    "evidence": "Docket reference",
+    "filedDate": "2024-09-11",
+    "eventDate": "2026-11-04",
+    "eventLabel": "Default judgment entries listed",
+    "summary": "NewRez, doing business as Shellpoint Mortgage Servicing, named Vivint Solar Developer among multiple defendants. The United States removed the case. The docket lists default judgments at ECF 87 and 88. The entries reviewed do not identify which parties were affected or establish liability by Vivint Solar.",
+    "sources": [
+      [
+        "Parties and removal notice listing",
+        "https://dockets.justia.com/docket/massachusetts/madce/1:2024cv12339/275103"
+      ],
+      [
+        "November 4 docket entries",
+        "https://www.courtlistener.com/docket/69152520/"
+      ]
+    ],
+    "related": null,
+    "vivintOnly": true
   }
 ]

@@ -20,7 +20,7 @@ test("Sunrun guides expose source links without submitting a search", async () =
   for (const html of [index, archive]) titles.add(html.match(/<title>(.*?)<\/title>/)[1]);
   for (const [slug, ids] of Object.entries({
     "new-jersey": ["case-new-jersey-1-24-cv-11462", "case-new-jersey-2-25-cv-03099", "case-new-jersey-1-24-cv-06651", "sf-c27", "sf-c28", "case-new-jersey-bur-l-000722-23"],
-    vivint: ["arizona-v-sunrun", "vivint-v-sunrun", "case-maryland-1-24-cv-01668", "case-new-mexico-1-21-cv-00138", "sf-c27", "sf-c31", ...courtRecords.filter(r => r.historicalVivint).map(r => r.id)],
+    vivint: ["arizona-v-sunrun", "vivint-v-sunrun", "case-maryland-1-24-cv-01668", "case-new-mexico-1-21-cv-00138", "sf-c27", "sf-c31", ...courtRecords.filter(r => r.historicalVivint || r.vivintOnly).map(r => r.id)],
     2026: ["case-california-3-26-cv-07036", "case-california-4-24-cv-07877", "case-california-4-23-cv-05034", "case-connecticut-hhb-cv25-6096501-s", "case-florida-8-25-cv-02459"],
   })) {
     const path = "/cases/sunrun/" + slug;

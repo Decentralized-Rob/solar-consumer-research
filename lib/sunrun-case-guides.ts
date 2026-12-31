@@ -20,7 +20,7 @@ export const caseGuides = [
     description: "Find the Arizona consumer agreement, the Utah commercial order and federal records on disputed solar contracts, credit checks and signatures.",
     question: "Where can homeowners find the consumer agreement?",
     detail: "Look for the Arizona case numbered CV2025-017541. The state brought that case against Sunrun and Vivint Solar. The Arizona attorney general links the consumer instructions to that agreement.",
-    context: "The Utah docket starts with 2:24-cv-00034. Vivint brought that case against Sunrun. Document 174 addresses a request for a preliminary injunction in a commercial dispute. 1:24-cv-01668 and 1:21-cv-00138 name Sunrun as a defendant. The historical records include court proceedings in California and New Mexico and agency agreements in New Jersey and New York.",
+    context: "The Utah docket starts with 2:24-cv-00034. Vivint brought that case against Sunrun. Document 174 addresses a request for a preliminary injunction in a commercial dispute. 1:24-cv-01668 and 1:21-cv-00138 name Sunrun as a defendant. In Massachusetts, 1:16-cv-10517 and 1:17-cv-12343 concern the same reported explosion. The first is the residents’ case. The second is the insurer’s case against Vivint Solar and the electrical permit holder.",
     ids: [
       "arizona-v-sunrun", "vivint-v-sunrun", "case-maryland-1-24-cv-01668", "case-new-mexico-1-21-cv-00138",
       "california-vivint-solar-settlement", "new-mexico-v-vivint-solar",
@@ -28,6 +28,13 @@ export const caseGuides = [
       "sf-c27", "sf-c31", "case-new-jersey-1-18-cv-12356", "case-new-jersey-1-16-cv-09446", "case-new-jersey-1-18-cv-00849",
       "case-florida-8-18-cv-02838", "case-california-3-17-cv-01429", "case-maryland-1-19-cv-00954",
       "case-california-3-19-cv-07918", "crumrine-v-vivint-solar",
+      "case-massachusetts-1-16-cv-10517",
+      "case-massachusetts-1-17-cv-12343",
+      "case-massachusetts-1-20-cv-11464",
+      "case-massachusetts-1-17-cv-10398",
+      "case-massachusetts-3-21-cv-11324",
+      "case-massachusetts-4-25-cv-40087",
+      "case-massachusetts-1-24-cv-12339",
     ],
   },
   {

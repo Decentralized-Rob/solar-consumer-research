@@ -6,7 +6,7 @@ import corpus from "./sunrun-court-corpus.json" with { type: "json" };
 export const courtRecordsPath = "/cases/sunrun-court-records";
 export const courtRecordsTitle = "Search Sunrun Court Records by Case, State or Issue";
 export const courtRecordsDescription = "Search Sunrun lawsuits, court filings and regulatory records. Find complaints, motions, court orders and enforcement actions by company, docket, state or issue.";
-export const courtRecordsUpdated = "2026-12-30";
+export const courtRecordsUpdated = "2026-12-31";
 
 const signatureFootnote = "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4";
 const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-lawsuits";
@@ -37,6 +37,7 @@ type Case = {
     judgmentCents?: number;
   };
   historicalVivint?: boolean;
+  vivintOnly?: boolean;
   partyNote?: string;
   filings?: [string, string][];
   evidenceNotes?: string[];
@@ -573,7 +574,7 @@ const reviewed: Case[] = [
       "ECF 7-1 · Purported arbitration agreement attached to the employee’s response",
       "ECF 9-2 · Exhibit to the proposed reply"
     ],
-    "summary": "Sunrun moved to compel arbitration and stay the wage case on May 17, 2024. The docket lists a July 1 termination date and later entries in December. The available entries do not establish the outcome of the motion.",
+    "summary": "Sunrun moved to compel arbitration and stay the wage case on May 17, 2024. The docket lists a July 1 order on that motion, a December 9 stipulation of dismissal and a December 10 order lifting the stay. The listings do not reveal how the court ruled on arbitration.",
     "sources": [
       [
         "Federal docket (mirror)",
@@ -1600,7 +1601,7 @@ export function filterCourtRecords({q="",state="",topic="",evidence="",group="",
     if (exactDocket && !r.dockets.some(value => fold(value) === docket)) return false;
     // Keep party clarifications outside the search text so a Sunrun query excludes historical cases.
     const fields = [
-      r.historicalVivint ? "Historical Vivint Solar" : "Sunrun",
+      r.historicalVivint ? "Historical Vivint Solar" : r.vivintOnly ? "Vivint Solar" : "Sunrun",
       r.name, r.state, r.court, r.topic, r.evidence, r.summary, r.group, ...r.findings, r.reviewDetail,
       r.contract?.document, r.notice?.document,
       r.filedDate, r.eventDate, r.eventLabel, r.collection?.appearance, ...(r.priorNoticeDates ?? []),
