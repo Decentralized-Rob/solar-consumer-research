@@ -69,8 +69,8 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
       <p className={styles.meta}>{courtRecordStats.courtCaseEntries} court case entries (including {courtRecordStats.historicalVivint} historical Vivint Solar cases) · {courtRecordStats.regulatoryTopics} regulatory and investigative topics · {courtRecordStats.advertisingReviews} advertising self-regulation {courtRecordStats.advertisingReviews === 1 ? "review" : "reviews"}</p>
       <form action={courtRecordsPath} method="get" role="search" aria-label="Search Sunrun court and complaint records" className={styles.form}>
         <label htmlFor="court-query">Search court records</label>
-        <p id="court-search-tip" className={styles.tip}>Try similar words separately. “Forged” and “forgery” can return different results.</p>
-        <div className={styles.search}><input type="search" id="court-query" name="q" defaultValue={q} maxLength={120} placeholder="Name, docket number, or keyword" aria-describedby="court-search-tip" /><button type="submit">Search</button></div>
+        <p id="court-search-tip" className={styles.tip}>SCR omits customer names from these listings. Source links and original documents may identify the parties. Try similar words separately. “Forged” and “forgery” can return different results.</p>
+        <div className={styles.search}><input type="search" id="court-query" name="q" defaultValue={q} maxLength={120} placeholder="Company, docket number, or keyword" aria-describedby="court-search-tip" /><button type="submit">Search</button></div>
         <div className={styles.sort}>
           <label htmlFor="court-sort">Sort by</label>
           <select id="court-sort" name="sort" defaultValue={sort} aria-describedby="court-sort-tip">
@@ -129,8 +129,8 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
             <figcaption><a href={r.sourceExcerpt.url}>{r.sourceExcerpt.label}</a></figcaption>
           </figure> : null}
           {r.sources.length || r.related ? <ul className={styles.sources}>{r.sources.map(([label,url])=><li key={url}><a href={url}>{label}</a></li>)}
-          {r.id === "griffin-v-sunrun-national-grid" && <li><a href="https://www.mass.gov/info-details/how-to-search-court-dockets">Massachusetts court search instructions</a></li>}
-          {(r.id === "wojciechowski-v-sunrun" || r.id === "morales-v-sunrun-nj") && <li><a href="https://www.njcourts.gov/public/find-a-case/civil-and-foreclosure-public-access">New Jersey civil case search (account required)</a></li>}
+          {r.id === "case-massachusetts-2673cv00415" && <li><a href="https://www.mass.gov/info-details/how-to-search-court-dockets">Massachusetts court search instructions</a></li>}
+          {(r.id === "case-new-jersey-bur-l-002649-26" || r.id === "case-new-jersey-bur-l-000722-23") && <li><a href="https://www.njcourts.gov/public/find-a-case/civil-and-foreclosure-public-access">New Jersey civil case search (account required)</a></li>}
           {r.related ? <li><Link href={r.related}>Related SolarComplaint reporting</Link></li> : null}</ul> : null}
           {r.id.startsWith("ca-cslb-") && <p className={styles.tip}>If a disclosure opens the <a href="https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx">California license search</a>, enter {r.id === "ca-cslb-n2026-142" ? "750184" : "750184 or 969975"} and open the complaint disclosure for that license.</p>}
           {r.collection && <p className={styles.tip}>Defendant on the {formatDate(r.collection.reviewedOn)} docket · {r.collection.appearance}</p>}

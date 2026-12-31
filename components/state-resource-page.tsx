@@ -11,14 +11,14 @@ import { consumerProtectionByState, getStateSolarCase } from "../lib/state-resea
 import { getTitanStateBankruptcy, titanBankruptcyCourtUrl } from "../lib/titan-state-research";
 
 const featuredConsumerRecord: Partial<Record<string, string>> = {
-  MA: "gomez-v-sunrun",
-  CT: "mishler-v-sunrun",
-  TX: "hilliard-v-sunrun",
-  NM: "griffin-v-vivint-sunrun-nmd",
+  MA: "case-massachusetts-2681cv02690",
+  CT: "case-connecticut-hhb-cv25-6096501-s",
+  TX: "case-texas-26-dcv-340616",
+  NM: "case-new-mexico-1-21-cv-00138",
   CA: "ca-cslb-n2026-142",
   IL: "il-warning",
-  MD: "taylor-v-sunrun",
-  NJ: "diaz-v-sunrun",
+  MD: "case-maryland-1-25-cv-01381-jkb",
+  NJ: "case-new-jersey-1-24-cv-11462",
   PA: "sf-c31",
 };
 

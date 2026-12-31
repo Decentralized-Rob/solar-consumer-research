@@ -12,8 +12,8 @@ function ids(html) {
 }
 
 test("search matches companion docket numbers and combines facets", () => {
-  assert.deepEqual(filterCourtRecords({q:"1:24-cv-11462"}).map(r=>r.id),["diaz-v-sunrun"]);
-  assert.deepEqual(filterCourtRecords({q:"CAM L 3134 24"}).map(r=>r.id),["diaz-v-sunrun"]);
+  assert.deepEqual(filterCourtRecords({q:"1:24-cv-11462"}).map(r=>r.id),["case-new-jersey-1-24-cv-11462"]);
+  assert.deepEqual(filterCourtRecords({q:"CAM L 3134 24"}).map(r=>r.id),["case-new-jersey-1-24-cv-11462"]);
   assert.deepEqual(filterCourtRecords({state:"Massachusetts",evidence:"Docket only"}).map(r=>r.id),["karam-v-sunrun"]);
   assert.equal(filterCourtRecords({q:"nothing matches this",state:"Connecticut"}).length,0);
 });
@@ -61,7 +61,7 @@ test("production route renders cases and sources without client JavaScript", asy
   assert.match(html.slice(nav), /href="\/companies\/sunrun"[^>]*>Sunrun Research/);
 });
 test("production search handles no-result and filtered requests", async () => {
-  for (const [query,expected] of [["?q=CAM-L-3134-24",["diaz-v-sunrun"]],["?state=Massachusetts&evidence=Docket+only",["karam-v-sunrun"]],["?q=no-such-docket",[]]]) {
+  for (const [query,expected] of [["?q=CAM-L-3134-24",["case-new-jersey-1-24-cv-11462"]],["?state=Massachusetts&evidence=Docket+only",["karam-v-sunrun"]],["?q=no-such-docket",[]]]) {
     const response = await worker.fetch(new Request("http://localhost"+path+query),env,ctx);
     assert.equal(response.status,200,query);
     const html = await response.text();
@@ -70,8 +70,8 @@ test("production search handles no-result and filtered requests", async () => {
   }
 });
 
-test("search finds the signature cases and links the Diaz excerpt to the opinion page", async () => {
-  const relatedCases = ["diaz-v-sunrun", "valerio-v-sunrun", "pereira-v-sunrun", "sf-c28", "sf-c27", "reilly-v-vivint-solar"];
+test("search finds the signature cases and links the signature excerpt to the opinion page", async () => {
+  const relatedCases = ["case-new-jersey-1-24-cv-11462", "case-new-jersey-2-25-cv-03099", "case-new-jersey-1-24-cv-06651", "sf-c28", "sf-c27", "case-new-jersey-1-18-cv-12356"];
   const matches = filterCourtRecords({q:"forged signature"});
   assert.deepEqual(matches.filter(r => r.state === "New Jersey").map(r => r.id), relatedCases);
   assert.ok(matches.some(r => r.id === "connecticut-v-sunrun"));
@@ -80,7 +80,7 @@ test("search finds the signature cases and links the Diaz excerpt to the opinion
   const response = await worker.fetch(new Request("http://localhost"+path+"?"+query),env,ctx);
   assert.equal(response.status,200);
   const html = await response.text();
-  assert.deepEqual(ids(html), ["diaz-v-sunrun"]);
+  assert.deepEqual(ids(html), ["case-new-jersey-1-24-cv-11462"]);
   assert.match(html, /<blockquote[^>]*><p>In this District alone, Sunrun has been sued on numerous occasions based upon strikingly similar allegations of forged customer signatures\.<\/p><\/blockquote>/);
   assert.match(html, /href="https:\/\/www\.govinfo\.gov\/content\/pkg\/USCOURTS-njd-1_24-cv-11462\/pdf\/USCOURTS-njd-1_24-cv-11462-0\.pdf#page=4"/);
 });
@@ -105,17 +105,17 @@ test("expanded index searches regulatory matters and keeps them separate from do
   assert.equal(filterCourtRecords({q:"signature", state:"Illinois"})[0]?.id, "il-signatures");
   assert.equal(filterCourtRecords({q:"318A-SF-2174348"})[0].id,"sunrun-fbi-investigation-2017");
   assert.deepEqual(filterCourtRecords({q:"3:17-cv-03743"}).map(r=>r.id),["sf-n55"]);
-  assert.equal(filterCourtRecords({q:"BUR-L-000722-23"})[0].id,"morales-v-sunrun-nj");
+  assert.equal(filterCourtRecords({q:"BUR-L-000722-23"})[0].id,"case-new-jersey-bur-l-000722-23");
   assert.equal(filterCourtRecords({q:"2:22-cv-02773"})[0].evidence,"Court order");
-  assert.equal(filterCourtRecords({q:"C-24-CV-25-002165"})[0]?.id, "taylor-v-sunrun");
+  assert.equal(filterCourtRecords({q:"C-24-CV-25-002165"})[0]?.id, "case-maryland-1-25-cv-01381-jkb");
   assert.equal(filterCourtRecords({state:"Illinois", evidence:"Court order"}).length, 0);
 });
 
 test("four archive additions surface their documents by docket or alias", () => {
   for (const [q,id,evidence] of [
-    ["2484-CV-03201", "lara-v-sunrun", "Court filing"],
-    ["PAS-L-1446-23", "darko-v-sunrun", "Court order"],
-    ["TTD CV 25 6032106 S", "langevin-v-sunrun", "Court filing"],
+    ["2484-CV-03201", "case-massachusetts-2484-cv-03201", "Court filing"],
+    ["PAS-L-1446-23", "case-new-jersey-a-0471-24", "Court order"],
+    ["TTD CV 25 6032106 S", "case-connecticut-ttd-cv25-6032106-s", "Court filing"],
     ["2025CUNP049224", "state-farm-v-sunrun", "Court order"]
   ]) {
     const [record] = filterCourtRecords({q,evidence});
@@ -147,21 +147,21 @@ test("Homepage leads with Sunrun court records and complaint filing", async () =
   assert.ok(!rules.split("\n").includes("Disallow: /cases/sunrun-court-records"));
 });
 test("tentative rulings and filed decisions remain separate in search", () => {
-  assert.equal(filterCourtRecords({q:"25CECG03536",evidence:"Tentative ruling"})[0]?.id,"calderon-v-sunrun");
+  assert.equal(filterCourtRecords({q:"25CECG03536",evidence:"Tentative ruling"})[0]?.id,"case-california-25cecg03536");
   assert.equal(filterCourtRecords({q:"26CECG00082",evidence:"Court order"}).length,0);
   assert.equal(filterCourtRecords({q:"26STCV19004",evidence:"Court order"}).length,0);
-  assert.equal(filterCourtRecords({q:"26STCV19004",evidence:"Tentative ruling"})[0]?.id,"acuna-v-sunrun");
+  assert.equal(filterCourtRecords({q:"26STCV19004",evidence:"Tentative ruling"})[0]?.id,"case-california-26stcv19004");
   assert.equal(filterCourtRecords({q:"22STCV25672",evidence:"Court order"})[0]?.id,"mondragon-v-sunrun");
   assert.equal(filterCourtRecords({q:"2:24-cv-00034"})[0]?.id,"vivint-v-sunrun");
 });
 
 
 test("Pinellas filings are findable by docket or roofing terms", () => {
-  assert.deepEqual(filterCourtRecords({q:"26-005923-CI",state:"Florida"}).map(r=>r.id),["lombardi-v-sunrun"]);
-  assert.deepEqual(filterCourtRecords({q:"24-004406-CI",state:"Florida"}).map(r=>r.id),["smith-v-sunrun-pinellas"]);
+  assert.deepEqual(filterCourtRecords({q:"26-005923-CI",state:"Florida"}).map(r=>r.id),["case-florida-26-005923-ci"]);
+  assert.deepEqual(filterCourtRecords({q:"24-004406-CI",state:"Florida"}).map(r=>r.id),["case-florida-24-004406-ci"]);
   const matches = filterCourtRecords({q:"solar penetrations",state:"Florida",evidence:"Court filing"});
-  assert.ok(matches.some(r=>r.id==="lombardi-v-sunrun"));
-  assert.ok(matches.some(r=>r.id==="smith-v-sunrun-pinellas"));
+  assert.ok(matches.some(r=>r.id==="case-florida-26-005923-ci"));
+  assert.ok(matches.some(r=>r.id==="case-florida-24-004406-ci"));
 });
 
 
@@ -180,7 +180,7 @@ test("page two contains each remaining record once and has its own canonical URL
   const html = await response.text();
   assert.deepEqual(ids(html),courtRecords.slice(5).map(record=>record.id));
   assert.match(html,/rel="canonical"[^>]*href="https:\/\/solarcomplaint\.com\/cases\/sunrun-court-records\?page=2"/);
-  assert.match(html,/href="\/cases\/sunrun-court-records\?page=2#diaz-v-sunrun"/);
+  assert.match(html,/href="\/cases\/sunrun-court-records\?page=2#case-new-jersey-1-24-cv-11462"/);
   assert.match(html,/href="https:\/\/www\.govinfo\.gov\/app\/details\/USCOURTS-njd-1_24-cv-11462"/);
 });
 
@@ -206,8 +206,8 @@ test("court index notes keep definitions out of the default view", async () => {
 });
 
 test("federal filings distinguish allegations, disputed consent and discovery", () => {
-  for (const [q,id] of [["07036","gol"],["QuoteWallet","strickland"],["5:23-cv-05034","strickland"],["4:23-cv-05034","strickland"],["07877","banks"],["joint letter","banks"],["privilege log","banks"],["102-3 deposition","strickland"]]) {
-    assert.deepEqual(filterCourtRecords({q}).map(r=>r.id),[id+"-v-sunrun"]);
+  for (const [q,id] of [["07036","case-california-3-26-cv-07036"],["QuoteWallet","case-california-4-23-cv-05034"],["5:23-cv-05034","case-california-4-23-cv-05034"],["4:23-cv-05034","case-california-4-23-cv-05034"],["07877","case-california-4-24-cv-07877"],["joint letter","case-california-4-24-cv-07877"],["privilege log","case-california-4-24-cv-07877"],["102-3 deposition","case-california-4-23-cv-05034"]]) {
+    assert.deepEqual(filterCourtRecords({q}).map(r=>r.id),[id]);
   }
   const [record] = filterCourtRecords({q:"QuoteWallet"});
   assert.match(record.summary,/Counsel withdrew earlier denials/);
@@ -273,7 +273,7 @@ test("reconciliation counts distinguish court references and agency records", as
   assert.equal(courtRecordStats.advertisingReviews,1);
   assert.equal(courtRecordStats.jurisdictions,18);
   const [hernandez] = filterCourtRecords({q:"TCN-964622"});
-  assert.equal(hernandez.id,"hernandez-amalia-v-sunrun");
+  assert.equal(hernandez.id,"case-california-tcn-964622");
   assert.deepEqual(hernandez.dockets,[]);
   assert.match(hernandez.caseReference,/official court docket number not verified/);
   const response = await worker.fetch(new Request("http://localhost"+path+"?q=TCN-964622"),env,ctx);
@@ -303,16 +303,16 @@ test("Murphy transfer aliases identify the same case without claiming original-o
 
 test("court search groups coordinated proceedings and keeps disputed signatures in context", async () => {
   for (const [id, numbers] of [
-    ["alvarado-rosario-v-sunrun", ["TA2025RA00150","TA2025RA00156"]],
+    ["case-puerto-rico-ta2025ra00150", ["TA2025RA00150","TA2025RA00156"]],
     ["sunrun-securities-fink-hall-sanogo", ["3:17-cv-02537","3:17-cv-02571","3:17-cv-02865"]],
     ["pytel-v-sunrun-related-actions", ["3:16-cv-02566","3:16-cv-02568","3:16-cv-02569","3:16-cv-02570","3:16-cv-02572","3:16-cv-02573"]],
-    ["saunders-v-sunrun-cand-2019", ["4:19-cv-04548","1:19-cv-03127"]],
+    ["case-california-4-19-cv-04548", ["4:19-cv-04548","1:19-cv-03127"]],
     ["sf-n39", ["3:16-cv-02480","17-15449"]],
   ]) {
     for (const q of numbers) assert.deepEqual(filterCourtRecords({q}).map(r=>r.id),[id],q);
   }
   const [caraballo] = filterCourtRecords({state:"Puerto Rico",q:"forged signature"});
-  assert.equal(caraballo.id,"caraballo-v-sunrun");
+  assert.equal(caraballo.id,"case-puerto-rico-ta2025ra00052");
   assert.match(caraballo.summary,/rejected the signature challenge/);
   assert.match(filterCourtRecords({q:"Rodriguez de Jesus"})[0].summary,/initials/);
   assert.match(filterCourtRecords({q:"3:24-cv-06441",evidence:"Court order"})[0].summary,/without deciding responsibility/);
@@ -345,7 +345,7 @@ test("each record belongs to one publication batch and updates keep the original
   }
   const recent = filterCourtRecords({sort:"added"});
   assert.deepEqual(recent.map(r => r.addedAt), courtRecords.map(r => r.addedAt).sort().reverse());
-  assert.equal(recent.find(r => r.id === "banks-v-sunrun").addedAt.slice(0,10), "2026-12-12");
+  assert.equal(recent.find(r => r.id === "case-california-4-24-cv-07877").addedAt.slice(0,10), "2026-12-12");
   for (const [timestamp, batch] of Object.entries(additions)) {
     assert.deepEqual(recent.filter(r => r.addedAt === timestamp), courtRecords.filter(r => batch.includes(r.id)));
   }
@@ -443,16 +443,16 @@ test("federal updates distinguish signatures, authorization, employment and hist
   assert.deepEqual(filterCourtRecords({q:"historical Vivint Solar"}).map(r => r.id),
     courtRecords.filter(r => r.historicalVivint).map(r => r.id));
   assert.equal(filterCourtRecords({q:"Sunrun"}).some(r => r.historicalVivint), false);
-  assert.equal(byId("diaz-v-sunrun").eventDate, "2026-05-26");
-  assert.match(byId("diaz-v-sunrun").eventLabel, /ECF 29/);
+  assert.equal(byId("case-new-jersey-1-24-cv-11462").eventDate, "2026-05-26");
+  assert.match(byId("case-new-jersey-1-24-cv-11462").eventLabel, /ECF 29/);
   assert.match(byId("sf-n46").sourceExcerpt.url, /398227\.1\.0_1\.pdf#page=3$/);
-  assert.equal(filterCourtRecords({state:"Florida",q:"Kennedy forged signature"})[0].id, "sf-n46");
-  assert.equal(filterCourtRecords({q:"C-16-CV-24-002166"})[0].id, "mayhew-v-vivint-sunrun");
+  assert.equal(filterCourtRecords({state:"Florida",q:"8:22-cv-00266 forged signature"})[0].id, "sf-n46");
+  assert.equal(filterCourtRecords({q:"C-16-CV-24-002166"})[0].id, "case-maryland-1-24-cv-01668");
   assert.equal(filterCourtRecords({q:"3:21-cv-02387"})[0].id, filterCourtRecords({q:"5:21-cv-02387"})[0].id);
   assert.equal(filterCourtRecords({q:"4:21-cv-02387"}).length, 0);
   assert.equal(filterCourtRecords({q:"2:20-cv-00919"})[0].id, filterCourtRecords({q:"1:19-cv-05777"})[0].id);
-  assert.match(byId("griffin-v-vivint-sunrun-nmd").summary, /electronically signed/);
-  assert.match(byId("reilly-v-vivint-solar").evidenceNotes[0], /could have/);
+  assert.match(byId("case-new-mexico-1-21-cv-00138").summary, /electronically signed/);
+  assert.match(byId("case-new-jersey-1-18-cv-12356").evidenceNotes[0], /could have/);
   for (const record of courtRecords.filter(r => r.filings)) {
     const urls = [...record.sources, ...record.filings].map(([,url]) => url);
     assert.equal(new Set(urls).size, urls.length, record.id);
@@ -466,12 +466,12 @@ test("search exposes exhibit links and keeps docket-only materials clearly label
   assert.deepEqual(ids(html), ["sf-c27"]);
   assert.match(html, /<details[^>]*open[^>]*><summary>Filings and exhibits/);
   for (const page of [36,74,90,111,128,166,185,247]) assert.ok(html.includes(".pdf#page="+page+'"'));
-  const listed = await render("5-11 Tacuri");
-  assert.deepEqual(ids(listed), ["diaz-v-sunrun"]);
+  const listed = await render("5-11 certifications");
+  assert.deepEqual(ids(listed), ["case-new-jersey-1-24-cv-11462"]);
   assert.match(listed, /Separate copies were unavailable/);
   assert.match(listed, /560500\.28\.0\.pdf#page=2/);
   assert.doesNotMatch(listed, /560500\.5\.11\.pdf/);
-  assert.match(await render("Groshardt BrightSave"), /2021 Sunrun Solar Installation Agreement/);
+  assert.match(await render("3:24-cv-00386 BrightSave"), /2021 Sunrun Solar Installation Agreement/);
   const brown = await render("8:18-cv-02838");
   assert.match(brown, /Historical Vivint Solar case/);
   assert.match(brown, /357362\.21\.3\.pdf/);
@@ -480,7 +480,7 @@ test("search exposes exhibit links and keeps docket-only materials clearly label
 test("state investigations, court proceedings and advertising reviews keep distinct counts", () => {
   for (const [q, state, id, date, evidence, docketCount] of [
     ["Texas attorney general", "Texas", "texas-ag-sunrun-investigation", "2026-04-03", "Official agency record", 0],
-    ["25VECV02844", "California", "parra-v-tesla-sunrun", "2026-09-16", "Tentative ruling", 1],
+    ["25VECV02844", "California", "case-california-25vecv02844", "2026-09-16", "Tentative ruling", 1],
     ["D-202-CV-2018-01936", "New Mexico", "new-mexico-v-vivint-solar", "2020-10-01", "Court order", 1],
     ["consent order", "New Jersey", "new-jersey-vivint-solar-consent-order", "2019-08-19", "Official agency record", 0],
     ["19-161", "New York", "new-york-vivint-solar-assurance", "2020-01-06", "Official agency record", 0],

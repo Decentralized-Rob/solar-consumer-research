@@ -30,11 +30,11 @@ test("individual arbitration requests exclude other movants, discussions and con
   assert.equal(byFinding(request,"Individual suits with uncertain residential link").length,11);
   assert.equal(byFinding(request).length,27);
   assert.ok(byFinding(request).every(r=>r.reviewDetail && !r.collection));
-  assert.deepEqual(filterCourtRecords({finding:request,state:"Connecticut"}).map(r=>r.id),["langevin-v-sunrun"]);
-  assert.equal(requests.some(r=>r.id==="sierra-lugo-v-sunrun"),false);
-  assert.equal(filterCourtRecords({finding:request,q:"Correa"}).length,1);
-  assert.equal(filterCourtRecords({finding:request,q:"Wada"}).length,0);
-  assert.ok(requests.find(r=>r.id==="langevin-v-sunrun").sources.some(([,url])=>url.endsWith("31234119")));
+  assert.deepEqual(filterCourtRecords({finding:request,state:"Connecticut"}).map(r=>r.id),["case-connecticut-ttd-cv25-6032106-s"]);
+  assert.equal(requests.some(r=>r.id==="case-puerto-rico-cc-2024-0599"),false);
+  assert.equal(filterCourtRecords({finding:request,q:"4:25-cv-02848"}).length,1);
+  assert.equal(filterCourtRecords({finding:request,q:"HHD-CV26-6233259-S"}).length,0);
+  assert.ok(requests.find(r=>r.id==="case-connecticut-ttd-cv25-6032106-s").sources.some(([,url])=>url.endsWith("31234119")));
 });
 
 test("collection figures reconcile to the correct exhibit and complaint", () => {
@@ -63,7 +63,7 @@ test("collection figures reconcile to the correct exhibit and complaint", () => 
   assert.equal(wording.reduce((n,r)=>n+r.collection.claimCents,0),67109718);
   assert.equal(wording.reduce((n,r)=>n+(r.collection.judgmentCents??0),0),34960758);
   assert.equal(wording.filter(r=>r.findings.includes("Contract version 2020Q1V1")).length,10);
-  assert.equal(rows.find(r=>r.name.endsWith("Ayala")).contract.document,28786622);
+  assert.equal(rows.find(r=>r.dockets.includes("UWY-CV24-6082720-S")).contract.document,28786622);
 });
 
 test("rendered filters support combined searches and page-specific sources", async () => {
@@ -75,5 +75,21 @@ test("rendered filters support combined searches and page-specific sources", asy
     const matches=filterCourtRecords(query);
     assert.deepEqual([...html.matchAll(/<article\b[^>]*\bid="([^"]+)"/g)].map(m=>m[1]),matches.map(r=>r.id));
     for (const {notice,contract} of matches) for (const e of [notice,contract].filter(Boolean)) assert.ok(html.includes("DocumentNo="+e.document+"#page="+e.page));
+  }
+});
+
+test("consumer listings use docket references and neutral anchors", () => {
+  const groups = new Set([
+    residential, "Contract suits filed by Sunrun", "Vivint-only customer cases",
+    "Foreclosures filed by others", "Individual suits with uncertain residential link",
+    "Calls, texts and lead generation", "Limited case information", "Consumer agency appeals",
+  ]);
+  for (const r of courtRecords.filter(r => groups.has(r.group))) {
+    if (r.dockets.includes("TTD-CV26-6037193-S")) continue; // LLC defendant
+    const ref = r.dockets[0]?.split(" ")[0] ?? r.caseReference?.match(/TCN-\d+/)?.[0];
+    assert.ok(ref && r.name.endsWith(ref), r.id);
+    assert.doesNotMatch(r.name, / v\. /);
+    assert.match(r.id, /^(?:case-|ct-|sf-)/);
+    assert.ok(filterCourtRecords({ q: ref }).some(item => item.id === r.id), r.id);
   }
 });
