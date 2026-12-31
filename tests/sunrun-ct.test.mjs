@@ -67,3 +67,42 @@ test("Taggart, Steins and the state case distinguish outcomes and missing record
   assert.equal(ag.eventLabel,"Default against Bright Planet only");
   assert.ok(filterCourtRecords({q:"Chandler Anderson"}).some(r=> r.name === "Wada v. Sunrun"));
 });
+
+test("the December 30 appearance categories partition the 32 collection dockets", () => {
+  const rows = courtRecords.filter(r => r.collection?.reviewedOn === "2026-12-30");
+  assert.equal(rows.length,32);
+  for (const [q,n] of [["Non-appearing",21],["Self-represented",9],["Attorney listed",2]]) {
+    const filtered = filterCourtRecords({state:"Connecticut",topic:"Collections by Sunrun",q});
+    assert.equal(filtered.length,n);
+    assert.deepEqual(filtered.map(r=>r.id),rows.filter(r=>r.collection.appearance===q).map(r=>r.id));
+  }
+  const signed = rows.filter(r=>r.collection.judgmentCents !== undefined);
+  assert.equal(signed.reduce((n,r)=>n+r.collection.claimCents,0),49048911);
+  const absent = signed.filter(r=>r.collection.appearance==="Non-appearing");
+  assert.equal(absent.length,11);
+  assert.ok(absent.every(r=>r.collection.defaultOrders.at(-1)?.ground==="Failure to appear" && r.collection.outcome==="Damages hearing"));
+  assert.equal(absent.reduce((n,r)=>n+r.collection.judgmentCents,0),31501687);
+  assert.equal(rows.find(r=>r.name.endsWith("Taggart")).collection.appearance,"Self-represented");
+});
+
+test("the Connecticut summary separates judgments, earlier defaults and overlapping liens", async () => {
+  const { ctCollectionReview: review } = await import("../lib/sunrun-court-records.ts");
+  assert.deepEqual([review.cases,review.claims,review.matched,review.matchedClaims,review.judgments],[32,90219542,17,49048911,47706908]);
+  assert.deepEqual([review.defaults,review.closedAfterDefault,review.noAppearanceJudgments,review.noAppearanceCents],[25,7,11,31501687]);
+  assert.deepEqual([review.afterDefault,review.byAgreement],[12,5]);
+  assert.equal(review.lienCents,12246994);
+  assert.deepEqual(review.liens.map(l=>[l.record.dockets[0],l.foreclosure.dockets[0],l.document,l.page,l.recorded,l.days,l.amountCents]),[
+    ["NNH-CV24-6146539-S","NNH-CV26-6172879-S",33223740,4,"2025-06-16",7,6003050],
+    ["FBT-CV24-6138085-S","FBT-CV25-6147124-S",30118272,4,"2025-05-09",11,2000000],
+    ["HHD-CV25-6199566-S","HHD-CV26-6229732-S",33315592,3,"2026-02-11",21,4243944],
+  ]);
+  for (const link of review.liens) {
+    assert.equal(link.amountCents, link.record.collection.judgmentCents);
+    assert.equal(link.foreclosure.topic, "Foreclosures naming Sunrun");
+    assert.ok(state[link.foreclosure.dockets[0]].archivedNumbers.includes(link.document));
+    assert.equal(link.complaintUrl, "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo="+link.document+"#page="+link.page);
+    for (const record of [link.record,link.foreclosure]) {
+      assert.deepEqual(filterCourtRecords({q:record.dockets[0]}).map(r=>r.id),[record.id]);
+    }
+  }
+});

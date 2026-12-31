@@ -19,6 +19,15 @@ type Case = {
     judgmentDate: string;
   };
   collection?: {
+    reviewedOn: string;
+    appearance: "Non-appearing" | "Self-represented" | "Attorney listed";
+    reportedLien?: {
+      foreclosureId: string;
+      document: number;
+      page: number;
+      recorded: string;
+      amountCents: number;
+    };
     claimCents: number;
     outcome: "Damages hearing" | "Stipulated" | "Withdrawn" | "Dismissed" | "Nonsuit" | "None listed";
     defaultOrders: { date: string; ground: string; document: number }[];
@@ -1568,7 +1577,7 @@ export function filterCourtRecords({q="",state="",topic="",evidence="",sort="new
     const fields = [
       r.historicalVivint ? "Historical Vivint Solar" : "Sunrun",
       r.name, r.state, r.court, r.topic, r.evidence, r.summary,
-      r.filedDate, r.eventDate, r.eventLabel, ...(r.priorNoticeDates ?? []),
+      r.filedDate, r.eventDate, r.eventLabel, r.collection?.appearance, ...(r.priorNoticeDates ?? []),
       r.caseReference, r.sourceExcerpt?.text, ...(r.attachments ?? []),
       ...(r.evidenceNotes ?? []), ...(r.listedFilings ?? []),
       ...(r.filings ?? []).map(([label]) => label),
@@ -1585,3 +1594,43 @@ export function filterCourtRecords({q="",state="",topic="",evidence="",sort="new
   if (sort === "az") return matches.sort(byName);
   return matches;
 }
+
+// Keep this dated review independent of later additions to the national index.
+const ctCases = courtRecords.filter(r => r.state === "Connecticut" && r.collection?.reviewedOn === "2026-12-30");
+const ctClaims = ctCases.flatMap(r => r.collection ? [r.collection] : []);
+const ctJudgments = ctClaims.filter(c => c.judgmentCents !== undefined);
+const ctDefaults = ctClaims.filter(c => c.defaultOrders.length > 0);
+const ctNoAppearance = ctJudgments.filter(c => c.outcome === "Damages hearing" &&
+  c.defaultOrders.at(-1)?.ground === "Failure to appear");
+const sumClaims = (rows: typeof ctClaims) => rows.reduce((sum,c) => sum + c.claimCents, 0);
+const sumJudgments = (rows: typeof ctClaims) => rows.reduce((sum,c) => sum + (c.judgmentCents ?? 0), 0);
+const liens = ctCases.flatMap(record => {
+  const lien = record.collection?.reportedLien;
+  if (!lien) return [];
+  const foreclosure = courtRecords.find(r => r.id === lien.foreclosureId);
+  const source = foreclosure?.sources.find(([,url]) => url.endsWith("DocumentNo=" + lien.document));
+  if (!foreclosure || !source || !record.eventDate) throw new Error("Incomplete lien reference for " + record.id);
+  return [{
+    ...lien, record, foreclosure, complaintUrl: source[1] + "#page=" + lien.page,
+    days: (Date.parse(lien.recorded) - Date.parse(record.eventDate)) / 86400000,
+  }];
+}).sort((a,b) => a.days - b.days);
+
+export const ctCollectionReview = {
+  cases: ctClaims.length,
+  claims: sumClaims(ctClaims),
+  matched: ctJudgments.length,
+  matchedClaims: sumClaims(ctJudgments),
+  judgments: sumJudgments(ctJudgments),
+  byAgreement: ctJudgments.filter(c => c.outcome === "Stipulated").length,
+  afterDefault: ctJudgments.filter(c => c.outcome === "Damages hearing").length,
+  noAppearanceJudgments: ctNoAppearance.length,
+  noAppearanceCents: sumJudgments(ctNoAppearance),
+  defaults: ctDefaults.length,
+  closedAfterDefault: ctDefaults.filter(c => ["Withdrawn","Nonsuit","Dismissed"].includes(c.outcome)).length,
+  appearance: (["Non-appearing","Self-represented","Attorney listed"] as const).map(label => ({
+    label, count: ctClaims.filter(c => c.appearance === label).length,
+  })),
+  liens,
+  lienCents: liens.reduce((sum, l) => sum + l.amountCents, 0),
+};

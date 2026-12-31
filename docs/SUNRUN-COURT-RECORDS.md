@@ -32,6 +32,20 @@ The 32 collection complaints total $902,195.42. Use the integer cent fields in t
 
 The 59 foreclosures list Sunrun as a defendant. Three creditors describe liens matching collection judgments. Summing those liens with the awards would double count them. The remaining seven cases concern other issues. Four were already indexed. The search included both party roles and the SUNRUN, SUN RUN and SUN-RUN variants. It cannot establish statewide completeness outside public records under those names.
 
+#### Connecticut collection review
+
+The December 30 snapshot covers one defendant in each of 32 collection dockets. The defendant’s entry under Party & Appearance Information lists 21 as non-appearing, nine as self-represented and two with an attorney. These labels describe the record on that date. They cannot establish who received legal advice or when an attorney first got involved. Use the docket link on each card to check the party listing. In cases with multiple complaints, the review uses the complaint naming the defendant in the indexed case.
+
+The 17 complaints with a money judgment sought $490,489.11. The corresponding judgments total $477,069.08 including awarded costs. Eleven judgments following default for failure to appear account for $315,016.87, or 66% of the total to the nearest percentage point. Use the ground of default in the court record for this calculation. A defendant’s listed appearance status alone does not establish the basis for a judgment. Twenty-five cases had at least one default recorded. Three were withdrawn, three dismissed and one ended in a nonsuit after a default. Two ended in stipulated judgments, twelve in judgments following damages hearings and four had no disposition listed.
+
+The recorded dates below come from foreclosure complaints. Compare each date with the judgment date, using calendar days. The three matching amounts total $122,469.94, counted once in the money judgments. A lien reference does not establish the outstanding balance or cause of foreclosure.
+
+| Defendant | Collection judgment | Reported lien recording | Interval | Matching amount | Court documents |
+| --- | --- | --- | ---: | ---: | --- |
+| Bentley | June 9, 2025 | June 16, 2025 | 7 days | $60,030.50 | Order 30206106 and Rocket Mortgage complaint 33223740 p. 4 |
+| Perez | April 28, 2025 | May 9, 2025 | 11 days | $20,000.00 | Stipulation 29882272 p. 3, order 29902203 and AmeriHome complaint 30118272 p. 4. Exclude unspecified additional costs. |
+| Lewis | January 21, 2026 | February 11, 2026 | 21 days | $42,439.44 | Order 31815297 and M&T Bank complaint 33315592 p. 3. The financing statement is separate. |
+
 The Massachusetts review queue keeps nine partial case leads and six request-log entries separate. A records request does not establish a state investigation. The DPU entries record participation in regulatory proceedings and carry no penalty amount.
 
 ### Prior release

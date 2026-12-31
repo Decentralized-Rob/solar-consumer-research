@@ -4,6 +4,7 @@ import { InfoPage } from "../../../components/info-page";
 import { courtRecords, courtRecordStats, courtRecordsDescription, courtRecordsPath, courtRecordsTitle, courtRecordsUpdated, courtSortOptions, filterCourtRecords } from "../../../lib/sunrun-court-records";
 import { caseGuides, guidePath } from "../../../lib/sunrun-case-guides";
 import styles from "./records.module.css";
+import { ConnecticutCollections, PairedRecord } from "./collection-review";
 import { FilingDetails } from "./filing-details";
 import { LegacyRecordAnchor } from "./legacy-record-anchor";
 
@@ -85,6 +86,9 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           {caseGuides.map(guide => <Link key={guide.slug} href={guidePath(guide.slug)}>{guide.label}</Link>)}
         </nav>
       )}
+      {(!searching || (!q && !selected.evidence && (!selected.state || selected.state === "Connecticut") &&
+        (selected.topic === "Collections by Sunrun" || selected.state === "Connecticut" && !selected.topic))) &&
+        <ConnecticutCollections expanded={selected.topic === "Collections by Sunrun"} />}
       <section aria-labelledby="court-results">
         <h2 id="court-results">{searching ? `${results.length} ${results.length === 1 ? "result" : "results"}` : more ? `Records ${firstPageCount + 1}–${results.length} of ${results.length}` : `First ${visible.length} of ${results.length} records`}</h2>
         {visible.length ? <div className={styles.list}>{visible.map(r=><article className={styles.card} id={r.id} key={r.id} aria-labelledby={r.id+"-name"}>
@@ -107,6 +111,9 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           {r.id === "griffin-v-sunrun-national-grid" && <li><a href="https://www.mass.gov/info-details/how-to-search-court-dockets">Massachusetts court search instructions</a></li>}
           {(r.id === "wojciechowski-v-sunrun" || r.id === "morales-v-sunrun-nj") && <li><a href="https://www.njcourts.gov/public/find-a-case/civil-and-foreclosure-public-access">New Jersey civil case search (account required)</a></li>}
           {r.related ? <li><Link href={r.related}>Related SolarComplaint reporting</Link></li> : null}</ul> : null}
+          {r.id.startsWith("ca-cslb-") && <p className={styles.tip}>If a disclosure opens the <a href="https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx">California license search</a>, enter {r.id === "ca-cslb-n2026-142" ? "750184" : "750184 or 969975"} and open the complaint disclosure for that license.</p>}
+          {r.collection && <p className={styles.tip}>Defendant on the {formatDate(r.collection.reviewedOn)} docket · {r.collection.appearance}</p>}
+          <PairedRecord id={r.id} />
           <FilingDetails record={r} expanded={Boolean(q)} />
           {r.attachments?.length ? <details open={searching}>
             <summary>{r.evidence === "Official agency record" ? "Additional records" : "Additional exhibits"} ({r.attachments.length})</summary>

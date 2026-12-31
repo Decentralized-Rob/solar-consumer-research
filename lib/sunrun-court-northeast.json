@@ -44,7 +44,9 @@
           "ground": "Failure to appear",
           "document": 29557530
         }
-      ]
+      ],
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -94,7 +96,9 @@
       "claimCents": 3005641,
       "outcome": "Stipulated",
       "defaultOrders": [],
-      "judgmentCents": 3051041
+      "judgmentCents": 3051041,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Self-represented"
     }
   },
   {
@@ -149,7 +153,9 @@
       ],
       "awardCents": 2776488,
       "costsCents": 48200,
-      "judgmentCents": 2824688
+      "judgmentCents": 2824688,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -226,7 +232,9 @@
     "collection": {
       "claimCents": 1332400,
       "outcome": "Withdrawn",
-      "defaultOrders": []
+      "defaultOrders": [],
+      "reviewedOn": "2026-12-30",
+      "appearance": "Attorney listed"
     }
   },
   {
@@ -289,7 +297,9 @@
       ],
       "awardCents": 1231900,
       "costsCents": 45500,
-      "judgmentCents": 1277400
+      "judgmentCents": 1277400,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -367,7 +377,9 @@
       "claimCents": 1791309,
       "outcome": "Stipulated",
       "defaultOrders": [],
-      "judgmentCents": 1200000
+      "judgmentCents": 1200000,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Attorney listed"
     }
   },
   {
@@ -426,7 +438,9 @@
           "ground": "Failure to appear",
           "document": 29524520
         }
-      ]
+      ],
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -484,7 +498,16 @@
       ],
       "awardCents": 5957300,
       "costsCents": 45750,
-      "judgmentCents": 6003050
+      "judgmentCents": 6003050,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing",
+      "reportedLien": {
+        "foreclosureId": "ct-nnh-26-6172879",
+        "document": 33223740,
+        "page": 4,
+        "recorded": "2025-06-16",
+        "amountCents": 6003050
+      }
     }
   },
   {
@@ -535,7 +558,9 @@
           "ground": "Failure to appear",
           "document": 30213304
         }
-      ]
+      ],
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -578,7 +603,9 @@
           "ground": "Failure to plead",
           "document": 28901455
         }
-      ]
+      ],
+      "reviewedOn": "2026-12-30",
+      "appearance": "Self-represented"
     }
   },
   {
@@ -653,7 +680,9 @@
       ],
       "awardCents": 2755600,
       "costsCents": 48300,
-      "judgmentCents": 2803900
+      "judgmentCents": 2803900,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -716,7 +745,9 @@
           "ground": "Failure to plead",
           "document": 28893684
         }
-      ]
+      ],
+      "reviewedOn": "2026-12-30",
+      "appearance": "Self-represented"
     }
   },
   {
@@ -773,7 +804,9 @@
     "collection": {
       "claimCents": 4202300,
       "outcome": "Withdrawn",
-      "defaultOrders": []
+      "defaultOrders": [],
+      "reviewedOn": "2026-12-30",
+      "appearance": "Self-represented"
     }
   },
   {
@@ -803,7 +836,9 @@
     "collection": {
       "claimCents": 1143000,
       "outcome": "None listed",
-      "defaultOrders": []
+      "defaultOrders": [],
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -862,7 +897,9 @@
       ],
       "awardCents": 5364100,
       "costsCents": 48800,
-      "judgmentCents": 5412900
+      "judgmentCents": 5412900,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Self-represented"
     }
   },
   {
@@ -924,7 +961,9 @@
       ],
       "awardCents": 1542000,
       "costsCents": 48000,
-      "judgmentCents": 1590000
+      "judgmentCents": 1590000,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -997,7 +1036,9 @@
           "document": 32001196
         }
       ],
-      "judgmentCents": 2665580
+      "judgmentCents": 2665580,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Self-represented"
     }
   },
   {
@@ -1048,7 +1089,9 @@
           "ground": "Failure to appear",
           "document": 28895723
         }
-      ]
+      ],
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -1091,7 +1134,9 @@
           "ground": "Failure to appear",
           "document": 30210316
         }
-      ]
+      ],
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -1146,7 +1191,16 @@
       ],
       "awardCents": 4193144,
       "costsCents": 50800,
-      "judgmentCents": 4243944
+      "judgmentCents": 4243944,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing",
+      "reportedLien": {
+        "foreclosureId": "ct-hhd-26-6229732",
+        "document": 33315592,
+        "page": 3,
+        "recorded": "2026-02-11",
+        "amountCents": 4243944
+      }
     }
   },
   {
@@ -1200,7 +1254,9 @@
       ],
       "awardCents": 2686733,
       "costsCents": 49300,
-      "judgmentCents": 2736033
+      "judgmentCents": 2736033,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -1251,7 +1307,9 @@
       ],
       "awardCents": 2059122,
       "costsCents": 47600,
-      "judgmentCents": 2106722
+      "judgmentCents": 2106722,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -1321,7 +1379,9 @@
       ],
       "awardCents": 4120400,
       "costsCents": 48100,
-      "judgmentCents": 4168500
+      "judgmentCents": 4168500,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -1369,7 +1429,9 @@
           "ground": "Failure to appear",
           "document": 30210285
         }
-      ]
+      ],
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -1416,7 +1478,16 @@
       "claimCents": 2645100,
       "outcome": "Stipulated",
       "defaultOrders": [],
-      "judgmentCents": 2000000
+      "judgmentCents": 2000000,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Self-represented",
+      "reportedLien": {
+        "foreclosureId": "ct-fbt-25-6147124",
+        "document": 30118272,
+        "page": 4,
+        "recorded": "2025-05-09",
+        "amountCents": 2000000
+      }
     }
   },
   {
@@ -1498,7 +1569,9 @@
           "ground": "Failure to plead",
           "document": 33230310
         }
-      ]
+      ],
+      "reviewedOn": "2026-12-30",
+      "appearance": "Self-represented"
     }
   },
   {
@@ -1560,7 +1633,9 @@
       ],
       "awardCents": 1387800,
       "costsCents": 48150,
-      "judgmentCents": 1435950
+      "judgmentCents": 1435950,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -1619,7 +1694,9 @@
       ],
       "awardCents": 2263500,
       "costsCents": 48000,
-      "judgmentCents": 2311500
+      "judgmentCents": 2311500,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -1675,7 +1752,9 @@
           "ground": "Failure to appear",
           "document": 30166839
         }
-      ]
+      ],
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -1723,7 +1802,9 @@
           "ground": "Failure to appear",
           "document": 28394467
         }
-      ]
+      ],
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
@@ -1796,7 +1877,9 @@
           "document": 28919598
         }
       ],
-      "judgmentCents": 1875700
+      "judgmentCents": 1875700,
+      "reviewedOn": "2026-12-30",
+      "appearance": "Self-represented"
     }
   },
   {
@@ -1826,7 +1909,9 @@
     "collection": {
       "claimCents": 3254767,
       "outcome": "None listed",
-      "defaultOrders": []
+      "defaultOrders": [],
+      "reviewedOn": "2026-12-30",
+      "appearance": "Non-appearing"
     }
   },
   {
