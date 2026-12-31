@@ -1,3 +1,4 @@
+import { courtTopics, topicPath } from "./court-topics";
 import { stateSlug, states } from "./content";
 import { editorialStories } from "./editorial-directory";
 import { publishedDestinations } from "./published-destinations";
@@ -14,7 +15,8 @@ export type SiteSearchResult = {
 };
 
 const directoryPages: SiteSearchResult[] = [
-  { href: "/cases/sunrun-court-records", title: "Sunrun Legal Record: Search Court Cases", section: "Lawsuits & settlements", summary: "Search Sunrun court cases, docket numbers, rulings and settlements by state, issue and source type. Find Gol, Strickland and Banks filings on telemarketing texts, consent and discovery." },
+  ...courtTopics.map(t => ({ href: topicPath(t.slug), title: t.title, section: "Lawsuits & settlements", summary: t.description, keywords: [t.label] })),
+  { href: "/cases/sunrun-court-records", title: "Sunrun Legal Record: Search Court Cases", section: "Lawsuits & settlements", summary: "Search Sunrun court cases, docket numbers, rulings and settlements by state, issue and source type. Find filings on telemarketing texts, consent and discovery." },
   { href: "/companies/sunrun", title: "Sunrun lawsuits, settlements and research", section: "Company hub", summary: "Find Sunrun complaints, litigation, court filings and consumer research." },
   { href: "/goodleap", title: "GoodLeap solar financing investigations", section: "Company hub", summary: "GoodLeap loan cases, arbitration, attorney general actions and research." },
   { href: "/goodleap/states", title: "GoodLeap financing by state", section: "State research", summary: "GoodLeap lawsuits, solar loans and enforcement records by state." },

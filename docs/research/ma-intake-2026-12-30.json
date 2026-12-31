@@ -1,0 +1,124 @@
+{
+  "scope": "Research leads only. No verified disposition or enforcement status.",
+  "caseLeads": [
+    {
+      "county": "Worcester",
+      "date": "2025-02-20",
+      "captionKey": "Sunrun v. Favreau",
+      "source": "https://trellis.law/coverage/massachusetts/worcester/91",
+      "limit": "Metadata only. No original or disposition verified."
+    },
+    {
+      "county": "Worcester",
+      "date": "2025-02-20",
+      "captionKey": "Sunrun v. Yeboah",
+      "source": "https://trellis.law/coverage/massachusetts/worcester/91",
+      "limit": "Metadata only. No original or disposition verified."
+    },
+    {
+      "county": "Plymouth",
+      "date": "2025-02-20",
+      "captionKey": "Sunrun v. Martinez",
+      "source": "https://trellis.law/coverage/massachusetts/plymouth/32",
+      "limit": "Metadata only. No original or disposition verified."
+    },
+    {
+      "county": "Bristol",
+      "date": "2025-02-19",
+      "captionKey": "Sunrun v. Souza",
+      "source": "https://trellis.law/doc/239808044/affidavit-that-ronaldo-souza-also-known-as-ronaldo-barreto-souza-a-k-a-desouza-ronaldo-teixeira-is-not-in-military",
+      "limit": "Metadata only. No original or disposition verified."
+    },
+    {
+      "county": "Worcester",
+      "date": "2025-02-18",
+      "captionKey": "Sunrun v. Tupete",
+      "source": "https://trellis.law/coverage/massachusetts/worcester/90",
+      "limit": "Metadata only. No original or disposition verified."
+    },
+    {
+      "county": "Essex",
+      "date": "2025-01-30",
+      "captionKey": "Sunrun v. De Souza",
+      "source": "https://trellis.law/coverage/massachusetts/essex/77",
+      "limit": "Metadata only. No original or disposition verified."
+    },
+    {
+      "county": "Suffolk",
+      "date": "2024-11-01",
+      "captionKey": "Sunrun v. Charles",
+      "source": "https://trellis.law/doc/223778565/complaint-electronically-filed",
+      "limit": "Metadata only. No original or disposition verified."
+    },
+    {
+      "county": "Norfolk",
+      "date": "2024-10-09",
+      "captionKey": "Sunrun v. Doyle",
+      "source": "https://trellis.law/coverage/massachusetts/norfolk/67",
+      "limit": "Metadata only. No original or disposition verified."
+    },
+    {
+      "county": "Suffolk",
+      "date": "2023-11-28",
+      "captionKey": "Sunrun v. Torres",
+      "source": "https://trellis.law/doc/198072683/complaint-electronically-filed",
+      "limit": "Metadata only. No original or disposition verified."
+    }
+  ],
+  "recordsRequests": [
+    {
+      "request_id": "2024013419",
+      "agency": "DPU",
+      "date_listed": "2023-12-21",
+      "subject": "Consumer complaints about Sunrun and affiliates since 2019",
+      "report_url": "https://malegislature.gov/Bills/193/HD4969.pdf#page=1289",
+      "source_pdf_page": "1289",
+      "limits": "Request log only. No inference as to responsive records or an investigation."
+    },
+    {
+      "request_id": "2024042487",
+      "agency": "AG",
+      "date_listed": "2024-07-10",
+      "subject": "Sunrun complaints from Jan. 1, 2019 to Jan. 1, 2023",
+      "report_url": "https://malegislature.gov/Reports/20634/2024%20Agency%20Public%20Records%20Requests%20Legislative%20Report.pdf#page=66",
+      "source_pdf_page": "66",
+      "limits": "Request log only. No inference as to responsive records or an investigation."
+    },
+    {
+      "request_id": "2024042405",
+      "agency": "AG",
+      "date_listed": "2024-08-14",
+      "subject": "Complaints concerning Sunrun panels in the prior year",
+      "report_url": "https://malegislature.gov/Reports/20634/2024%20Agency%20Public%20Records%20Requests%20Legislative%20Report.pdf#page=45",
+      "source_pdf_page": "45",
+      "limits": "Request log only. No inference as to responsive records or an investigation."
+    },
+    {
+      "request_id": "2025035379",
+      "agency": "AG",
+      "date_listed": "2024-10-07",
+      "subject": "Claims of roof damage from installation since 2018",
+      "report_url": "https://malegislature.gov/Reports/20634/2024%20Agency%20Public%20Records%20Requests%20Legislative%20Report.pdf#page=122",
+      "source_pdf_page": "122",
+      "limits": "Request log only. No inference as to responsive records or an investigation."
+    },
+    {
+      "request_id": "2025036051",
+      "agency": "AG",
+      "date_listed": "2025-04-17",
+      "subject": "Common complaints about Sunrun and their resolution",
+      "report_url": "https://malegislature.gov/Reports/30152/2025%20Agency%20Public%20Records%20Requests%20Legislative%20Report.pdf#page=49",
+      "source_pdf_page": "49",
+      "limits": "Request log only. No inference as to responsive records or an investigation."
+    },
+    {
+      "request_id": "2026009589",
+      "agency": "OCABR",
+      "date_listed": "2025-08-13",
+      "subject": "Closed or pending complaints about Sunrun or Trinity Solar",
+      "report_url": "https://malegislature.gov/Reports/30152/2025%20Agency%20Public%20Records%20Requests%20Legislative%20Report.pdf#page=3774",
+      "source_pdf_page": "3774",
+      "limits": "Request log only. No inference as to responsive records or an investigation."
+    }
+  ]
+}

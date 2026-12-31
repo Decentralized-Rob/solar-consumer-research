@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { InfoPage } from "../../../components/info-page";
 import Link from "next/link";
 import { getResearchArticle, researchArticles } from "../../../content/research";
@@ -33,6 +33,8 @@ export async function generateMetadata({ params }: ResearchPageProps): Promise<M
 export default async function ResearchArticlePage({ params }: ResearchPageProps) {
   const { slug } = await params;
   const article = getResearchArticle(slug);
+  if (slug === "sunrun-parra-roof-arbitration") permanentRedirect("/research/sunrun-california-roof-arbitration");
+  if (slug === "sunrun-mishler-roofing-lawsuit") permanentRedirect("/research/sunrun-connecticut-roofing-lawsuit");
   if (!article) notFound();
   const { story, config, Body } = article;
 

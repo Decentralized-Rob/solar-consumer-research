@@ -241,7 +241,10 @@ test("publication pages disclose AI research and authorship without company prom
   for (const path of ["/about", "/technology", "/methodology"]) {
     const html = await render(path);
     const body = html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/)?.[1].replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, "") ?? "";
-    assert.match(body, /AI conducts the research and writes every story/, path);
+    const disclosure = path === "/about"
+      ? /AI writes the code, develops the research tools, conducts the research and writes every story/
+      : /AI conducts the research and writes every story/;
+    assert.match(body, disclosure, path);
     assert.doesNotMatch(body, /Sunrun|AI may help|A person reviews the original source/i, path);
     assert.match(body, /aria-label="Mobile primary navigation"/);
     assert.match(body, /aria-label="Footer navigation"/);
@@ -249,7 +252,12 @@ test("publication pages disclose AI research and authorship without company prom
     if (path === "/about") {
       assert.match(body, /Rob Beland<\/strong>\s*<span>Founder and Publisher<\/span>/);
       assert.ok(body.indexOf("Rob Beland") < body.indexOf("<h2"));
-      assert.doesNotMatch(body, /Massachusetts|Illinois/);
+      assert.match(body, /<h2>Building a website with AI<\/h2>/);
+      assert.match(body, /a single state, Massachusetts\. Within days, it expanded to all 50 states\./);
+      assert.match(body, /I remain responsible for what appears on this website\./);
+      for (const href of ["/technology", "/methodology", "/corrections", "https://github.com/Decentralized-Rob/solar-consumer-research", "mailto:contact@solarcomplaint.com"]) {
+        assert.ok(body.includes(`href="${href}"`), href);
+      }
     }
     if (path === "/methodology") {
       assert.match(body, /AI output is never used as evidence/);

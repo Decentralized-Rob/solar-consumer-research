@@ -11,14 +11,14 @@ import { consumerProtectionByState, getStateSolarCase } from "../lib/state-resea
 import { getTitanStateBankruptcy, titanBankruptcyCourtUrl } from "../lib/titan-state-research";
 
 const featuredConsumerRecord: Partial<Record<string, string>> = {
-  MA: "gomez-v-sunrun",
-  CT: "mishler-v-sunrun",
-  TX: "hilliard-v-sunrun",
-  NM: "griffin-v-vivint-sunrun-nmd",
+  MA: "case-massachusetts-2681cv02690",
+  CT: "case-connecticut-hhb-cv25-6096501-s",
+  TX: "case-texas-26-dcv-340616",
+  NM: "case-new-mexico-1-21-cv-00138",
   CA: "ca-cslb-n2026-142",
   IL: "il-warning",
-  MD: "taylor-v-sunrun",
-  NJ: "diaz-v-sunrun",
+  MD: "case-maryland-1-25-cv-01381-jkb",
+  NJ: "case-new-jersey-1-24-cv-11462",
   PA: "sf-c31",
 };
 
@@ -143,7 +143,16 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
         <h2 id="consumer-protection-title">Where to file</h2>
         <a className="state-filing-link" href={consumerProtection.url} target="_blank" rel="noreferrer">{consumerProtection.title}</a>
         {state.code === "CA" && <p>For installation or contractor disputes, check the <a href="https://www.cslb.ca.gov/Consumers/Filing_A_Complaint/" target="_blank" rel="noreferrer">Contractors State License Board’s complaint instructions</a>.</p>}
-        {state.code === "MN" && <p><Link href="/goodleap/states/minnesota">Minnesota’s solar financing lawsuit and lender records</Link></p>}
+        {state.code === "MN" && <>
+          <h3>Why is the loan larger than the cash quote?</h3>
+          <p>Compare the cash price and the amount financed for the same equipment. List any down payment, extra work and fees separately. If a gap remains, ask the lender for a written breakdown. Include both versions of the price with your Minnesota complaint.</p>
+          <p>See <a href="#solar-case-title">what Minnesota alleged about dealer fees</a> and review <Link href="/goodleap/states/minnesota">Minnesota’s solar financing lawsuit and lender records</Link>.</p>
+        </>}
+        {state.code === "NY" && <>
+          <h3>What did you agree to sign?</h3>
+          <p>If you expected a quote and received a loan agreement, save the original invitation, the completed contract and the electronic signing history. Compare the dates and delivery addresses. In your New York complaint, identify the document you dispute and describe what the salesperson said it was.</p>
+          <p>Read <a href="#solar-case-title">New York’s allegations in the Attyx lawsuit</a> and see <Link href="/research/solar-sales-financing-after-complaint">how to separate a sales issue from a financing dispute</Link>.</p>
+        </>}
         {state.code === "VA" && <p><Link href="/goodleap/states/virginia">Virginia’s solar financing lawsuit and court records</Link></p>}
         {state.code === "IL" && <p>For a project in Illinois Shines, you can also <a href="https://illinoisshines.com/consumer-complaint-center/" target="_blank" rel="noreferrer">report a problem to the program</a> or review its complaint reports.</p>}
         {state.code === "MT" && <p><a href="https://dojmt.gov/wp-content/uploads/100-Consumer-Complaint-Form-1.pdf" target="_blank" rel="noreferrer">Download Montana’s consumer complaint form (PDF)</a> for mail or fax.</p>}
@@ -225,7 +234,7 @@ export function StateResourcePage({ state }: { state: { code: string; name: stri
             <small>{localExample.court} · {localExample.evidence}</small>
             <a href={localExample.sources[0][1]} target="_blank" rel="noreferrer">{localExample.sources[0][0]}</a>
           </>}
-          {state.code === "MA" && <p><Link href="/research/massachusetts-solar-bill-section-113">Compare complaints naming Sunrun with the Massachusetts solar complaint data</Link></p>}
+          {state.code === "MA" && <p><Link href="/research/massachusetts-solar-bill-section-113">Massachusetts solar bill and Section 113 | Compare proposed contract rules and homeowner complaints</Link></p>}
           <p>{localExample ? "The index also includes other types of disputes." : "The state filter includes all indexed matters, even those unrelated to residential solar sales."} A case can have several filings.</p>
           <Link href={recordsUrl}>View {localRecords.length} {state.name} {localRecords.length === 1 ? "record" : "records"} and available sources →</Link>
         </section>

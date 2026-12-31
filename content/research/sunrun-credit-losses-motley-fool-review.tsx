@@ -7,9 +7,9 @@ export const story = {
   slug: "sunrun-credit-losses-motley-fool-review",
   href: "/research/sunrun-credit-losses-motley-fool-review",
   title: "The Motley Fool Gave Sunrun Investors Three Key Insights. We Found a Fourth.",
-  deck: "Sunrun’s allowance for credit losses on accounts receivable nearly tripled in four years. Three quarters of that increase came in the year ending September 30, 2026.",
+  deck: "Sunrun’s allowance for credit losses nearly tripled in four years, from $12.5 million to $35.7 million. How much came from unpaid homeowner bills?",
   summary:
-    "The Motley Fool reviewed Sunrun’s margins, sales channels and cash forecast. Five years of filings show how much more Sunrun expects to go uncollected.",
+    "Sunrun expects to collect less of each dollar it’s owed. We checked The Motley Fool’s review against five years of filings and two states’ complaint records.",
   seoTitle: "Sunrun Credit Losses and Defaults: What The Motley Fool Missed",
   seoDescription:
     "Sunrun’s credit loss allowance rose from $12.5 million to $35.7 million in four years. SCR checks The Motley Fool’s Q3 review against five Sunrun filings.",
@@ -26,9 +26,9 @@ export const story = {
     "Sunrun estimated credit losses of $6.82 per $100 of receivables in September 2025. A year later it was $10.95. What can the filings tell us about unpaid bills?",
   twitterDescription:
     "Five years of Sunrun filings show a growing allowance for unpaid bills. We checked what the figures tell us about customer defaults.",
-  publishedAt: "December 30, 2026",
-  datePublished: "2026-12-30",
-  dateModified: "2026-12-30",
+  publishedAt: "January 5, 2027",
+  datePublished: "2027-01-05",
+  dateModified: "2027-01-05",
   stateCodes: ["MA", "IL"],
   companies: ["Sunrun"],
   topics: [
@@ -44,6 +44,24 @@ export const story = {
 } satisfies ResearchStory;
 
 const sources = {
+  foolNovember:
+    "https://www.fool.com/earnings/call-transcripts/2026/11/05/sunrun-run-q3-2026-earnings-call-transcript/",
+  upfrontDrivers:
+    "https://d1io3yog0oux5.cloudfront.net/_0c343a8eaf66e9cbe9507482a63ea16d/sunrun/db/395/4157/pdf/Sunrun_Investor_Presentation_-_November_2026.pdf#page=31",
+  priorResults:
+    "https://investors.sunrun.com/filings-financials/sec-filings/content/0001628280-25-050170/0001628280-25-050170.pdf#page=14",
+  record:
+    "https://investors.sunrun.com/filings-financials/sec-filings/content/0001628280-26-070143/0001628280-26-070143.pdf#page=3",
+  quarter:
+    "https://investors.sunrun.com/filings-financials/sec-filings/content/0001628280-26-070143/0001628280-26-070143.pdf#page=4",
+  unitTable:
+    "https://investors.sunrun.com/filings-financials/sec-filings/content/0001628280-26-070143/0001628280-26-070143.pdf#page=13",
+  additions:
+    "https://investors.sunrun.com/filings-financials/sec-filings/content/0001628280-26-070143/0001628280-26-070143.pdf#page=14",
+  attachment:
+    "https://investors.sunrun.com/filings-financials/sec-filings/content/0001628280-26-070143/0001628280-26-070143.pdf#page=15",
+  definitions:
+    "https://investors.sunrun.com/filings-financials/sec-filings/content/0001628280-26-070143/0001628280-26-070143.pdf#page=17",
   fool: "https://www.fool.com/earnings/takeaways/2026/12/29/3-key-insights-investors-should-know-about-sunrun-stock/",
   defaults:
     "https://d1io3yog0oux5.cloudfront.net/_0c343a8eaf66e9cbe9507482a63ea16d/sunrun/db/395/4157/pdf/Sunrun_Investor_Presentation_-_November_2026.pdf#page=52",
@@ -105,20 +123,21 @@ function CreditReview() {
     <div className="credit-review">
       <section className="info-section" aria-label="Review of Sunrun’s third quarter">
         <p>
-          In <a href={sources.fool}>its December 29 review of Sunrun stock</a>, The Motley Fool describes a
-          company willing to give up sales through outside dealers to protect its margins. What happens to the
-          contracts those dealers already sold?
+          For every $100 owed to Sunrun in <a href={sources.filing2025}>September 2025</a>, the company expected
+          $6.82 to go uncollected. By <a href={sources.filing2026}>September 2026</a>, that estimate had risen
+          to <strong>$10.95</strong>. Sunrun reports one figure for several kinds of bills, so we can’t tell
+          how much of the increase came from homeowners.
         </p>
         <p>
-          On <a href={sources.defaults}>page 52 of its November investor presentation</a>, Sunrun said it
-          tightened credit standards in 2026 and reduced the volume of business coming from affiliate partners,
-          who have <strong>“systematically higher default rates.”</strong>
+          That question came up when we read <a href={sources.fool}>The Motley Fool’s December 29 review of
+          Sunrun stock</a>. The article describes a company willing to give up sales through outside dealers to
+          protect its margins. What happens to the contracts those dealers already sold?
         </p>
         <p>
-          We checked each of The Motley Fool’s three takeaways and compared the same line in five years of
-          Sunrun’s September filings. In 2022, Sunrun estimated that $12.5 million of the money owed to it
-          would go uncollected. By 2026, that estimate had reached $35.7 million. The filings leave open how
-          much of that increase came from homeowner bills.
+          On <a href={sources.defaults}>page 52 of its November investor presentation</a>, Sunrun said it tightened
+          credit standards in 2026 and reduced business through affiliate partners, who have{" "}
+          <strong>“systematically higher default rates.”</strong> We checked the three takeaways against Sunrun’s
+          results and compared five September filings to see what they reveal about unpaid bills.
         </p>
         <figure className="chart">
           <figcaption>Sunrun’s allowance for credit losses</figcaption>
@@ -140,138 +159,12 @@ function CreditReview() {
           </p>
         </figure>
       </section>
-      <section className="info-section">
-        <h2>How Sunrun got to $3,718 per subscriber</h2>
-        <p>
-          <a href={sources.fool}>The Motley Fool</a> credits higher prices and a{" "}
-          <a href={sources.volume}>record 75% storage attachment rate</a> for the improvement in Sunrun’s
-          upfront margin. That margin, measured against contracted subscriber value, rose from 3.7% in the
-          second quarter to 7.1% in the third. A year earlier, though, it was <a href={sources.units}>7.3%</a>.
-        </p>
-        <p>
-          We checked <a href={sources.units}>Sunrun’s quarterly figures</a>. The company estimates how much
-          financing and other proceeds it can obtain upfront for each new subscriber, then subtracts specified
-          costs, including equipment and commissions. It calls the difference{" "}
-          <em>Upfront Net Subscriber Value</em>. The dollar figure is an estimate under{" "}
-          <a href={sources.release}>Sunrun’s formula</a>, distinct from accounting profit.
-        </p>
-        <table>
-          <caption>Per new subscriber</caption>
-          <thead>
-            <tr>
-              <th scope="col">Sunrun measure</th>
-              <th scope="col">Q2 2026</th>
-              <th scope="col">Q3 2026</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">Estimated upfront proceeds</th>
-              <td>$51,949</td>
-              <td>$49,597</td>
-            </tr>
-            <tr>
-              <th scope="row">Implied costs deducted</th>
-              <td>$49,933</td>
-              <td>$45,879</td>
-            </tr>
-            <tr>
-              <th scope="row">Upfront net subscriber value</th>
-              <td>$2,016</td>
-              <td>$3,718</td>
-            </tr>
-          </tbody>
-        </table>
-        <p className="source">
-          SCR calculated implied costs by subtracting upfront net subscriber value from estimated proceeds in{" "}
-          <a href={sources.units}>Sunrun’s Q3 earnings release, page 11</a>.
-        </p>
-        <p>
-          Estimated proceeds fell $2,352. The costs Sunrun deducted fell roughly $4,054. That left an extra{" "}
-          <strong>$1,702 per subscriber</strong>. On the <a href={sources.pricing}>November 4 earnings call</a>,
-          management cited pricing and storage among the reasons a different measure, contracted subscriber
-          value, rose compared with a year earlier.
-        </p>
-        <p>
-          For the quarter as a whole, Sunrun added{" "}
-          <a href={sources.units}>22,957 subscribers, down from 30,104</a> a year earlier. Its broader estimate
-          of net value per new subscriber fell <a href={sources.release}>28%, from $13,205 to $9,462</a>. That
-          broader measure includes the estimated value of future payments.
-        </p>
-      </section>
-      <section className="info-section">
-        <h2>Both sales channels grew over the summer</h2>
-        <p>
-          <a href={sources.fool}>The Motley Fool</a> puts a 17% gain in direct installations beside a 67%
-          decline through affiliates. Each number appears in{" "}
-          <a href={sources.volume}>Sunrun’s earnings transcript</a>. They cover different periods.
-        </p>
-        <table>
-          <caption>Installation volume in Q3 2026</caption>
-          <thead>
-            <tr>
-              <th scope="col">Compared with</th>
-              <th scope="col">Direct</th>
-              <th scope="col">Affiliates</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">Q2 2026</th>
-              <td>Up 17%</td>
-              <td>Up nearly 20%</td>
-            </tr>
-            <tr>
-              <th scope="row">Q3 2025</th>
-              <td>Up 9%</td>
-              <td>Down 67%</td>
-            </tr>
-          </tbody>
-        </table>
-        <p className="source">
-          Source · <a href={sources.volume}>Sunrun’s Q3 earnings call, page 4</a>.
-        </p>
-        <p>
-          Compared with the spring, affiliate installations actually grew a little faster than direct
-          installations. Compared with the previous summer, the business had shifted sharply toward direct
-          sales. Sunrun attributed the affiliate decline to its own decision to cut back and to difficulties
-          facing dealers.
-        </p>
-        <p>
-          That distinction matters for investors looking ahead. A shift toward direct sales changes who brings
-          in new business. It tells us little about payments on contracts dealers sold in previous years.
-        </p>
-      </section>
-      <section className="info-section">
-        <h2>The cash forecast came down twice</h2>
-        <p>
-          The Motley Fool correctly identifies lower volume as the{" "}
-          <a href={sources.outlook}>main reason Sunrun reduced its outlook</a>. Management also cited{" "}
-          <a href={sources.guidance}>higher interest rates as a smaller factor</a>. The size of the revision
-          becomes clearer if we start in February.
-        </p>
-        <p>
-          Sunrun initially projected <a href={sources.february}>$250 million to $450 million</a> in 2026 cash
-          generation. In August it cut that range to <a href={sources.august}>$200 million to $375 million</a>.
-          In November the company said it expected <a href={sources.guidance}>about $200 million</a>. That’s
-          $150 million, or roughly 43%, below the midpoint of the original forecast.
-        </p>
-        <p>
-          Sunrun’s <a href={sources.release}>cash generation measure</a> includes certain financing proceeds.
-          The forecasts exclude{" "}
-          <a href={sources.capital}>equipment investments to preserve tax credit eligibility</a>. In November,
-          Sunrun estimated <a href={sources.guidance}>$60 million to $70 million</a> of those net investments
-          for the year. Including them would leave roughly $130 million to $140 million on the same basis.
-          That’s our calculation from the forecast. Full-year results could differ.
-        </p>
-      </section>
       <section className="info-section" id="balances">
-        <h2>How much does Sunrun expect to collect?</h2>
+        <h2>Expected losses grew faster than the bills outstanding</h2>
         <p>
-          Our fourth finding concerns the bills Sunrun has already issued. In September 2025, the company
-          estimated about $6.82 in credit losses for every $100 of gross accounts receivable. A year later, the
-          figure was <strong>$10.95 per $100</strong>. Over that year, the allowance rose 96.1% while gross
-          receivables grew 22.2%.
+          In the year ending September 30, 2026, gross accounts receivable grew 22.2%. Sunrun’s allowance for
+          credit losses rose <strong>96.1%</strong>. That one year accounted for $17.481 million of the
+          $23.215 million increase since September 2022, about three quarters of the change.
         </p>
         <table>
           <caption>Sunrun accounts receivable, September 30</caption>
@@ -304,67 +197,219 @@ function CreditReview() {
           calculate the gross balance, then divided the allowance by that balance. M means millions of dollars.
         </p>
         <p>
-          Over four years, gross receivables grew 40.8%. The allowance grew 186.4%. Of the $23.215 million
-          increase, $17.481 million came in the final year. That’s about three quarters of the change.
-        </p>
-        <p>
-          The <a href={sources.filing2026}>receivables footnote</a> includes money due from system sales and
-          grid services alongside customer bills. Sunrun reports one allowance for the group. The 10.95%
-          measures expected losses across those balances. It cannot tell us what percentage of homeowners
-          stopped paying.
-        </p>
-        <p>
-          Sunrun uses a separate test in its <a href={sources.defaults}>investor presentation</a>. It counts
-          systems after 12 months of nonpayment and a related principal payment under the financing transaction,
-          then subtracts systems that became current again. Each system gets equal weight regardless of its
-          value. Its long-term annualized net default rate has averaged about 0.50% to 0.75%.
-        </p>
-        <p>
-          The <a href={sources.defaults}>chart on page 52</a> groups systems by the year they received
-          permission to operate. It tracks payments through March 31, 2026. Near the two-year mark, the highest
-          affiliate line reaches roughly 2.9%, compared with about 1.4% for the highest direct line. These are
-          visual estimates for individual groups. The lines overlap, and the chart gives no average for either
-          sales channel. It also identifies credit profiles and geography among the factors that can affect
-          payments.
-        </p>
-        <h3>Why a quarter of a percentage point matters</h3>
-        <p>
-          Sunrun describes customer defaults to date as{" "}
-          <a href={sources.risks}>immaterial in its risk disclosures</a>. It also warns that defaults exceeding
-          expectations could reduce the financing available for new projects.
-        </p>
-        <p>
-          In its <a href={sources.valuation}>September valuation table</a>, Sunrun estimates the present value
-          of payments under existing contracts. It calls this measure Contracted Gross Earning Assets. At a 6%
-          discount rate, increasing the assumed annual net default rate from 0.50% to 0.75% lowers that estimate
-          from $16.052 billion to $15.560 billion.
-        </p>
-        <p>
-          That <strong>$492 million difference</strong> shows how sensitive the valuation is to one assumption.
-          It does not represent a loss Sunrun has incurred. Neither estimate assigns a dollar amount to consumer
-          complaints.
+          Over the full four years, gross receivables grew 40.8% and the allowance grew 186.4%.
+          The <a href={sources.filing2026}>2026 receivables table</a> includes system sales, grid services and
+          other amounts alongside customer bills. The 10.95% measures the share of those dollars Sunrun expects
+          to lose. It cannot tell us what percentage of homeowners stopped paying.
         </p>
       </section>
       <section className="info-section">
-        <h2>What happens when the homeowner disputes the bill?</h2>
+        <h2>Both sales channels grew from the previous quarter</h2>
+        <p>
+          <a href={sources.fool}>The Motley Fool</a> said a 17% increase in direct installations helped offset
+          a 67% decline in affiliate volume. The first figure compares Q3 with Q2. The second compares Q3 with
+          the same quarter a year earlier.
+        </p>
+        <table>
+          <caption>Installation volume in Q3 2026</caption>
+          <thead>
+            <tr>
+              <th scope="col">Compared with</th>
+              <th scope="col">Direct</th>
+              <th scope="col">Affiliates</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Q2 2026</th>
+              <td>Up 17%</td>
+              <td>Up nearly 20%</td>
+            </tr>
+            <tr>
+              <th scope="row">Q3 2025</th>
+              <td>Up 9%</td>
+              <td>Down 67%</td>
+            </tr>
+          </tbody>
+        </table>
+        <p className="source">
+          Source · <a href={sources.volume}>Sunrun’s Q3 earnings call, page 4</a>.
+        </p>
+        <p>
+          The Motley Fool’s own <a href={sources.foolNovember}>November 5 summary</a> paired the 9% annual
+          gain in direct installations with the 67% annual decline through affiliates. From Q2 to Q3, affiliates
+          grew faster than direct installations. Sunrun <a href={sources.volume}>attributed the annual decline</a>{" "}
+          to its decision to scale back partnerships and to difficulties facing dealers.
+        </p>
+        <h3>What the default chart shows</h3>
+        <p>
+          <a href={sources.defaults}>Sunrun’s chart</a> groups systems by sales channel and the year they
+          received permission to operate. It tracks payments through March 31, 2026. Near the two-year mark,
+          the highest affiliate line reaches roughly 2.9% and the highest direct line about 1.4%. These are
+          visual estimates for individual groups. The lines overlap and the chart gives no average for either sales channel.
+        </p>
+        <p>
+          Sunrun counts a default after 12 months of nonpayment and a related principal payment under the financing
+          agreement. It subtracts systems that became current again and gives each system equal weight. Across its
+          portfolio, Sunrun puts the <a href={sources.defaults}>long-term average annualized net default rate</a>{" "}
+          at about 0.50% to 0.75%. Geography and credit profiles can also affect payment performance.
+        </p>
+        <p>
+          Sunrun <a href={sources.risks}>describes customer defaults to date as immaterial</a> and warns that
+          higher defaults could reduce financing for new projects. Its <a href={sources.valuation}>September
+          valuation table</a> shows what happens to the estimated present value of contracted payments when
+          the assumed annual net default rate rises from 0.50% to 0.75%. At a 6% discount rate, that value
+          falls from $16.052 billion to $15.560 billion.
+        </p>
+        <p>
+          The <strong>$492 million difference</strong> compares two scenarios Sunrun modeled. It does not
+          represent an actual loss or a cost attributable to complaints.
+        </p>
+      </section>
+      <section className="info-section">
+        <h2>A record battery share with 4,741 fewer new storage customers</h2>
+        <p>
+          The Motley Fool correctly reported <a href={sources.record}>Sunrun’s record 75% storage attachment
+          rate</a>. Sunrun <a href={sources.attachment}>divides the number of new customers with storage by
+          all new customers</a>. Both counts fell year over year.
+        </p>
+        <table>
+          <caption>Customers added during the quarter</caption>
+          <thead>
+            <tr>
+              <th scope="col">Measure</th>
+              <th scope="col">Q3 2025</th>
+              <th scope="col">Q2 2026</th>
+              <th scope="col">Q3 2026</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">All new customers</th><td>32,833</td><td>20,979</td><td>24,096</td></tr>
+            <tr><th scope="row">With storage</th><td>22,822</td><td>15,531</td><td>18,081</td></tr>
+            <tr><th scope="row">Storage share</th><td>70%</td><td>74%</td><td>75%</td></tr>
+          </tbody>
+        </table>
+        <p className="source">
+          Sources · Sunrun’s <a href={sources.priorResults}>Q3 2025 results</a> and{" "}
+          <a href={sources.additions}>Q3 2026 results</a>.
+        </p>
+        <p>
+          Sunrun added 16.4% more customers with storage than in Q2. Compared with a year earlier, it added
+          20.8% fewer. The share rose because total customer additions fell faster, down 26.6%.
+        </p>
+      </section>
+      <section className="info-section">
+        <h2>What the $3,718 per subscriber measures</h2>
+        <p>
+          <a href={sources.fool}>The Motley Fool</a> calls Upfront Net Subscriber Value an estimated net profit
+          margin. <a href={sources.definitions}>Sunrun’s formula</a> subtracts specified costs, including
+          equipment and commissions, from estimated upfront proceeds. It reports the dollar estimate per new
+          subscriber and the margin as a percentage of contracted subscriber value.
+        </p>
+        <table>
+          <caption>Per new subscriber</caption>
+          <thead>
+            <tr>
+              <th scope="col">Sunrun measure</th>
+              <th scope="col">Q2 2026</th>
+              <th scope="col">Q3 2026</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Estimated upfront proceeds</th>
+              <td>$51,949</td>
+              <td>$49,597</td>
+            </tr>
+            <tr>
+              <th scope="row">Implied costs deducted</th>
+              <td>$49,933</td>
+              <td>$45,879</td>
+            </tr>
+            <tr>
+              <th scope="row">Upfront net subscriber value</th>
+              <td>$2,016</td>
+              <td>$3,718</td>
+            </tr>
+          </tbody>
+        </table>
+        <p className="source">
+          SCR calculated implied costs by subtracting upfront net value from estimated proceeds in{" "}
+          <a href={sources.unitTable}>Sunrun’s quarterly table</a>.
+        </p>
+        <p>
+          Proceeds fell $2,352 per subscriber, but implied costs fell $4,054. That left $1,702 more per
+          subscriber. The <a href={sources.units}>margin rose from 3.7% to 7.1%</a>, still below the 7.3%
+          recorded a year earlier.
+        </p>
+        <p>
+          The Motley Fool credited price increases and battery adoption. On the{" "}
+          <a href={sources.pricing}>November 4 call</a>, Sunrun cited both to explain annual growth in the
+          value of contracted payments. For the annual gain in upfront net value,{" "}
+          <a href={sources.upfrontDrivers}>Sunrun pointed mainly to a higher advance rate</a>, the share of
+          contracted value it expected to receive upfront. Larger systems and higher battery adoption added
+          costs. The advance rate <a href={sources.unitTable}>held at 94.4% from Q2 to Q3</a>.
+        </p>
+        <h3>What happened across all new subscribers?</h3>
+        <p>
+          Year over year, upfront net value per subscriber rose 5.6%, from $3,522 to $3,718. Subscriber
+          additions fell from 30,104 to 22,957. Multiplying those figures puts total upfront net value at{" "}
+          <strong>$85.4 million, down 19.5%</strong> from $106.0 million a year earlier.
+        </p>
+        <p className="source">
+          SCR used <a href={sources.unitTable}>Sunrun’s rounded figures</a> and calculated the change before
+          rounding the totals. Sunrun <a href={sources.priorResults}>reported $106 million for Q3 2025</a>.
+          The Q3 2026 total is SCR’s estimate. Actual financing proceeds can differ.
+        </p>
+        <p>
+          Sunrun also calculates a broader measure that includes expected future payments. That figure,{" "}
+          <a href={sources.quarter}>Net Subscriber Value</a>, fell 28% year over year, from $13,205 to $9,462
+          per new subscriber.
+        </p>
+      </section>
+
+      <section className="info-section">
+        <h2>What the $200 million cash forecast leaves out</h2>
+        <p>
+          The Motley Fool identified slower sales as the reason for the lower forecast. Management called{" "}
+          <a href={sources.outlook}>lower volume the main factor</a> and also cited{" "}
+          <a href={sources.guidance}>higher interest rates</a>.
+        </p>
+        <p>
+          Sunrun projected <a href={sources.february}>$250 million to $450 million in February</a> and{" "}
+          <a href={sources.august}>$200 million to $375 million in August</a>. Its{" "}
+          <a href={sources.guidance}>November forecast of about $200 million</a> for 2026 was $150 million,
+          or about 43%, below the midpoint of the original range.
+        </p>
+        <p>
+          Sunrun’s <a href={sources.release}>Cash Generation measure</a> includes certain financing proceeds.
+          The forecasts exclude equipment investments to <a href={sources.capital}>preserve tax credits</a>.
+          Subtracting the <a href={sources.guidance}>$60 million to $70 million</a> Sunrun expected to invest
+          on a net basis leaves roughly $130 million to $140 million for the year, by SCR’s calculation.
+        </p>
+        <p>
+          The difference was already visible in Q3. <a href={sources.quarter}>Sunrun reported $6 million in
+          Cash Generation</a>. Excluding $50 million in net equipment investments raised that figure to $56 million.
+        </p>
+      </section>
+      <section className="info-section">
+        <h2>What happens when a homeowner disputes the bill?</h2>
         <p>
           In Massachusetts, <a href={sources.gbh}>GBH interviewed homeowners</a> who said they stopped paying
-          after disputes over their bills or how their systems performed. Sunrun challenged parts of their
-          accounts. Those interviews explain why a homeowner might withhold payment. They don’t establish which
-          accounts met Sunrun’s default test.
+          after disputes over billing or system performance. Sunrun disputed parts of their accounts.
+          The interviews don’t establish which accounts met Sunrun’s default test.
         </p>
         <p>
-          We counted 63 complaints naming Sunrun in 2022 and 162 in 2025 among solar complaints matched across
-          two exports from the <a href={sources.attorneyGeneral}>Massachusetts Attorney General’s Office</a>.
-          The number of matched solar complaints across all businesses fell from 537 to 475. Publication of a
-          complaint does not establish what happened.
+          SCR matched solar complaint records in two exports from the{" "}
+          <a href={sources.attorneyGeneral}>Massachusetts Attorney General’s Office</a>. Complaints naming
+          Sunrun rose from 63 in 2022 to 162 in 2025, up <strong>157%</strong>. The total across all businesses
+          in the matched sample fell from 537 to 475, down 11.5%.
         </p>
         <p>
-          Sunrun’s reported Massachusetts residential customer count rose from{" "}
-          <a href={sources.eia2022}>40,298 in 2022 (ZIP)</a> to{" "}
-          <a href={sources.eia2025}>65,770 in 2025 (ZIP)</a>. Using those federal counts, matched complaints
-          rose from 15.6 to 24.6 per 10,000 reported customers, an increase of about 58%. Most of the jump
-          happened in 2023. The rate edged down in 2025 even as the number of complaints rose.
+          Sunrun’s reported residential customer count in Massachusetts grew from{" "}
+          <a href={sources.eia2022}>40,298 in 2022 (ZIP)</a> to <a href={sources.eia2025}>65,770 in 2025 (ZIP)</a>.
+          Matched complaints per 10,000 reported customers rose from 15.6 to 24.6, up about 58%. Most of that
+          increase came in 2023. The rate edged down in 2025.
         </p>
         <details>
           <summary>How SCR counted the Massachusetts complaints</summary>
@@ -395,33 +440,31 @@ function CreditReview() {
           </p>
         </details>
         <p>
-          In Illinois, the <a href={sources.illinois}>Illinois Shines complaint file (Excel)</a> lists 81
-          distributed generation complaints naming Sunrun Installation Services through December 14, 2025, and
-          189 over the same period in 2026. That’s up 133%. Of the 189, <strong>157 came after March 31</strong>
-          , the cutoff for Sunrun’s default chart. Those 157 records fall outside the period covered by the
-          chart.
+          The <a href={sources.illinois}>Illinois Shines complaint file (Excel)</a> lists 81 distributed
+          generation complaints naming Sunrun Installation Services from January 1 through December 14, 2025.
+          In the same period in 2026, it lists 189, up 133%. Of those 189 records, <strong>157 came after
+          March 31</strong>, the cutoff for Sunrun’s default chart.
         </p>
         <p className="source">
-          In the <a href={sources.illinoisIndex}>Illinois Shines report</a>, SCR counted all statuses under
-          “Complaint - DG” for vendor ID 101 from January 1 to December 14 in each year. The file name includes
-          2025, but entries run through December 14, 2026. The vendor field does not identify the sales channel.
+          SCR counted every status under “Complaint - DG” for vendor ID 101 in the{" "}
+          <a href={sources.illinoisIndex}>Illinois Shines report</a>. The file name includes 2025, but entries
+          run through December 14, 2026. The vendor field does not identify the sales channel. Filing a complaint
+          does not establish what happened.
         </p>
         <p>
-          <strong>
-            Of the $17.481 million increase in the allowance over the last year, how much came from residential
-            customer bills?
-          </strong>{" "}
-          Sunrun could answer that question by breaking out the allowance by type of receivable.
+          <strong>How much of the $17.481 million increase in Sunrun’s allowance came from residential bills?</strong>{" "}
+          A breakdown by type of receivable would help answer that question.
         </p>
         <p>
-          For those accounts, the order of events matters. A homeowner who was current, disputed a bill and then
-          stopped paying presents a different collection problem from one who first complained after falling
-          behind. To tell those two stories apart, investors would need to know how often a dispute came before
-          the first missed payment. Neither the complaint records nor Sunrun’s default chart links the two
-          events account by account.
+          To understand whether disputes contributed to missed payments, we’d need to know which came first.
+          Was the homeowner current when the dispute began, or had payments already stopped? Neither the
+          complaint records nor Sunrun’s chart links those events account by account.
         </p>
       </section>
       <section className="info-section" aria-label="About this review">
+        <p className="source">
+          On December 31, 2026, SCR asked The Motley Fool for comment on the sales comparison, margin, cash forecast and affiliate defaults.
+        </p>
         <p className="source">
           <strong>About this review.</strong> Solar Consumer Research checked{" "}
           <a href={sources.fool}>The Motley Fool’s December 29 article</a> against Sunrun’s filings and public

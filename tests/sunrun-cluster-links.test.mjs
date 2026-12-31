@@ -83,7 +83,7 @@ test("Sunrun hub lists its own published research instead of a sitewide featured
   for (const path of [
     "/research/sunrun-25-year-solar-contracts",
     "/research/sunrun-home-depot-sales-home-visit",
-    "/research/sunrun-parra-roof-arbitration",
+    "/research/sunrun-california-roof-arbitration",
     "/research/solar-sales-financing-after-complaint",
   ]) {
     assertInternalLink(relatedSection, path);
@@ -96,23 +96,23 @@ test("state source cards give official records descriptive link text", async () 
   assert.match(html, /Read (?:<!-- -->)?Texas Attorney General residential solar investigation involving Sunrun/i);
 });
 
-test("indexes the Mishler Sunrun case with source links and reciprocal context", async () => {
-  const href = "/research/sunrun-mishler-roofing-lawsuit";
+test("indexes the Connecticut Sunrun roofing case with source links and reciprocal context", async () => {
+  const href = "/research/sunrun-connecticut-roofing-lawsuit";
   const article = await render(href);
   assertInternalLink(article, "/companies/sunrun");
   assertInternalLink(article, "/states/connecticut");
-  assertInternalLink(article, "/research/sunrun-parra-roof-arbitration");
+  assertInternalLink(article, "/research/sunrun-california-roof-arbitration");
   assert.match(article, /DocumentNo=30177512/, "original complaint linked");
   assert.match(article, /DocumentNo=31145839/, "Sunrun cross-complaint linked");
   assert.match(article, /DocumentNo=32417267/, "Sunrun memorandum linked");
   assert.match(article, /HHBCV256096501S/, "official court docket linked");
-  assert.match(article, /rel="canonical"[^>]*sunrun-mishler-roofing-lawsuit|sunrun-mishler-roofing-lawsuit[^>]*rel="canonical"/i, "canonical metadata");
+  assert.match(article, /rel="canonical"[^>]*sunrun-connecticut-roofing-lawsuit|sunrun-connecticut-roofing-lawsuit[^>]*rel="canonical"/i, "canonical metadata");
 
   const sunrunHub = await render("/companies/sunrun");
   assertInternalLink(sunrunHub, href);
   const connecticut = await render("/states/connecticut");
   assertInternalLink(connecticut, href);
-  const parra = await render("/research/sunrun-parra-roof-arbitration");
+  const parra = await render("/research/sunrun-california-roof-arbitration");
   assertInternalLink(parra, href);
 });
 

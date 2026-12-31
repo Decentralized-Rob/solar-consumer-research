@@ -138,3 +138,17 @@
     gap: 8px;
   }
 }
+.credit-review table td {
+  white-space: nowrap;
+}
+.credit-review details p {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 440px) {
+  .credit-review #balances table {
+    font-size: clamp(11px, 3.3vw, 13.5px);
+  }
+  .credit-review #balances :is(th, td) {
+    padding-inline: 1.5px;
+  }
+}

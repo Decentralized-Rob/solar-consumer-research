@@ -1,17 +1,43 @@
+import reviewData from "./sunrun-court-review.json" with { type: "json" };
 import additions from "./sunrun-court-additions.json" with { type: "json" };
+import northeast from "./sunrun-court-northeast.json" with { type: "json" };
 import corpus from "./sunrun-court-corpus.json" with { type: "json" };
 
 export const courtRecordsPath = "/cases/sunrun-court-records";
 export const courtRecordsTitle = "Search Sunrun Court Records by Case, State or Issue";
-export const courtRecordsDescription = "Search Sunrun lawsuits, court filings and regulatory records. Find complaints, motions, court orders and enforcement actions by case name, docket, state or issue.";
-export const courtRecordsUpdated = "2026-12-27";
+export const courtRecordsDescription = "Search Sunrun lawsuits, court filings and regulatory records. Find complaints, motions, court orders and enforcement actions by company, docket, state or issue.";
+export const courtRecordsUpdated = "2026-12-31";
 
-const diazFootnote = "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4";
+const signatureFootnote = "https://www.govinfo.gov/content/pkg/USCOURTS-njd-1_24-cv-11462/pdf/USCOURTS-njd-1_24-cv-11462-0.pdf#page=4";
 const newJerseySignatureReporting = "/research/sunrun-new-jersey-complaints-lawsuits";
 
 type SourceExcerpt = { text: string; label: string; url: string };
 type Case = {
+  statePayment?: {
+    obligatedParty: string;
+    amountCents: number;
+    recipient: string;
+    judgmentDate: string;
+  };
+  collection?: {
+    reviewedOn: string;
+    appearance: "Non-appearing" | "Self-represented" | "Attorney listed";
+    reportedLien?: {
+      foreclosureId: string;
+      document: number;
+      page: number;
+      recorded: string;
+      amountCents: number;
+    };
+    claimCents: number;
+    outcome: "Damages hearing" | "Stipulated" | "Withdrawn" | "Dismissed" | "Nonsuit" | "None listed";
+    defaultOrders: { date: string; ground: string; document: number }[];
+    awardCents?: number;
+    costsCents?: number;
+    judgmentCents?: number;
+  };
   historicalVivint?: boolean;
+  vivintOnly?: boolean;
   partyNote?: string;
   filings?: [string, string][];
   evidenceNotes?: string[];
@@ -52,8 +78,8 @@ const reviewed: Case[] = [
     related: "/research/sunrun-stock-decline-consumer-protection-2026",
   },
   {
-    id: "parra-v-tesla-sunrun",
-    name: "Parra v. Tesla Inc. and Sunrun",
+    id: "case-california-25vecv02844",
+    name: "Case against Tesla Inc. and Sunrun · 25VECV02844",
     state: "California",
     court: "Superior Court of California, County of Los Angeles",
     dockets: ["25VECV02844"],
@@ -61,9 +87,9 @@ const reviewed: Case[] = [
     evidence: "Tentative ruling",
     eventDate: "2026-09-16",
     eventLabel: "Tentative ruling",
-    summary: "Parra alleges separate roof leaks after Sunrun prepared his roof and Tesla later installed solar panels. The tentative ruling would send the claims against Tesla to arbitration and allow the claims against Sunrun to proceed in court. A final minute order has not been verified.",
+    summary: "The plaintiff alleges separate roof leaks after Sunrun prepared his roof and Tesla later installed solar panels. The tentative ruling would send the claims against Tesla to arbitration and allow the claims against Sunrun to proceed in court. A final minute order has not been verified.",
     sources: [["Los Angeles Superior Court tentative ruling (DecisionDepot reproduction)", "https://www.decisiondepot.legal/cases/308340"]],
-    related: "/research/sunrun-parra-roof-arbitration",
+    related: "/research/sunrun-california-roof-arbitration",
   },
   {
     id: "new-mexico-v-vivint-solar",
@@ -144,8 +170,8 @@ const reviewed: Case[] = [
     related: null,
   },
   {
-    "id": "gol-v-sunrun",
-    "name": "Gol v. Sunrun Inc.",
+    "id": "case-california-3-26-cv-07036",
+    "name": "Case against Sunrun Inc. · 3:26-cv-07036",
     "state": "California",
     "court": "U.S. District Court, Southern District of California",
     "dockets": [
@@ -154,7 +180,7 @@ const reviewed: Case[] = [
     "topic": "Telemarketing",
     "evidence": "Court filing",
     "eventDate": "2026-12-11",
-    "summary": "In a proposed class action filed December 11, 2026, Gol alleges he received three marketing texts despite being on the National Do Not Call Registry. Screenshots on pages 4 and 5 advertise three months of solar for $3 and say California homeowners may qualify for a backup battery at no additional cost. The complaint attributes the messages to Sunrun. The screenshots alone do not establish who sent them.",
+    "summary": "In a proposed class action filed December 11, 2026, the plaintiff alleges he received three marketing texts despite being on the National Do Not Call Registry. Screenshots on pages 4 and 5 advertise three months of solar for $3 and say California homeowners may qualify for a backup battery at no additional cost. The complaint attributes the messages to Sunrun. The screenshots alone do not establish who sent them.",
     "sources": [
       [
         "Original complaint with text messages, pages 4–5 (PDF)",
@@ -164,8 +190,8 @@ const reviewed: Case[] = [
     "related": null
   },
   {
-    "id": "strickland-v-sunrun",
-    "name": "Strickland v. Sunrun Inc.",
+    "id": "case-california-4-23-cv-05034",
+    "name": "Case against Sunrun Inc. · 4:23-cv-05034",
     "state": "California",
     "court": "U.S. District Court, Northern District of California",
     "dockets": [
@@ -175,7 +201,7 @@ const reviewed: Case[] = [
     "topic": "Telemarketing",
     "evidence": "Court filing",
     "eventDate": "2026-12-23",
-    "summary": "Sunrun said Astoria Company supplied a lead from a QuoteWallet form; its former subsidiary Clean Energy Experts LLC (Solar America) used the Zeus dialing platform. Earlier discovery filings reflected Strickland’s denial of submitting a solar quote request. In a December 23, 2026 motion (ECF 106), plaintiff’s counsel disclosed an audit log from a July 17, 2023 retainer matching the IP address on the June 24 and July 8 web forms. Counsel withdrew earlier denials and expert reliance. Strickland’s representative seeks leave to withdraw the substitution motion and dismissal of her individual claims with prejudice, without prejudice to absent putative class members. Counsel noted independent challenges to consent sufficiency, admissibility and revocation. The motion is not a ruling.",
+    "summary": "Sunrun said Astoria Company supplied a lead from a QuoteWallet form; its former subsidiary Clean Energy Experts LLC (Solar America) used the Zeus dialing platform. Earlier discovery filings reflected the plaintiff’s denial of submitting a solar quote request. In a December 23, 2026 motion (ECF 106), plaintiff’s counsel disclosed an audit log from a July 17, 2023 retainer matching the IP address on the June 24 and July 8 web forms. Counsel withdrew earlier denials and expert reliance. The plaintiff’s representative seeks leave to withdraw the substitution motion and dismissal of her individual claims with prejudice, without prejudice to absent putative class members. Counsel noted independent challenges to consent sufficiency, admissibility and revocation. The motion is not a ruling.",
     "attachments": [
       "101-1 • Declaration supporting the sealing request",
       "101-2 • Proposed sealing order",
@@ -203,7 +229,7 @@ const reviewed: Case[] = [
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.418865/gov.uscourts.cand.418865.102.2.pdf"
       ],
       [
-        "Strickland’s answers to requests for admission, page 2 (PDF)",
+        "The plaintiff’s answers to requests for admission, page 2 (PDF)",
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.418865/gov.uscourts.cand.418865.102.4.pdf"
       ],
       [
@@ -227,8 +253,8 @@ const reviewed: Case[] = [
     }
   },
   {
-    "id": "banks-v-sunrun",
-    "name": "Banks v. Sunrun Inc.",
+    "id": "case-california-4-24-cv-07877",
+    "name": "Case against Sunrun Inc. · 4:24-cv-07877",
     "state": "California",
     "court": "U.S. District Court, Northern District of California",
     "dockets": [
@@ -239,7 +265,7 @@ const reviewed: Case[] = [
     "filedDate": "2024-11-11",
     "eventDate": "2026-12-23",
     "eventLabel": "ECF 102 listed on docket",
-    "summary": "Sunrun asked for records of settlements involving other telephone marketing claims. Banks objected on confidentiality and burden grounds. On December 7, 2026, Judge Peter H. Kang ordered Banks to search for and produce responsive documents. The order addressed discovery and did not decide whether Sunrun violated the Telephone Consumer Protection Act (TCPA). In a December 22 notice (ECF 101), Banks reported producing the documents. The December 23 docket lists a stipulation and proposed order (ECF 102). The PDF was unavailable for review. No resulting order has been verified.",
+    "summary": "Sunrun asked for records of settlements involving other telephone marketing claims. The plaintiff objected on confidentiality and burden grounds. On December 7, 2026, Judge Peter H. Kang ordered the plaintiff to search for and produce responsive documents. The order addressed discovery and did not decide whether Sunrun violated the Telephone Consumer Protection Act (TCPA). In a December 22 notice (ECF 101), the plaintiff reported producing the documents. The December 23 docket lists a stipulation and proposed order (ECF 102). The PDF was unavailable for review. No resulting order has been verified.",
     "attachments": [
       "87-1 • Supplemental responses to document requests",
       "87-2 • Privilege log",
@@ -274,8 +300,8 @@ const reviewed: Case[] = [
     "related": null
   },
   {
-    "id": "lombardi-v-sunrun",
-    "name": "Lombardi v. Sunrun Installation Services",
+    "id": "case-florida-26-005923-ci",
+    "name": "Case against Sunrun Installation Services · 26-005923-CI",
     "state": "Florida",
     "court": "Pinellas County Circuit Court",
     "dockets": [
@@ -294,8 +320,8 @@ const reviewed: Case[] = [
     "related": null
   },
   {
-    "id": "smith-v-sunrun-pinellas",
-    "name": "Smith v. Sunrun Installation Services",
+    "id": "case-florida-24-004406-ci",
+    "name": "Case against Sunrun Installation Services · 24-004406-CI",
     "state": "Florida",
     "court": "Pinellas County Circuit Court",
     "dockets": [
@@ -324,9 +350,28 @@ const reviewed: Case[] = [
     ],
     "topic": "Consumer enforcement",
     "evidence": "Official agency record",
-    "eventDate": "2026-10-23",
-    "summary": "Connecticut’s attorney general alleged that salespeople forged signatures and impersonated consumers. Connecticut later announced settlements with Sunrun and several other defendants without admissions of liability. The attorney general said the case against Bright Planet Solar remained pending at the time.",
+    "eventDate": "2026-12-07",
+    "eventLabel": "Default against Bright Planet only",
+    "statePayment": {
+      "obligatedParty": "Sunrun, Inc. and Sunrun Installation Services, Inc.",
+      "amountCents": 30000000,
+      "recipient": "State of Connecticut",
+      "judgmentDate": "2026-10-26"
+    },
+    "evidenceNotes": [
+      "The attorney general reports a $300,000 payment obligation to Connecticut for Sunrun and no cap on consumer restitution. The agreement requires investigation of fraud claims and a response within 60 days. The separate $200,000 penalty for Elevate and the individual salespeople is suspended after $100,000 subject to compliance.",
+      "The October 21 order covers Elevate, Howes and Grumet. The October 26 order directs judgment under the stipulation with Sunrun, Inc. and Sunrun Installation Services, Inc. The November 30 motion and December 7 default concern only Bright Planet Solar."
+    ],
+    "summary": "Connecticut’s attorney general alleged that salespeople forged signatures and impersonated consumers. Connecticut later announced settlements with Sunrun and several other defendants without admissions of liability. The court ordered judgment on the Sunrun stipulation on October 26, 2026. The clerk later granted the state’s request for default against Bright Planet for failure to appear.",
     "sources": [
+      ["Attorney general’s complaint, Stafford Springs allegations (pp. 7–8)", "https://portal.ct.gov/-/media/ag/press_releases/2024/2024-07-01-sunrun-complaint.pdf#page=7"],
+      ["Connecticut docket · filed 2024-07-15", "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHDCV246188068S"],
+      ["2025-06-05 · 141.10 · Memorandum on motion to strike", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30180099"],
+      ["2026-10-20 · 162.00 · State’s motion for judgment as to Elevate, Howes and Grumet", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33826177"],
+      ["2026-10-21 · 162.86 · Judgment order for Elevate, Howes and Grumet", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33847314"],
+      ["2026-10-26 · 163.86 · Judgment order for the two Sunrun defendants", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33874323"],
+      ["2026-11-30 · 164.00 · Motion for default against Bright Planet", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=34131309"],
+      ["2026-12-07 · 164.86 · Clerk’s default on motion 164.00", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=34184633"],
       ["2024 Connecticut attorney general's lawsuit announcement", "https://portal.ct.gov/ag/press-releases/2024-press-releases/attorney-general-tong-sues-sunrun"],
       [
         "Connecticut attorney general announcement",
@@ -336,8 +381,8 @@ const reviewed: Case[] = [
     "related": "/cases/connecticut-attorney-general-sunrun-lawsuit"
   },
   {
-    "id": "mishler-v-sunrun",
-    "name": "Mishler v. Sunrun",
+    "id": "case-connecticut-hhb-cv25-6096501-s",
+    "name": "Case against Sunrun · HHB-CV25-6096501-S",
     "state": "Connecticut",
     "court": "Connecticut Superior Court, New Britain",
     "dockets": [
@@ -345,19 +390,24 @@ const reviewed: Case[] = [
     ],
     "topic": "Roofing and contract costs",
     "evidence": "Court order",
-    "eventDate": "2026-08-11",
-    "summary": "The August 11 order says the parties reported a settlement and takes the pending dates off the calendar. The order does not disclose terms or decide who was responsible for the roof. The linked reporting documents later withdrawals.",
+    "eventDate": "2026-09-22",
+    "eventLabel": "Withdrawal recorded",
+    "summary": "The August 11 order says the parties reported a settlement and takes the pending dates off the calendar. The order does not disclose terms or decide who was responsible for the roof. The plaintiff withdrew the action on September 15. Sunrun withdrew its cross-complaint on September 21. The docket records withdrawal on September 22.",
     "sources": [
+      ["Connecticut docket · filed 2025-06-05", "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=HHBCV256096501S"],
+      ["2025-06-05 · Complaint", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30177512"],
+      ["2026-09-15 · 142.00 · Plaintiff’s withdrawal", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33554261"],
+      ["2026-09-21 · 143.00 · Withdrawal of cross-complaint", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33598262"],
       [
         "August 11 Connecticut court order (PDF)",
         "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33305031"
       ]
     ],
-    "related": "/research/sunrun-mishler-roofing-lawsuit"
+    "related": "/research/sunrun-connecticut-roofing-lawsuit"
   },
   {
-    "id": "dow-v-sunrun",
-    "name": "Dow v. Sunrun",
+    "id": "case-florida-8-25-cv-02459",
+    "name": "Case against Sunrun · 8:25-cv-02459",
     "state": "Florida",
     "court": "U.S. District Court, Middle District of Florida",
     "dockets": [
@@ -381,8 +431,8 @@ const reviewed: Case[] = [
     "related": "/states/florida"
   },
   {
-    "id": "diaz-v-sunrun",
-    "name": "Diaz v. Sunrun",
+    "id": "case-new-jersey-1-24-cv-11462",
+    "name": "Case against Sunrun · 1:24-cv-11462",
     "state": "New Jersey",
     "court": "U.S. District Court, District of New Jersey",
     "dockets": [
@@ -394,21 +444,21 @@ const reviewed: Case[] = [
     "filedDate": "2024-12-26",
     "eventDate": "2026-05-26",
     "eventLabel": "Dismissal order listed at ECF 29",
-    "summary": "Diaz alleged that someone forged her signature and her husband’s on the solar agreement. Chief Judge Renée Marie Bumb cited Valerio, Pereira, Tighe and Baldassano. She denied the first arbitration motion without prejudice and ordered limited discovery into assent. The parties settled on February 2, 2026. The docket lists a May 26 dismissal order. These records do not resolve who signed.",
+    "summary": "The plaintiff alleged that someone forged her signature and her husband’s on the solar agreement. Chief Judge Renée Marie Bumb cited 2:25-cv-03099, 1:24-cv-06651, 2:22-cv-06955 and 3:22-cv-02072. She denied the first arbitration motion without prejudice and ordered limited discovery into assent. The parties settled on February 2, 2026. The docket lists a May 26 dismissal order. These records do not resolve who signed.",
     "evidenceNotes": [
       "Page 4 describes a 2:27 p.m. email, an 11:30 a.m. signature timestamp and less than three minutes between sending, viewing and signing. The opinion gives these as background. The underlying audit trail and time zones were not independently verified.",
       "On February 5 the judge discharged the order to show cause about defense counsel’s use of an expert. The judge found the settlement adequately addressed counsel’s conduct. The dismissal terms were not verified."
     ],
     "listedFilings": [
       "ECF 1-2 · State complaint",
-      "ECF 5-4 and 5-11 · Diaz and Tacuri certifications",
+      "ECF 5-4 and 5-11 · Certifications about the disputed signatures",
       "ECF 5-5 and 5-7 · Power purchase agreement and delivery email",
       "ECF 23, 26, 27 and 29 · Show-cause order, settlement letters and dismissal order"
     ],
     "sourceExcerpt": {
       "text": "In this District alone, Sunrun has been sued on numerous occasions based upon strikingly similar allegations of forged customer signatures.",
       "label": "Judge Bumb’s opinion, page 4, footnote 2 (PDF)",
-      "url": diazFootnote
+      "url": signatureFootnote
     },
     "sources": [
       ["ECF 7 · July 2025 opinion, timeline and footnote 2, p. 4 (PDF)", "https://storage.courtlistener.com/recap/gov.uscourts.njd.560500/gov.uscourts.njd.560500.7.0.pdf#page=4"],
@@ -427,8 +477,8 @@ const reviewed: Case[] = [
     "related": newJerseySignatureReporting
   },
   {
-    id: "valerio-v-sunrun",
-    name: "Valerio v. Sunrun",
+    id: "case-new-jersey-2-25-cv-03099",
+    name: "Case against Sunrun · 2:25-cv-03099",
     state: "New Jersey",
     court: "U.S. District Court, District of New Jersey",
     dockets: ["2:25-cv-03099"],
@@ -440,13 +490,13 @@ const reviewed: Case[] = [
     ],
     evidence: "Docket reference",
     eventDate: "2026-01-08",
-    summary: "Judge Bumb cited Valerio in Diaz as a case involving similar allegations of forged customer signatures. The docket records limited discovery on arbitrability and a January 2026 stipulated dismissal with prejudice.",
-    sources: [["Docket entries 24 and 25", "https://www.courtlistener.com/docket/69931284/"], ["Federal docket (mirror)", "https://www.pacermonitor.com/public/case/57755177/VALERIO_et_al_v_SUNRUN_INC_et_al"], ["Citation in the Diaz opinion (PDF)", diazFootnote]],
+    summary: "In her opinion in 1:24-cv-11462, Judge Bumb cited this case for its similar allegations of forged customer signatures. The docket records limited discovery on arbitrability and a January 2026 stipulated dismissal with prejudice.",
+    sources: [["Docket entries 24 and 25", "https://www.courtlistener.com/docket/69931284/"], ["Federal docket (mirror)", "https://www.pacermonitor.com/public/case/57755177/VALERIO_et_al_v_SUNRUN_INC_et_al"], ["Citation in the opinion in 1:24-cv-11462 (PDF)", signatureFootnote]],
     related: newJerseySignatureReporting,
   },
   {
-    id: "pereira-v-sunrun",
-    name: "Pereira v. Sunrun",
+    id: "case-new-jersey-1-24-cv-06651",
+    name: "Case against Sunrun · 1:24-cv-06651",
     state: "New Jersey",
     court: "U.S. District Court, District of New Jersey",
     dockets: ["1:24-cv-06651"],
@@ -457,8 +507,8 @@ const reviewed: Case[] = [
     ],
     evidence: "Court order",
     eventDate: "2025-12-02",
-    summary: "Judge Bumb cited Pereira in Diaz as a case involving similar allegations of forged customer signatures. On December 2, 2025 the court dismissed Pereira with prejudice after a 60-day administrative termination. The docket lists 1:24-cv-06651, while the Diaz opinion prints 06551.",
-    sources: [["ECF 39 · Dismissal order (PDF)", "https://storage.courtlistener.com/recap/gov.uscourts.njd.549447/gov.uscourts.njd.549447.39.0.pdf"], ["Federal docket (mirror)", "https://www.pacermonitor.com/public/case/53772193/PEREIRA_v_SUNRUN,_INC_et_al"], ["Citation in the Diaz opinion (PDF)", diazFootnote]],
+    summary: "In her opinion in 1:24-cv-11462, Judge Bumb cited this case for its similar allegations of forged customer signatures. On December 2, 2025 the court dismissed this case with prejudice after a 60-day administrative termination. The docket lists 1:24-cv-06651, while the opinion in 1:24-cv-11462 prints 06551.",
+    sources: [["ECF 39 · Dismissal order (PDF)", "https://storage.courtlistener.com/recap/gov.uscourts.njd.549447/gov.uscourts.njd.549447.39.0.pdf"], ["Federal docket (mirror)", "https://www.pacermonitor.com/public/case/53772193/PEREIRA_v_SUNRUN,_INC_et_al"], ["Citation in the opinion in 1:24-cv-11462 (PDF)", signatureFootnote]],
     related: newJerseySignatureReporting,
   },
   {
@@ -486,8 +536,8 @@ const reviewed: Case[] = [
     "related": "/states/arizona"
   },
   {
-    "id": "slovin-v-sunrun",
-    "name": "Slovin v. Sunrun",
+    "id": "case-california-4-15-cv-05340",
+    "name": "Case against Sunrun · 4:15-cv-05340",
     "state": "California",
     "court": "U.S. District Court, Northern District of California",
     "dockets": [
@@ -524,7 +574,7 @@ const reviewed: Case[] = [
       "ECF 7-1 · Purported arbitration agreement attached to the employee’s response",
       "ECF 9-2 · Exhibit to the proposed reply"
     ],
-    "summary": "Sunrun moved to compel arbitration and stay the wage case on May 17, 2024. The docket lists a July 1 termination date and later entries in December. The available entries do not establish the outcome of the motion.",
+    "summary": "Sunrun moved to compel arbitration and stay the wage case on May 17, 2024. The docket lists a July 1 order on that motion, a December 9 stipulation of dismissal and a December 10 order lifting the stay. The listings do not reveal how the court ruled on arbitration.",
     "sources": [
       [
         "Federal docket (mirror)",
@@ -542,8 +592,8 @@ const reviewed: Case[] = [
 ];
 
 reviewed.push({
-  id: "taylor-v-sunrun",
-  name: "Taylor v. Sunrun",
+  id: "case-maryland-1-25-cv-01381-jkb",
+  name: "Case against Sunrun · 1:25-cv-01381-JKB",
   state: "Maryland",
   court: "U.S. District Court, District of Maryland",
   dockets: ["1:25-cv-01381-JKB", "C-24-CV-25-002165"],
@@ -557,7 +607,7 @@ reviewed.push({
 
 reviewed.push(
   {
-    id: "lara-v-sunrun", name: "Lara v. Sunrun", state: "Massachusetts",
+    id: "case-massachusetts-2484-cv-03201", name: "Case against Sunrun · 2484-CV-03201", state: "Massachusetts",
     court: "Massachusetts Superior Court, Suffolk County", dockets: ["2484-CV-03201"],
     topic: "Signatures and solar billing", evidence: "Court filing", eventDate: "2024-12-10",
     summary: "The complaint alleges that the consumer never signed the solar contract and was billed despite an inoperable system. Co-counsel National Consumer Law Center reports a favorable resolution for the consumer but does not give the terms on its case page.",
@@ -565,7 +615,7 @@ reviewed.push(
     related: null,
   },
   {
-    id: "darko-v-sunrun", name: "Darko v. Sunrun Installation Service", state: "New Jersey",
+    id: "case-new-jersey-a-0471-24", name: "Case against Sunrun Installation Service · A-0471-24", state: "New Jersey",
     court: "New Jersey Superior Court, Appellate Division", dockets: ["A-0471-24", "PAS-L-1446-23"],
     topic: "Solar installation and property claims", evidence: "Court order", eventDate: "2026-05-22",
     summary: "In a dispute arising from solar installation, the Appellate Division affirmed summary judgment for Sunrun. The opinion is unpublished and is not binding precedent.",
@@ -573,11 +623,14 @@ reviewed.push(
     related: null,
   },
   {
-    id: "langevin-v-sunrun", name: "Langevin v. Sunrun", state: "Connecticut",
+    id: "case-connecticut-ttd-cv25-6032106-s", name: "Case against Sunrun · TTD-CV25-6032106-S", state: "Connecticut",
     court: "Connecticut Superior Court, Tolland", dockets: ["TTD-CV25-6032106-S"],
     topic: "Solar installation and arbitration", evidence: "Court filing", eventDate: "2026-10-16",
     summary: "A withdrawal signed October 16 states the plaintiffs withdrew the action as to all defendants without costs. The filing gives no reason for the withdrawal or terms of any agreement.",
-    sources: [["Withdrawal of action (Connecticut court filing)", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33808728"]],
+    sources: [
+      ["Connecticut docket · filed 2025-01-29", "https://civilinquiry.jud.ct.gov/CaseDetail/PublicCaseDetail.aspx?DocketNo=TTDCV256032106S"],
+      ["2025-01-29 · Complaint", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=29258290"],
+      ["Withdrawal of action (Connecticut court filing)", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33808728"]],
     related: null,
   },
   {
@@ -633,8 +686,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "calderon-v-sunrun",
-    "name": "Calderon v. Sunrun Installation Services",
+    "id": "case-california-25cecg03536",
+    "name": "Case against Sunrun Installation Services · 25CECG03536",
     "state": "California",
     "court": "California Superior Court, Fresno County",
     "dockets": [
@@ -653,8 +706,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "blair-v-sunrun",
-    "name": "Blair v. Sunrun Installation Services",
+    "id": "case-california-26cecg00082",
+    "name": "Case against Sunrun Installation Services · 26CECG00082",
     "state": "California",
     "court": "California Superior Court, Fresno County",
     "dockets": [
@@ -673,8 +726,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "farahmand-v-sunrun",
-    "name": "Farahmand v. Sunrun",
+    "id": "case-california-25cv0066",
+    "name": "Case against Sunrun · 25CV0066",
     "state": "California",
     "court": "California Superior Court, El Dorado County",
     "dockets": [
@@ -696,7 +749,7 @@ reviewed.push(...([
 
 reviewed.push(...([
   {
-    "id": "allstate-nicholson-v-bright-planet-sunrun",
+    "id": "case-connecticut-uwy-cv26-6097582-s",
     "name": "Allstate Insurance Co. v. Bright Planet Solar and Sunrun",
     "state": "Connecticut",
     "court": "Connecticut Superior Court, Waterbury",
@@ -708,6 +761,7 @@ reviewed.push(...([
     "eventDate": "2026-08-14",
     "summary": "Sunrun's cross-complaint seeks indemnification and reimbursement from Bright Planet Solar over alleged installation damage. It identifies a February 7, 2017 Master Turnkey Contract for the work at issue and quotes its indemnity and insurance provisions. Sunrun denies liability. These are party allegations; no finding of liability was verified.",
     "sources": [
+      ["2026-07-13 · Complaint", "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33091535"],
       [
         "Sunrun's August 14, 2026 cross-complaint (court PDF)",
         "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33333140"
@@ -724,8 +778,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "sierra-lugo-v-sunrun",
-    "name": "Sierra Lugo v. Sunrun PR Operations and Máximo Solar",
+    "id": "case-puerto-rico-cc-2024-0599",
+    "name": "Case against Sunrun PR Operations and Máximo Solar · CC-2024-0599",
     "state": "Puerto Rico",
     "court": "Supreme Court of Puerto Rico",
     "dockets": [
@@ -744,8 +798,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "sunrun-v-currier",
-    "name": "Sunrun v. Currier",
+    "id": "case-massachusetts-2483cv00609",
+    "name": "Contract claim by Sunrun · 2483CV00609",
     "state": "Massachusetts",
     "court": "Massachusetts Superior Court, Plymouth County",
     "dockets": [
@@ -764,8 +818,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "seals-v-sunrun",
-    "name": "Seals v. Sunrun",
+    "id": "case-maryland-8-24-cv-01534",
+    "name": "Case against Sunrun · 8:24-cv-01534",
     "state": "Maryland",
     "court": "U.S. District Court, District of Maryland",
     "dockets": [
@@ -774,7 +828,7 @@ reviewed.push(...([
     "topic": "Arbitration and waiver",
     "evidence": "Court order",
     "eventDate": "2024-12-05",
-    "summary": "The court granted Sunrun’s motion to compel arbitration and stayed the action. Seals accepted that an arbitration agreement existed but argued Sunrun had waived enforcement through litigation. The court rejected waiver; it did not decide the underlying claims. The order was signed December 4 and filed December 5, 2024.",
+    "summary": "The court granted Sunrun’s motion to compel arbitration and stayed the action. The plaintiff accepted that an arbitration agreement existed but argued Sunrun had waived enforcement through litigation. The court rejected waiver; it did not decide the underlying claims. The order was signed December 4 and filed December 5, 2024.",
     "sources": [
       [
         "Signed federal arbitration order (GovInfo PDF)",
@@ -788,8 +842,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "summit-v-oppong-sunrun",
-    "name": "Summit Solar Solutions v. Oppong and Sunrun",
+    "id": "case-massachusetts-2385cv00200",
+    "name": "Summit Solar Solutions contract case involving Sunrun · 2385CV00200",
     "state": "Massachusetts",
     "court": "Massachusetts Superior Court, Worcester County",
     "dockets": [
@@ -808,8 +862,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "sunrun-v-spencer",
-    "name": "Sunrun v. Spencer",
+    "id": "case-massachusetts-2483cv00914",
+    "name": "Contract claim by Sunrun · 2483CV00914",
     "state": "Massachusetts",
     "court": "Massachusetts Superior Court, Plymouth County",
     "dockets": [
@@ -818,7 +872,7 @@ reviewed.push(...([
     "topic": "Contract collection and counterclaim",
     "evidence": "Docket reference",
     "eventDate": "2024-12-13",
-    "summary": "Sunrun brought this contract action as plaintiff. The docket mirror records Spencer’s counterclaim in December 2024 and Sunrun’s answer and motion to dismiss that counterclaim on December 13. No ruling on the counterclaim has been verified.",
+    "summary": "Sunrun brought this contract action as plaintiff. The docket mirror records the defendant’s counterclaim in December 2024 and Sunrun’s answer and motion to dismiss that counterclaim on December 13. No ruling on the counterclaim has been verified.",
     "sources": [
       [
         "Public docket (mirror)",
@@ -828,8 +882,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "sunrun-v-marcotte",
-    "name": "Sunrun v. Marcotte",
+    "id": "case-massachusetts-2481cv02611",
+    "name": "Contract claim by Sunrun · 2481CV02611",
     "state": "Massachusetts",
     "court": "Massachusetts Superior Court, Middlesex County",
     "dockets": [
@@ -838,7 +892,7 @@ reviewed.push(...([
     "topic": "Contract collection",
     "evidence": "Docket reference",
     "eventDate": "2024-12-04",
-    "summary": "Sunrun filed this contract action as plaintiff on October 4, 2024. The docket mirror records receipt of Marcotte’s answer on December 4. No judgment or other outcome has been verified.",
+    "summary": "Sunrun filed this contract action as plaintiff on October 4, 2024. The docket mirror records receipt of the defendant’s answer on December 4. No judgment or other outcome has been verified.",
     "sources": [
       [
         "Docket including December 4 answer (registration may be required)",
@@ -848,8 +902,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "sunrun-v-nkuubi",
-    "name": "Sunrun v. Nkuubi",
+    "id": "case-massachusetts-2481cv02127",
+    "name": "Contract claim by Sunrun · 2481CV02127",
     "state": "Massachusetts",
     "court": "Massachusetts Superior Court, Middlesex County (Lowell)",
     "dockets": [
@@ -868,8 +922,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "acuna-v-sunrun",
-    "name": "Acuna v. Sunrun Installation Services",
+    "id": "case-california-26stcv19004",
+    "name": "Case against Sunrun Installation Services · 26STCV19004",
     "state": "California",
     "court": "California Superior Court, Los Angeles County",
     "dockets": [
@@ -878,7 +932,7 @@ reviewed.push(...([
     "topic": "Signatures and arbitration",
     "evidence": "Tentative ruling",
     "eventDate": "2026-11-06",
-    "summary": "The reproduced tentative ruling proposes denying Sunrun’s motion to compel arbitration. It describes Acuna’s unrebutted account that he could electronically sign the agreement but could not review its contents, and analyzes fraud in the execution and electronic-record retention. A final order adopting the tentative ruling has not been verified.",
+    "summary": "The reproduced tentative ruling proposes denying Sunrun’s motion to compel arbitration. It describes the plaintiff’s unrebutted account that he could electronically sign the agreement but could not review its contents, and analyzes fraud in the execution and electronic-record retention. A final order adopting the tentative ruling has not been verified.",
     "sources": [
       [
         "November 6, 2026 tentative ruling text (mirror)",
@@ -890,8 +944,8 @@ reviewed.push(...([
 ] satisfies Case[]));
 
 reviewed.push({
-  "id": "griffin-v-sunrun-national-grid",
-  "name": "Griffin v. Sunrun and National Grid",
+  "id": "case-massachusetts-2673cv00415",
+  "name": "Case against Sunrun and National Grid · 2673CV00415",
   "state": "Massachusetts",
   "court": "Massachusetts Superior Court, Bristol County",
   "dockets": [
@@ -916,8 +970,8 @@ reviewed.push({
 
 reviewed.push(...([
   {
-    "id": "teasley-v-sunrun",
-    "name": "Teasley v. Sunrun Inc.",
+    "id": "case-california-2-26-cv-02732",
+    "name": "Case against Sunrun Inc. · 2:26-cv-02732",
     "state": "California",
     "court": "U.S. District Court, Eastern District of California",
     "dockets": [
@@ -929,7 +983,7 @@ reviewed.push(...([
     "filedDate": "2026-08-09",
     "eventDate": "2026-10-27",
     "eventLabel": "Case termination listed on docket",
-    "summary": "In a proposed class action, Teasley alleged Sunrun placed eight debt-collection calls from February 3 through February 12, 2026. The complaint asserted violations of the Fair Debt Collection Practices Act and California’s Rosenthal Act. The docket lists a notice of voluntary dismissal on October 25, 2026 (ECF 6), followed by an October 27 minute order marking the case terminated. The listings do not establish the dismissal terms or a decision on the merits. The ancillary docket covers the same dispute.",
+    "summary": "In a proposed class action, the plaintiff alleged Sunrun placed eight debt-collection calls from February 3 through February 12, 2026. The complaint asserted violations of the Fair Debt Collection Practices Act and California’s Rosenthal Act. The docket lists a notice of voluntary dismissal on October 25, 2026 (ECF 6), followed by an October 27 minute order marking the case terminated. The listings do not establish the dismissal terms or a decision on the merits. The ancillary docket covers the same dispute.",
     "sources": [
       [
         "Filed complaint and exhibit (PDF mirror)",
@@ -947,8 +1001,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "gomez-v-sunrun",
-    "name": "Gomez v. Sunrun Inc.",
+    "id": "case-massachusetts-2681cv02690",
+    "name": "Case against Sunrun Inc. · 2681CV02690",
     "state": "Massachusetts",
     "court": "Massachusetts Superior Court, Middlesex County",
     "dockets": [
@@ -971,8 +1025,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "sutherland-v-sunrun",
-    "name": "Sutherland v. Sunrun and Greater Boston Roofing",
+    "id": "case-massachusetts-2684cv02778",
+    "name": "Case against Sunrun and Greater Boston Roofing · 2684CV02778",
     "state": "Massachusetts",
     "court": "Massachusetts Superior Court, Suffolk County",
     "dockets": [
@@ -995,8 +1049,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "cuzzi-v-sunrun",
-    "name": "Cuzzi v. Sunrun",
+    "id": "case-massachusetts-2677cv00744-b",
+    "name": "Case against Sunrun · 2677CV00744-B",
     "state": "Massachusetts",
     "court": "Massachusetts Superior Court, Essex County",
     "dockets": [
@@ -1055,8 +1109,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "wojciechowski-v-sunrun",
-    "name": "Wojciechowski v. Sunrun Inc. and Sunrun Installation Services",
+    "id": "case-new-jersey-bur-l-002649-26",
+    "name": "Case against Sunrun Inc. and Sunrun Installation Services · BUR-L-002649-26",
     "state": "New Jersey",
     "court": "Superior Court of New Jersey, Burlington County, Law Division",
     "dockets": [
@@ -1075,8 +1129,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "hilliard-v-sunrun",
-    "name": "Hilliard v. Sunrun Installation Services and Bravo Zulu Solar",
+    "id": "case-texas-26-dcv-340616",
+    "name": "Case against Sunrun Installation Services and Bravo Zulu Solar · 26-DCV-340616",
     "state": "Texas",
     "court": "434th District Court, Fort Bend County",
     "dockets": [
@@ -1095,8 +1149,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "hernandez-amalia-v-sunrun",
-    "name": "Amalia Hernandez v. Sunrun Inc.",
+    "id": "case-california-tcn-964622",
+    "name": "Case against Sunrun Inc. · Trellis TCN-964622",
     "state": "California",
     "court": "California Superior Court, San Diego County",
     "dockets": [],
@@ -1118,8 +1172,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "correa-v-sunrun",
-    "name": "Correa v. Sunrun Inc.",
+    "id": "case-texas-4-25-cv-02848",
+    "name": "Case against Sunrun Inc. · 4:25-cv-02848",
     "state": "Texas",
     "court": "U.S. District Court, Southern District of Texas",
     "dockets": [
@@ -1151,8 +1205,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "wilson-v-sunrun",
-    "name": "Wilson v. Sunrun Inc. d/b/a Solar America",
+    "id": "case-texas-4-24-cv-04796",
+    "name": "Case against Sunrun Inc. d/b/a Solar America · 4:24-cv-04796",
     "state": "Texas",
     "court": "U.S. District Court, Southern District of Texas",
     "dockets": [
@@ -1374,8 +1428,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "barton-v-bright-solar",
-    "name": "Barton v. Bright Solar Marketing LLC (Sunrun originally named)",
+    "id": "case-washington-3-25-cv-05310",
+    "name": "Case against Bright Solar Marketing LLC (Sunrun originally named) · 3:25-cv-05310",
     "state": "Washington",
     "court": "U.S. District Court, Western District of Washington",
     "dockets": [
@@ -1398,8 +1452,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "hofvander-v-sunrun",
-    "name": "Hofvander v. Sunrun",
+    "id": "case-illinois-1-24-cv-02798",
+    "name": "Case against Sunrun · 1:24-cv-02798",
     "state": "Illinois",
     "court": "U.S. District Court, Northern District of Illinois",
     "dockets": [
@@ -1408,7 +1462,7 @@ reviewed.push(...([
     "topic": "Telemarketing",
     "eventDate": "2024-04-08",
     "evidence": "Court filing",
-    "summary": "The complaint alleges more than 100 calls after Hofvander asked to pause a solar purchasing decision. The docket was closed August 8, 2024; no merits outcome has been verified.",
+    "summary": "The complaint alleges more than 100 calls after the plaintiff asked to pause a solar purchasing decision. The docket was closed August 8, 2024; no merits outcome has been verified.",
     "sources": [
       [
         "Original complaint (RECAP PDF)",
@@ -1418,8 +1472,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "bertram-v-sunrun",
-    "name": "Bertram v. Sunrun",
+    "id": "case-illinois-2-23-cv-02215",
+    "name": "Case against Sunrun · 2:23-cv-02215",
     "state": "Illinois",
     "court": "U.S. District Court, Central District of Illinois",
     "dockets": [
@@ -1438,8 +1492,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "auguston-v-sunrun",
-    "name": "Auguston v. Sunrun",
+    "id": "case-texas-4-22-cv-00792",
+    "name": "Case against Sunrun · 4:22-cv-00792",
     "state": "Texas",
     "court": "U.S. District Court, Eastern District of Texas",
     "dockets": [
@@ -1458,8 +1512,8 @@ reviewed.push(...([
     "related": null
   },
   {
-    "id": "aguilar-v-sunrun",
-    "name": "Aguilar v. Sunrun",
+    "id": "case-texas-4-22-cv-00694",
+    "name": "Case against Sunrun · 4:22-cv-00694",
     "state": "Texas",
     "court": "U.S. District Court, Southern District of Texas",
     "dockets": [
@@ -1501,11 +1555,37 @@ function byActivity(a: Case, b: Case, oldest = false) {
   return (oldest ? 1 : -1) * a.eventDate.localeCompare(b.eventDate) || byName(a, b);
 }
 
-export const courtRecords = [...reviewed, ...corpus as Case[]].map(record => {
+type Exhibit = { document: number; page: number };
+type CourtReview = {
+  group: string;
+  findings?: string[];
+  detail?: string;
+  contract?: Exhibit;
+  notice?: Exhibit & { electricityCents: number; makeWholeCents: number };
+  sources?: string[][];
+};
+const reviewById: Record<string,CourtReview> = reviewData;
+export const courtRecords = [...reviewed, ...corpus as Case[], ...northeast as Case[]].map(record => {
   const addedAt = addedById.get(record.id);
   if (!addedAt) throw new Error("Missing index publication date for " + record.id);
-  return { ...record, addedAt };
+  const review = reviewById[record.id];
+  if (!review) throw new Error("Missing review group for " + record.id);
+  const additions = (review.sources ?? []).map(([label,url,...rest]): [string,string] => {
+    if (!label || !url || rest.length) throw new Error("Invalid review source for " + record.id);
+    return [label,url];
+  });
+  return {
+    ...record, addedAt, group: review.group, findings: review.findings ?? [],
+    reviewDetail: review.detail, contract: review.contract, notice: review.notice,
+    sources: [...record.sources, ...additions],
+  };
 }).sort(byActivity);
+
+export const reviewPagePath = courtRecordsPath + "?page=2";
+export const firstPageCount = 5;
+export function recordHref(record: (typeof courtRecords)[number]) {
+  return (courtRecords.indexOf(record) < firstPageCount ? courtRecordsPath : reviewPagePath) + "#" + record.id;
+}
 
 const courtCases = courtRecords.filter(record => record.dockets.length > 0 || Boolean(record.caseReference));
 export const courtRecordStats = {
@@ -1518,23 +1598,30 @@ export const courtRecordStats = {
 };
 
 const fold = (value: string) => value.toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "").replace(/[^a-z0-9]/g, "");
-export function filterCourtRecords({q="",state="",topic="",evidence="",sort="newest"}: {q?:string;state?:string;topic?:string;evidence?:string;sort?:string}) {
+export function filterCourtRecords({q="",state="",topic="",evidence="",group="",finding="",sort="newest"}: {q?:string;state?:string;topic?:string;evidence?:string;group?:string;finding?:string;sort?:string}) {
   const terms = q.trim().slice(0,120).split(/\s+/).map(fold).filter(Boolean);
+  // When a full docket is supplied, omit other cases that merely cite it.
+  const docket = terms.join("");
+  const exactDocket = docket && courtRecords.some(r => r.dockets.some(value => fold(value) === docket));
   const matches = courtRecords.filter(r => {
+    if (exactDocket && !r.dockets.some(value => fold(value) === docket)) return false;
     // Keep party clarifications outside the search text so a Sunrun query excludes historical cases.
     const fields = [
-      r.historicalVivint ? "Historical Vivint Solar" : "Sunrun",
-      r.name, r.state, r.court, r.topic, r.evidence, r.summary,
-      r.filedDate, r.eventDate, r.eventLabel, ...(r.priorNoticeDates ?? []),
+      r.historicalVivint ? "Historical Vivint Solar" : r.vivintOnly ? "Vivint Solar" : "Sunrun",
+      r.name, r.state, r.court, r.topic, r.evidence, r.summary, r.group, ...r.findings, r.reviewDetail,
+      r.contract?.document, r.notice?.document,
+      r.filedDate, r.eventDate, r.eventLabel, r.collection?.appearance, ...(r.priorNoticeDates ?? []),
       r.caseReference, r.sourceExcerpt?.text, ...(r.attachments ?? []),
       ...(r.evidenceNotes ?? []), ...(r.listedFilings ?? []),
       ...(r.filings ?? []).map(([label]) => label),
       ...r.sources.map(([label]) => label), ...r.dockets,
-    ].join(" ");
+    ].filter(value => value !== undefined && value !== null).map(String);
     // Match the acronym as a word, not across words like “an ad”.
-    if (terms.includes("nad") && !/\bNAD\b/i.test(fields)) return false;
-    const haystack = fold(fields);
-    return (!state || state === r.state) && (!topic || topic === r.topic) && (!evidence || evidence === r.evidence) && terms.every(t => haystack.includes(t));
+    if (terms.includes("nad") && !/\bNAD\b/i.test(fields.join(" "))) return false;
+    // Preserve punctuation-insensitive docket matching without joining unrelated fields.
+    const haystack = fields.map(fold).join(" ");
+    return (!state || state === r.state) && (!topic || topic === r.topic) && (!evidence || evidence === r.evidence) &&
+      (!group || group === r.group) && (!finding || r.findings.includes(finding)) && terms.every(t => haystack.includes(t));
   });
   // Stable sorting keeps each publication batch in newest activity order.
   if (sort === "added") return matches.sort((a, b) => b.addedAt.localeCompare(a.addedAt));
@@ -1542,3 +1629,43 @@ export function filterCourtRecords({q="",state="",topic="",evidence="",sort="new
   if (sort === "az") return matches.sort(byName);
   return matches;
 }
+
+// Keep this dated review independent of later additions to the national index.
+const ctCases = courtRecords.filter(r => r.state === "Connecticut" && r.collection?.reviewedOn === "2026-12-30");
+const ctClaims = ctCases.flatMap(r => r.collection ? [r.collection] : []);
+const ctJudgments = ctClaims.filter(c => c.judgmentCents !== undefined);
+const ctDefaults = ctClaims.filter(c => c.defaultOrders.length > 0);
+const ctNoAppearance = ctJudgments.filter(c => c.outcome === "Damages hearing" &&
+  c.defaultOrders.at(-1)?.ground === "Failure to appear");
+const sumClaims = (rows: typeof ctClaims) => rows.reduce((sum,c) => sum + c.claimCents, 0);
+const sumJudgments = (rows: typeof ctClaims) => rows.reduce((sum,c) => sum + (c.judgmentCents ?? 0), 0);
+const liens = ctCases.flatMap(record => {
+  const lien = record.collection?.reportedLien;
+  if (!lien) return [];
+  const foreclosure = courtRecords.find(r => r.id === lien.foreclosureId);
+  const source = foreclosure?.sources.find(([,url]) => url.endsWith("DocumentNo=" + lien.document));
+  if (!foreclosure || !source || !record.eventDate) throw new Error("Incomplete lien reference for " + record.id);
+  return [{
+    ...lien, record, foreclosure, complaintUrl: source[1] + "#page=" + lien.page,
+    days: (Date.parse(lien.recorded) - Date.parse(record.eventDate)) / 86400000,
+  }];
+}).sort((a,b) => a.days - b.days);
+
+export const ctCollectionReview = {
+  cases: ctClaims.length,
+  claims: sumClaims(ctClaims),
+  matched: ctJudgments.length,
+  matchedClaims: sumClaims(ctJudgments),
+  judgments: sumJudgments(ctJudgments),
+  byAgreement: ctJudgments.filter(c => c.outcome === "Stipulated").length,
+  afterDefault: ctJudgments.filter(c => c.outcome === "Damages hearing").length,
+  noAppearanceJudgments: ctNoAppearance.length,
+  noAppearanceCents: sumJudgments(ctNoAppearance),
+  defaults: ctDefaults.length,
+  closedAfterDefault: ctDefaults.filter(c => ["Withdrawn","Nonsuit","Dismissed"].includes(c.outcome)).length,
+  appearance: (["Non-appearing","Self-represented","Attorney listed"] as const).map(label => ({
+    label, count: ctClaims.filter(c => c.appearance === label).length,
+  })),
+  liens,
+  lienCents: liens.reduce((sum, l) => sum + l.amountCents, 0),
+};

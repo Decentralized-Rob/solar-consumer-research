@@ -1,3 +1,4 @@
+import { courtTopics, topicPath } from "../../lib/court-topics";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { InfoPage } from "../../components/info-page";
@@ -23,6 +24,7 @@ export default function LawsuitsAndSettlementsPage() {
       </section>
       <nav className="editorial-shortcuts" aria-label="More topics">
         <Link href="/companies/sunrun">Sunrun lawsuits and settlements</Link>
+        {courtTopics.map(t => <Link key={t.slug} href={topicPath(t.slug)}>{t.label}</Link>)}
         <Link href="/cases/sunrun-court-records">Search Sunrun court records</Link>
         <Link href="/stories">Latest stories</Link>
         <Link href="/search">Search reporting</Link>

@@ -60,7 +60,7 @@ test("article openings distinguish estimates and tentative rulings", async () =>
     const date = entry?.match(/<lastmod>([\d-]+)/)?.[1];
     assert.ok(date && (await render(path)).includes('"dateModified":"' + date + '"'), path);
   }
-  const parra = await render("/research/sunrun-parra-roof-arbitration");
+  const parra = await render("/research/sunrun-california-roof-arbitration");
   assert.match(parra, /The judge proposed arbitration for the Tesla claims/);
   assert.doesNotMatch(parra, /Tesla gets arbitration|still pursuing his claims/);
   const price = await render("/research/massachusetts-solar-cost-2026");

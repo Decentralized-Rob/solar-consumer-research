@@ -240,7 +240,7 @@ test("search results, reused state links, runtime document and native download l
 
 test("court, agency and advertising records expose accessible source links", async () => {
   await withPage({ width: 390, height: 844 }, async (page) => {
-    for (const [query,id] of [["TCN-964622","hernandez-amalia-v-sunrun"],["2-2017-2803","ca-cslb-historical-citations"],["NAD","sunrun-nad-savings-claims"],["25VECV02844","parra-v-tesla-sunrun"]]) {
+    for (const [query,id] of [["TCN-964622","case-california-tcn-964622"],["2-2017-2803","ca-cslb-historical-citations"],["NAD","sunrun-nad-savings-claims"],["25VECV02844","case-california-25vecv02844"]]) {
       await open(page, "/cases/sunrun-court-records?q="+encodeURIComponent(query));
       const card=page.locator("#"+id);
       await card.waitFor();
@@ -290,5 +290,22 @@ test("EverBright report keeps the appeal anchor, source links and comparison usa
       assert.ok(bounds && bounds.x >= 0 && bounds.x + bounds.width <= width + 1, "comparison clipped at " + width);
       assert.ok(await table.evaluate(el => [...el.querySelectorAll("th,td")].every(cell => cell.scrollWidth <= cell.clientWidth + 1)));
     }
+  });
+});
+
+test("Massachusetts solar links open the right topic even after filtering", async () => {
+  await withPage({ width: 390, height: 844 }, async (page) => {
+    const route = "/research/massachusetts-solar-contract-protections";
+    await open(page, route + "#item-083");
+    await page.locator("#item-083").waitFor({ state: "visible" });
+    const filters = page.locator(".solar-filters");
+    await filters.getByRole("searchbox").fill("059");
+    await page.locator("#item-059").waitFor({ state: "visible" });
+    assert.equal(await page.locator(".solar-item:visible").count(), 1);
+    await page.locator('#findings a[href="#item-083"]').click();
+    await page.locator("#item-083").waitFor({ state: "visible" });
+    assert.equal(await filters.getByRole("searchbox").inputValue(), "");
+    await assertNewTab(page.locator("#item-083 .solar-refs a").first());
+    assert.equal(await page.locator(".solar-item").count(), 95);
   });
 });

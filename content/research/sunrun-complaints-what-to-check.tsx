@@ -40,8 +40,8 @@ export const articleConfig = {
     { name: "BBB business profile for Sunrun, Inc.", url: bbbProfile },
     { name: "USA.gov state consumer protection offices", url: stateOffices },
     { name: "BBB customer complaint, November 4, 2026", url: bbbComplaint, datePublished: "2026-11-04" },
-    { name: "Lara v. Sunrun complaint, paragraphs 75–85", url: laraComplaint, datePublished: "2024-12-10" },
-    { name: "Lara v. Sunrun case summary", url: laraCase },
+    { name: "2484-CV-03201 complaint, paragraphs 75–85", url: laraComplaint, datePublished: "2024-12-10" },
+    { name: "2484-CV-03201 case summary", url: laraCase },
     { name: "Massachusetts Attorney General consumer complaint instructions", url: "https://www.mass.gov/how-to/file-a-consumer-complaint", publisher: "Massachusetts Attorney General" },
     { name: "Connecticut Attorney General settlement announcement", url: connecticutAnnouncement, publisher: "Connecticut Attorney General", datePublished: "2026-10-23" },
   ],
@@ -70,7 +70,7 @@ export function SunrunComplaintsBody() {
     <p>A California Sunrun customer checked their solar app after an unusually high utility bill. The app showed zero production. In a November 4, 2026 complaint to the Better Business Bureau, the customer said the panels had been down since August and the Sunrun bills kept coming. <a href={bbbComplaint}>Read the November 4 BBB complaint</a>.</p>
     <section className="info-section">
       <h2>When the panels stop working and the bills keep coming</h2>
-      <p>Alberto Lara described a similar problem in a Massachusetts lawsuit. He said he paid Sunrun about $11,000 while the panels weren’t working and his utility bills stayed as high as before. His complaint says a change order also lowered the estimated share of his electricity use the system would cover from 79% to 62%. The National Consumer Law Center, which represented Lara, says the case ended in his favor. <a href={laraComplaint}>Lara’s complaint, paragraphs 75–85</a> · <a href={laraCase}>NCLC’s case summary</a></p>
+      <p>A homeowner described a similar problem in a Massachusetts lawsuit. He said he paid Sunrun about $11,000 while the panels weren’t working and his utility bills stayed as high as before. His complaint says a change order also lowered the estimated share of his electricity use the system would cover from 79% to 62%. The National Consumer Law Center, which represented the homeowner, says the case ended in his favor. <a href={laraComplaint}>The complaint in 2484-CV-03201, paragraphs 75–85</a> · <a href={laraCase}>NCLC’s case summary</a></p>
       <p>If you’re paying for a system that isn’t producing, compare the dates on the bill with the utility’s permission to operate and the production history. An invoice that covers time before utility approval raises a different question from a bill for a system that was cleared to run but produced nothing. The numbers on a revised design are estimates. Use the actual production for the dates in dispute when you check whether the <Link href="/research/sunrun-25-year-solar-contracts">production guarantee in your contract</Link> applies.</p>
     </section>
 
