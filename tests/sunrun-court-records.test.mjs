@@ -39,7 +39,7 @@ test("court data only contains stable unique records and public HTTPS evidence",
       seen.add(key);
     }
     for (const [,url] of [...r.sources, ...(r.filings ?? [])]) {
-      assert.ok(["securities.stanford.edu","illinoisshines.com","storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal","www.courtlistener.com","gryphon.ai","www.docketbird.com","www.cslb.ca.gov","investors.sunrun.com","www.plainsite.org","www.texasattorneygeneral.gov","treinenlawoffice.com","www.nj.gov","ag.ny.gov","rivcoda.org","www.sdcda.org","bbbprograms.org","www.mass.gov","www.synapse-energy.com","www.fjc.gov","www.permitlinkonline.com"].includes(new URL(url).hostname),url);
+      assert.ok(["aicasepredict.com","securities.stanford.edu","illinoisshines.com","storage.courtlistener.com","azag.gov","www.azag.gov","www.govinfo.gov","civilinquiry.jud.ct.gov","portal.ct.gov","ecf.flmd.uscourts.gov","dockets.justia.com","law.justia.com","docs.justia.com","www.pacermonitor.com","www.nycourts.gov","www2.mdd.uscourts.gov","www.nclc.org","www2.ventura.courts.ca.gov","lebelaw.com","www.fresno.courts.ca.gov","www.eldorado.courts.ca.gov","courtrecords.mypinellasclerk.gov","dts.poderjudicial.pr","trellis.law","www.decisiondepot.legal","www.courtlistener.com","gryphon.ai","www.docketbird.com","www.cslb.ca.gov","investors.sunrun.com","www.plainsite.org","www.texasattorneygeneral.gov","treinenlawoffice.com","www.nj.gov","ag.ny.gov","rivcoda.org","www.sdcda.org","bbbprograms.org","www.mass.gov","www.synapse-energy.com","www.fjc.gov","www.permitlinkonline.com"].includes(new URL(url).hostname),url);
       assert.equal(new URL(url).protocol,"https:");
     }
   }
@@ -267,8 +267,8 @@ test("Lopez docket source resolves to the verified case and preserves dismissal 
 
 
 test("reconciliation counts distinguish court references and agency records", async () => {
-  assert.equal(courtRecordStats.indexedRecords,275);
-  assert.equal(courtRecordStats.courtCaseEntries,253);
+  assert.equal(courtRecordStats.indexedRecords,282);
+  assert.equal(courtRecordStats.courtCaseEntries,260);
   assert.equal(courtRecordStats.regulatoryTopics,21);
   assert.equal(courtRecordStats.advertisingReviews,1);
   assert.equal(courtRecordStats.jurisdictions,18);
@@ -296,7 +296,7 @@ test("Murphy transfer aliases identify the same case without claiming original-o
     const [record]=filterCourtRecords({q});
     assert.equal(record.id,"sf-n53");
     assert.equal(record.evidence,"Docket reference");
-    assert.equal(record.eventDate,"2025-09-02");
+    assert.equal(record.eventDate,"2026-12-02");
     assert.match(record.summary,/staying the case/);
   }
 });
@@ -439,7 +439,7 @@ test("orders and notices preserve the scope of the documented outcomes", () => {
 
 test("federal updates distinguish signatures, authorization, employment and historical cases", () => {
   const byId = id => courtRecords.find(r => r.id === id);
-  assert.equal(courtRecordStats.historicalVivint, 10);
+  assert.equal(courtRecordStats.historicalVivint, 14);
   assert.deepEqual(filterCourtRecords({q:"historical Vivint Solar"}).map(r => r.id),
     courtRecords.filter(r => r.historicalVivint).map(r => r.id));
   assert.equal(filterCourtRecords({q:"Sunrun"}).some(r => r.historicalVivint), false);
@@ -493,7 +493,7 @@ test("state investigations, court proceedings and advertising reviews keep disti
     assert.equal(results[0].dockets.length, docketCount);
     assert.equal(results[0].addedAt.slice(0,10), "2026-12-27");
   }
-  assert.equal(filterCourtRecords({q:"historical Vivint Solar"}).length, 12);
+  assert.equal(filterCourtRecords({q:"historical Vivint Solar"}).length, 16);
   assert.equal(filterCourtRecords({q:"25VECV02844", evidence:"Court order"}).length, 0);
   assert.equal(filterCourtRecords({q:"G3 Solar"}).length, 0);
   assert.deepEqual(filterCourtRecords({q:"nad"}).map(r => r.id), ["sunrun-nad-savings-claims"]);
@@ -532,4 +532,20 @@ test("California disclosure records include a license search fallback", async ()
   const html = visibleMarkup(await response.text());
   assert.equal((html.match(/>California license search<\/a>/g) ?? []).length,3);
   assert.match(html, /enter 750184 or 969975/);
+});
+
+test("Massachusetts federal review distinguishes related suits and transfer numbers", () => {
+  const lookup = q => filterCourtRecords({q, state:"Massachusetts"});
+  const [insurer] = lookup("1782CV01178");
+  const [residents] = lookup("1:16-cv-10517");
+  assert.equal(lookup("1:17-cv-12343")[0].id, insurer.id);
+  assert.notEqual(residents.id, insurer.id);
+  assert.equal(lookup("propane").length, 2);
+  assert.match(insurer.summary, /did not decide/);
+  assert.match(residents.summary, /motion to compel moot/);
+  assert.equal(lookup("1:21-cv-11324")[0].id, lookup("3:21-cv-11324")[0].id);
+  assert.equal(lookup("2685CV00925")[0].eventDate, "2026-11-19");
+  assert.equal(lookup("1:19-cv-12327").length, 0);
+  assert.equal(lookup("Sunrun").some(row=>row.vivintOnly), false);
+  assert.equal(lookup("Vivint Solar").filter(row=>row.vivintOnly).length, 3);
 });

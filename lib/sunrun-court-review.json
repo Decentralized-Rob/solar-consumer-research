@@ -273,5 +273,12 @@
   "case-texas-4-24-cv-04796": {"group": "Calls, texts and lead generation"},
   "case-new-jersey-bur-l-002649-26": {"group": "Limited case information"},
   "worsham-v-sunrun-txnd-2021": {"group": "Employment"},
-  "case-hawaii-1-26-cv-00464": {"group": "Limited case information"}
+  "case-hawaii-1-26-cv-00464": {"group": "Limited case information"},
+  "case-massachusetts-1-16-cv-10517": {"group": "Vivint-only customer cases", "findings": ["Signature or consent"], "detail": "Paragraphs 26 and 29 challenge the timing of disclosure under Chapter 93A and a fraud theory. The complaint does not establish a violation."},
+  "case-massachusetts-1-17-cv-12343": {"group": "Insurance and third-party claims", "detail": "Pages 6–8 weigh a W-2, the license agreement, permits and corporate records. The court asked whether the evidence established employment at the time of installation."},
+  "case-massachusetts-1-20-cv-11464": {"group": "Calls, texts and lead generation"},
+  "case-massachusetts-1-17-cv-10398": {"group": "Employment"},
+  "case-massachusetts-3-21-cv-11324": {"group": "Employment"},
+  "case-massachusetts-4-25-cv-40087": {"group": "Foreclosures filed by others"},
+  "case-massachusetts-1-24-cv-12339": {"group": "Limited case information"}
 }

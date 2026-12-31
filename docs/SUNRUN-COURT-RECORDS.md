@@ -22,6 +22,10 @@ The eleven Illinois Shines topics use the dates of agency letters in the Novembe
 
 ## Coverage
 
+The December 31, 2026 Massachusetts review brings the index to **282 records** with 260 court cases, 21 regulatory topics and one advertising review. Eleven federal cases yielded seven new Vivint Solar entries and three existing Sunrun matches. The patent case against Vivint, Inc. is outside this index. Four additions predate the acquisition. The three later cases name Vivint Solar Developer and are excluded from searches for Sunrun alone.
+
+The two cases involving an explosion describe one incident. The insurer’s state and federal numbers share a record. The federal judge decided jurisdiction. The state disposition comes from docket entry 58 on the linked mirror. The other lawsuit ended with a settlement dismissal order. No settlement amount is inferred. The Murphy record retains both federal divisions without assigning an unverified state docket.
+
 The December 30, 2026 review brings the index to **275 records** across 18 states and territories. These include 253 court entries, 21 regulatory and investigative topics and one advertising review. New entries comprise 94 Connecticut state cases, the related LoPresti case against Certified Media in Massachusetts and three Massachusetts DPU proceedings. Revisions retain the original publication dates for both LoPresti’s California case and the six existing Connecticut entries.
 
 ### Connecticut review
