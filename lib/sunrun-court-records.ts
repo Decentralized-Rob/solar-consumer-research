@@ -1,3 +1,4 @@
+import reviewData from "./sunrun-court-review.json" with { type: "json" };
 import additions from "./sunrun-court-additions.json" with { type: "json" };
 import northeast from "./sunrun-court-northeast.json" with { type: "json" };
 import corpus from "./sunrun-court-corpus.json" with { type: "json" };
@@ -1553,10 +1554,26 @@ function byActivity(a: Case, b: Case, oldest = false) {
   return (oldest ? 1 : -1) * a.eventDate.localeCompare(b.eventDate) || byName(a, b);
 }
 
+type Exhibit = { document: number; page: number };
+type CourtReview = {
+  group: string;
+  findings?: string[];
+  detail?: string;
+  contract?: Exhibit;
+  notice?: Exhibit & { electricityCents: number; makeWholeCents: number };
+  sources?: [string,string][];
+};
+const reviewById = reviewData as Record<string,CourtReview>;
 export const courtRecords = [...reviewed, ...corpus as Case[], ...northeast as Case[]].map(record => {
   const addedAt = addedById.get(record.id);
   if (!addedAt) throw new Error("Missing index publication date for " + record.id);
-  return { ...record, addedAt };
+  const review = reviewById[record.id];
+  if (!review) throw new Error("Missing review group for " + record.id);
+  return {
+    ...record, addedAt, group: review.group, findings: review.findings ?? [],
+    reviewDetail: review.detail, contract: review.contract, notice: review.notice,
+    sources: [...record.sources, ...(review.sources ?? [])],
+  };
 }).sort(byActivity);
 
 const courtCases = courtRecords.filter(record => record.dockets.length > 0 || Boolean(record.caseReference));
@@ -1570,13 +1587,14 @@ export const courtRecordStats = {
 };
 
 const fold = (value: string) => value.toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "").replace(/[^a-z0-9]/g, "");
-export function filterCourtRecords({q="",state="",topic="",evidence="",sort="newest"}: {q?:string;state?:string;topic?:string;evidence?:string;sort?:string}) {
+export function filterCourtRecords({q="",state="",topic="",evidence="",group="",finding="",sort="newest"}: {q?:string;state?:string;topic?:string;evidence?:string;group?:string;finding?:string;sort?:string}) {
   const terms = q.trim().slice(0,120).split(/\s+/).map(fold).filter(Boolean);
   const matches = courtRecords.filter(r => {
     // Keep party clarifications outside the search text so a Sunrun query excludes historical cases.
     const fields = [
       r.historicalVivint ? "Historical Vivint Solar" : "Sunrun",
-      r.name, r.state, r.court, r.topic, r.evidence, r.summary,
+      r.name, r.state, r.court, r.topic, r.evidence, r.summary, r.group, ...r.findings, r.reviewDetail,
+      r.contract?.document, r.notice?.document,
       r.filedDate, r.eventDate, r.eventLabel, r.collection?.appearance, ...(r.priorNoticeDates ?? []),
       r.caseReference, r.sourceExcerpt?.text, ...(r.attachments ?? []),
       ...(r.evidenceNotes ?? []), ...(r.listedFilings ?? []),
@@ -1586,7 +1604,8 @@ export function filterCourtRecords({q="",state="",topic="",evidence="",sort="new
     // Match the acronym as a word, not across words like “an ad”.
     if (terms.includes("nad") && !/\bNAD\b/i.test(fields)) return false;
     const haystack = fold(fields);
-    return (!state || state === r.state) && (!topic || topic === r.topic) && (!evidence || evidence === r.evidence) && terms.every(t => haystack.includes(t));
+    return (!state || state === r.state) && (!topic || topic === r.topic) && (!evidence || evidence === r.evidence) &&
+      (!group || group === r.group) && (!finding || r.findings.includes(finding)) && terms.every(t => haystack.includes(t));
   });
   // Stable sorting keeps each publication batch in newest activity order.
   if (sort === "added") return matches.sort((a, b) => b.addedAt.localeCompare(a.addedAt));
