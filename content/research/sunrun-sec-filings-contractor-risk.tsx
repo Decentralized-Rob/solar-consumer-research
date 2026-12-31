@@ -6,7 +6,7 @@ export const story = {
   slug: "sunrun-sec-filings-contractor-risk",
   href: "/research/sunrun-sec-filings-contractor-risk",
   title: "Sunrun’s SEC Filings Warn About Installation Risk. A Roofing Lawsuit Shows Where It Draws the Line.",
-  deck: "Sunrun said it paid for Christopher Mishler’s roof and denied supervising the roofer. The Connecticut case settled before trial, leaving the question of who controlled the work unresolved.",
+  deck: "Sunrun said it paid for a homeowner’s roof and denied supervising the roofer. The Connecticut case settled before trial, leaving the question of who controlled the work unresolved.",
   summary: "Sunrun’s SEC filings, earnings remarks, court filings and Massachusetts permit records show which contractor risks the affiliate sales figures don’t measure.",
   seoTitle: "Sunrun (RUN) Contractor Risk: SEC Filings and Roofing Litigation",
   seoDescription: "Sunrun’s SEC filings describe its installation risk. Court filings and permit records show how it handles roofing tied to solar sales.",
@@ -23,7 +23,7 @@ export const story = {
     "Sunrun earnings",
     "Sunrun roofing litigation",
     "contractor risk",
-    "Mishler v. Sunrun"
+    "Sunrun roofing case HHB-CV25-6096501-S"
   ],
   publishedAt: "December 10, 2026",
   datePublished: "2026-12-10",
@@ -83,7 +83,7 @@ function SunrunContractorRiskBody() {
     <section className="info-section">
       <h2>A personal referral and a reimbursement claim</h2>
 
-      <p>Christopher Mishler said he never signed a separate roofing contract with New Creation Home Improvements. According to his <a href={"https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30177512"}>complaint</a>, a Sunrun salesperson described the work as a “complimentary roof upgrade.” Sunrun said it helped schedule the work so the panels could go on after the roof was finished, but maintained it did not supervise the roofer. Its reimbursement request adds a fact to that account: Sunrun said it paid for the roofing work. The payment does not establish who controlled the work. The case <a href={"https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33305031"}>settled before trial</a>, without a decision on who was liable for the roof.</p>
+      <p>A Connecticut homeowner said he never signed a separate roofing contract with New Creation Home Improvements. According to his <a href={"https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=30177512"}>complaint</a>, a Sunrun salesperson described the work as a “complimentary roof upgrade.” Sunrun said it helped schedule the work so the panels could go on after the roof was finished, but maintained it did not supervise the roofer. Its reimbursement request adds a fact to that account: Sunrun said it paid for the roofing work. The payment does not establish who controlled the work. The case <a href={"https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33305031"}>settled before trial</a>, without a decision on who was liable for the roof.</p>
 
       <p>In <Link href={"/research/sunrun-solar-design-changes-change-orders"}>Solar Consumer Research’s review of Massachusetts municipal permit attachments</Link>, a Lancaster solar approval package assigned payment and coordination to the homeowner or their contractor. The later roofing agreement put the $12,600 completion payment on a named Sunrun representative. It also said the homeowner would owe the full roof cost within seven days if the solar project was canceled. A Bellingham roofing contract put a $6,800 payment on the Sunrun representative despite different payment language in the solar paperwork. The documents show who was supposed to pay under each agreement; they do not show who ultimately paid. <a href={"https://lancaster.patriotpermitpro.com/index.php?act=process&id=5235"}>Lancaster permit portal, roof application 26-00693</a> · <a href={"https://permiteyes.us/bellingham/publicview.php"}>Bellingham permit portal, roof application 102501</a></p>
 
@@ -97,7 +97,7 @@ function SunrunContractorRiskBody() {
     <section className="info-section">
       <h2>Related research</h2>
 
-      <ul><li><Link href="/research/sunrun-q3-2026-earnings">Sunrun Q3 earnings and the contracts behind its financing</Link></li><li><Link href="/research/sunrun-mishler-roofing-lawsuit">Mishler v. Sunrun: the Connecticut court record</Link></li><li><Link href="/companies/sunrun">Sunrun lawsuits, investigations and settlements</Link></li></ul>
+      <ul><li><Link href="/research/sunrun-q3-2026-earnings">Sunrun Q3 earnings and the contracts behind its financing</Link></li><li><Link href="/research/sunrun-connecticut-roofing-lawsuit">Sunrun roofing lawsuit in Connecticut</Link></li><li><Link href="/companies/sunrun">Sunrun lawsuits, investigations and settlements</Link></li></ul>
     </section>
   </>;
 }

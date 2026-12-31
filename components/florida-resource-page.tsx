@@ -7,12 +7,12 @@ import { InfoPage } from "./info-page";
 
 const sources = {
   firstFederalOrder: {
-    name: "Dow v. SunRun, Inc. — October 30, 2025 remand order",
+    name: "8:25-cv-02459, October 30, 2025 remand order",
     publisher: "U.S. District Court for the Middle District of Florida",
     url: "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2025-02459-10-8-cv=",
   },
   laterFederalDocket: {
-    name: "Dow v. SunRun, Inc. — later federal docket",
+    name: "8:25-cv-03324, later federal docket",
     publisher: "U.S. District Court for the Middle District of Florida via Justia",
     url: "https://dockets.justia.com/docket/florida/flmdce/8%3A2025cv03324/450866",
   },
@@ -186,10 +186,10 @@ export function FloridaResourcePage() {
           <p className="florida-kicker">Featured Florida Sunrun case</p>
           <h2 id="sunrun-roof-case-title">Sunrun roof replacement dispute: panel removal, a new agreement and a contract buyout.</h2>
           <p>
-            According to an October 2025 federal court order summarizing Linda Dow&apos;s amended complaint, she entered a 25-year Sunrun contract in 2019. After learning in September 2024 that her roof was leaking, she sought to replace it. The order says she alleged Sunrun refused to remove the panels unless she agreed to sign a new contract and pay more than $8,000, the estimated panel-removal cost.
+            According to an October 2025 federal court order summarizing the homeowner&apos;s amended complaint, she entered a 25-year Sunrun contract in 2019. After learning in September 2024 that her roof was leaking, she sought to replace it. The order says she alleged Sunrun refused to remove the panels unless she agreed to sign a new contract and pay more than $8,000, the estimated panel-removal cost.
           </p>
           <p>
-            Dow then sought to cancel. The court order says Sunrun demanded a $35,000 buyout. She retained an attorney and later sued, alleging three violations of the Florida Consumer Collection Practices Act. Those claims were allegations, not findings that Sunrun violated the law.
+            She then sought to cancel. The court order says Sunrun demanded a $35,000 buyout. She retained an attorney and later sued, alleging three violations of the Florida Consumer Collection Practices Act. Those claims were allegations, not findings that Sunrun violated the law.
           </p>
           <div className="florida-case-actions">
             <a href={sources.firstFederalOrder.url} target="_blank" rel="noreferrer">Read the federal court order</a>
@@ -197,7 +197,7 @@ export function FloridaResourcePage() {
           </div>
         </div>
 
-        <div className="florida-case-numbers" aria-label="Key figures in the Dow v. SunRun case">
+        <div className="florida-case-numbers" aria-label="Key figures in the Florida Sunrun case">
           <article>
             <strong>25 years</strong>
             <span>Sunrun contract described by the court</span>
@@ -221,7 +221,7 @@ export function FloridaResourcePage() {
         <span>What the federal judge actually said</span>
         <h2 id="judge-callout-title">One Sunrun removal-cost argument was called a “red herring.”</h2>
         <p>
-          In deciding whether the first federal case belonged in federal court, Judge Kathryn Kimball Mizelle rejected Sunrun&apos;s attempt to include the $8,000 panel-removal cost in the amount in controversy. The order called that theory a “red herring” and later said of Sunrun&apos;s additional theories, “None are persuasive.” Those statements addressed federal jurisdiction, not whether Sunrun committed the consumer-law violations Dow alleged.
+          In deciding whether the first federal case belonged in federal court, Judge Kathryn Kimball Mizelle rejected Sunrun&apos;s attempt to include the $8,000 panel-removal cost in the amount in controversy. The order called that theory a “red herring” and later said of Sunrun&apos;s additional theories, “None are persuasive.” Those statements addressed federal jurisdiction, not whether Sunrun committed the consumer-law violations the homeowner alleged.
         </p>
         <a href={sources.firstFederalOrder.url} target="_blank" rel="noreferrer">Read the relevant court order</a>
       </section>
@@ -234,11 +234,11 @@ export function FloridaResourcePage() {
         <ol>
           <li>
             <span>September 2024</span>
-            <p>Dow learned of a roof leak and sought a roof replacement estimated at $23,000. The later federal order summarized her allegation that Sunrun would not remove its panels unless she signed a new agreement and paid more than $8,000.</p>
+            <p>The homeowner learned of a roof leak and sought a roof replacement estimated at $23,000. The later federal order summarized her allegation that Sunrun would not remove its panels unless she signed a new agreement and paid more than $8,000.</p>
           </li>
           <li>
             <span>August 2025</span>
-            <p>Dow sued in Pasco County and filed an amended complaint alleging three violations of the Florida Consumer Collection Practices Act.</p>
+            <p>The homeowner sued in Pasco County and filed an amended complaint alleging three violations of the Florida Consumer Collection Practices Act.</p>
           </li>
           <li>
             <span>October 30, 2025</span>
@@ -278,7 +278,7 @@ export function FloridaResourcePage() {
 
         <div className="florida-law-note">
           <strong>Important distinction</strong>
-          <p>The Dow lawsuit did not establish that Sunrun violated § 520.23. The disclosure requirements are included here so Florida homeowners can compare their own paperwork with the current statute.</p>
+          <p>The Florida lawsuit did not establish that Sunrun violated § 520.23. The disclosure requirements are included here so Florida homeowners can compare their own paperwork with the current statute.</p>
           <div>
             <a href={sources.solarDisclosure.url} target="_blank" rel="noreferrer">Read Florida § 520.23</a>
             <a href={sources.solarPenalties.url} target="_blank" rel="noreferrer">Read Florida § 520.25 penalties</a>

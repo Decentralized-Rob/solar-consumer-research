@@ -88,7 +88,7 @@ const reviewed: Case[] = [
     eventLabel: "Tentative ruling",
     summary: "The plaintiff alleges separate roof leaks after Sunrun prepared his roof and Tesla later installed solar panels. The tentative ruling would send the claims against Tesla to arbitration and allow the claims against Sunrun to proceed in court. A final minute order has not been verified.",
     sources: [["Los Angeles Superior Court tentative ruling (DecisionDepot reproduction)", "https://www.decisiondepot.legal/cases/308340"]],
-    related: "/research/sunrun-parra-roof-arbitration",
+    related: "/research/sunrun-california-roof-arbitration",
   },
   {
     id: "new-mexico-v-vivint-solar",
@@ -402,7 +402,7 @@ const reviewed: Case[] = [
         "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=33305031"
       ]
     ],
-    "related": "/research/sunrun-mishler-roofing-lawsuit"
+    "related": "/research/sunrun-connecticut-roofing-lawsuit"
   },
   {
     "id": "case-florida-8-25-cv-02459",

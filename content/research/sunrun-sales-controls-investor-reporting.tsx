@@ -82,8 +82,8 @@ export const articleConfig = {
     { name: "Sunrun September 2026 10-Q, contractor risk", url: sec2026, datePublished: "2026-11-04" },
     { name: "Wall Street Journal, original interviews with former Sunrun managers", url: wsj, datePublished: "2017-05-22" },
     { name: "San Francisco Business Times follow-up on cancellation reporting", url: sfbt, datePublished: "2017-05-24" },
-    { name: "Slovin v. Sunrun filed compliance stipulation", url: slovin },
-    { name: "Slovin final approval order", url: slovinOrder, datePublished: "2019-07-19" },
+    { name: "4:15-cv-05340 filed compliance stipulation", url: slovin },
+    { name: "Telemarketing settlement final approval order", url: slovinOrder, datePublished: "2019-07-19" },
     { name: "Arizona May 2025 Sunrun consent agreement", url: az, datePublished: "2025-05-22", publisher: "Arizona Attorney General" },
     { name: "Connecticut October 2026 Sunrun settlement", url: ct, datePublished: "2026-10-23", publisher: "Connecticut Attorney General" },
     { name: "GBH News Massachusetts Sunrun court investigation", url: gbh, datePublished: "2025-04-28" },
@@ -156,7 +156,7 @@ export function SunrunSalesControlsBody() {
 
     <section className="info-section">
       <h2>A vendor settlement had already required audits</h2>
-      <p>In <em>Slovin v. Sunrun</em>, consumers brought a 2015 class action over allegedly unlawful telemarketing calls. A court approved a <a href={slovinOrder} target="_blank" rel="noreferrer">$5.5 million settlement in 2019</a>. The <a href={slovin} target="_blank" rel="noreferrer">filed agreement&apos;s Section 12</a> imposed four years of vendor-compliance measures: screening, complaint records, investigations, quarterly random audits with independent assistance and contractual authority to withhold payments from vendors responsible for unlawful calls.</p>
+      <p>In <em>4:15-cv-05340</em>, consumers brought a 2015 class action over allegedly unlawful telemarketing calls. A court approved a <a href={slovinOrder} target="_blank" rel="noreferrer">$5.5 million settlement in 2019</a>. The <a href={slovin} target="_blank" rel="noreferrer">filed agreement&apos;s Section 12</a> imposed four years of vendor-compliance measures: screening, complaint records, investigations, quarterly random audits with independent assistance and contractual authority to withhold payments from vendors responsible for unlawful calls.</p>
       <p>Section 12.10 of the same agreement preserves a notable distinction. Sunrun accepted monitoring obligations but stipulated that those measures could not themselves be used as evidence that Sunrun controlled the vendors or was responsible for their violations. The agreement gives an unusually specific picture of how oversight and vendor responsibility were addressed in one settlement.</p>
     </section>
 
