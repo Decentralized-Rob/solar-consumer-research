@@ -68,8 +68,8 @@ export default function SunrunCompanyPage() {
       state: "New Jersey",
       type: "Individual lawsuit",
       date: "July 18, 2025 opinion",
-      title: "Diaz v. Sunrun",
-      summary: "Magda Diaz disputed the electronic signature on a power purchase agreement. The judge denied Sunrun’s first arbitration motion without prejudice and ordered limited discovery on whether the case should go to arbitration.",
+      title: "1:24-cv-11462",
+      summary: "A New Jersey homeowner disputed the electronic signature on a power purchase agreement. The judge denied Sunrun’s first arbitration motion without prejudice and ordered limited discovery on whether the case should go to arbitration.",
       source: diazOpinion,
       stateHref: "/states/new-jersey",
     },
@@ -188,9 +188,9 @@ export default function SunrunCompanyPage() {
         <section className="info-section" aria-labelledby="sunrun-class-actions">
           <h2 id="sunrun-class-actions">Is there a Sunrun class action I can join?</h2>
           <p>
-            A federal judge entered a final settlement judgment in the earlier Sunrun telemarketing case, <em>Slovin v. Sunrun</em>, in July 2019. In California, <em>Strickland v. Sunrun</em> was filed as a proposed class action over telemarketing calls. The December 23, 2026 filing withdraws earlier denials and seeks dismissal of the plaintiff’s individual claims. A motion is not a ruling; we have not verified an open claim process. <Link href="/cases/sunrun-court-records?q=Strickland">Read the latest filed motion and docket sources</Link>.
+            A federal judge entered a final settlement judgment in the earlier Sunrun telemarketing case, <em>4:15-cv-05340</em>, in July 2019. In California, <em>4:23-cv-05034</em> was filed as a proposed class action over telemarketing calls. The December 23, 2026 filing withdraws earlier denials and seeks dismissal of the plaintiff’s individual claims. A motion is not a ruling; we have not verified an open claim process. <Link href="/cases/sunrun-court-records?q=4%3A23-cv-05034">Read the latest filed motion and docket sources</Link>.
           </p>
-          <p><a href={slovinDocket}>Slovin docket and final judgment entry</a> · <a href={stricklandOpinion}>Published Strickland court opinions</a></p>
+          <p><a href={slovinDocket}>Telemarketing docket and final judgment entry</a> · <a href={stricklandOpinion}>Published court opinions in 4:23-cv-05034</a></p>
         </section>
 
         <section className="state-source-section" aria-labelledby="sunrun-actions-title">

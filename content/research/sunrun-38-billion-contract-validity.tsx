@@ -48,13 +48,13 @@ export const articleConfig = {
     { name: "2015 Form 10-K booking metric", url: "https://www.sec.gov/Archives/edgar/data/1469367/000156459016014482/run-10k_20151231.htm" },
     { name: "2016 Form 10-K revised booking definition", url: "https://www.sec.gov/Archives/edgar/data/1469367/000156459017003704/run-10k_20161231.htm", datePublished: "2017-03-08" },
     { name: "Sklar/Olsen final judgment", url: "https://storage.courtlistener.com/recap/gov.uscourts.cand.313640/gov.uscourts.cand.313640.46.0_1.pdf#page=2", datePublished: "2019-11-29" },
-    { name: "Alvarado Astacio and Rosario Garc\u00eda appellate ruling", url: "https://dts.poderjudicial.pr/ta/2025/TA2025RA00150-30092025.PDF", datePublished: "2025-09-30" },
-    { name: "Caraballo appellate decision", url: "https://dts.poderjudicial.pr/ta/2025/TA2025RA00052-02122025.PDF", datePublished: "2025-12-02" },
-    { name: "Rodr\u00edguez de Jes\u00fas appellate decision", url: "https://dts.poderjudicial.pr/ta/2025/TA2025RA00256-14102025.PDF", datePublished: "2025-10-14" },
+    { name: "TA2025RA00150 appellate ruling", url: "https://dts.poderjudicial.pr/ta/2025/TA2025RA00150-30092025.PDF", datePublished: "2025-09-30" },
+    { name: "TA2025RA00052 appellate decision", url: "https://dts.poderjudicial.pr/ta/2025/TA2025RA00052-02122025.PDF", datePublished: "2025-12-02" },
+    { name: "TA2025RA00256 appellate decision", url: "https://dts.poderjudicial.pr/ta/2025/TA2025RA00256-14102025.PDF", datePublished: "2025-10-14" },
 
     { name: "Sunrun Form 10-Q, quarter ended September 30, 2026 (filed November 4)", url: q3, datePublished: "2026-11-04" },
     { name: "Sunrun Form 10-Q, quarter ended September 30, 2021", url: q32021, datePublished: "2021-11-04" },
-    { name: "Diaz v. Sunrun, Document 7, July 18, 2025", url: diaz, datePublished: "2025-07-18" },
+    { name: "1:24-cv-11462, Document 7, July 18, 2025", url: diaz, datePublished: "2025-07-18" },
     { name: "Connecticut Attorney General settlement release, October 23, 2026", url: ct, datePublished: "2026-10-23", publisher: "Connecticut Attorney General" },
     { name: "Macquarie Infrastructure Corp. v. Moab Partners, Supreme Court 2024", url: macquarie, datePublished: "2024-04-12" },
     { name: "Sunrun Project Luna senior credit agreement, Exhibit 10.15", url: luna },
@@ -77,16 +77,16 @@ export function SunrunContractValidityBody() {
     <section className="info-section">
       <h2>Five New Jersey lawsuits over signatures</h2>
       <p>Our <Link href="/companies/sunrun">Sunrun lawsuits, class actions and settlements index</Link> collects the related court and enforcement records. Separate from these cases, our <Link href="/research/sunrun-solar-design-changes-change-orders">Massachusetts permit research</Link> compares approval packages, roofing agreements and electronic signing records.</p>
-      <p>In <a href={diaz} target="_blank" rel="noreferrer"><em>Diaz v. Sunrun</em></a>, Chief U.S. District Judge Renée Marie Bumb denied Sunrun’s motion to compel arbitration without prejudice on July 18, 2025. The court ordered limited discovery into whether the parties formed an agreement. The opinion recounts the homeowner&apos;s allegation that Sunrun&apos;s email inviting her to review the agreement arrived at 2:27 p.m., after an electronic signature attributed to her was time-stamped 11:30 a.m. She also cited records showing the document as sent, viewed and signed in less than three minutes.</p>
-      <p>Judge Bumb identified four other New Jersey lawsuits involving similar signature disputes: <em>Valerio</em>, <em>Pereira</em>, <em>Tighe</em> and <em>Baldassano</em>. She wrote:</p>
+      <p>In <a href={diaz} target="_blank" rel="noreferrer"><em>1:24-cv-11462</em></a>, Chief U.S. District Judge Renée Marie Bumb denied Sunrun’s motion to compel arbitration without prejudice on July 18, 2025. The court ordered limited discovery into whether the parties formed an agreement. The opinion recounts the homeowner&apos;s allegation that Sunrun&apos;s email inviting her to review the agreement arrived at 2:27 p.m., after an electronic signature attributed to her was time-stamped 11:30 a.m. She also cited records showing the document as sent, viewed and signed in less than three minutes.</p>
+      <p>Judge Bumb identified four other New Jersey lawsuits involving similar signature disputes: <em>2:25-cv-03099</em>, <em>1:24-cv-06651</em>, <em>2:22-cv-06955</em> and <em>3:22-cv-02072</em>. She wrote:</p>
       <blockquote><p>In this District alone, Sunrun has been sued on numerous occasions based upon strikingly similar allegations of forged customer signatures.</p></blockquote>
-      <p>The parties later settled and the case was dismissed. See the <Link href="/cases/sunrun/new-jersey">New Jersey case history</Link>. An earlier court had also ordered examination of agreement execution in <em>Baldassano</em>. The court records show exactly what became disputed: the identity of the signer, the timing of electronic acceptance and the customer&apos;s opportunity to review the contract.</p>
+      <p>The parties later settled and the case was dismissed. See the <Link href="/cases/sunrun/new-jersey">New Jersey case history</Link>. An earlier court had also ordered examination of agreement execution in <em>3:22-cv-02072</em>. The court records show exactly what became disputed: the identity of the signer, the timing of electronic acceptance and the customer&apos;s opportunity to review the contract.</p>
       <p><Link href="/research/sunrun-new-jersey-complaints-lawsuits">Read the New Jersey investigation and original case documents</Link>, including the decisions, filed exhibits and docket history behind the five cases.</p>
     </section>
 
     <section className="info-section">
       <h2>Puerto Rico courts reached different conclusions about contract consent</h2>
-      <p>In <a href="https://dts.poderjudicial.pr/ta/2025/TA2025RA00150-30092025.PDF">Alvarado Astacio and Rosario García</a>, the September 2025 appellate court upheld an agency order canceling the contract and requiring equipment removal. It credited testimony that homeowners were rushed through tablet signatures without seeing the full contract or being told about arbitration. In <a href="https://dts.poderjudicial.pr/ta/2025/TA2025RA00052-02122025.PDF">Caraballo</a>, the court rejected the signature challenge after reviewing a verification call and testimony; further proceedings required arbitration. In <a href="https://dts.poderjudicial.pr/ta/2025/TA2025RA00256-14102025.PDF">Rodríguez de Jesús</a>, the court upheld an arbitration requirement without resolving the merits of the disputed signature. These different outcomes underscore why verification evidence and individual case status matter.</p>
+      <p>In <a href="https://dts.poderjudicial.pr/ta/2025/TA2025RA00150-30092025.PDF">TA2025RA00150</a>, the September 2025 appellate court upheld an agency order canceling the contract and requiring equipment removal. It credited testimony that homeowners were rushed through tablet signatures without seeing the full contract or being told about arbitration. In <a href="https://dts.poderjudicial.pr/ta/2025/TA2025RA00052-02122025.PDF">TA2025RA00052</a>, the court rejected the signature challenge after reviewing a verification call and testimony; further proceedings required arbitration. In <a href="https://dts.poderjudicial.pr/ta/2025/TA2025RA00256-14102025.PDF">TA2025RA00256</a>, the court upheld an arbitration requirement without resolving the merits of the disputed signature. These different outcomes underscore why verification evidence and individual case status matter.</p>
     </section>
 
     <section className="info-section">

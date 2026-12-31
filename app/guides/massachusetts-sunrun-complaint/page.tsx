@@ -50,7 +50,7 @@ export default function MassachusettsSunrunComplaintPage() {
     </section>
     <section className="info-section">
       <h2>Sunrun panels are not working or the savings are lower than promised</h2>
-      <p>Keep utility bills, Sunrun invoices, production records, permission-to-operate dates, service tickets and any guarantee terms. In the Massachusetts case <em>Lara v. Sunrun</em>, the homeowner alleged that a change order reduced estimated electricity coverage and that he paid while the system did not work. The <a href={lara}>National Consumer Law Center case summary</a> reports an outcome in his favor. <Link href="/research/sunrun-complaints-what-to-check">Read the documented complaint examples</Link> and <Link href="/research/sunrun-25-year-solar-contracts">check the contract and production guarantee terms</Link>.</p>
+      <p>Keep utility bills, Sunrun invoices, production records, permission-to-operate dates, service tickets and any guarantee terms. In the Massachusetts case <em>2484-CV-03201</em>, the homeowner alleged that a change order reduced estimated electricity coverage and that he paid while the system did not work. The <a href={lara}>National Consumer Law Center case summary</a> reports an outcome in his favor. <Link href="/research/sunrun-complaints-what-to-check">Read the documented complaint examples</Link> and <Link href="/research/sunrun-25-year-solar-contracts">check the contract and production guarantee terms</Link>.</p>
     </section>
     <section className="info-section">
       <h2>Roof damage, disputed signatures and contractor work</h2>

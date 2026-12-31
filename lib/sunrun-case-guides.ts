@@ -5,7 +5,7 @@ export const caseGuides = [
     slug: "new-jersey",
     label: "New Jersey signature disputes",
     title: "Sunrun Lawsuits in New Jersey | Disputed signatures",
-    heading: "New Jersey Sunrun lawsuits over disputed signatures",
+    heading: "New Jersey Sunrun lawsuits and signature disputes",
     description: "Compare five federal signature disputes and a separate state complaint. Check the docket number that differs from the printed arbitration opinion.",
     question: "Which docket number should I search?",
     detail: "Search the federal docket using 1:24-cv-06651. The opinion in 1:24-cv-11462 prints 06551. Its state case number begins with CAM. Use 1:24-cv-11462 for the federal opinion.",

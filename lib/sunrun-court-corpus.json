@@ -1123,7 +1123,7 @@
     "topic": "Arbitration and dismissal",
     "evidence": "Docket reference",
     "eventDate": "2025-02-04",
-    "summary": "Pacific Specialty Insurance removed the Ocean County case on January 2, 2025. The docket lists the plaintiff and Sunrun's January 29 stipulation to arbitrate and the January 30 order dismissing Sunrun with prejudice (ECF 10–11). On February 4, the court denied Sunrun's motion to compel arbitration as moot because of that agreement and dismissal (ECF 12). The court did not decide arbitrability or the underlying claims.",
+    "summary": "Pacific Specialty Insurance removed the Ocean County case on January 2, 2025. The docket lists a January 29 stipulation between the plaintiff and Sunrun to arbitrate and the January 30 order dismissing Sunrun with prejudice (ECF 10–11). On February 4, the court denied Sunrun's motion to compel arbitration as moot because of that agreement and dismissal (ECF 12). The court did not decide arbitrability or the underlying claims.",
     "sources": [
       [
         "January 30 dismissal and February 4 text order (docket mirror)",
@@ -1403,7 +1403,7 @@
     "topic": "Signature disputes",
     "evidence": "Court filing",
     "eventDate": "2023-03-29",
-    "summary": "A mother and her daughter alleged that Vivint forged both signatures on a 20-year power purchase agreement (PPA), used an incorrect email address and recorded arbitration consent neither had given. The suit names Sunrun over a 2018 Vivint transaction. Judge Bumb later cited it in her opinion in case 1:24-cv-11462. The docket lists a March 29, 2023 dismissal order. Its terms remain unverified.",
+    "summary": "A mother and her daughter alleged that Vivint forged both signatures on a 20-year power purchase agreement (PPA), used an incorrect email address and recorded arbitration consent neither had given. The suit names Sunrun over a 2018 Vivint transaction. Judge Bumb later cited it in her opinion in 1:24-cv-11462. The docket lists a March 29, 2023 dismissal order. Its terms remain unverified.",
     "sources": [
       [
         "Public court record (mirror)",
@@ -1494,7 +1494,7 @@
     "topic": "Signature disputes",
     "evidence": "Docket reference",
     "eventDate": "2024-02-26",
-    "summary": "Judge Bumb cited this case in her opinion in case 1:24-cv-11462 as a case involving similar allegations of forged customer signatures. The complaint names Sunrun, Bright Planet Solar and Green State Energy Solutions. The docket lists 60-day administrative termination on December 29, 2023, a stipulation of dismissal on February 23, 2024 (ECF 51), and an order on February 26 (ECF 52). The order’s terms remain unverified.",
+    "summary": "In her opinion in 1:24-cv-11462, Judge Bumb cited this case for its similar allegations of forged customer signatures. The complaint names Sunrun, Bright Planet Solar and Green State Energy Solutions. The docket lists 60-day administrative termination on December 29, 2023, a stipulation of dismissal on February 23, 2024 (ECF 51), and an order on February 26 (ECF 52). The order’s terms remain unverified.",
     "sources": [
       [
         "Public court record (mirror)",
@@ -2701,7 +2701,7 @@
     "filedDate": "2018-08-02",
     "eventDate": "2021-06-23",
     "eventLabel": "Docket closure",
-    "summary": "1:18-cv-12356 alleged a forged signature on a solar agreement and unauthorized access to his credit. The amended opinion distinguishes a credit consent form, a UCC filing and a renewable energy credit registration. The judge left authorship of the credit form for a jury. A dismissal stipulation preceded closure.",
+    "summary": "The plaintiff alleged a forged signature on a solar agreement and unauthorized access to his credit. The amended opinion distinguishes a credit consent form, a UCC filing and a renewable energy credit registration. The judge left authorship of the credit form for a jury. A dismissal stipulation preceded closure.",
     "sources": [
       [
         "ECF 49 · Amended complaint, pp. 3–4 (PDF)",
