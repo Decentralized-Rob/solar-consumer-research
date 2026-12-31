@@ -1581,6 +1581,12 @@ export const courtRecords = [...reviewed, ...corpus as Case[], ...northeast as C
   };
 }).sort(byActivity);
 
+export const reviewPagePath = courtRecordsPath + "?page=2";
+export const firstPageCount = 5;
+export function recordHref(record: (typeof courtRecords)[number]) {
+  return (courtRecords.indexOf(record) < firstPageCount ? courtRecordsPath : reviewPagePath) + "#" + record.id;
+}
+
 const courtCases = courtRecords.filter(record => record.dockets.length > 0 || Boolean(record.caseReference));
 export const courtRecordStats = {
   indexedRecords: courtRecords.length,

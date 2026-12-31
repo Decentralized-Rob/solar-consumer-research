@@ -164,6 +164,7 @@ export default function ResourcesPage() {
           The guides focus on practical complaint preparation and documented consumer processes rather than personalized legal advice.
         </p>
         <div className={styles.linkList}>
+          <Link href="/guides/selling-house-leased-solar-panels">Selling a home with leased solar panels? Compare a transfer with a buyout →</Link>
           <Link href="/guides">Browse all consumer guides →</Link>
           <Link href="/guides/solar-complaint-record-checklist">Solar complaint record checklist →</Link>
           <Link href="/guides/massachusetts-solar-complaint">How to file a Massachusetts solar consumer complaint →</Link>
@@ -178,6 +179,9 @@ export default function ResourcesPage() {
           Case pages distinguish allegations, investigations, settlements, bankruptcy records, and other procedural statuses instead of treating them as the same thing.
         </p>
         <div className={styles.linkList}>
+          <Link href="/cases/sunrun-court-records">Search Sunrun court filings and agency actions by docket or issue →</Link>
+          <Link href="/research/sunrun-sales-controls-investor-reporting">How Sunrun reported sales and cancellations to investors →</Link>
+          <Link href="/research/sunrun-stock-decline-consumer-protection-2026">Sunrun’s 2026 stock decline and the consumer protection questions it raises →</Link>
           <Link href="/cases/connecticut-attorney-general-sunrun-lawsuit">Connecticut Attorney General lawsuit involving Sunrun →</Link>
           <Link href="/cases/titan-solar-power">Titan Solar Power bankruptcy and closure tracker →</Link>
           <Link href="/research">Browse all source-backed solar consumer research →</Link>
@@ -190,7 +194,7 @@ export default function ResourcesPage() {
           <h2 id="state-directory-title">Find your state complaint starting point</h2>
         </div>
         <p className={styles.stateIntro}>
-          Each state page begins with an official consumer-protection route and a documented solar reference. Coverage depth varies as additional state sources are reviewed.
+          For a workmanship dispute, see <Link href="/states/arizona">Arizona’s contractor complaint process</Link>. For a loan that exceeds the price you were quoted, see <Link href="/states/minnesota">Minnesota’s financing checklist</Link>. For a disputed contract signing, see <Link href="/states/new-york">New York’s complaint steps</Link>.
         </p>
         <div className="state-index-grid">
           {states.map((state) => (

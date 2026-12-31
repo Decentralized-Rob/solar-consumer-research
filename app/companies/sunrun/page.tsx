@@ -1,3 +1,4 @@
+import { courtTopics, topicPath } from "../../../lib/court-topics";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { InfoPage } from "../../../components/info-page";
@@ -148,6 +149,7 @@ export default function SunrunCompanyPage() {
         <nav className="editorial-shortcuts sunrun-topic-nav" aria-label="Browse Sunrun reporting">
           <a href="#sunrun-settlements-title">Settlements</a>
           <Link href="/cases/sunrun-court-records">Search court records</Link>
+          {courtTopics.map(t => <Link key={t.slug} href={topicPath(t.slug)}>{t.label}</Link>)}
           <a href="#sunrun-actions-title">Lawsuits &amp; investigations</a>
           <a href="#sunrun-contract">Contracts</a>
           <a href="#sunrun-complaint-help">Complaint help</a>
