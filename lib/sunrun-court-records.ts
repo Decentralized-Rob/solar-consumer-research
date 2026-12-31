@@ -450,7 +450,7 @@ const reviewed: Case[] = [
     ],
     "listedFilings": [
       "ECF 1-2 · State complaint",
-      "ECF 5-4 and 5-11 · Certifications of the two signers in dispute",
+      "ECF 5-4 and 5-11 · Certifications about the disputed signatures",
       "ECF 5-5 and 5-7 · Power purchase agreement and delivery email",
       "ECF 23, 26, 27 and 29 · Show-cause order, settlement letters and dismissal order"
     ],
@@ -489,7 +489,7 @@ const reviewed: Case[] = [
     ],
     evidence: "Docket reference",
     eventDate: "2026-01-08",
-    summary: "Judge Bumb cited this case in her opinion in case 1:24-cv-11462 as a case involving similar allegations of forged customer signatures. The docket records limited discovery on arbitrability and a January 2026 stipulated dismissal with prejudice.",
+    summary: "In her opinion in 1:24-cv-11462, Judge Bumb cited this case for its similar allegations of forged customer signatures. The docket records limited discovery on arbitrability and a January 2026 stipulated dismissal with prejudice.",
     sources: [["Docket entries 24 and 25", "https://www.courtlistener.com/docket/69931284/"], ["Federal docket (mirror)", "https://www.pacermonitor.com/public/case/57755177/VALERIO_et_al_v_SUNRUN_INC_et_al"], ["Citation in the opinion in 1:24-cv-11462 (PDF)", signatureFootnote]],
     related: newJerseySignatureReporting,
   },
@@ -506,7 +506,7 @@ const reviewed: Case[] = [
     ],
     evidence: "Court order",
     eventDate: "2025-12-02",
-    summary: "Judge Bumb cited this case in her opinion in case 1:24-cv-11462 as a case involving similar allegations of forged customer signatures. On December 2, 2025 the court dismissed this case with prejudice after a 60-day administrative termination. The docket lists 1:24-cv-06651, while the opinion in 1:24-cv-11462 prints 06551.",
+    summary: "In her opinion in 1:24-cv-11462, Judge Bumb cited this case for its similar allegations of forged customer signatures. On December 2, 2025 the court dismissed this case with prejudice after a 60-day administrative termination. The docket lists 1:24-cv-06651, while the opinion in 1:24-cv-11462 prints 06551.",
     sources: [["ECF 39 · Dismissal order (PDF)", "https://storage.courtlistener.com/recap/gov.uscourts.njd.549447/gov.uscourts.njd.549447.39.0.pdf"], ["Federal docket (mirror)", "https://www.pacermonitor.com/public/case/53772193/PEREIRA_v_SUNRUN,_INC_et_al"], ["Citation in the opinion in 1:24-cv-11462 (PDF)", signatureFootnote]],
     related: newJerseySignatureReporting,
   },
