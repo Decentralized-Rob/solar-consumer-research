@@ -1,0 +1,33 @@
+.amounts {
+  width: 100%;
+  margin: 1.25rem 0;
+  border-collapse: collapse;
+  font: inherit;
+  font-size: clamp(.91rem, 2vw, 1.05rem);
+  font-variant-numeric: tabular-nums;
+}
+.amounts caption {
+  font-weight: 700;
+  text-align: left;
+  padding: .65rem 0;
+}
+.amounts th, .amounts td {
+  border-bottom: 1px solid var(--line);
+  padding: .65rem .25rem;
+  text-align: right;
+}
+.amounts th:first-child { text-align: left; }
+.amounts tbody th { font-weight: 400; }
+.amounts td { white-space: nowrap; }
+.amounts thead, .amounts tfoot { background: #edf5f3; color: #164542; }
+.amounts tfoot { font-weight: 700; }
+.inventory {
+  margin: 1.4rem 0;
+  border-block: 1px solid var(--line);
+}
+.inventory summary {
+  cursor: pointer;
+  color: #075b59;
+  padding: 1rem 0;
+  font-weight: 650;
+}
