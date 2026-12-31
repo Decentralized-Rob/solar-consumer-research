@@ -18,12 +18,12 @@ const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: courtRecordsTitle, description: courtRecordsDescription, images: ["/og.png"] },
 };
 
-const fields = [["state","State, territory or nationwide"],["topic","Issue"],["evidence","Evidence type"]] as const;
-type Filters = { sort?:string|string[]; q?:string|string[]; state?:string|string[]; topic?:string|string[]; evidence?:string|string[]; page?:string|string[] };
+const fields = [["state","State, territory or nationwide"],["topic","Issue"],["evidence","Evidence type"],["group","Record group"]] as const;
+type Filters = { group?:string|string[]; finding?:string|string[]; sort?:string|string[]; q?:string|string[]; state?:string|string[]; topic?:string|string[]; evidence?:string|string[]; page?:string|string[] };
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<Filters> }): Promise<Metadata> {
   const params = await searchParams;
-  if (params.page !== "2" || [params.q, params.state, params.topic, params.evidence].some(readText)) return metadata;
+  if (params.page !== "2" || [params.q, params.state, params.topic, params.evidence, params.group, params.finding].some(readText)) return metadata;
   const title = "Sunrun Court Records Archive | Lawsuits and Agency Actions";
   const description = "Browse the remaining Sunrun court filings, rulings and regulatory records. Find docket numbers and source documents across states and territories.";
   return {
@@ -36,12 +36,19 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
 function readText(value: string|string[]|undefined) {
   return typeof value === "string" ? value.trim().slice(0,120) : "";
 }
+const money = new Intl.NumberFormat("en-US", {style:"currency", currency:"USD"});
+const noticeRows = courtRecords.flatMap(r => r.notice ? [r.notice] : []);
+const electricity = noticeRows.reduce((sum,n) => sum+n.electricityCents,0);
+const makeWhole = noticeRows.reduce((sum,n) => sum+n.makeWholeCents,0);
+const exhibitUrl = ({document, page}: {document:number;page:number}) =>
+  "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=" + document + "#page=" + page;
 const formatDate = (date: string, timeZone = "UTC") => new Intl.DateTimeFormat("en-US",{dateStyle:"long", timeZone}).format(new Date(date));
 
 export default async function SunrunCourtRecordsPage({ searchParams }: { searchParams: Promise<Filters> }) {
   const params = await searchParams;
   const q = readText(params.q);
-  const options = fields.map(([field,label]) => ({ field,label,choices:[...new Set(courtRecords.map(r=>r[field]))].sort() }));
+  const options: {field: keyof Filters; label: string; choices: string[]}[] = fields.map(([field,label]) => ({ field,label,choices:[...new Set(courtRecords.map(r=>r[field]))].sort() }));
+  options.push({field:"finding", label:"Evidence or issue", choices:[...new Set(courtRecords.flatMap(r => r.findings))].sort()});
   const selected = Object.fromEntries(options.map(({field,choices})=>{const v=readText(params[field]);return [field,choices.some(choice=>choice===v)?v:""];}));
   const sort = courtSortOptions.find(option => option.value === readText(params.sort))?.value ?? "newest";
   const firstPage = sort === "newest" ? courtRecordsPath : courtRecordsPath + "?sort=" + sort;
@@ -77,6 +84,7 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           <fieldset className={styles.facets} aria-label="Filter court records">
             {options.map(({field,label,choices})=><label key={field}>{label}<select name={field} defaultValue={selected[field]}><option value="">All</option>{choices.map(option=><option key={option} value={option}>{option}</option>)}</select></label>)}
           </fieldset>
+          <p className={styles.tip}>Each record belongs to one group. Evidence and issue labels can overlap. They describe the reviewed documents, including allegations. A missing label does not rule out other filings.</p>
           <button type="submit">Apply filters</button>
         </details>
         {searching && <Link className={styles.clear} href={firstPage}>Clear search and filters</Link>}
@@ -86,7 +94,17 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
           {caseGuides.map(guide => <Link key={guide.slug} href={guidePath(guide.slug)}>{guide.label}</Link>)}
         </nav>
       )}
-      {(!searching || (!q && !selected.evidence && (!selected.state || selected.state === "Connecticut") &&
+      {!searching && <details className={styles.review}>
+        <summary>Compare the records by issue and filing party</summary>
+        <div className={styles.reviewBody}>
+          <p>Use the record group filter to separate individual claims from contract suits filed by Sunrun, foreclosures filed by other lenders, employment disputes and agency records. Each case counts once even when it has several docket numbers.</p>
+          <p>Residential suits cover solar customers, people disputing consent and later owners. SCR did not verify title in every case. The separate group of individual suits with an uncertain residential link has less detail about the underlying transaction.</p>
+          <p>For individual suits, SCR counts an explicit arbitration demand in an answer or a motion involving Sunrun, including agreed motions. Discussions, a contract clause alone and requests by other parties do not count. Court files cannot show how often disputes go directly to private arbitration.</p>
+          <h3>What did Sunrun bill for?</h3>
+          <p>In <Link href={courtRecordsPath+"?finding=Itemized+deactivation+notice"}>{noticeRows.length} itemized Connecticut deactivation notices</Link>, Sunrun listed {money.format(electricity/100)} for electricity and {money.format(makeWhole/100)} in contractual charges it called “make-whole.” Compare each notice with the amount sought in court. The total on a notice does not establish what a judge awarded or a customer paid.</p>
+        </div>
+      </details>}
+      {(!searching || (!q && !selected.group && !selected.finding && !selected.evidence && (!selected.state || selected.state === "Connecticut") &&
         (selected.topic === "Collections by Sunrun" || selected.state === "Connecticut" && !selected.topic))) &&
         <ConnecticutCollections expanded={selected.topic === "Collections by Sunrun"} />}
       <section aria-labelledby="court-results">
@@ -101,7 +119,10 @@ export default async function SunrunCourtRecordsPage({ searchParams }: { searchP
             <span key={date}>{index > 0 && " · "}<time dateTime={date}>{formatDate(date)}</time></span>)}</>}
           <br/><strong>{r.eventLabel ?? "Record cited"}:</strong> {r.eventDate ? <time dateTime={r.eventDate}>{formatDate(r.eventDate)}</time> : "Undated"}
           {sort === "added" && <><br/><strong>Added to index:</strong> <time dateTime={r.addedAt}>{formatDate(r.addedAt, "America/New_York")}</time></>}</p>
+          <p className={styles.tip}>{r.group}{r.findings.length > 0 && " · " + r.findings.join(" · ")}</p>
           <p>{r.summary}{r.partyNote && " " + r.partyNote}</p>
+          {r.reviewDetail && <p>{r.reviewDetail}{r.contract && <> <a href={exhibitUrl(r.contract)}>Agreement, PDF p. {r.contract.page}</a></>}</p>}
+          {r.notice && <p><a href={exhibitUrl(r.notice)}>Deactivation notice, PDF p. {r.notice.page}</a> · Electricity {money.format(r.notice.electricityCents / 100)} · Make-whole {money.format(r.notice.makeWholeCents / 100)} · Total listed {money.format((r.notice.electricityCents + r.notice.makeWholeCents) / 100)}</p>}
           {r.evidence === "Regulatory archive summary" && <p className={styles.tip}>Source: Illinois Shines records obtained through a public records request. The underlying correspondence is unpublished.</p>}
           {r.sourceExcerpt ? <figure>
             <blockquote cite={r.sourceExcerpt.url}><p>{r.sourceExcerpt.text}</p></blockquote>
