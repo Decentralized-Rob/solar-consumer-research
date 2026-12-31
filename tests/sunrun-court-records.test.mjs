@@ -169,7 +169,7 @@ test("court search shows one wording tip and collapses filters by default", asyn
   const response = await worker.fetch(new Request("http://localhost"+path),env,ctx);
   assert.equal(response.status,200);
   const html = await response.text();
-  assert.match(html, /id="court-search-tip"[^>]*>Try similar words separately\. “Forged” and “forgery” can return different results\.<\/p>[\s\S]*?<input[^>]*aria-describedby="court-search-tip"/);
+  assert.match(html, /id="court-search-tip"[^>]*>SCR omits customer names from these listings\. Source links and original documents may identify the parties\. Try similar words separately\. “Forged” and “forgery” can return different results\.<\/p>[\s\S]*?<input[^>]*aria-describedby="court-search-tip"/);
   assert.match(html, /<details[^>]*><summary>Filters<\/summary>/);
   assert.doesNotMatch(html, /id="court-search-help"/);
 });
@@ -314,7 +314,7 @@ test("court search groups coordinated proceedings and keeps disputed signatures 
   const [caraballo] = filterCourtRecords({state:"Puerto Rico",q:"forged signature"});
   assert.equal(caraballo.id,"case-puerto-rico-ta2025ra00052");
   assert.match(caraballo.summary,/rejected the signature challenge/);
-  assert.match(filterCourtRecords({q:"Rodriguez de Jesus"})[0].summary,/initials/);
+  assert.match(filterCourtRecords({q:"TA2025RA00256"})[0].summary,/initials/);
   assert.match(filterCourtRecords({q:"3:24-cv-06441",evidence:"Court order"})[0].summary,/without deciding responsibility/);
   for (const q of ["TA2025RA00156","TA2025RA00052","TA2025RA00256","TA2025RA00419","TA2026RA00052"]) {
     const response = await worker.fetch(new Request("http://localhost"+path+"?q="+q),env,ctx);
@@ -425,7 +425,7 @@ test("the old Sklar division and bookmark point to the grouped court record", as
 
 test("orders and notices preserve the scope of the documented outcomes", () => {
   const byId = id => courtRecords.find(r => r.id === id);
-  assert.match(byId("sf-n22").summary, /4,000 judgment for LoPresti individually/);
+  assert.match(byId("sf-n22").summary, /4,000 judgment for the plaintiff individually/);
   assert.equal(byId("sf-n22").eventDate, "2025-11-18");
   assert.match(byId("sf-n08").summary, /individual claims with prejudice.*class claims without prejudice/);
   assert.match(byId("sf-c34").summary, /administratively/);
