@@ -1,0 +1,11 @@
+SCR | Illinois Shines disclosure and complaint records
+Source document provenance
+- Warning, Illinois Shines Program Administrator, September 26, 2024, 9 pages. Original obtained via public-records request. SHA-256 original 964bb7b5c72f3862959b4fa47f545c5ff24564e481c8cb816c67716cf16e0397.
+- Sunrun corrective-action response, October 3, 2024, 6 pages. Original redacted by releasing agency; obtained via public-records request. SHA-256 original 24289a571be9418106245368134cfd37c3a57715aa887fabf9a84471635e5314.
+- Public copies retain original pagination. SCR removed three instances of a customer's name on warning pages 3 and 6, one direct staff email on page 1, and active hyperlinks and original embedded metadata in both files. The response already contained agency redactions. All remaining text matches the original PDFs when whitespace is normalized. No underlying redacted text or embedded attachments retained.
+- Source workbook: https://illinoisshines.com/wp-content/uploads/2026/12/Consumer-Complaint-Report_2025_12_14.xlsx
+- SHA-256 of original December 2026 snapshot: 75bad1deb74dc798304d4e1beb4863b0af732305303b2cc491bf0cb054f796a5
+- 198,763 bytes; downloaded December 25, 2026 and again January 2, 2027, identical. The filename says 2025 but the workbook includes records through December 14, 2026.
+- Filter sheet Complaints, Company exact Sunrun Installation Services Inc. (ID #101), Role Approved Vendor. All 409 matches were DG complaint entries with valid dates. Keep every matching row; do not deduplicate or include suspensions or other AVs/designees. Year is Date year; status reflects snapshot, not year of resolution. Workbook contains 4087 nonempty data rows in Complaints tab.
+- Data does not identify unique consumers, determine actual violations, track same-year customer exposure, or show why counts changed.
+- Reproduction: python reproduce-complaint-counts.py /path/to/downloaded/workbook.xlsx (requires openpyxl). The two included CSVs are the script outputs. Hash difference signals a different snapshot.
