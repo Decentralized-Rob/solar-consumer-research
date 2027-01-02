@@ -1,0 +1,6 @@
+374148d0e80cfcd86df016f742854a01bbd56b6a82fc60675e4d413caf55fe1a  ./METHODOLOGY.txt
+c379ca3eb79aa6b24809bc71250d7bedc5f43e9da2097a6a3601b26b7eb50379  ./illinois-shines-sunrun-warning-2024-09-26-redacted.pdf
+040a82a7815408e885bc0ccd652d365d86b26db6584866a310dfbd32aaf2f7cb  ./reproduce-complaint-counts.py
+30f2c21c660a53839640fb22bd45183a922a85f8cbe6bd5ac15642b5cec68e95  ./sunrun-il-complaint-extract.csv
+65106048160976b18f91c34ec24408ea47f48465e295327715797be312bb7b71  ./sunrun-il-complaint-summary.csv
+c9954a89705fc5eae1fa654cb47f452aaaeb758f837b53a7e15402888db8fb28  ./sunrun-illinois-shines-response-2024-10-03-redacted.pdf
