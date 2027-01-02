@@ -128,9 +128,9 @@ export const stateUtility: Record<string, StateUtility> = {
     guidance: "The Office of People’s Counsel explains how to take a utility dispute to the Public Service Commission. Keep a copy of the utility’s decision.",
   },
   MA: {
-    agency: "Massachusetts Department of Public Utilities",
-    url: "https://www.mass.gov/how-to/file-a-complaint-involving-a-gas-electric-or-water-company",
-    guidance: "If a net metering credit is missing, check the account receiving the credit, the billing period and the utility’s permission-to-operate date.",
+    agency: "DPU Distributed Generation: solar credit complaint",
+    url: "https://www.mass.gov/forms/submit-a-renewable-energy-complaint-or-question-to-the-dpus-distributed-generation-group",
+    guidance: "Missing a net metering or SMART utility bill credit? Ask the utility which account receives it, what billing period it covers and when the system received permission to operate. Save the response and bills. For unresolved credit billing issues, not program eligibility, use the DPU Distributed Generation form. For ordinary utility billing disputes, see the general DPU complaint source below.",
   },
   MI: {
     agency: "Michigan Public Service Commission",
